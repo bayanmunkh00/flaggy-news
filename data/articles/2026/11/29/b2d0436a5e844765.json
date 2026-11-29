@@ -1,0 +1,19 @@
+{
+ "id": "b2d0436a5e844765",
+ "section": "software",
+ "subtopic": "node",
+ "source": "Node.js Blog",
+ "source_label": "Node.js Blog",
+ "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
+ "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.2.0%20(Alpha)",
+ "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
+ "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+ "lines": [],
+ "title_mn": "Node.js 27.0.0-alpha.0.2.0 хувилбар гарлаа",
+ "summary_mn": "Node.js платформ шинэ туршилтын Node.js 27.0.0-alpha.0.2.0 альфа хувилбараа Windows, macOS, Linux болон бусад үйлдлийн системүүдэд зориулан гаргалаа.",
+ "body_mn": "Node.js хөгжүүлэгчид шинэ боломжуудыг турших зорилгоор Node.js 27.0.0-alpha.0.2.0 альфа хувилбарыг албан ёсоор танилцууллаа. Энэхүү хувилбар нь хөгжүүлэгчдэд зориулсан төрөл бүрийн үйлдлийн системийн суулгагч болон бинар файлуудыг багтаасан байна.\n\nҮүнд Windows (x64, ARM64), macOS (Apple Silicon), мөн Linux системд зориулсан 64-бит болон бусад архитектурын багцууд багтаж байна. Хөгжүүлэгчид албан ёсны вэб сайтаас шаардлагатай суулгагч болон эх кодыг татаж авч турших боломжтой юм.\n\nЭнэхүү альфа хувилбар нь цуврал шинэчлэлтүүдийн нэг бөгөөд бүтээгдэхүүний тогтвортой байдал болон гүйцэтгэлийг сайжруулахад чиглэжээ. Дэлгэрэнгүй баримт бичиг болон API зааврыг Node.js баримтжуулалтын хуудаснаас үзэх боломжтой.",
+ "published": "2026-11-26T10:30:16Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

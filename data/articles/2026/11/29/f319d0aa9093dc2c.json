@@ -1,0 +1,19 @@
+{
+ "id": "f319d0aa9093dc2c",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Retail News Asia",
+ "url": "https://retailnews.asia/agentic-shopping-in-asia-alibaba-already-has-the-loop-the-rest-of-the-region-is-testing",
+ "image": "https://i0.wp.com/crm.retailnews.asia/wp-content/uploads/2026/08/ecommerce-asia.jpg?w=1600&quality=72&strip=all&ssl=1",
+ "title": "Agentic Shopping In Asia: Alibaba Already Has The Loop, The Rest Of The Region Is Testing",
+ "summary_en": "Agentic Shopping In Asia: Alibaba Already Has The Loop, The Rest Of The Region Is Testing Retail News Asia",
+ "lines": [],
+ "title_mn": "Азийн цахим худалдаанд Qwen загварт суурилсан агентууд нэвтэрч байна",
+ "summary_mn": "Alibaba компани Qwen аппликейшнийг Taobao болон Tmall-ын дөрвөн тэрбум бүтээгдэхүүний каталогтой холбосноор Азид хиймэл оюуны худалдааны агентууд эрчимтэй хөгжиж байна.",
+ "body_mn": "Ази тивийн зарим орнуудад худалдааны хиймэл оюуны агентууд бодитоор ажиллаж эхэлжээ. Тухайлбал, Хятад улсад Alibaba компани Qwen аппликейшнээ Taobao болон Tmall платформтой холбосноор хэрэглэгчид худалдаа хийх, бараа харьцуулах боломжтой болсон юм.\n\nЭнэхүү интеграцийн үр дүнд энэ жилийн 11.11 баярын үеэр нэг сая гаруй брэнд, 70 сая бүтээгдэхүүн хамрагдаж, шинэ бүтээгдэхүүн гаргасан худалдаачдын тоо 64 хувиар өссөн байна. Мөн Сингапурт Grab болон Meta-ийн туслахтайгаар хүнсний бүтээгдэхүүн захиалах зэрэг агентад суурилсан худалдааны шинэ хэлбэрүүд туршигдаж байна.\n\nГэвч хэрэглэгчийн хүсэлтийг боловсруулах зардал болон логистикийн дэд бүтцийг хэн хариуцах вэ гэдэг асуулт хэвээр байна. Глобал түвшинд онлайн худалдааны үеэр хиймэл оюуны нөлөөлөл өсөж, хэрэглэгчид илүү их зардал гаргах хандлагатай байгааг судалгаанууд харуулж байна.",
+ "published": "2026-11-26T09:50:06Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

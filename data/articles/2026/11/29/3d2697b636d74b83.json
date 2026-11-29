@@ -1,0 +1,19 @@
+{
+ "id": "3d2697b636d74b83",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
+ "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+ "summary_en": "A Blog post by NVIDIA on Hugging Face",
+ "lines": [],
+ "title_mn": "NVIDIA Nemotron 3.5 Parse загварын нээлттэй өгөгдөл болон сайжруулалтуудыг танилцууллаа",
+ "summary_mn": "Hugging Face баг NVIDIA Nemotron 3.5 Parse баримт бичгийн загварт зориулсан синтетик сургалтын өгөгдөл, нарийвчилсан тохируулгын арга болон илүү хурдан ажиллах DFlash2 спекуляторыг олон нийтэд нээлттэй болголоо.",
+ "body_mn": "Hugging Face компани хуудасны зургийг RAG болон агент системд зориулсан бүтцийн өгөгдөл болгон хувиргадаг NVIDIA Nemotron 3.5 Parse загварын боломжийг өргөжүүлж шинэчлэлтүүдийг танилцууллаа. Энэхүү шинэ хувилбар нь диаграм болон хүснэгтийг унших чадварыг эрс сайжруулсан бөгөөд ялангуяа тоон утга тэмдэглэгдээгүй төвөгтэй график дүрслэлийг тэнхлэг болон өндрөөр нь тооцоолон гаргаж чаддаг байна.\n\nБагийнхан сургалтанд ашигласан гурван том өгөгдлийн санг нээлттэй болгосны дотор 9.98 сая жишээ бүхий Synthetic Charts V1, 1 сая хүснэгт агуулсан Synthetic Tables V1 болон олон хэлний OCR Synthetic Multilingual v2 багтаж байна. Эдгээр өгөгдлийн сан нь хөгжүүлэгчдэд баримт бичиг боловсруулах өөрийн загваруудыг нарийвчлан тохируулах боломжийг олгох юм.\n\nЗагварыг сургахдаа эхлээд хяналттай нарийвчилсан тохируулга хийж, улмаар Group Relative Policy Optimization (GRPO) аргыг ашиглан бататгасан сургалтын үе шатуудыг хэрэгжүүлжээ. Ингэснээр загвар нь холбогдох бүтцийг зөв гаргаж, давхардсан мэдээлэл үүсгэхгүйгээр илүү тогтвортой ажиллах нөхцөл бүрдсэн байна.",
+ "published": "2026-11-26T05:05:36Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

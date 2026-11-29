@@ -1,0 +1,19 @@
+{
+ "id": "288cc263565402af",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
+ "image": "https://opengraph.githubassets.com/a62f192072fe5f4fd1dd150cf611c387eb37435cdf477fff2db3047d70fcf51e/openai/openai-python/releases/tag/v3.60.0",
+ "title": "openai-python v3.60.0",
+ "summary_en": "3.60.0 (2026-11-26) Features api: add spend alerts and response compaction fields ( #4335 ) ( 4713afd ) api: support updating session vaults ( #4334 ) ( c386f19 ) Chores api: clarify message retries and Batch endpoints ( #4333 ) ( b5b55ab ) api: clarify Realtime audio noise reduction ( #4331 ) ( 6626656 ) api: correct metadata documentation ( #4328 ) ( aff223d ) api: document inline skill upload limits ( #4300 ) ( 621fd09 )",
+ "lines": [],
+ "title_mn": "openai-python номын сангийн v3.60.0 хувилбар гарлаа",
+ "summary_mn": "Python хэлний OpenAI API номын сангийн шинэ v3.60.0 хувилбар гарч зардлын анхааруулга болон сессийн удирдлагын шинэ боломжууд нэмэгдл.",
+ "body_mn": "OpenAI компани Python хэлэнд зориулсан албан ёсны openai-python номын сангийн v3.60.0 хувилбарыг гаргалаа. Шинэ хувилбарт API-ийн зардлын хяналтын анхааруулга болон хариуг хураангуйлах талбарууд шинээр нэмэгдсэн байна.\n\nҮүнээс гадна сессийн сангуудыг шинэчлэх боломжийг дэмждэг болсон бөгөөд мессежийг дахин илгээх болон Batch төгсгөлийн цэгүүдийн баримт бичгийг илүү тодорхой болгожээ. Мөн Realtime аудио дуу чимээг бууруулах болон шууд байршуулах хязгаарлалтын талаарх тайлбаруудыг засварласан байна.",
+ "published": "2026-11-26T07:09:55Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

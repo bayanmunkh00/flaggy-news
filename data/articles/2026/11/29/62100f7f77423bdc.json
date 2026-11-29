@@ -1,0 +1,19 @@
+{
+ "id": "62100f7f77423bdc",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Superpower Daily",
+ "url": "https://superpowerdaily.com/posts/us-computing-curbs-threaten-delays-for-z-ai-and-moonshot-models-reuters-reports",
+ "image": "https://superpowerdaily.com/posts/us-computing-curbs-threaten-delays-for-z-ai-and-moonshot-models-reuters-reports/opengraph-image",
+ "title": "US computing curbs threaten delays for Z.AI and Moonshot models, Reuters reports",
+ "summary_en": "US computing curbs threaten delays for Z.AI and Moonshot models, Reuters reports Superpower Daily",
+ "lines": [],
+ "title_mn": "АНУ-ын тооцооллын хязгаарлалт Хятадын AI хөгжүүлэгчдэд саад учруулж байна",
+ "summary_mn": "АНУ-ын шинэ дүрэм журам болон гадаад дахь тооцооллын хүчин чадлын хориг нь Z.AI болон Moonshot AI компанийн загваруудын гаргах хугацааг хойшлуулж болзошгүй байна.",
+ "body_mn": "АНУ-ын Худалдааны яамнаас гаргасан шинэ дүрэм журам хэрэгжиж эхэлсэнтэй холбоотойгоор Хятадын хиймэл оюун ухаан хөгжүүлэгч Z.AI болон Moonshot AI компаниудын бүтээгдэхүүний нээлт хойшлогдох эрсдэлтэй тулгараад байна. Тодруулбал, Z.AI-ийн GLM-5.5 загвар болон Moonshot AI-ийн Kimi K4 загваруудын хөгжүүлэлтийн хуваарьт өөрчлөлт орж магадгүй аж.\n\nШинэ дүрэм нь АНУ-ын дэвшилтэт чипийн нөөцийг хилийн чанад дахь дата төвүүдээр дамжуулан түрээслэх замаар ашиглахад хязгаарлалт тогтоож байгаа юм. Тус дүрэм нь Nvidia H100 загварын 750 орчим чиптэй тэнцэх хэмжээний тооцооллын хүчин чадалд лиценз шаардах бөгөөд одоо үйл ажиллагаа явуулж буй үйлчилгээ үзүүлэгчдэд 90 хоногийн хугацаа олгожээ.\n\nMoonshot AI компани Европоос тооцооллын хүчин чадал түрээслэх тал дээр түлхүү анхаардаг тул энэхүү хоригт илүү их өртөх магадлалтай байна. Дотоодын тооцооллын нөөц нь гадаад дахь түрээсийн хүчин чадлыг бүрэн орлож чадахгүй тул Хятадын AI загваруудын шинэчлэлт удааширах хандлагатай байна.",
+ "published": "2026-11-26T09:28:57Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

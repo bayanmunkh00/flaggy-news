@@ -1,0 +1,19 @@
+{
+ "id": "5321177f19c648ce",
+ "section": "dota",
+ "subtopic": "dota2",
+ "source": "Dotabuff Blog",
+ "source_label": "Dotabuff Blog",
+ "url": "https://www.dotabuff.com/blog/2026-11-26-one-week-of-742",
+ "image": "",
+ "title": "One Week of 7.42",
+ "summary_en": "The new patch was released slightly over a week ago, introducing massive changes to the economy and level progression. These were generally considered the biggest changes of the patch by the community and their impact is still being figured out. However, between a very healthy online and a Tier One tournament running on the new patch, we now have actual data to talk about when it comes to the overall impact patch 7.42 had on the game.",
+ "lines": [],
+ "title_mn": "Dota 2: 7.42 шинэ патч гарснаас хойших эхний долоо хоногийн үр дүн",
+ "summary_mn": "Dota 2 тоглоомын эдийн засаг болон түвшин ахих явцад томоохон өөрчлөлт авчирсан 7.42 шинэ патч гарч, олон нийтийн дунд хэлэлцүүлэг өрнүүлж байна.",
+ "body_mn": "Dota 2 тоглоомд эдийн засаг болон түвшин ахих тогтолцоог эрс өөрчилсөн 7.42 патч гараад долоо хонож байна. Энэхүү патч нь тоглоомын түүхэн дэх хамгийн том өөрчлөлтүүдийн нэг байх магадлалтай бөгөөд олон нийт түүний үр нөлөөг одоо хэр нь судлан шинжилж байна.\n\nТоглоомын идэвх болон шинэ патчийн хүрээнд зохиогдож буй томоохон тэмцээнүүдийн бодит өгөгдөлд үндэслэн шинэчлэлт Dota 2-ын ерөнхий баланс болон тоглоомын явцад хэрхэн нөлөөлж байгааг дүгнэх боломжтой болж эхэлжээ.",
+ "published": "2026-11-26T05:38:58Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

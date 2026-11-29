@@ -1,0 +1,19 @@
+{
+ "id": "451f3a785e324bf1",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1600/mitel.jpg",
+ "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
+ "lines": [],
+ "title_mn": "CISA Mitel, Juniper зэрэг бүтээгдэхүүний 10 эмзэгдлийг анхааруулгад нэмлээ",
+ "summary_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг (CISA) Mitel MiCollab болон бусад төхөөрөмжүүдийг хамарсан ашиглагдаж буй 10 аюултай эмзэгдлийг албан ёсны жагсаалтдаа орууллаа.",
+ "body_mn": "АНУ-ын CISA байгууллага Mitel MiCollab болон бусад программ хангамжийн бүтээгдэхүүнүүдэд илэрсэн 10 аюултай сул талыг Мэдэгдэж буй ашиглагдсан эмзэгдлүүдийн (KEV) каталогт нэмж орууллаа. Үүнд голчлон Mitel MiCollab 10.3 болон түүнээс өмнөх хувилбаруудыг хамарсан таван эмзэгдэл багтаж байгаа бөгөөд компани хэрэглэгчдийг яаралтай шинэчлэлт хийхийг зөвлөжээ.\n\nAccenture компаниас гаргасан тайланд дурдсанаар, хакерууд Эдгээр эмзэгдлийг ашиглан хиймэл оюун ухааны тусламжтайгаар байгууллагуудын мэдээллийг хулгайлах кампанит ажил явуулсан байж болзошгүй аж. Халдлага үйлдэгчид системд нэвтэрсний дараа ердөө хэдхэн минутын дотор серверийн эрхийг авч, Active Directory болон дотоод мэдээллийн санд хандах эрх олж авсан байна.\n\nMitel компани холбогдох патчуудыг гаргасан бөгөөд шинэчлэлт хийх боломжгүй хэрэглэгчдэд гадны хандалтыг хязгаарлах арга хэмжээ авахыг сануулжээ. Мөн уг жагсаалтад Vates VMS, Juniper Networks болон Данийн Danfoss хөргөлтийн хянагч төхөөрөмжүүдийн эмзэгдлүүд багтсан бөгөөд эдгээр нь Европ дахь томоохон супермаркетуудыг чиглэсэн халдлагуудад ашиглагдсан байж болзошгүй юм.",
+ "published": "2026-11-26T06:44:46Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

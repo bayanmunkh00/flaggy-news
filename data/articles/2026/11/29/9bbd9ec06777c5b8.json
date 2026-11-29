@@ -1,0 +1,19 @@
+{
+ "id": "9bbd9ec06777c5b8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Dark Reading",
+ "source_label": "Dark Reading",
+ "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+ "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&quality=80&disable=upscale",
+ "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+ "summary_en": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
+ "lines": [],
+ "title_mn": "Ираны хакерууд Кипр улсыг тагнуулын зорилгоор чиглэж эхэлжээ",
+ "summary_mn": "Volant Manticore гэгддэг Ираны хакерууд Киприйн байгууллагуудыг тагнуулын мэдээлэл цуглуулах зорилгоор хорлон сүйтгэх ажиллагаанд оруулсан байна.",
+ "body_mn": "Тегераны эрх ашгийн төлөө ажилладаг \"Volant Manticore\" хэмээх урьд өмнө баримтжуулагдаагүй байсан Ираны хакеруудын бүлэглэл Кипр улсын байгууллагуудыг тагнуулын зорилгоор бай болгож эхэлжээ. Энэхүү мэдээлэл нь кибер аюулгүй байдлын шинжээчдийн анхаарлыг татаад байна.\n\nЭнэхүү кампанит ажил нь олон улсын хэмжээнд мэдээлэл цуглуулах, кибер тагнуул хийх зорилготой бөгөөд аюулгүй байдлын албаныхан уг бүлэглэлийн үйлдлийг нарийвчлан судалж байна.",
+ "published": "2026-11-26T08:00:00Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

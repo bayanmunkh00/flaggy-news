@@ -1,0 +1,19 @@
+{
+ "id": "61e3be14c2b6cad9",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1600/drupal-rce.png",
+ "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+ "summary_en": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
+ "lines": [],
+ "title_mn": "Drupal системд идэвхтэй ашиглагдаж буй шүүмжлэлтэй эмзэгдэл илэрлээ",
+ "summary_mn": "Drupal үндсэн системд сайтаа бүрэн хяналтандаа алдах аюултай шинэ эмзэгдэл илэрсэн бөгөөд хакерууд үүнийг бодит халдлагад ашиглаж эхэлжээ.",
+ "body_mn": "Drupal системд сайтын аюулгүй байдалд ноцтой заналхийлж буй CVE-2026-136716 дугаартай шүүмжлэлтэй эмзэгдэл илэрснийг хөгжүүлэгчид анхаарууллаа. Энэхүү сул тал нь өмнө нь зассан Fail2Install буюу CVE-2026-132165 эмзэгдлийн үлдэгдэл нөхцөл байдалтай холбоотой бөгөөд суурилуулалтын төлөв байдлыг буруу шалгаснаас үүдэн бүтэн сайтыг хяналтандаа авах боломжийг олгож байна.\n\nЭнэхүү сул тал нь зөвхөн хөгжүүлэлтийн сайтууд төдийгүй үйлдвэрлэлийн буюу production орчин дахь зарим сайтуудад мөн нөлөөлж байгаа аж. Суурилуулалтын \"install.php\" файлыг зайнаас хандах боломжтой хэвээр үлдээсэн сайтууд халдлагад өртөх эрсдэлтэй байгааг мэргэжилтнүүд сануулж байна. StepSecurity-ийн мэдээллээр интернетэд холбоотой олон тооны Drupal сайтууд эмзэг байдалд байсаар байгаа юм.\n\nАНУ-ын CISA уг эмзэгдлийг хэдийнэ KEV жагсаалтад оруулсан бөгөөд холбогдох төрийн байгууллагуудад яаралтай засах үүрэг өгчээ. Drupal баг хэрэглэгчдийг хамгийн сүүлийн хувилбар руу шинэчилж, \"update.php\" файлыг ажиллуулан суулгагч хэсгийг хамгаалалтад авахыг зөвлөж байна.",
+ "published": "2026-11-26T07:02:34Z",
+ "added": "2026-11-29T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
