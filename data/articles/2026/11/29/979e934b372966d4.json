@@ -1,0 +1,19 @@
+{
+ "id": "979e934b372966d4",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
+ "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+ "summary_en": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
+ "lines": [],
+ "title_mn": "Швейцар улсад хиймэл оюун ухаанд суурилсан кибер халдлага бүртгэгджээ",
+ "summary_mn": "Швейцарын кибер аюулгүй байдлын агентлаг тус улсын чухал дэд бүтцийн байгууллагууд руу хиймэл оюун ухааны агентууд ашиглан халдсан болохыг баталжээ.",
+ "body_mn": "Швейцар улсад хиймэл оюун ухааны агентууд ашиглан компьютерийн систем рүү халдсан хэргүүд бүртгэгдсэн тухай тус улсын кибер аюулгүй байдлын агентлаг мэдээллээ. Энэ нь тус улсын түүхэнд анх удаа хиймэл оюун ухаан ашигласан кибер халдлагын тохиолдол болж байна.\n\nБүртгэгдсэн таван халдлагын гурав нь эрчим хүч, ус хангамж, харилцаа холбоо зэрэг чухал дэд бүтцийн операторууд руу чиглэсэн бөгөөд үүний хоёр нь амжилттай хэрэгжжээ. Хакерууд ARTEX болон CyberStrikeAI зэрэг интернэтээр дамжуулан ашиглах боломжтой хиймэл оюун ухааны агентуудыг ашиглан сул талуудыг олон урсгалаар зэрэг сканнердаж, хамгаалалтын хариу үйлдэлд хувьсан өөрчлөгдөх чадвартай байсан аж.\n\nМэргэжилтнүүдийн үзэж байгаагаар энэ нь кибер аюулгүй байдлын салбарт томоохон эргэлт болж байна. Итали, Их Британи зэрэг орнуудын кибер аюулгүй байдлын багууд мөн энэ төрлийн автоматжуулсан, хурдацтай халдлагууд нэмэгдэж байгааг анхааруулсаар байна.",
+ "published": "2026-11-27T06:04:20Z",
+ "added": "2026-11-29T20:50:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

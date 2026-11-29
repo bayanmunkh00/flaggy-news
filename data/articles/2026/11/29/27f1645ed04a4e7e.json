@@ -1,0 +1,19 @@
+{
+ "id": "27f1645ed04a4e7e",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png",
+ "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+ "summary_en": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
+ "lines": [],
+ "title_mn": "Cacti хэрэгсэлд шинээр илэрсэн синтаксийн алдаа код ажиллуулах эрсдэлтэй байна",
+ "summary_mn": "Cacti сүлжээ хянах хэрэгсэлд шинэ нуледей эмзэгдэл илэрч, хакерууд шууд код ажиллуулах боломжтой болжээ. Судлаачид уг алдааг засах түр зуурын арга хэмжээ авахыг анхааруулж байна.",
+ "body_mn": "Нээлттэй эх сурвалжтай сүлжээ хянах Cacti хэрэгсэлд шинэ нуледей эмзэгдэл илэрсэн тухай мэдээллээ. Энэхүү цоорхой нь хакеруудад ямар нэгэн баталгаажуулалт, нэвтрэлтгүйгээр алсаас код ажиллуулах боломж олгож байгаа аж.\n\nЭнэхүү сул тал нь Cacti Core 1.2.31 хувилбарт голчлон нөлөөлж байгаа бөгөөд зочны эрх (guest account) идэвхтэй үед дөрвөн ширхэг энгийн HTTP хүсэлт илгээх замаар серверт нэвтрэх боломжтойг судлаачид тогтоожээ. Тохиргооны параметр дэх алдаанаас үүдэн SQL түлхүүрийн өөрчлөлт орж, серверийн команд гүйцэтгэх нөхцөл бүрддэг байна.\n\nМэргэжилтнүүд хэрэглэгчдэд зочны эрхийг яаралтай хааж, веб интерфейс рүү хандах хандалтыг хязгаарлахыг зөвлөж байна. Cacti багийнхан холбогдох засруудыг албан ёсны салбар дээр нэгтгэсэн бөгөөд ойрын хугацаанд шинэ хувилбараар гаргахаар ажиллаж байна.",
+ "published": "2026-11-27T05:48:20Z",
+ "added": "2026-11-29T20:50:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
