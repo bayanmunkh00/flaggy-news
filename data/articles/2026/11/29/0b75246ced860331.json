@@ -1,0 +1,19 @@
+{
+ "id": "0b75246ced860331",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
+ "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+ "summary_en": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
+ "lines": [],
+ "title_mn": "ThreatsDay: Todoist мэдээлэл алдагдсаныг зарлаж, CrowdStrike Zscaler-ийг худалдаж авлаа",
+ "summary_mn": "Энэ долоо хоногийн кибер аюулгүй байдлын мэдээллээр Todoist системийн доголдол гарч хэрэглэгчийн мэдээлэл алдагдсан бол CrowdStrike компани Zscaler-ийг 43.9 тэрбум ам доллараар худалдаж авахаар болжээ.",
+ "body_mn": "Кибер аюулгүй байдлын долоо хоног тутмын тоймд олон чухал үйл явдал гарлаа. Тухайлбал, даалгавар төлөвлөгч алдартай Todoist үйлчилгээний системд халдагчид нэвтэрч, хувилбар хяналтын систем дэх автомат ажлын урсгалыг өөрчлөн зарим хэрэглэгчийн мэдээллийг олж авснаа зарлав. Уг халдлага нь хэрэглэгчдийн 6 хувьд нөлөөлсөн бөгөөд нууц үгээ хуучин аргаар хадгалсан зарим эртний хэрэглэгчдийн бүртгэлийн мэдээлэл алдагджээ.\n\nҮүний зэрэгцээ CrowdStrike компани үүлэн аюулгүй байдлын чиглэлээр тэргүүлэгч Zscaler-ийг 43.9 тэрбум ам доллараар худалдаж авахаар болсноо зарлалаа. Энэ нь салбартаа түүхэн дэх хамгийн том худалдан авалт болж байна. CrowdStrike-ийн гүйцэтгэх захирал Жорж Курц энэхүү хэлэлцээр нь хиймэл оюун ухааны эрин үед аюулгүй байдлын нэгдсэн хяналтын системийг бий болгоход чухал алхам болно гэдгийг онцолжээ.\n\nМөн Microsoft-ын Edge өргөтгөлийн аюулгүй байдлын баг дэлгүүрүүдэд байршуулсан 250 гаруй хортой өргөтгөлүүдийг илрүүлсэн байна. Эдгээр өргөтгөлүүд нь энгийн хэрэгслийн дүрээр ажиллах боловч хэрэглэгчийн хайлтын мэдээллийг цуглуулж, зар сурталчилгаа шахах зэрэг нууц үйлдлүүдийг гүйцэтгэдэг болох нь тогтоогджээ.",
+ "published": "2026-11-26T19:39:57Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

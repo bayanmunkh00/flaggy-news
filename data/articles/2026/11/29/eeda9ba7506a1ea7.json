@@ -1,0 +1,19 @@
+{
+ "id": "eeda9ba7506a1ea7",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
+ "image": "https://image.theregister.com/5312454.jpg?imageId=5312454&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+ "summary_en": "India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data",
+ "lines": [],
+ "title_mn": "Дэлхийн 2 тэрбум хүнд үйлчилдэг цахим засгийн газрын системд аюултай SQL тарилтын эмзэг байдал илэрчээ",
+ "summary_mn": "Энэтхэг болон бусад орнуудын ашигладаг DIGIT төрийн цахим платформд CVE-2026-136706 дугаартай, 9.3 оноотой шүүмжлэлтэй SQL тарилтын эмзэг байдал илэрчээ. Энэ нь мэдээлэл алдагдах эрсдэл үүсгэж болзошгүй тул яаралтай шинэчлэл хийхийг санууллаа.",
+ "body_mn": "Энэтхэг улсад хөгжүүлж, олон улсад тархсан DIGIT (Digital Infrastructure for Governance Impact and Transformation) цахим засаглалын платформд ноцтой эмзэг байдал илэрсэн тухай CERT-IN мэдээллээ. Энэхүү систем нь иргэний үнэмлэх, төлбөр тооцоо, ус цэвэрлэх байгууламж болон бу төрийн үйлчилгээг удирдахад ашиглагддаг.\n\nУг эмзэг байдал нь CVE-2026-136706 гэж тэмдэглэгдсэн бөгөөд 10 баллын системээс 9.3 буюу маш өндөр аюулын түвшинтэй байна. Халдагчид API цэгээр дамжуулан хортой хүсэлт явуулснаар дурын SQL команд гүйцэтгэж, мэдээллийн санг устгах, өөрчлөх эсвэл нууц мэдээлэл хулгайлах эрсдэлтэй аж.\n\nЭнэтхэгээс гадна Индонез, Нигери, Мозамбик зэрэг олон оронд ашиглагдаж буй тус платформыг нийтдээ 2 тэрбум шахам хүнд үйлчилдэг төрийн болон орон нутгийн байгууллагууд хэрэглэдэг. Хөгжүүлэгчид уг алдааг засварлах шинэчлэлтийг гаргасан бөгөөд холбогдох байгууллагууд яаралтай арга хэмжээ авах шаардлагатай байна.",
+ "published": "2026-11-27T01:19:31Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

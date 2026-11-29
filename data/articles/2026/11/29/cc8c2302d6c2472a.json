@@ -1,0 +1,23 @@
+{
+ "id": "cc8c2302d6c2472a",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+ "image": "",
+ "title": "CVE-2026-129243 added to CISA KEV (exploited in the wild)",
+ "summary_en": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
+ "lines": [
+  "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
+  "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
+  "Patch by: 2026-11-30"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-27T00:00:00Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "",
+ "score": null
+}

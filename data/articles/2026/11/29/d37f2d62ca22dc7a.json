@@ -1,0 +1,19 @@
+{
+ "id": "d37f2d62ca22dc7a",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Yahoo Tech",
+ "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-expands-claude-code-review-205112180.html",
+ "image": "https://s.yimg.com/lo/mysterio/api/d4eee68fa0b66352d51f6bbeed0b1e761f660d3c09b12cdd676493b20724a378/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2Fa9a4512ea36d1e40a44df28d3ea04e15.jpg",
+ "title": "Anthropic expands Claude Code’s review tools with automated fixes and approvals",
+ "summary_en": "Anthropic expands Claude Code’s review tools with automated fixes and approvals Yahoo Tech",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Code хэрэгсэлд автоматаар засвар хийх функцийг нэмлээ",
+ "summary_mn": "Anthropic компани Claude Code хэрэгсэлдээ кодын алдааг олж засварлан, батлах үйл явцыг автоматжуулдаг Claude Ship хэмээх шинэ боломжийг нэмлээ.",
+ "body_mn": "Anthropic компани хөгжүүлэгчдэд зориулсан Claude Code хэрэгсэл дэх кодын хяналтын функцийг өргөжүүлж, асуудлыг зөвхөн олж илрүүл зогсохгүй автоматаар засварлаж, батлах боломжтой Claude Ship шинэ хэрэгслийг танилцууллаа.\n\nШинэ хэрэгсэл нь үндсэн гурван бүрэлдэхүүн хэсгээс бүрдэх бөгөөд үүнд кодын ердийн хяналт болон PR Steward, Claude Approvals гэсэн хоёр шинэ хиймэл оюун ухааны агент багтаж байна. PR Steward агент нь код хянах явцад олдсон алдаа, шалгалт амжилтгүй болсон эсвэл холих зөрчилтэй (merge conflict) хэсгүүдийг өөрөө засварлаж, хийсэн өөрчлөлтөө тайлбарлан үлдээдэг байна.\n\nХарин Claude Approvals нь багийн тодорхой дүрэм журмын дагуу ердийн болон жижиг өөрчлөлтүүдийг автоматаар батлах үүрэгтэй. Гэсэн хэдий ч энэхүү шинэ боломжийг Zero Data Retention буюу мэдээлэл хадгалдаггүй горим ашигладаг болон HIPAA тохиргоотой байгууллагууд ашиглах боломжгүй юм.",
+ "published": "2026-11-26T20:51:12Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

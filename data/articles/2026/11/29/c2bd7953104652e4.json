@@ -1,0 +1,19 @@
+{
+ "id": "c2bd7953104652e4",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/video-trainium3",
+ "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
+ "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+ "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+ "lines": [],
+ "title_mn": "Hugging Face AWS Trainium3 машин дээр LTX-2.5 загвараар видео гаргаж туршив",
+ "summary_mn": "Hugging Face баг AWS-ийн Trainium3 машиныг ашиглан Lightricks-ийн LTX-2.5 загвараар дуутай видео бүтээх туршилт амжилттай хийсэн бөгөөд хурдны хувьд өндөр үр дүнтэй гаржээ.",
+ "body_mn": "Hugging Face компани AWS-тэй хамтран ажилласны үр дүнд Trainium3 машин (trn3.48xlarge) дээр нэг сарын турш туршилт хийсэн байна. Хугацаа дуусахад тэд уг хүчирхэг систем дээр Lightricks-ийн LTX-2.5 загварыг ашиглан видео болон дууг хамтдаа үүсгэх туршилт хийжээ.\n\nТуршилтын үр дүнд загварын ачааллыг оруулаад 10 секундын клипийг 22-23 секундийн дотор бүтээж чадсан байна. Энэ нь LTX-ийн албан ёсны API-тай харьцуулахад дунджаар нэг секундээр илүү хурдан үзүүлэлт юм. Мөн тэд кино зохиол шиг хэсэгчилсэн тусгай скрипт ашиглан богино хэмжээний бичлэг хийх боломжтойг харуулжээ.\n\nЭнэхүү туршилт нь шинэ үеийн тооцооллын чипүүд дээр хиймэл оюуны видео үүсгэх загваруудыг амжилттай ажиллуулж, өндөр гүйцэтгэл гаргаж болохыг баталсан чухал алхам боллоо.",
+ "published": "2026-11-27T00:00:00Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

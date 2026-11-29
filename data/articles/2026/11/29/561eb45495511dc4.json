@@ -1,0 +1,19 @@
+{
+ "id": "561eb45495511dc4",
+ "section": "software",
+ "subtopic": "packages",
+ "source": "React Status",
+ "source_label": "React Status",
+ "url": "https://react.statuscode.com/issues/499",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/iyljdqwehjcad5y5dro8.jpg",
+ "title": "Ricky Hanlon leaves Meta (but not React)",
+ "summary_en": "#​499 — November 27, 2026 Read on the Web React Status Ricky Hanlon is Leaving Meta (But Not React) — After years helping get React \"from 4 million to 250 million weekly downloads\" , Ricky has left React's birthplace, noting \"most of the React Core team have left Meta\" . This is more an 'end of an era' than big news, as he'll continue to work on React, and React getting its own foundation this year showed us the direction of travel. Ricky Hanlon 💡 Paul O'Shannessy, who pushed React's first public code in 2013 and helped form the foundation, also left Meta this year and wrote a look back at…",
+ "lines": [],
+ "title_mn": "Trigger.dev, Exact болон бусад сонирхолтой хэрэгслүүд",
+ "summary_mn": "React Status мэдээллийн товхимолд хөгжүүлэгчдийн анхаарлыг татаж буй шинэ сан болон хэрэгслүүд гарлаа. Үүнд TypeScript орчинд AI агент ажиллуулах Trigger.dev болон олон платформд зориулсан Exact хэрэгслүүд багтаж байна.",
+ "body_mn": "Энэ долоо хоногийн React Status мэдээллээр вэб болон гар утасны хөгжүүлэлтэд хэрэглэгдэх сонирхолтой шинэ сан, хэрэгслүүдийг онцоллоо. Тухайлбал, Trigger.dev нь серверлесс хугацааны хязгаарлалтгүйгээр кодын сан дотроо TypeScript хэлээр AI агентуудыг найдвартай удирдан ажиллуулах боломжийг олгодог.\n\nМөн Expo багийн хөгжүүлж буй Rust суурьтай Exact хэрэгсэл нь олон платформд зориулсан апп бүтээхэд чиглэсэн бөгөөд 'agent native' буюу хиймэл оюуны агентуудад илүү зохицсоноороо онцлог юм. Үүнээс гадна хэрэглэгчийн интерфэйстэй ажиллах Sashay хэмээх хөдөлгөөнтэй, хэмжээг нь өөрчлөх боломжтой цонхны сан болон дотоод системд зориулсан файл үзүүлэгч зэрэг хэрэгслүүд гарсан байна.",
+ "published": "2026-11-27T00:00:00Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

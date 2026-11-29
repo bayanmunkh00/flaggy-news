@@ -1,0 +1,23 @@
+{
+ "id": "62dd71a5a898091f",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+ "image": "",
+ "title": "CVE-2026-136716 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+ "lines": [
+  "Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+  "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+  "Patch by: 2026-11-30"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-27T00:00:00Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "",
+ "score": null
+}

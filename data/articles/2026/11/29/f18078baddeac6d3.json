@@ -1,0 +1,23 @@
+{
+ "id": "f18078baddeac6d3",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+ "image": "",
+ "title": "CVE-2026-120705 added to CISA KEV (exploited in the wild)",
+ "summary_en": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
+ "lines": [
+  "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
+  "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
+  "Patch by: 2026-11-30"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-27T00:00:00Z",
+ "added": "2026-11-29T16:00:50Z",
+ "ai": "",
+ "score": null
+}
