@@ -1,0 +1,19 @@
+{
+ "id": "0574110d7d17666e",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg",
+ "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+ "summary_en": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+ "lines": [],
+ "title_mn": "Умард Солонгостой холбоотой хакерууд GitHub-ийн 7,600 гаруй кодыг хортой програмаар халдварлуулжээ",
+ "summary_mn": "PolinRider нэртэй хакерын бүлэглэл GitHub-ийн олон мянган репозиторыг халдварлуулж, хөгжүүлэгчдийн төхөөрөмжид хортой программ суулгах ажиллагаа явуулж байна.",
+ "body_mn": "Apiiro болон SafeDep компанийн судлаачдын олж тогтоосноор Uмард Солонгосын төрийн ивээл дор үйл ажиллагаа явуулдаг гэгдэх PolinRider бүлэглэл GitHub дээрх 7,600 гаруй репозиторыг буруугаар ашиглаж байна. Эдгээр халдвар авсан сангуудын дийлэнх нь хувь хэрэглэгчдийн идэвхтэй ашигладаг бодит хаягууд байгаа аж.\n\nХакерууд Python болон JavaScript ашиглан бүтээсэн тусгай ачаалагч (loader) кодыг төслүүдийн утилити болон conftest.py файл дотор нуусан байна. Хөгжүүлэгчид Эдгээр төслүүдийг татаж аваад ашиглах үед хортой программ автоматаар ажиллаж, хөгжүүлэгчийн төхөөрөмж дээрх Cursor, VS Code зэрэг хэрэгслүүдийг шалгаж мэдээлэл хулгайлах програмуудыг тараадаг байна.\n\nМэргэжилтнүүд энэхүү ажиллагаа нь програм хангамжийн нийлүүлэлтийн сүлжээнд (supply chain) заналхийлж буй томоохон аюул болохыг анхааруулж, нээлттэй эх сурвалжийн сангуудыг ашиглахдаа сонор сэрэмжтэй байхыг уриалж байна.",
+ "published": "2026-11-26T15:13:41Z",
+ "added": "2026-11-29T12:29:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

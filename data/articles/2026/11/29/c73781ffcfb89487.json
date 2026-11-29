@@ -1,0 +1,19 @@
+{
+ "id": "c73781ffcfb89487",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Business Insider",
+ "url": "https://www.businessinsider.com/ai-changing-engineering-promotions-anthropic-2026-11",
+ "image": "https://i.insider.com/6b087cf70b69407d788a6f41?width=1200&format=jpeg",
+ "title": "An Anthropic team lead says AI is changing the factors that are weighed in a promotion",
+ "summary_en": "An Anthropic team lead says AI is changing the factors that are weighed in a promotion Business Insider",
+ "lines": [],
+ "title_mn": "Anthropic: Хиймэл оюун ухаан инженерүүдийн албан тушаал дэвших шалгуурыг өөрчилж байна",
+ "summary_mn": "Anthropic компанид хиймэл оюун ухаан хөгжүүлэлтийн хугацааг эрс богинороход хүргэснээр албан тушаал дэвшүүлэх шалгуурт өөрчлөлт орж байна. Хугацаанаас илүүтэйгээр бодит үр нөлөө болон зохион байгуулалт чухал болжээ.",
+ "body_mn": "Anthropic компанийн платформын инженерчлэлийн тэргүүн Кателин Лессегийн мэдээлснээр, хиймэл оюун ухаан програм хангамжийн хөгжүүлэлтийг хурдасгаж байгаа нь инженерүүдийн карьерын өсөлтөд нөлөөлж эхэлжээ. Жилээр хэмжигддэг байсан төслүүд сараар хэмжигдэх болсонтой холбоотойгоор албан тушаал дэвшүүлэхдээ төслийн үргэлжилсэн хугацааг бус, харин гарсан бодит үр нөлөөг чухалчлах болсон байна.\n\nAI агентууд кодыг бичих явцыг эрс багасгаснаар инженерүүдээс хүмүүс болон агентуудын ажлыг уялдуулан зохицуулах чадвар шаардагдах болжээ. Мөн Anthropic компани ажилд авах ярилцлагын явцдаа нэр дэвшигчид AI хөгжүүлэлтийн багаж хэрэгслийг хэрхэн ашиглаж чадаж буйг шалгадаг шинэ аргыг туршиж байна.",
+ "published": "2026-11-26T18:39:00Z",
+ "added": "2026-11-29T12:29:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "c67326334d443ca5",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
+ "image": "https://image.theregister.com/259334.jpg?imageId=259334&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
+ "summary_en": "The latest attack in spate of similar incidents targeting booking systems globally",
+ "lines": [],
+ "title_mn": "Flight Centre Travel Group-ийн кибер халдлагад олон тооны хэрэглэгчийн мэдээлэл алдагджээ",
+ "summary_mn": "Австралийн аялал жуулчлалын аварга компани болох Flight Centre кибер халдлагад өртөж, үйлчлүүлэгчдийнхээ чухал бүртгэлийн мэдээллийг алдсан байж болзошгүй байна.",
+ "body_mn": "Австралийн Brisbane хотод төвтэй Flight Centre Travel Group (FLT) компанийн гуравдагч талын захиалгын систем кибер халдлагад өртжээ. Үүний улмаас их хэмжээний хэрэглэгчийн бүртгэлийн мэдээлэл гуравдагч этгээдийн гарт орсон байж болзошгүй хэмээн тус компани мэдэгдлээ.\n\nКомпанийн зүгээс Мандиант (Mandiant) болон бусад мэргэжилтнүүдтэй хамтран шалгалтын ажиллагааг явуулж байгаа бөгөөд алдагдсан мэдээлэлд голдуу үйлчлүүлэгчдийн нэр, аялалын үндсэн мэдээлэл багтаж байгаа аж. Харин цөөхөн хувь дээр нь төрсөн огноо, цахим шуудан, паспорт болон холбоо барих мэдээлэл байж болзошгүй гэнэ.\n\nFLT компани халдлагыг амжилттай зогсоож, систем дэх нууц үг болон түлхүүрүүдийг солиод байгаа бөгөөд нөлөөлөлд өртсөн хэрэглэгчидтэй шууд холбогдож мэдэгдэхээ илэрхийлжээ.",
+ "published": "2026-11-26T15:29:00Z",
+ "added": "2026-11-29T12:29:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

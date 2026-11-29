@@ -1,0 +1,19 @@
+{
+ "id": "7a54b78b56ce984d",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "TechRepublic",
+ "url": "https://www.techrepublic.com/article/news-anthropic-claude-messages-api-rust-migration/",
+ "image": "",
+ "title": "Anthropic Says Claude Helped Rebuild Its API in Rust, Cutting CPU Use by 70%",
+ "summary_en": "Anthropic Says Claude Helped Rebuild Its API in Rust, Cutting CPU Use by 70% TechRepublic",
+ "lines": [],
+ "title_mn": "Anthropic: Claude туслахын тусламжтай API-аа Rust хэл рүү шилжүүлж, CPU ашиглалтыг 70 хувиар бууруулжээ",
+ "summary_mn": "Anthropic компани өөрсдийн API үйлчилгээг Claude-ийн тусламжтайгаар Rust хэл дээр амжилттай дахин хөгжүүлж, процессор (CPU) ашиглалтыг 70 хувиар бууруулсан байна.",
+ "body_mn": "Anthropic компани програм хангамжийн хөгжүүлэлт болон гүйцэтгэлээ сайжруулах зорилгоор өөрсдийн API-г Rust хэл рүү шилжүүлсэн байна. Энэхүү томоохон ажлыг гүйцэтгэхэд Claude хиймэл оюун ухааны туслах идэвхтэй үүрэг гүйцэтгэжээ.\n\nШинэчлэлтийн үр дүнд системийн CPU ашиглалт 70 хувиар буурсан нь серверүүдийн ачааллыг эрс хөнгөвчилж, хэрэглэгчдэд илүү хурдан бөгөөд тогтвортой үйлчилгээ үзүүлэх нөхцөлийг бүрдүүлсэн байна. Энэ нь хиймэл оюун ухааны хэрэгслүүдийг бодит инженерчлэлийн болон архитектурын нарийн төвөгтэй ажилд амжилттай ашиглаж болж буйн бас нэгэн тод жишээ юм.",
+ "published": "2026-11-26T13:53:40Z",
+ "added": "2026-11-29T12:29:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
