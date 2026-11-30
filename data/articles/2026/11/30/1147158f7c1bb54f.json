@@ -1,0 +1,19 @@
+{
+ "id": "1147158f7c1bb54f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/sap.jpg",
+ "title": "SAP confirms security incident after suspicious GitHub activity",
+ "summary_en": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+ "lines": [],
+ "title_mn": "SAP компани GitHub орчин дахь сэжигтэй үйл ажиллагааны улмаас аюулгүй байдлын арга хэмжээ авлаа",
+ "summary_mn": "Дэлхийн томоохон аж ахуйн нэгжийн программ хангамж үйлдвэрлэгч SAP компани IT орчинд нь сэжигтэй үйл ажиллагаа илэрсний дараа үйлчлүүлэгчдийнхээ аюулгүй байдлыг хангах зорилгоор яаралтай арга хэмжээ авснаа баталжээ.",
+ "body_mn": "Германы программ хангамжийн аварга SAP компани өөрийн мэдээллийн технологийн орчинд сэжигтэй үйл ажиллагаа илрүүлсний дараа үйлчлүүлэгчдийнхээ аюулгүй байдлыг хамгаалах шуурхай арга хэмжээ авснаа BleepingComputer агентлагт мэдэгджээ. Компанийн зүгээс одоогийн байдлаар хийсэн шалгалтаар хэрэглэгчдийн системийн болон бизнесийн мэдээлэл алдагдсан ямар нэгэн нотолгоо олдоогүй байна.\n\nГерманы Der Spiegel сонины мэдээлснээр, тус компани “Project Granite” нэртэй кибер халдлагад өртсөн бөгөөд хакерууд SAP компанийн GitHub орчин руу нэвтэрч, ажилтнуудын хандалтын токенуудыг хулгайлан эх кодыг хуулж бас өөрчилсөн байж болзошгүй аж. Дотоод эх сурвалжуудын мэдээлснээр хакерууд энэ үйл ажиллагаандаа хиймэл оюуны хэрэгслүүдийг ашигласан байх магадлалтай байна.\n\nЭнэхүү үйл явдал нь Германы Холбооны мэдээллийн аюулгүй байдлын газар (BSI) болон Швейцарь, Итали улсуудын кибер аюулгүй байдлын агентлагууд кибер халдлагад ашиглагдаж буй ухаалаг хиймэл оюуны агентуудын (ARTEX, CAIRN гэх мэт) талаар анхааруулга гаргасан цаг үетэй давхцаж байна.",
+ "published": "2026-11-27T09:56:36Z",
+ "added": "2026-11-30T04:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

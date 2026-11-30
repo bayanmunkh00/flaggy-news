@@ -1,0 +1,19 @@
+{
+ "id": "319bafb516c229f7",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/Drupal_headpic.jpg",
+ "title": "Drupal warns of new site takeover flaw exploited in attacks",
+ "summary_en": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+ "lines": [],
+ "title_mn": "Drupal системд сайтын хяналтыг алдах аюултай шинэ эмзэгдэл илэрч, халдлага гарчээ",
+ "summary_mn": "Drupal аюулгүй байдлын баг unpatched сайтуудыг булаан авахад ашиглагдаж буй CVE-2026-136716 дугаартай хоёр дахь ноцтой эмзэгдлийг яаралтай засварлалаа.",
+ "body_mn": "Drupal удирдлагын системд сайтаа алдах эрсдэл дагуулсан цоо шинэ эмзэгдэл илэрч, хакерууд үүнийг бодит халдлагад ашиглаж эхэлжээ. Өнгөрсөн долоо хоногт тус баг суурилуулагчаар дамжуулан сайтад нэвтрэх боломж олгодог CVE-2026-132165 (Fail2Install) алдааг засварласан байсан боловч зарим бүтээгдэхүүний орчин болон бүрэн бус суурилуулалттай сайтууд уг эрсдэлээс бүрэн хамгаалагдаагүй үлдсэн байна.\n\nШинээр илэрсэн CVE-2026-136716 эмзэгдэл нь хакеруудад хамгаалалтгүй сайтуудыг булаан авах боломж олгож байгаа бөгөөд одоогоор өргөн хүрээнд ашиглагдаж байгаа аж. Drupal баг хэрэглэгчдэд сайтаа Drupal 10.6.23, 11.3.23 эсвэл 11.4.14 хувилбар руу яаралтай шинэчлэхийг сануулжээ.\n\nХэрэв шууд шинэчлэх боломжгүй бол сервер дээрээ /core/install.php руу хандах хандалтыг хаах эсвэл .htaccess файлд хязгаарлалт хийх замаар суурилуулагчийг хамгаалахыг зөвлөж байна. Мөн администраторууд сайтынхаа лог болон хэрэглэгчийн мэдээллийг шалгаж, халдлагад өртсөн эсэхээ нягтлах шаардлагатай юм.",
+ "published": "2026-11-27T10:10:15Z",
+ "added": "2026-11-30T04:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d8fcf47e119ce6e7",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg",
+ "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+ "summary_en": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+ "lines": [],
+ "title_mn": "Q-Dir болон DesktopOK программ хангамжийн албан ёсны татац хортой програмаар солигджээ",
+ "summary_mn": "Хакерууд SoftwareOK сайтаар дамжин тархдаг Q-Dir болон DesktopOK хэрэгслүүдийн суулгах файлуудыг өөрчилж, хэрэглэгчийн компьютер дээр Python хэл дээр бичигдсэн RAT хортой программ суулгаж байгааг илрүүлжээ.",
+ "body_mn": "Өмнөд Солонгосын AhnLab кибер аюулгүй байдлын компанийн мэдээлснээр, Windows үйлдлийн системийн алдартай Q-Dir файлын менежер болон DesktopOK хэрэгслийн албан ёсны сайтаас татаж авах файлууд хортой код агуулсан байдлаар өөрчлөгдсөн байна. Хакерууд уг файлыг анх татахад эсвэл өмнө нь суулгасан програмаа шинэчлэх явцад хортой код дусаах аргыг ашиглажээ.\n\nХортой суулгагч нь хэрэглэгчийн сэжигийг төрүүлэхгүйн тулд жинхэнэ Q-Dir эсвэл DesktopOK програмыг хэвийн ажиллуулахын зэрэгцээ гадаад сервэрээс Python хэл дээр бичигдсэн алсын удирдлагын RAT програмыг далд хэлбэрээр татаж суулгадаг байна. Уг хортой программ нь дэлгэцийн зураг авах, файл дамжуулах, команд гүйцэтгэх болон систем дэх antivirus програмуудыг шалгах чадвартай аж.\n\nAhnLab компани уг халдлагын эх код дотроос Хятад хэл дээрх сэтгэгдлүүдийг илрүүлсэн бөгөөд Q-Dir эсвэл DesktopOK програмуудыг саяхан татаж авсан эсвэл шинэчлэлт хийсэн хэрэглэгчдийг файлын хэш утгыг шалгаж, системийн аюулгүй байдлаа нягтлахыг анхааруулжээ.",
+ "published": "2026-11-27T09:29:30Z",
+ "added": "2026-11-30T04:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

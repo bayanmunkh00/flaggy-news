@@ -1,0 +1,19 @@
+{
+ "id": "b44222591fc1fc50",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/18/Windows--Server.jpg",
+ "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+ "summary_en": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
+ "lines": [],
+ "title_mn": "Microsoft Windows Server серверийн гэнэтийн гацалтыг засах яаралтай шинэчлэлт гаргалаа",
+ "summary_mn": "Microsoft компани энэ сарын аюулгүй байдлын шинэчлэлтээс үүдэлтэй Windows Server 2025 серверийн гацалтыг засах зорилгоор KB5138318 дугаартай яаралтай hotpatch шинэчлэлтийг гаргажээ.",
+ "body_mn": "Microsoft-ын мэдээлснээр, саяхан суулгасан KB5131077 аюулгүй байдлын шинэчлэлтийн дараа зарим Windows Server 2025 төхөөрөмжүүдэд IPv6 маршрутын хугацаа дуусах үед 0x139 (KERNEL_SECURITY_CHECK_FAILURE) алдаа гарч гэнэт гацах асуудал үүсээд байсан юм. Үүнийг шийдвэрлэх зорилгоор тус компани KB5138318 out-of-band яаралтай шинэчлэлтийг гаргасан байна.\n\nУг шинэчлэлт нь Windows Update-ээр дамжуулан автоматаар татагдаж суугддаг бөгөөд серверүүдийг дахин асаах шаардлагагүйгээр шууд үйлчилж эхэлдэгээрээ онцлогтой. Гэсэн хэдий ч энэ сарын hotpatch шинэчлэлтүүд нь мөн Windows 11 хэрэглэгчдийн хувьд Office болон гуравдагч талын аппликейшнүүдийн суулгах болон ажиллах явцад зарим хүндрэл үүсгээд байгаа аж.\n\nMicrosoft өнгөрсөн тавдугаар сараас эхлэн Microsoft Intune болон Graph API-аар удирдагддаг бүх тохиромжтой Windows төхөөрөмжүүдэд аюулгүй байдлын hotpatch шинэчлэлтүүдийг анхдагчаар идэвхжүүлэх болсноо мэдэгдэж байсан билээ.",
+ "published": "2026-11-27T09:08:16Z",
+ "added": "2026-11-30T04:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

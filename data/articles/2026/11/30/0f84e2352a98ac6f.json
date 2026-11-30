@@ -1,0 +1,19 @@
+{
+ "id": "0f84e2352a98ac6f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux_tux.jpg",
+ "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+ "summary_en": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+ "lines": [],
+ "title_mn": "Linux серверийн NFS үйлчилгээнд root эрх олгох ноцтой эмзэгдэл илэрчээ",
+ "summary_mn": "Linux цөмд 12 жилийн турш оршиж ирсэн CVE-2026-99362 дугаартай NFS2ROOT эмзэгдэл нь хакеруудад интернэтээр дамжуулан сервер дээр root эрх авах боломжийг олгож байна.",
+ "body_mn": "Францын үндэсний мэдээллийн аюулгүй байдлын агентлаг (ANSSI)-ийн судлаачдын илрүүлсэн уг эмзэгдэл нь Linux цөмийн Network File System (NFS) сервер дэх санах ойн хэтрэлт (heap buffer overflow) сул талаас үүдэлтэй юм. Уг аюулгүй байдлын сул тал нь 2014 оны 3 дугаар сард гарсан Linux kernel 3.16 хувилзраас эхлэн оршиж иржээ.\n\nNFS2ROOT (CVE-2026-99362) эмзэгдэл нь 6.12.117, 6.18.61, 7.3.2 болон 7.4-rc1-ээс өмнөх хувилбаруудыг ашигладаг бөгөөд интернэтэд нээлттэй TCP 2049 порт бүхий серверийн нөөцүүдэд аюул учруулж байна. Халдагчид хортой хүсэлт илгээх замаар санах ойг гэмтээж, ямар ч эрхгүйгээр эсвэл хэрэглэгчийн оролцоогүйгээр алсаас команд гүйцэтгэх боломжтой.\n\nОдоогоор бодит халдлагад ашиглагдсан тухай мэдээлэл байхгүй байгаа боловч систем хариуцагчдад Linux дистрибьютерийн хамгийн сүүлийн үеийн цөмийн шинэчлэлтийг яаралтай суулгахыг зөвлөж байна. Хэрэв засвар хийх боломжгүй бол TCP 2049 портын хандалтыг хязгаарлах эсвэл NFS үйлчилгээг зогсоох шаардлагатай.",
+ "published": "2026-11-27T08:06:58Z",
+ "added": "2026-11-30T04:00:56Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
