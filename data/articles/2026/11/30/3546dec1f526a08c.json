@@ -1,0 +1,19 @@
+{
+ "id": "3546dec1f526a08c",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+ "image": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png",
+ "title": "Using light-dark() without getting caught out",
+ "summary_en": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "CSS-ийн light-dark() функцийг алдаагүй ашиглах нь",
+ "summary_mn": "CSS-ийн light-dark() функцийг вэб сайтад хэрхэн хялбар бөгөөд үр дүнтэй ашиглах, мөн дэмждэггүй хөтөчүүдэд зориулж урьдчилан сэргийлэх арга замыг авч үзлээ.",
+ "body_mn": "CSS-ийн шинэ боломж болох light-dark() функцийг вэб дизайндаа ашиглах нь цаг хэмнэх хэдий ч зарим үед хөтөчийн дэмжлэгээс шалтгаалан хүссэн үр дүнд хүрэхгүй байх тохиолдол гардаг. Үүнийг хэрхэн зөв зохион байгуулж, хөтөч дэмжихгүй үед ямар нөөц утга (fallback) ашиглах талаар хөгжүүлэгчид судлан үзжээ.\n\nИхэнх орчин үеийн хөтөчүүд уг функцийг дэмждэг боловч хуучин эсвэл тодорхой тохиргоогүй хөтөч дээр өнгөний ялгарал буруу харагдах эрсдэлтэй байдаг. Үүнээс урьдчилан сэргийлэхийн тулд CSS хувьсагчдыг зөв абстрактжуулж, өнгөний схемүүдийг оновчтой тодорхойлох хэрэгтэй.\n\nМөн :root дээр color-scheme тохиргоог хийх нь гуравдагч талын виджетүүд хүсээгүй өнгө өвлөхөөс сэргийлэхэд чухал үүрэгтэй. Энэ нь кодыг илүү цэвэрхэн болгож, хөгжүүлэгчийн ажлыг хөнгөвчлөх юм.",
+ "published": "2026-11-27T16:01:31Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "a061202fd8df49d8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg",
+ "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+ "summary_en": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+ "lines": [],
+ "title_mn": "Вьетнамтай холбоотой хакерууд Өмнөд Хятадын тэнгисийн бүс нутагт тагнуулын ажиллагаа явуулжээ",
+ "summary_mn": "SOCRadar компани Зүүн Өмнөд Азийн засгийн газар болон цэргийн байгууллагуудыг чиглэсэн WeaveLotus нэртэй кибер тагнуулын кампанит ажлыг илрүүллээ.",
+ "body_mn": "Вьетнамын засгийн газартай холбоотой гэж үзэж буй хакеруудын бүлэглэл Зүүн Өмнөд Азийн орнуудын цэрэг, засгийн газар болон хууль тогтоох байгууллагуудад халдаж, Өмнөд Хятадын тэнгисийн батлан хамгаалах болон цэргийн гэрээ хэлэлцээрийн мэдээллийг цуглуулах оролдлого хийсэн байна.\n\nSOCRadar компанийн тайланд дурдсанаар, \"WeaveLotus\" гэж нэрлэсэн энэхүү кампанит ажил нь Тайланд болон Филиппинд таван удаагийн амжилттай халдлага үйлдсэн бөгөөд Индонезийн төрийн байгууллагуудад тагнуулын шинж чанартай үйлдлүүдийг хийсэн байна. Хакерууд GeoServer, JasperReports зэрэг нээлттэй эх сурвалжтай программ хангамж дахь эмзэг байдал болон анхдагч нууц үгийг ашиглан анхны нэвтрэлтээ хийжээ.\n\nТэд сүлжээнд тогтвортой байдлаа хадгалахын тулд reverse SSH tunnel ашиглаж, дотоод сүлжээгээр дамжин мэдээлэл цуглуулсан байна. Мөн Филиппин, Хятад, АНУ-ын цэргийн гэрээ хэлэлцээрийн талаарх мэдээллийг автоматаар хайж олох скриптүүдийг ашигласан нь Вьетнамын гадаад бодлого, цэргийн тагнуулын зорилготой нийцэж байгаа ажээ.",
+ "published": "2026-11-27T16:36:11Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

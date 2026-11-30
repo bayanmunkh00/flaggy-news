@@ -1,0 +1,19 @@
+{
+ "id": "9064d3864e250d50",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/cacti.jpg",
+ "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+ "summary_en": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+ "lines": [],
+ "title_mn": "Cacti сүлжээний мониторингийн системд кодыг алсаас ажиллуулах цоорхой илрэв",
+ "summary_mn": "Cacti платформд нэвтрэх эрхгүйгээр команд гүйцэтгэх боломжтой шинэ zero-day цоорхой олон нийтэд цацагдаж, PoC код нь гарлаа.",
+ "body_mn": "Сүлжээний мониторингийн алдартай Cacti хэрэгсэлд шинэ zero-day цоорхой илэрч, алсаас ямар ч зөвшөөрөлгүйгээр команд гүйцэтгэх боломжтой эксплойт олон нийтэд тархжээ. \"4HTTP2SHELL\" гэж нэрлэгдсэн уг халдлагыг аюулгүй байдлын судлаач ek0ms savi0r илрүүлсэн бөгөөд ердөө дөрвөн HTTP хүсэлт ашиглан сервер дээр дур мэдэн код ажиллуулах боломжтойг харуулсан байна.\n\nCacti нь сервер, чиглүүлэгч болон сүлжээний бусад төхөөрөмжийн ажиллагааг хянахад өргөн хэрэглэгддэг нээлттэй эх сурвалжтай программ юм. Уг систем нь төхөөрөмжид хандах нууц үг, SNMP эрхийг хадгалдаг тул Cacti сервер халдлагад өртсөнөөр байгууллагын бусад сүлжээний системүүд ч мөн эрсдэлд орох аюултай.\n\nЦоорхой нь зочин хэрэглэгчийн график харуулах тохиргоон дахь оролтын өгөгдлийг шалгах чадвар сул байгаагаас үүдэлтэй бөгөөд SQL тарилга хийх замаар серверийн үйлдлийн системийн командуудыг ажиллуулах боломжийг олгодог байна. Администраторууд албан ёсны засвар гарах хүртэл зочин хэрэглэгчийн эрхийг идэвхгүй болгохыг зөвлөж байна.",
+ "published": "2026-11-27T17:06:13Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

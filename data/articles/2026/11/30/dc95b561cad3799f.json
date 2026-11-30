@@ -1,0 +1,19 @@
+{
+ "id": "dc95b561cad3799f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+ "image": "https://www.bleepstatic.com/content/posts/2026/11/23/ispsystem-vm.jpg",
+ "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+ "summary_en": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+ "lines": [],
+ "title_mn": "Вьюрвал болон виртуал машины удирдлага алдагдсанаас үүсэх эрсдэл",
+ "summary_mn": "Виртуал машин болон дэд бүтцийн удирдлагын ил тод байдал алдагдах нь мэдээллийн аюулгүй байдалд ноцтой эрсдэл учруулдаг.",
+ "body_mn": "Мэдээллийн технологийн дэд бүтцийн аюулгүй байдлыг ярихад ихэвчлэн галт хана, сүлжээний сегментчилэл, нөөцлөлтөд анхаарлаа хандуулдаг. Гэвч эдгээр нь дэд бүтэц өөрөө хяналтад байх үед л үр дүнтэй ажилладаг байна. Виртуал машин, сервер болон IP хаяг бүр эзэмшигчтэй, ашиглагдах хугацаатай байх ёстой бөгөөд үүнийг хянахгүй бол аюулгүй байдлын томоохон цоорхой үүсдэг.\n\nӨнөөгийн байгууллагуудад олон тооны систем нэг нөөц дээр ажиллаж, байнга шинэчлэгдэж байдаг. Шинэ виртуал машиныг зохих журмын дагуу бүртгэлгүйгээр үүсгэснээр эзэнгүй үлдэх тохиолдол олон гардаг. Эдгээр \"мартагдсан\" машинууд шинэчлэлт авдаггүй бөгөөд хакеруудын сүлжээнд нэвтрэх хялбар гарц болдог байна. Мөн хэрэглэгч болон администраторын эрхийг төвлөрсөн байдлаар хянаж, хандалтыг хязгаарлахгүй бол эрх хэтрүүлэн ашиглах аюултай.\n\nBroadcom-ын лицензийн бодлогын өөрчлөлтөөс шалтгаалан олон компаниуд VMware-аас өөр нээлттэй эх сурвалжтай шийдлүүд рүү шилжиж байгаа энэ үед дэд бүтцийн амьдралын мөчлөгийн хяналтыг сайжруулах шаардлагатай байна. ISPsystem зэрэг платформ нь виртуал машины удирдлага болон физик дэд бүтцийг нэг орчинд нэгтгэснээр энэхүү хяналтыг сайжруулахад тусалдаг.",
+ "published": "2026-11-27T15:00:10Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "cc6b1f3c94a66008",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Dark Reading",
+ "source_label": "Dark Reading",
+ "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+ "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&quality=80&disable=upscale",
+ "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+ "summary_en": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
+ "lines": [],
+ "title_mn": "Matters.AI компани хиймэл оюун ухааны өгөгдлийн эрсдэлтэй тэмцэхээр хөрөнгө босголоо",
+ "summary_mn": "Аюулгүй байдлын Matters.AI стартап компани байгууллагын орчин дахь эмзэг өгөгдлийг хамгаалах зорилгоор Pre-Series A санхүүжилт амжилттай татжээ.",
+ "body_mn": "Аюулгүй байдлын чиглэлээр үйл ажиллагаа явуулдаг Matters.AI стартап компани Энэтхэг улсад кибер аюулгүй байдлын салбартаа хамгийн томд тооцогдох Pre-Series A шатны хөрөнгө оруулалтыг амжилттай татлаа. Тус компани нь хиймэл оюун ухааны дэвшилтэт технологи ашиглан байгууллагын өгөгдлийн аюулгүй байдлыг хангах шийдлийг хөгжүүлж байна.\n\nШинэ платформ нь хуучны дөрвөн өөр хамгаалалтын хэрэгслийг нэгтгэж, нөхцөл байдлыг ойлгох чадвартай хиймэл оюун ухааны тусламжтайгаар эмзэг өгөгдлийн урсгалыг хянах, хэрэглэгчийн үйлдлийг шинжлэх, аюул заалтыг автоматаар устгах боломжийг олгодог.\n\nЭнэхүү хөрөнгө оруулалт нь компанид технологио улам боловсронгуй болгож, байгууллагуудад хиймэл оюун ухааны эрин үед тулгарч буй өгөгдлийн алдагдал болон аюулгүй байдлын эрсдэлтэй тэмцэхэд чухал түлхэц болох юм.",
+ "published": "2026-11-27T15:27:20Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

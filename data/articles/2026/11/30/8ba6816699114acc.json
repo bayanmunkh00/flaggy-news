@@ -1,0 +1,19 @@
+{
+ "id": "8ba6816699114acc",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Motley Fool",
+ "url": "https://www.fool.com/investing/2026/11/27/anthropic-s-best-customers-spend-20-times-more-than-the-rest-that-s-why-i-m-buying-the-stock/",
+ "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6131aec7645aa58907379cfe392af1b429b99702-4000x2431.jpg&w=1200&op=resize",
+ "title": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock.",
+ "summary_en": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock. The Motley Fool",
+ "lines": [],
+ "title_mn": "Anthropic компани хувьцаат компани болж, агент загваруудын орлого нь өсч байна",
+ "summary_mn": "Claude загваруудыг бүтээгч Anthropic компани амжилттай IPO гаргаж, Claude Code зэрэг агент загварууд нь бизнес хэрэглэгчдийн зарцуулалтыг эрс нэмэгдүүлж байна.",
+ "body_mn": "Claude хиймэл оюун ухааны загваруудыг бүтээгч Anthropic компани албан ёсоор хувьцаат компани болж, зах зээлд хөл тавьжээ. Шинжээчдийн үзэж буйгаар тус компанийн цаашдын өсөлт энгийн чат ботуудаас илүүтэйгээр олон алхамт даалгаврыг бие даан гүйцэтгэгч Claude Code зэрэг агент загваруудаас хамаарч байна.\n\nКомпанийн гаргасан мэдээллээр Claude Code ашигладаг томоохон аж ахуйн нэгжүүдийн сарын зарцуулалт энгийн хэрэглэгчдийнхээс даруй 20 дахин их байгаа аж. Энэ нь хэрэглэгчид энгийн ярианаас хиймэл оюун ухааны бие даасан агент ажлуудад шилжиж байгааг харуулж буй бөгөөд Anthropic-ийн орлогыг огцом өсгөх гол хөдүүр болох төлөвтэй байна.\n\nAnthropic компани нь одоогоор алдагдалтай ажиллаж байгаа хэдий ч жилийн орлого нь богино хугацаанд гайхалтай өсөлт үзүүлсэн байна. Google болон OpenAI зэрэг өрсөлдөгчдөөс үл хамааран аж ахуйн нэгжүүдийн эрэлт хэрэгцээ өндөр байгаа нь хөрөнгө оруулагчдын анхаарлыг татаж байна.",
+ "published": "2026-11-28T00:09:00Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

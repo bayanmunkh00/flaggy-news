@@ -1,0 +1,19 @@
+{
+ "id": "0d3b0b5ebdba7f87",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/bostonscientific.jpg",
+ "title": "New Boston Scientific data breach exposes personal, medical info",
+ "summary_en": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+ "lines": [],
+ "title_mn": "Boston Scientific компанийн мэдээлэл алдагдаж, эмнэлгийн болон хувийн мэдээллүүд ил болов",
+ "summary_mn": "Эмнэлгийн технологи үйлдвэрлэгч Boston Scientific компани кибер халдлагад өртөж, үйлчлүүлэгчдийн хувийн болон эрүүл мэндийн мэдээлэл алдагджээ.",
+ "body_mn": "Эмнэлгийн хэрэгсэл үйлдвэрлэгч томоохон компани болох Boston Scientific кибер халдлагад өртсөний улмаас хэрэглэгчид болон харилцагчид руу мэдээлэл алдагдсан тухай мэдэгдэл илгээж эхэлжээ. Тус компанийн мэдээлснээр хакерууд дуу хоолой хуурамчаар ашиглах (vishing) арга ашиглан үүлэн дэд бүтцэд нь нэвтэрсэн байна.\n\nЭнэхүү халдлагын үеэр олон муж улсын хүмүүсийн хувийн болон эмнэлгийн мэдээлэл өртсөн бөгөөд Техас мужийн хууль зүйн яамны портал дээр 117,789 хүний мэдээлэл алдагдсан болохыг дурджээ. Гэвч өвчтөний эмнэлгийн түүх, алсын зайн хяналтын систем болон холбогдсон эмнэлгийн хэрэгслүүдийн өгөгдөл алдагдаагүй болохыг компани баталжээ.\n\nBoston Scientific нь кардиостимулятор, катетер зэрэг эмнэлгийн хэрэгсэл үйлдвэрлэдэг дэлхийн томоохон компани юм. Компанийн зүгээс аюулгүй байдлын мэргэжилтнүүдтэй хамтран халдлагыг таслан зогсоосон бөгөөд үйлдвэрлэл, үйлчилгээ болон эмнэлгийн төхөөрөмжүүдийн ажиллагаанд ямар нэгэн доголдол гараагүй гэж мэдэгдлээ.",
+ "published": "2026-11-27T18:57:42Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "009e2b0654a84e35",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+ "image": "https://opengraph.githubassets.com/ad6229643e1ba55ace9efa0d4228ea05afb31d7238ba756cb541e29473328796/ollama/ollama/releases/tag/v0.40.19",
+ "title": "ollama v0.40.19",
+ "summary_en": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0",
+ "lines": [],
+ "title_mn": "Ollama v0.40.19 хувилбар гарлаа",
+ "summary_mn": "Ollama v0.40.19 шинэ хувилбар гарч, богино түүхийн хадгалалт илүү хурдан болж, mlxrunner болон llama-server сайжирлаа.",
+ "body_mn": "Ollama хөгжүүлэгчид v0.40.19 шинэ хувилбарыг албан ёсоор гаргалаа. Энэхүү шинэчлэлтээр богино түүхүүдийг илүү хурдан боловсруулах, төслийн ногдол болон ярианы агшин зуурын зураг авах боломжтой болжээ.\n\nMlxrunner хэсэгт түүхийн буферийг илүү нягтралтай болгож оновчилсон бөгөөд llama-server мөн шинэчлэгдсэн байна. Энэ нь хэрэглэгчдэд локал загваруудыг илүү үр дүнтэй, тогтвортой ашиглах нөхцөлийг бүрдүүлж байна.\n\nШинэ хувилбарын дэлгэрэнгүй өөрчлөлтийг GitHub дээрх албан ёсны хуудаснаас үзэх боломжтой бөгөөд хөгжүүлэгчид тогтмол шинэчлэлт хийж ажиллахыг зөвлөж байна.",
+ "published": "2026-11-27T21:47:32Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

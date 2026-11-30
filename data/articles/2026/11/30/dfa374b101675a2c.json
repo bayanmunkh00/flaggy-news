@@ -1,0 +1,19 @@
+{
+ "id": "dfa374b101675a2c",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/pcloud-logo.jpg",
+ "title": "pCloud confirms password manager hack after suspicious login alerts",
+ "summary_en": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+ "lines": [],
+ "title_mn": "pCloud Pass нууц үгийн менежер кибер халдлагад өртжээ",
+ "summary_mn": "pCloud Pass нууц үгийн менежер кибер халдлагад өртсөн бөгөөд хэрэглэгчдийн цахим шуудангийн хаяг задарч, нэвтрэх оролдлогууд хийгджээ.",
+ "body_mn": "pCloud Pass нууц үгийн менежер цахим халдлагад өртсөний улмаас хэрэглэгчид хоёр шаттай баталгаажуулалт (2FA) идэвхтэй байсан ч үл мэдэгдэх төхөөрөмжөөс бүртгэлд нь хандсан тухай мэдэгдэл хүлээн авчээ. Хэрэглэгчид Luxembourg дахь pCloud-ын дэд бүтцээс холбогдсон сэжигтэй төхөөрөмжийн талаарх анхааруулгыг олон нийтийн сүлжээнд хуваалцсан байна.\n\nКомпаниас уг халдлагыг шуурхай илрүүлж таслан зогсоосон гэж мэдэгдсэн бөгөөд цөөн тооны pCloud Pass хэрэглэгчийн цахим шуудангийн хаяг ил болж, систем автоматаар анхааруулга илгээсэн болохыг тайлбарлажээ. Мөн халдлага нь зөвхөн нууц үгийн менежерийн хэсгийг хамарсан бөгөөд үүлэн хадгалах сангийн үйлчилгээ болон хэрэглэгчдийн хадгалсан нууц үг, тэмдэглэлүүд шифрлэгдсэн хэвээр байгаа тул алдагдаагүй гэж мэдэгдсэн байна.\n\nГэсэн хэдий ч хакерууд шифрлэгдсэн нууц үгийн сангуудыг хулгайлж, офлайн орчинд нууц үгийг нь таах оролдлого хийх эрсдэлтэй хэвээр байгаа юм. Компани хэрэглэгчдэд цахим шуудан болон утсаар master нууц үгээ хэзээ ч өгөхгүй байхыг сануулж, болгоомжтой байхыг анхаарууллаа.",
+ "published": "2026-11-27T19:26:04Z",
+ "added": "2026-11-30T13:23:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
