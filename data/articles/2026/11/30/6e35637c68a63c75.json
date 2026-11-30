@@ -1,0 +1,19 @@
+{
+ "id": "6e35637c68a63c75",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Pandaily",
+ "url": "https://pandaily.com/moonshot-kimi-for-science-research-program",
+ "image": "https://cms-image.pandaily.com/1/kimi_editorial_24618c8bc4.png",
+ "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
+ "summary_en": "Moonshot AI Opens Applications for the Kimi for Science Research Program Pandaily",
+ "lines": [],
+ "title_mn": "Moonshot AI компани \"Kimi for Science\" судалгааны хөтөлбөрийг эхлүүллээ",
+ "summary_mn": "Moonshot AI компани судлаачдад зориулсан \"Kimi for Science\" хөтөлбөрийн бүртгэлийг нээлээ. Шалгарсан оролцогчид 150,000 хүртэлх юанийн API эрх авах боломжтой юм.",
+ "body_mn": "Moonshot AI компани шинжлэх ухааны салбарын судлаачдад зориулсан Kimi for Science судалгааны хөтөлбөрийн өргөдлийг хүлээн авч эхэлжээ. Энэхүү хөтөлбөрийн хүрээнд шалгарсан шилдэг судлаачдад 150,000 юань хүртэлх үнэ бүхий API эрх олгохоор төлөвлөөд байна.\n\nЭнэхүү санаачилга нь хиймэл оюун ухааны технологийн боломжийг шинжлэх ухаан, судалгааны ажилд өргөнөөр ашиглахад дэмжлэг үзүүлэх зорилготой юм. Одоогоор сонгон шалгаруулалт дуусаагүй байгаа бөгөөд сонирхсон судлаачид өргөдлөө гаргаж эхлэх боломжтой ажээ.",
+ "published": "2026-11-27T07:20:05Z",
+ "added": "2026-11-30T02:39:18Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

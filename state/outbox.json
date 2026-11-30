@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "85ef0a553a96a4e4",
-   "section": "software",
-   "subtopic": "nestjs",
-   "source": "nestjs/nest",
-   "source_label": "nestjs/nest",
-   "url": "https://github.com/nestjs/nest/releases/tag/v12.6.1",
-   "image": "https://opengraph.githubassets.com/0bfa1a49ed31451772dd88a1fad1a1012b707ac177bdd7dc28e062843fada154/nestjs/nest/releases/tag/v12.6.1",
-   "title": "nest v12.6.1",
-   "summary_en": "v12.6.1 (2026-11-25) Notable changes New features RabbitMQ server: nackOnInternalError ( false by default). With noAck: false , the message of a handler that fails with an internal error (an exception other than an RpcException ) is negatively acknowledged without requeue, so a dead letter exchange of the queue receives it. It used to stay unacknowledged until the channel closed – #18686 New defaults and behaviour changes ParseDatePipe rejects more dates that new Date() would roll into the next month: unpadded and dotted numeric dates ( 2/30/2024 ), month names ( Feb 30, 2024 ), two-digit…",
-   "lines": [],
-   "title_mn": "NestJS v12.6.1 хувилбар гарлаа",
-   "summary_mn": "NestJS хүрээний шинэ v12.6.1 хувилбар нь RabbitMQ болон Fastify адаптерт холбогдох шинэ боломжууд, алдаа засвар болон dependencies шинэчлэлтүүдийг багтаажээ.",
-   "body_mn": "NestJS баг v12.6.1 хувилбараа гаргасан бөгөөд уг хувилбарт RabbitMQ болон бусад microservices хэсэгт чухал сайжруулалтууд орсон байна. Тухайлбал, RabbitMQ сервер дээр nackOnInternalError боломж нэмэгдсэн нь дотоод алдаа гарсан мессежийг requeue хийлгүйгээр шууд dead letter exchange рүү илгээх боломжийг олгож байна.\n\nМөн ParseDatePipe болон бусад pipe-уудын ажиллах зарчимд өөрчлөлт орж, огнооны зөрүүтэй формат болон утгуудыг илүү нарийвчлалтай шалгадаг болжээ. ConsoleLogger нь Headers, URLSearchParams болон FormData өгөгдлийг автоматаар нууцалдаг болсон нь аюулгүй байдлын хувьд чухал юм.\n\nFastify болон Socket.io адаптеруудтай холбоотой алдаануудыг зассан бөгөөд @fastify/middie зэрэг гол сангууд шинэчлэгдсэн байна. Энэхүү хувилбарыг ашиглахын тулд хөгжүүлэгчид Node.js 20.19 болон түүнээс дээш хувилбарыг ашиглах шаардлагатайг анхаарна уу.",
-   "published": "2026-11-25T08:37:29Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ed1500f1bff30ee4",
-   "section": "software",
-   "subtopic": "nestjs",
-   "source": "nestjs/nest",
-   "source_label": "nestjs/nest",
-   "url": "https://github.com/nestjs/nest/releases/tag/v11.2.12",
-   "image": "https://opengraph.githubassets.com/9ce73b4c488ea47ecac41a4cde1d9c544b8040eefa747c6211d00fded9100988/nestjs/nest/releases/tag/v11.2.12",
-   "title": "nest v11.2.12",
-   "summary_en": "What's changed @nestjs/platform-fastify fix(deps): update dependency @fastify/middie to v9.3.8 — #18687 , by @anthgrim ; a request target that is neither origin-form nor an http(s) absolute-form URL, and that the router didn't match, now gets a 400 ( FST_ERR_MIDDIE_MALFORMED_URL ) instead of reaching the not-found handler fix(deps): update dependency @fastify/middie to v9.3.9 — backport of #18644 ; middie now also adds a middleware to the Fastify plugins registered before it, as the adapter already did for Nest middleware, which still runs once per request Node.js version: @fastify/middie…",
-   "lines": [],
-   "title_mn": "NestJS v11.2.12 хувилбар Fastify болон Node.js шинэчлэлттэйгээр гарлаа",
-   "summary_mn": "NestJS v11.2.12 хувилбар нь @fastify/middie сангийн шинэчлэлтийг багтаасан бөгөөд Node.js 20.19+ эсвэл 22.12+ шаардах болжээ.",
-   "body_mn": "NestJS хүрээний v11.2.12 засварын хувилбар нь @fastify/middie сангийн v9.3.9 хувилбар руу шинэчлэгдсэн байна. Үүний үр дүнд middleware болон Fastify загварын ажиллах зарчим илүү тогтвортой болжээ.\n\nГэвч энэхүү шинэчлэлтээс шалтгаалан уг хувилбарыг ашиглахад Node.js 20.19 болон 22.12-оос дээш хувилбар шаардлагатай болсон байна. Хуучин хувилбар дээр ERR_REQUIRE_ESM алдаа гарах магадлалтай тул хөгжүүлэгчид орчноо шалгах шаардлагатай.",
-   "published": "2026-11-25T08:40:38Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 2
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c4aa0fb847865c57",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxy4VIOekOumZfm8RElWJl6ZTKoIJ1QLc3U7ynLQ8p9PCqm_kYX1T-akwbZwbthTYcNwfVW-aWbRB4wIkvbUeM_gvQmnw8EH-hpY0542jCwFUAaI2mNEXGE3dct9K4JKFURV1smdERZlx4tV1zCy3AbS_NwF4o926_KSW-OKMPfDXT2gWbbZ4lKjFm6Y/s1600/hex-hack.jpg",
-   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-   "summary_en": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
-   "lines": [],
-   "title_mn": "Hex.pm багц бүртгэлийн сервер рүү халдаж, 10.0 үнэлгээтэй ноцтой сул тал илрүүлжээ",
-   "summary_mn": "Elixir болон Erlang хөгжүүлэгчдийн ашигладаг Hex.pm серверт 2016 оноос хойш нуугдаж байсан CVE-2026-129514 сул талыг ашиглан халдлага гарчээ.",
-   "body_mn": "Elixir, Erlang хөгжүүлэгчдийн багц татдаг үндсэн сан болох Hex.pm-ийн серверүүдэд халдагчид халдаж, систем дээр команд ажиллуулсан ноцтой хэрэг гарлаа. CVE-2026-129514 дугаартай, CVSS 10.0 буюу хамгийн өндөр эрсдэлийн үнэлгээтэй энэхүү сул тал нь 2016 оны 2 дугаар сараас хойш код сууринд байсан аж.\n\nХалдагчид Erlang өгөгдлийн форматыг уншдаг parser-ын алдааг ашиглан ямар нэгэн баталгаажуулалтгүйгээр хүсэлт илгээж, системийн эрхтэйгээр команд гүйцэтгэжээ. Hex.pm багийнхан халдлагын мөр илэрсэн даруйдаа 15 минутын дотор серверүүдээ шинэчилж патч хийсэн бөгөөд ямар нэгэн багц өөрчлөгдөөгүй болохыг тогтоосон байна.\n\nГэсэн хэдий ч хэрэглэгчдийн мэдээлэл алдагдсан байж болзошгүй тул аюулгүй байдлын үүднээс бүх хэрэглэгчдийн сессийг хүчингүй болгож, системоос гаргажээ. Хөгжүүлэгчдэд нууц үгээ солихыг зөвлөж байна.",
-   "published": "2026-11-25T09:06:59Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ab5ccdbe52bf1191",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Tech Times",
-   "url": "https://www.techtimes.com/articles/331497/20261125/anthropic-rolls-out-claude-artifacts-that-helps-create-new-apps-using-ai-windows-mac.htm",
-   "image": "https://d.techtimes.com/en/full/479138/anthropic-claude-artifacts.png",
-   "title": "Anthropic Rolls Out Claude Artifacts That Helps Create New Apps Using AI on Windows, Mac",
-   "summary_en": "Anthropic Rolls Out Claude Artifacts That Helps Create New Apps Using AI on Windows, Mac Tech Times",
-   "lines": [],
-   "title_mn": "Anthropic компани Claude ашиглан desktop апп бүтээх боломжийг танилцууллаа",
-   "summary_mn": "Anthropic хэрэглэгчдэд Claude доторх artifacts төслүүдийг Mac болон Windows үйлдлийн системийн бие даасан апп болгон суулгах боломж олгожээ.",
-   "body_mn": "Anthropic компани хэрэглэгчдэд өөрсдийн бүтээсэн artifacts төслүүдийг Mac болон Windows компьютер дээр бие даасан апп хэлбэрээр суулгах боломж олгох шинэ функцийг нэвтрүүлжээ. Share цэсээр дамжуулан уг үйлдлийг хийх бөгөөд тухайн апп нь өөрийн гэсэн дүрс тэмдэгтэй, тусдаа цонхонд ажиллах юм.\n\nЭнэхүү шинэ боломж нь кодын мэдлэггүй хэрэглэгчид болон хөгжүүлэгчдэд ямар нэгэн нарийн төвөгтэй тохиргоо хийхгүйгээр өөрийн хүссэн хэрэгслээ бүтээх боломжийг олгож байна. Тухайлбал файлын менежер, зураг засварлагч, системийн хяналтын хэрэгслүүдийг хялбархан үүсгэж болох аж.\n\nАпп нь Claude-ийн таны баталгаажуулсан холболтууд болон өгөгдлийг ашиглах ба ямар нэгэн тусдаа API түлхүүр шаардахгүй. Одоогоор энэхүү боломж beta хэлбэрээр Free, Pro, Team болон Enterprise багцуудын хэрэглэгчдэд нээгдээд байна.",
-   "published": "2026-11-25T09:55:32Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "0077e07924e43bf7",
-   "section": "ai",
-   "subtopic": "ai-news",
-   "source": "Hugging Face",
-   "source_label": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
-   "title": "An Indic Voice Agent with CUGA",
-   "summary_en": "A Blog post by IBM Research on Hugging Face",
-   "lines": [],
-   "title_mn": "Бүс нутгийн хэл дээр ажиллах хиймэл оюун ухааны дуут агентийг бүтээжээ",
-   "summary_mn": "Энэтхэг хэл болон орон нутгийн аялгаар ажилладаг, CUGA агентийн хүрээн дээр суурилсан шинэ дуут агентийг олон нийтэд танилцуулжээ.",
-   "body_mn": "Орон нутгийн иргэдэд зориулсан хэлний бэрхшээлийг бууруулах зорилгоор IBM Research-ийн бүтээсэн CUGA нээлттэй эх сурвалжтай агент ашиглан шинэ дуут агент бүтээжээ. Энэхүү агент нь тариаланчид болон энгийн хэрэглэгчдэд өөрийн төрөлх хэлээрээ асуулт асууж, хэрэгтэй зөвлөгөөгөө авах боломжийг олгодог.\n\nГол анхаарсан зүйл нь олон хэл дээрх хайлтын оновчлол бөгөөд хэрэглэгчийн асуусан Hindi болон бусад хэл дээрх асуултыг англи хэл дээрх баримт бичгүүдээс оновчтой олж хариулахын тулд multilingual-e5-large загварыг ашигласан байна. Энэ нь дуут болон текпийн хоорондын уялдааг сайжруулж өгчээ.\n\nЭнэхүү шийдэл нь зөвхөн хөдөө аж ахуй гэлтгүй эрүүл мэнд, хууль эрх зүйн салбарт өргөнөөр ашиглагдах боломжтой бөгөөд олон хэлээр үйлчилгээ үзүүлэхэд чухал алхам болж байна.",
-   "published": "2026-11-25T10:22:09Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "df7e6d35b0bf706d",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDaKaEIQ9XIhyphenhyphen7wjO1dtGE_h6MwLEEd4or1U6Ud39Ce7BbZfU817kR-mLr4bT5n_dMzAujT3VzKACvto1wsiHVfLjOLyGFnYPsf4PH_DHuog0NWylpF1RXoFIYhb84sb8T7RHCx4qnBCCJnNDKTkjoMQ-KPDaKgHaLW7fII7cOhPzc9XKC0OGGOjjE-ygf/s1600/openai.jpg",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "summary_en": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-   "lines": [],
-   "title_mn": "OpenAI-ийн оффист нууц бичлэг хийсэн хуучин ажилтанд 1 сая долларын барьцаа гаргахыг зөвшөөрөв",
-   "summary_mn": "OpenAI компанид нууц бичигч төхөөрөмж байрлуулсан хэрэгт буруутгагдсан хуучин ажилтан Абдулрахман Алфозанд холбогдох шүүх хурал болжээ.",
-   "body_mn": "San Francisco хотын холбооны шүүхээс OpenAI компанийн оффист нууц яриа бичих төхөөрөмж байрлуулсан хэрэгт сэжиглэгдэн баривчлагдсан 35 настай Абдулрахман Алфозаныг 1 сая долларын барьцаатайгаар суллахаар шийдвэрлэжээ.\n\nПрокуроруудын мэдээлснээр түүнийг гадаад улсын тагнуул байсан эсвэл худалдааны нууц хулгайлсан гэх нотлох баримт одоогоор олдоогүй байгаа ч түүний хуجهزةас олон тооны нууц ярианы аудио файлууд олдсон байна. Тэрээр хэргийн мөрдөн шалгах ажиллагааны явцад GPS зүүж, тодорхой цагийн хязгаарлалттайгаар байцаагдах юм.\n\nШүүгч уг хэргийг спай кино шиг ноцтой тагнуулын хэрэг биш гэж үзсэн бөгөөд хууль бусаар харилцаа холбоо тасалдуулах, сонсох зүйл ангиар шалгагдаж байгаа аж.",
-   "published": "2026-11-25T10:43:07Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f8d0d1935ac4bbfb",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1600/drupal.gif",
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-   "lines": [],
-   "title_mn": "Drupal-ийн критик RCE эмзэгдлийг идэвхтэй ашиглаж байна",
-   "summary_mn": "Drupal системд илэрсэн CVE-2026-132165 буюу Fail2Install гэх критик эмзэгдлийг хакерууд идэвхтэй ашиглаж эхэлснийг CISA анхаарууллаа. Энэ нь серверийн нөөцийг шавхах замаар сайт суулгах процесс руу нэвтэрч, дурын код ажиллуулах эрсдэлтэй юм.",
-   "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг (CISA) Drupal корын системд нөлөөлж буй критик эмзэгдлийг Мэдэгдэж буй ашиглагдсан эмзэгдлүүдийн (KEV) жагсаалтад орууллаа. Уг эмзэгдэл нь CVE-2026-132165 буюу Fail2Install нэртэй бөгөөд CVSS үнэлгээ нь 9.8 буюу хамгийн өндөр түвшинд тооцогдож байна.\n\nСудалгаагаар хакерууд серверийн нөөцийн хязгаарлалтыг ашиглан Drupal сайтыг аль хэдийн суулгагдсан эсэхийг шалгах горимыг төөрөгдүүлж чаддаг болох нь тогтоогджээ. Ингэснээр хакерууд install.php файлаар дамжуулан сайтад дахин суулгалт хийх замаар админ эрхийг өөртөө авч, дурын PHP код гүйцэтгэх боломжтой болж байна.\n\nЭнэхүү эмзэгдэл нь Drupal 8.9, 9, 10 болон 11 хувилбаруудад нөлөөлдөг бөгөөд Apache болон PHP-FPM орчинд PostgreSQL эсвэл MySQL өгөгдлийн сан ашигладаг түгээмэл хослолуудад илэрчээ. Тиймээс холбогдох байгууллагууд яаралтай засвар хийх шаардлагатай байна.",
-   "published": "2026-11-25T11:23:26Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2d3fe69c638a5cda",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil06YVYkZZwt0a8nA97RyMZvYZEQIoZ7r9_YHMtjx5eWc7RNAB4ol6OWb7NIsJOpC0v4w11xynwGgR1SsTnArvWAF7yJseVMbQfoawpTPEKYDdmH6O5UrbIZgJ2Fz9MGBFC6kF95oLeubdwlrdVKaVTPz4kjrOCH0X1neixvpNSYHhotL5WuzdYM12tUo/s1600/GitGuardian.gif",
-   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-   "summary_en": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-   "lines": [],
-   "title_mn": "Нууц үг, түлхүүр алдагдсан үед аюулгүйгээр засах яагаад хүндрэлтэй байдаг вэ?",
-   "summary_mn": "Аж ахуйн нэгжүүдэд алдагдсан нууц үг, API түлхүүрийг илрүүлж засварлах үйл явц удаан үргэлжилдэг нь ямар нэг зүйл эвдэрч магадгүй гэсэн айдастай холбоотой байдаг. GitGuardian компани энэ асуудлыг шийдвэрлэхэд тулгарч буй сорилтуудыг тайлбарлажээ.",
-   "body_mn": "Орчин үеийн байгууллагууд өгөгдөл, үйлчилгээ болон бусад системүүдтэйгээ холбогдохын тулд төрөл бүрийн нууц үг, API түлхүүрүүдийг өргөнөөр ашигладаг. GitGuardian компанийн гаргасан судалгаагаар 2022 онд олдсон хүчинтэй нууц үгсийн 64 хувь нь бүтэн дөрвөн жилийн дараа буюу 2026 оны 1 дүгээр сард ч ажиллаж байжээ.\n\nАюулгүй байдлын инженерүүд нууц үг алдагдсаныг илрүүлсэн ч тухайн түлхүүрийг шууд хүчингүй болгох нь ямар үйлчилгээг тасалдуулахыг урьдчилан мэдэх боломжгүй байдаг. Үүнээс үүдэн шийдвэр гаргах үйл явц удааширч, зарим тохиолдолд нууц үгээ сольж амлахад жилүүд ч зарцуулагддаг байна.\n\nХөгжүүлэгчид шинэ функцүүдийг бүтээхээр завгүй байдаг тул аюулгүй байдлын багийн явуулсан анхааруулга ихэнхдээ арын жагсаалт руу шилждэг. Түүнчлэн том байгууллагуудад програм хангамжийн аюулгүй байдал, хандалтын удирдлага болон платформ инженерчлэлийн багууд хоорондын мэдээлэл хангалтгүй байдаг нь энэхүү асуудлыг улам бүр хүндрүүлдэг байна.",
-   "published": "2026-11-25T11:51:48Z",
-   "added": "2026-11-28T07:35:57Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a88eda7cc048df93",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "Schneier on Security",
-   "source_label": "Schneier on Security",
-   "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-   "image": "",
-   "title": "Tracking Incidents of Hacking Using AI Tools",
-   "summary_en": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-   "lines": [],
-   "title_mn": "Кибер аюулгүй байдлын судлаачид хиймэл оюуны хэрэгсэл ашиглан халдлага үйлдэх хандлагыг хянаж байна",
-   "summary_mn": "Судлаач Даниэл Мейсслер хиймэл оюун ухааны тусламжтайгаар халдлага үйлдэх үйл ажиллагаа болон хортой хэрэгслүүдийг хянах системийг боловсруулж байна. Энэхүү санаачилга нь халдлагад өртөх хугацааг богиносож буй өнөөгийн нөхцөлд хамгаалалтад чухал мэдээлэл өгч байна.",
-   "body_mn": "Хакерууд хиймэл оюун ухааны хэрэгслүүдийг ашиглан кибер халдлага үйлдэх нь олширч байгаа бөгөөд энэ чиглэлийн тохиолдлуудыг нэгдсэн байдлаар бүртгэж хянах шаардлагатай байна. Судлаачдын тэмдэглэснээр автоматжуулсан тагнуулын ажиллагаа нь боломж гарсан үеэс хэрэгжүүлэх хүртэлх хугацааг эрс богиносож байгаа юм.\n\nЭнэхүү хандлагыг нэгдсэн байдлаар бүртгэж мөрдөх нь хамгаалалтын багуудад урьдчилан сэргийлэх арга хэмжээ авахад чухал ач холбогдолтой юм. Нэг удаагийн тохиолдлууд биш харин нийтлэг давтагдаж буй хэв маягийг олж харах нь кибер аюулгүй байдлын салбарт хамгийн тулгамдсан асуудлын нэг болжээ.\n\nМэргэжилтнүүд хиймэл оюунаар сайжруулсан халдлагын хэрэгслүүдийг сайтар судалж, хамгаалалтын түвшнийг сайжруулах хэрэгтэйг онцолж байна.",
-   "published": "2026-11-25T12:07:21Z",
-   "added": "2026-11-28T16:00:52Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "0df106f01263f4a6",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Computerworld",
-   "url": "https://www.computerworld.com/article/4253109/anthropic-lets-you-install-claude-artifacts-as-mac-apps.html",
-   "image": "https://www.computerworld.com/wp-content/uploads/2025/12/4109668-0-31602400-1766163047-Apple-MacBook-Air-multitasking-and-multidisplay-250305.jpg?quality=50&strip=all&w=1024",
-   "title": "Anthropic lets you install Claude ‘artifacts’ as Mac apps",
-   "summary_en": "Anthropic lets you install Claude ‘artifacts’ as Mac apps Computerworld",
-   "lines": [],
-   "title_mn": "Anthropic компани Claude artifacts-ийг Mac болон Windows програмууд болгон суулгах боломжтой болголоо",
-   "summary_mn": "Anthropic компани хэрэглэгчдэд Claude-ийн тусламжтайгаар үүсгэсэн олдворуудыг (artifacts) Mac болон Windows төхөөрөмж дээрээ бие даасан програм болгон суулгах боломжийг олгож эхэлжээ. Энэхүү шинэ боломж нь хэрэглэгчдэд өөрийн бүтээсэн хэрэгсэл, баримт бичгийг шууд ашиглах нөхцөлийг бүрдүүлж байна.",
-   "body_mn": "Anthropic компани өөрийн Claude систем дэх artifacts буюу бие даасан хэсгүүдийг хэрэглэгчийн компьютер дээр шууд програм хэлбэрээр ажиллуулах шинэ функцийг нэвтрүүлж байна. Хэрэглэгчид вэб хуудас, интерактив хэрэгсэл, баримт бичиг эсвэл слайдуудыг тусгай цонх болон өөрийн гэсэн дүрс тэмдэгтэйгээр суулгах боломжтой боллоо.\n\nЭнэхүү шинэ боломж нь хэрэглэгчдэд хурдан бөгөөд үр дүнтэй ажиллах нөхцөлийг бүрдүүлэх хэдий ч компьютерийн өгөгдөлд хандах зөвшөөрлийн асуудлыг хөндөж байна. Apple компани саяхан Mac төхөөрөмж дээр програмуудын хандах эрхийг хязгаарлах шинэчлэлт хийсэн нь энэхүү хөгжүүлэлттэй давхцаж байгаа юм.\n\nПрограм хангамжийн зах зээлд хиймэл оюун компаниуд шууд апп үүсгэдэг болсноор уламжлалт апп дэлгүүр болон эдийн засагт томоохон өөрчлөлт гарч болзошгүйг шинжээчид анхааруулж байна.",
-   "published": "2026-11-25T16:25:36Z",
-   "added": "2026-11-28T16:00:52Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "e37763bda8ce0dc7",
    "section": "ai",
    "subtopic": "anthropic",
@@ -1087,6 +867,28 @@
    "added": "2026-11-29T20:50:55Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6e35637c68a63c75",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Pandaily",
+   "url": "https://pandaily.com/moonshot-kimi-for-science-research-program",
+   "image": "https://cms-image.pandaily.com/1/kimi_editorial_24618c8bc4.png",
+   "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
+   "summary_en": "Moonshot AI Opens Applications for the Kimi for Science Research Program Pandaily",
+   "lines": [],
+   "title_mn": "Moonshot AI компани \"Kimi for Science\" судалгааны хөтөлбөрийг эхлүүллээ",
+   "summary_mn": "Moonshot AI компани судлаачдад зориулсан \"Kimi for Science\" хөтөлбөрийн бүртгэлийг нээлээ. Шалгарсан оролцогчид 150,000 хүртэлх юанийн API эрх авах боломжтой юм.",
+   "body_mn": "Moonshot AI компани шинжлэх ухааны салбарын судлаачдад зориулсан Kimi for Science судалгааны хөтөлбөрийн өргөдлийг хүлээн авч эхэлжээ. Энэхүү хөтөлбөрийн хүрээнд шалгарсан шилдэг судлаачдад 150,000 юань хүртэлх үнэ бүхий API эрх олгохоор төлөвлөөд байна.\n\nЭнэхүү санаачилга нь хиймэл оюун ухааны технологийн боломжийг шинжлэх ухаан, судалгааны ажилд өргөнөөр ашиглахад дэмжлэг үзүүлэх зорилготой юм. Одоогоор сонгон шалгаруулалт дуусаагүй байгаа бөгөөд сонирхсон судлаачид өргөдлөө гаргаж эхлэх боломжтой ажээ.",
+   "published": "2026-11-27T07:20:05Z",
+   "added": "2026-11-30T02:39:18Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
   }
  }
 ]
