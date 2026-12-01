@@ -1,0 +1,19 @@
+{
+ "id": "98be6a877e816947",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+ "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+ "summary_en": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+ "lines": [],
+ "title_mn": "pCloud Pass нууц үгийн менежер цахим халдлагад өртжээ",
+ "summary_mn": "pCloud Pass үйлчилгээ цахим халдлагад өртөж, хэрэглэгчдийн зарим имэйл хаяг ил болж, систем рүү нэвтрэх оролдлогууд хийгдсэнийг компани баталлаа.",
+ "body_mn": "Олон платформ дээр ажилладаг pCloud Pass нууц үгийн менежер систем цахим халдлагад өртсөн тухай компани албан ёсоор мэдэгдлээ. Халдлагыг шуурхай илрүүлж зогсоосон боловч цөөн тооны хэрэглэгчдийн имэйл хаяг ил болж, систем рүү хууль бусаар нэвтрэх оролдлогууд хийгджээ.\n\npCloud компанийн мэдээлснээр хэрэглэгчдийн нууц үг, тэмдэглэл болон бусад нууц мэдээлэл хадгалагдсан сан маш өндөр түвшинд шифрлэгдсэн хэвээр байгаа бөгөөд Мастер нууц үггүйгээр хандах боломжгүй аж. Гэсэн хэдий ч хэрэглэгчдийг фишинг халдлага болон сэжигтэй линкүүдээс сэрэмжтэй байхыг санууллаа.\n\nЭнэ нь сүүлийн үед нууц үгийн менежерүүдэд чиглэсэн аюулгүй байдлын цуврал халдлагуудын нэг болж байна.",
+ "published": "2026-11-28T08:08:11Z",
+ "added": "2026-12-01T04:10:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

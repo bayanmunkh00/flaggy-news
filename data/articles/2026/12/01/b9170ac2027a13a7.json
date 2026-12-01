@@ -1,0 +1,19 @@
+{
+ "id": "b9170ac2027a13a7",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "FourWeekMBA",
+ "url": "https://fourweekmba.com/ai-what-is-qwen4-max-alibabas-2-4t-parameter-model-explained/",
+ "image": "",
+ "title": "What Is Qwen4-Max? Alibaba’s 2.4T-Parameter Model, Explained",
+ "summary_en": "What Is Qwen4-Max? Alibaba’s 2.4T-Parameter Model, Explained FourWeekMBA",
+ "lines": [],
+ "title_mn": "Alibaba компани Qwen4-Max 2.4T загвараа танилцууллаа",
+ "summary_mn": "Alibaba компани өөрийн хиймэл оюун ухааны цувралд 2.4 триллион параметр бүхий шинэ Qwen4-Max загварыг нэмлээ.",
+ "body_mn": "Alibaba технологийн аварга компани хиймэл оюун ухааны зах зээлд байр сууриа бататгах зорилгоор шинэ Qwen4-Max загвараа албан ёсноос танилцууллаа. Энэхүү загвар нь 2.4 триллион параметр бүхий асар том хэмжээтэй бөгөөд хэлний ойлголт, код бичих болон логик бодолтын чадвараараа өмнөх хувилбаруудаасаа хол илүү гарчээ.\n\nКомпанийн зүгээс уг загварыг дэлхийн хэмжээний хөгжүүлэгчид болон томоохон аж ахуйн нэгжүүдэд зориулан API хэлбэрээр нээлттэй болгохоор төлөвлөж байна. Энэ нь Хятадын хиймэл оюун ухааны салбарын өрсөлдөөнийг улам бүр хурцатгах төлөвтэй байна.",
+ "published": "2026-11-28T05:46:47Z",
+ "added": "2026-12-01T04:10:06Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
