@@ -1,0 +1,19 @@
+{
+ "id": "de354dc0c3cf831a",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "MLQ.ai",
+ "url": "https://mlq.ai/news/metas-muse-places-53-of-ai-agent-orders-as-grok-edges-chatgpt/",
+ "image": "https://mlq.ai/media/news_images/metas-muse-places-53-of-ai-agent-orders-as-grok-edges-chatgpt.jpg",
+ "title": "Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT",
+ "summary_en": "Meta's Muse places 53% of AI agent orders as Grok edges ChatGPT MLQ.ai",
+ "lines": [],
+ "title_mn": "Cyber Week-ийн үеэр Meta-гийн Muse агент захиалгаараа тэргүүлэв",
+ "summary_mn": "Forter компанийн мэдээлснээр Cyber Week-ийн үеэр Meta-гийн Muse худалдааны агент бүх AI агентын захиалгын 53 хувийг эзэлж тэргүүлжээ. Харин xAI-ын Grok 19 хувь, OpenAI-ын ChatGPT 18 хувийн амжилтаар удаалсан байна.",
+ "body_mn": "Forter компани Хар Баасан гараг болон Кибер Даваа гарагийн үеэрх AI агентуудын гүйлгээний тайланг танилцууллаа. Тайланд дурдсанаар Meta-гийн Muse худалдааны агент нийт AI агентын захиалгын 53 хувийг хариуцаж зах зээлийг тэргүүлсэн байна. Тус сүлжээнд xAI-ын Grok 19 хувийн үзүүлэлтээр хоёрдугаар байрт оржээ.\n\nГуравдугаар байрт OpenAI-ын ChatGPT протокол чекэут 18 хувийн хувьцаатайгаар бичигдсэн бол Instinct болон Google агентууд бага хувийг эзэлжээ. Forter-ын мэдээлснээр энэ жилийн Кибер долоо хоногийн агентын захиалга өмнөх оны мөн үеэс 113 дахин өссөн бөгөөд нэг захиалгын дундаж үнэ 225 ам.доллар болж нэмэгджээ.\n\nЭнэхүү судалгаа нь хэрэглэгчид болон худалдаачдын дунд AI агентууд худалдан авалтын шийдвэрийг бие даан гаргах хандлага эрчимтэй нэмэгдэж байгааг харуулж байна. Ялангуяа аялал жуулчлал болон биет барааны худалдаанд агентуудын оролцоо өндөр байгаа юм.",
+ "published": "2026-11-29T11:06:25Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

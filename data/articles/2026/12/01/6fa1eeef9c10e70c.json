@@ -1,0 +1,19 @@
+{
+ "id": "6fa1eeef9c10e70c",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@cybersecplayground/iis-penetration-testing-the-full-checklist-that-still-finds-bugs-909e06067e72?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1400/1*x9Z_PiPpGWX5vK-TfBu1Cw.jpeg",
+ "title": "IIS Penetration Testing: The Full Checklist That Still Finds Bugs",
+ "summary_en": "IIS gets ignored because everyone targets Apache and Nginx — but it still runs a massive chunk of corporate intranets, Exchange servers… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "IIS вэб серверт нэвтрэх тест хийх бүрэн заавар",
+ "summary_mn": "Ихэнх хакерууд Apache болон Nginx серверүүдэд анхаарлаа хандуулдаг ч IIS серверүүд корпорацийн дотоод сүлжээ болон Exchange серверүүдэд өргөн хэрэглэгддэг хэвээр байна. Энэхүү нийтлэлд IIS серверийн сул талуудыг илрүүлэх пентестийн аргачлалуудыг авч үзжээ.",
+ "body_mn": "Microsoft-ын IIS (Internet Information Services) вэб сервер нь олон байгууллагын дотоод сүлжээ болон шуудангийн серверүүдэд ашиглагддаг ч аюулгүй байдлын шалгалтаар олон нийтийн анхаарлаас гадна үлдэх нь бий. Энэхүү нийтлэлд IIS серверт нэвтрэх туршилт (penetration testing) хийх цогц шалгах хуудас (checklist)-ыг танилцуулсан байна.\n\nМэргэжилтнүүд IIS серверийн тохиргооны алдаа, хуучирсан модулиуд болон эрх өргөтгөх боломжтой сул талуудыг хэрхэн шалгах талаар дэлгэрэнгүй тайлбарлажээ. Корпорацийн дэд бүтцэд ашиглагддаг энэ төрлийн серверүүдэд гарч болох эрсдэлийг эрт илрүүлж засварлах нь кибер аюулгүй байдлыг хангахад чухал үүрэгтэй.\n\nЭнэхүү материал нь алдаа илрүүлэгч (bug bounty hunter) болон аюулгүй байдлын инженерүүдэд IIS серверийн эмзэг цэгүүдийг олж тогтооход хэрэгтэй практик зөвлөмжүүдийг агуулж байна.",
+ "published": "2026-11-28T18:15:42Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

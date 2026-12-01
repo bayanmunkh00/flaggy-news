@@ -1,0 +1,32 @@
+{
+ "id": "0f938ed1823d1086",
+ "section": "football",
+ "subtopic": "premier-league",
+ "source": "ESPN Premier League",
+ "source_label": "ESPN",
+ "url": "https://www.espn.com/soccer/match/_/gameId/401879231",
+ "image": "",
+ "title": "Brighton & Hove Albion 0–1 Newcastle United",
+ "summary_en": "Premier League · FT",
+ "lines": [
+  "Premier League · FT",
+  "",
+  "Goals: Harvey Barnes 8' (pen) [Newcastle United]",
+  "",
+  "Stats (home – away)",
+  "Possession: 64% – 36%",
+  "Shots (on target): 25 (8) – 6 (2)",
+  "Corners: 3 – 5",
+  "Passes: 382/495 – 162/275",
+  "Fouls: 16 – 12",
+  "Yellow cards: 3 – 4 · Red: 0 – 0"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-29T14:05:00Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "",
+ "score": null,
+ "card": "articles/2026/12/01/0f938ed1823d1086.png"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d1376eb089e89efa",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/600/1*Sk7kSFyxxybfU1Ax8YWk5A.gif",
+ "title": "Critical NoSQL Injection in Password Reset endpoint leading to Full ATO",
+ "summary_en": "Hi guys, Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Нууц үг сэргээх хэсэг дэх NoSQL injection сул тал бүрэн эрх алдахад хүргэжээ",
+ "summary_mn": "Вэб аппликейшний нууц үг сэргээх хэсэгт илэрсэн NoSQL injection сул талын улмаас хакерууд хэрэглэгчийн эрхийг бүрэн булаан авах боломжтой байжээ.",
+ "body_mn": "Аюулгүй байдлын судлаачид вэб аппликейшнүүдийн нууц үг сэргээх функцэд хийсэн шалгалтын явцад ноцтой сул тал илрүүлжээ. Энэ нь NoSQL injection төрлийн эмзэг байдал бөгөөд амжилттай ашигласан тохиолдолд халдагчид хэрэглэгчийн бүртгэлийг бүрэн хяналтандаа авах (ATO - Account Takeover) боломжтой байсан байна.\n\nСудалгаагаар нууц үг сэргээх хүсэлтийг боловсруулах явцад оролтын өгөгдлийг зохих ёсоор шүүгээгүйгээс болж баазын асуулга (query) гажуудаж, системийн хамгаалалтыг тойрон гарах нөхцөл бүрджээ. Энэ төрлийн сул тал нь олон төрлийн орчин үеийн вэб үйлчилгээнд тохиолдож болзошгүй тул хөгжүүлэгчдээс оролтын өгөгдлийн баталгаажуулалтад онцгой анхаарахыг шаарддаг.\n\nЭнэхүү олдвор нь bug bounty хөтөлбөрүүдийн хүрээнд илэрсэн бөгөөд хэрэглэгчдийн аюулгүй байдлыг хангах үүднээс холбогдох засварыг яаралтай хийх шаардлагатайг харуулж байна.",
+ "published": "2026-11-29T09:47:53Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

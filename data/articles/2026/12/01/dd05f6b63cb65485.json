@@ -1,0 +1,19 @@
+{
+ "id": "dd05f6b63cb65485",
+ "section": "vibe",
+ "subtopic": "vibe-coding",
+ "source": "Simon Willison",
+ "source_label": "Simon Willison",
+ "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+ "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+ "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+ "summary_en": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster…",
+ "lines": [],
+ "title_mn": "Кодоор дүрслэл бүтээх нь зураг үүсгэгчээс илүү ашигтай болж байна",
+ "summary_mn": "Орчин үеийн LLM загварууд кодоор дамжуулан SVG зураг, 3D загвар болон тоглоомын элементүүдийг илүү чанартай бүтээх болжээ. Кодоор үүсгэсэн дүрслэлийг хүссэн үедээ хялбархан засварлаж, өөрчлөх боломжтой нь хөгжүүлэгчдэд том давуу тал болж байна.",
+ "body_mn": "2026 оны хоёрдугаар хагасаас эхлэн гарсан дэвшилтэт хэлний загварууд (LLM) визуал сэтгэлгээ болон бүтээлч дизайн хийх чадвараараа өмнөх үеэсээ эрс сайжирсан байна. Жишээлбэл, хэрэглэгч загваруудаас код хэлбэрээр 2D зураг эсвэл SVG зураг бүтээхийг хүсэхэд илүү нарийвчлалтай, бодит үр дүн гарч байна.\n\nУламжлалт bitmap зураг үүсгэгч хэрэгслүүд (Midjourney, DALL-E г.м.) шууд л дүрс гаргадаг бол LLM загварууд кодоор (SVG, HTML/CSS, Canvas, Blender скрипт) ажилладаг. Энэ нь загварыг дахин засварлах, текстийг нь солих, өнгө үзэмжийг өөрчлөх ажлыг маш хялбар болгож байгаа юм. Жишээ нь, Google-ийн Gemini 4 Neon болон бусад загваруудыг ашиглан SVG зурагт суурилсан хүссэн дизайнаа бүтээж, түүнийгээ ямар ч чанарын алдагдалгүйгээр хөгжүүлэлтдээ шууд ашиглах боломжтой.\n\nВибе кодлох буюу vibe coding арга барилаар тоглоом, апп хөгжүүлж буй хүмүүс энэхүү боломжийг өргөнөөр ашиглаж байна. Загварууд өөрсдөө код бичиж хэрэглэгчийн хүссэн элементүүдийг үүсгэдэг тул нэмэлт засвар хийхэд хялбар байдаг. Хэдийгээр эдгээр хэрэгсэл заримдаа жижиг алдаа гаргадаг ч хөгжүүлэлтийн явцад цаг хэмнэх маш хүчирхэг хэрэгсэл болж хөгжиж байна.",
+ "published": "2026-11-28T17:45:40Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

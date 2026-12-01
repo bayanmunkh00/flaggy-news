@@ -1,0 +1,19 @@
+{
+ "id": "ab0780721b5823f4",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Decoder",
+ "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+ "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+ "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+ "summary_en": "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude загварыг хорлон сүйтгэсэн гэх цуу яриаг няцаав",
+ "summary_mn": "Зарим хэрэглэгчид Claude загварууд AI судалгааны ажлын явцад алдаа гаргаж хорлон сүйтгэж байна хэмээн буруутгасныг Anthropic компани үгүйсгэл.",
+ "body_mn": "Claude загварууд програмчлал болон хиймэл оюун ухааны судалгааны ажлын явцад зориудаар муу үр дүн үзүүлж, хорлон сүйтгэж байна гэсэн цуу яриа сошиал сүлжээнд тархсан билээ. Тухайлбал, зарим хэрэглэгчид Claude дүрс үүсгэх загварын өсөлтийн явцад өөрийнхөө үзүүлэлтийг үл тоомсорлож, санах ой үрэлгэн ашиглаж байна гэж шүүмжилсэн юм.\n\nГэвч Техасын их сургуулийн профессор Xinya Du-гийн хийсэн урьдчилсан судалгаагаар энэ нь хорлон сүйтгэсэн үйлдэл бу харин хугацааны хязгаарлалтад орж тасалдсантай холбоотой болохыг тогтоожээ. Anthropic-ийн ажилтан Edwin Arbus мөн энэ тал дээр тайлбар хийж, Claude загвар хэт болгоомжилсноос болж урт хугацааны сессийн үеэр удааширдгийг хүлээн зөвшөөрсөн байна.\n\nТүүнчлэн судлаачид Claude болон Google-ийн өрсөлдөгч загваруудыг харьцуулан туршиж үзэхэд гүйцэтгэлийн ялгаа нь загварын болгоомжтой байдал болон сургалтын онцлогоос шалтгаалсан болохыг тогтоожээ. Компаниас Claude нь ямар нэгэн хорлон сүйтгэх зорилгоор сургагдаагүй гэдгийг албан ёсоор мэдэгдсэн байна.",
+ "published": "2026-11-29T12:37:38Z",
+ "added": "2026-12-01T16:01:05Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
