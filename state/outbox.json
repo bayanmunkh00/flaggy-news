@@ -2,238 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "d37f2d62ca22dc7a",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Yahoo Tech",
-   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-expands-claude-code-review-205112180.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/d4eee68fa0b66352d51f6bbeed0b1e761f660d3c09b12cdd676493b20724a378/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2Fa9a4512ea36d1e40a44df28d3ea04e15.jpg",
-   "title": "Anthropic expands Claude Code’s review tools with automated fixes and approvals",
-   "summary_en": "Anthropic expands Claude Code’s review tools with automated fixes and approvals Yahoo Tech",
-   "lines": [],
-   "title_mn": "Anthropic компани Claude Code хэрэгсэлд автоматаар засвар хийх функцийг нэмлээ",
-   "summary_mn": "Anthropic компани Claude Code хэрэгсэлдээ кодын алдааг олж засварлан, батлах үйл явцыг автоматжуулдаг Claude Ship хэмээх шинэ боломжийг нэмлээ.",
-   "body_mn": "Anthropic компани хөгжүүлэгчдэд зориулсан Claude Code хэрэгсэл дэх кодын хяналтын функцийг өргөжүүлж, асуудлыг зөвхөн олж илрүүл зогсохгүй автоматаар засварлаж, батлах боломжтой Claude Ship шинэ хэрэгслийг танилцууллаа.\n\nШинэ хэрэгсэл нь үндсэн гурван бүрэлдэхүүн хэсгээс бүрдэх бөгөөд үүнд кодын ердийн хяналт болон PR Steward, Claude Approvals гэсэн хоёр шинэ хиймэл оюун ухааны агент багтаж байна. PR Steward агент нь код хянах явцад олдсон алдаа, шалгалт амжилтгүй болсон эсвэл холих зөрчилтэй (merge conflict) хэсгүүдийг өөрөө засварлаж, хийсэн өөрчлөлтөө тайлбарлан үлдээдэг байна.\n\nХарин Claude Approvals нь багийн тодорхой дүрэм журмын дагуу ердийн болон жижиг өөрчлөлтүүдийг автоматаар батлах үүрэгтэй. Гэсэн хэдий ч энэхүү шинэ боломжийг Zero Data Retention буюу мэдээлэл хадгалдаггүй горим ашигладаг болон HIPAA тохиргоотой байгууллагууд ашиглах боломжгүй юм.",
-   "published": "2026-11-26T20:51:12Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c2bd7953104652e4",
-   "section": "ai",
-   "subtopic": "ai-news",
-   "source": "Hugging Face",
-   "source_label": "Hugging Face",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "lines": [],
-   "title_mn": "Hugging Face AWS Trainium3 машин дээр LTX-2.5 загвараар видео гаргаж туршив",
-   "summary_mn": "Hugging Face баг AWS-ийн Trainium3 машиныг ашиглан Lightricks-ийн LTX-2.5 загвараар дуутай видео бүтээх туршилт амжилттай хийсэн бөгөөд хурдны хувьд өндөр үр дүнтэй гаржээ.",
-   "body_mn": "Hugging Face компани AWS-тэй хамтран ажилласны үр дүнд Trainium3 машин (trn3.48xlarge) дээр нэг сарын турш туршилт хийсэн байна. Хугацаа дуусахад тэд уг хүчирхэг систем дээр Lightricks-ийн LTX-2.5 загварыг ашиглан видео болон дууг хамтдаа үүсгэх туршилт хийжээ.\n\nТуршилтын үр дүнд загварын ачааллыг оруулаад 10 секундын клипийг 22-23 секундийн дотор бүтээж чадсан байна. Энэ нь LTX-ийн албан ёсны API-тай харьцуулахад дунджаар нэг секундээр илүү хурдан үзүүлэлт юм. Мөн тэд кино зохиол шиг хэсэгчилсэн тусгай скрипт ашиглан богино хэмжээний бичлэг хийх боломжтойг харуулжээ.\n\nЭнэхүү туршилт нь шинэ үеийн тооцооллын чипүүд дээр хиймэл оюуны видео үүсгэх загваруудыг амжилттай ажиллуулж, өндөр гүйцэтгэл гаргаж болохыг баталсан чухал алхам боллоо.",
-   "published": "2026-11-27T00:00:00Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "561eb45495511dc4",
-   "section": "software",
-   "subtopic": "packages",
-   "source": "React Status",
-   "source_label": "React Status",
-   "url": "https://react.statuscode.com/issues/499",
-   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/iyljdqwehjcad5y5dro8.jpg",
-   "title": "Ricky Hanlon leaves Meta (but not React)",
-   "summary_en": "#​499 — November 27, 2026 Read on the Web React Status Ricky Hanlon is Leaving Meta (But Not React) — After years helping get React \"from 4 million to 250 million weekly downloads\" , Ricky has left React's birthplace, noting \"most of the React Core team have left Meta\" . This is more an 'end of an era' than big news, as he'll continue to work on React, and React getting its own foundation this year showed us the direction of travel. Ricky Hanlon 💡 Paul O'Shannessy, who pushed React's first public code in 2013 and helped form the foundation, also left Meta this year and wrote a look back at…",
-   "lines": [],
-   "title_mn": "Trigger.dev, Exact болон бусад сонирхолтой хэрэгслүүд",
-   "summary_mn": "React Status мэдээллийн товхимолд хөгжүүлэгчдийн анхаарлыг татаж буй шинэ сан болон хэрэгслүүд гарлаа. Үүнд TypeScript орчинд AI агент ажиллуулах Trigger.dev болон олон платформд зориулсан Exact хэрэгслүүд багтаж байна.",
-   "body_mn": "Энэ долоо хоногийн React Status мэдээллээр вэб болон гар утасны хөгжүүлэлтэд хэрэглэгдэх сонирхолтой шинэ сан, хэрэгслүүдийг онцоллоо. Тухайлбал, Trigger.dev нь серверлесс хугацааны хязгаарлалтгүйгээр кодын сан дотроо TypeScript хэлээр AI агентуудыг найдвартай удирдан ажиллуулах боломжийг олгодог.\n\nМөн Expo багийн хөгжүүлж буй Rust суурьтай Exact хэрэгсэл нь олон платформд зориулсан апп бүтээхэд чиглэсэн бөгөөд 'agent native' буюу хиймэл оюуны агентуудад илүү зохицсоноороо онцлог юм. Үүнээс гадна хэрэглэгчийн интерфэйстэй ажиллах Sashay хэмээх хөдөлгөөнтэй, хэмжээг нь өөрчлөх боломжтой цонхны сан болон дотоод системд зориулсан файл үзүүлэгч зэрэг хэрэгслүүд гарсан байна.",
-   "published": "2026-11-27T00:00:00Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f18078baddeac6d3",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "image": "",
-   "title": "CVE-2026-120705 added to CISA KEV (exploited in the wild)",
-   "summary_en": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
-   "lines": [
-    "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-    "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and…",
-    "Patch by: 2026-11-30"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-27T00:00:00Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cc8c2302d6c2472a",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "image": "",
-   "title": "CVE-2026-129243 added to CISA KEV (exploited in the wild)",
-   "summary_en": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
-   "lines": [
-    "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
-    "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
-    "Patch by: 2026-11-30"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-27T00:00:00Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "62dd71a5a898091f",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-   "image": "",
-   "title": "CVE-2026-136716 added to CISA KEV (exploited in the wild)",
-   "summary_en": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-   "lines": [
-    "Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-    "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-    "Patch by: 2026-11-30"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-27T00:00:00Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "eeda9ba7506a1ea7",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Register Security",
-   "source_label": "The Register Security",
-   "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-   "image": "https://image.theregister.com/5312454.jpg?imageId=5312454&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
-   "summary_en": "India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data",
-   "lines": [],
-   "title_mn": "Дэлхийн 2 тэрбум хүнд үйлчилдэг цахим засгийн газрын системд аюултай SQL тарилтын эмзэг байдал илэрчээ",
-   "summary_mn": "Энэтхэг болон бусад орнуудын ашигладаг DIGIT төрийн цахим платформд CVE-2026-136706 дугаартай, 9.3 оноотой шүүмжлэлтэй SQL тарилтын эмзэг байдал илэрчээ. Энэ нь мэдээлэл алдагдах эрсдэл үүсгэж болзошгүй тул яаралтай шинэчлэл хийхийг санууллаа.",
-   "body_mn": "Энэтхэг улсад хөгжүүлж, олон улсад тархсан DIGIT (Digital Infrastructure for Governance Impact and Transformation) цахим засаглалын платформд ноцтой эмзэг байдал илэрсэн тухай CERT-IN мэдээллээ. Энэхүү систем нь иргэний үнэмлэх, төлбөр тооцоо, ус цэвэрлэх байгууламж болон бу төрийн үйлчилгээг удирдахад ашиглагддаг.\n\nУг эмзэг байдал нь CVE-2026-136706 гэж тэмдэглэгдсэн бөгөөд 10 баллын системээс 9.3 буюу маш өндөр аюулын түвшинтэй байна. Халдагчид API цэгээр дамжуулан хортой хүсэлт явуулснаар дурын SQL команд гүйцэтгэж, мэдээллийн санг устгах, өөрчлөх эсвэл нууц мэдээлэл хулгайлах эрсдэлтэй аж.\n\nЭнэтхэгээс гадна Индонез, Нигери, Мозамбик зэрэг олон оронд ашиглагдаж буй тус платформыг нийтдээ 2 тэрбум шахам хүнд үйлчилдэг төрийн болон орон нутгийн байгууллагууд хэрэглэдэг. Хөгжүүлэгчид уг алдааг засварлах шинэчлэлтийг гаргасан бөгөөд холбогдох байгууллагууд яаралтай арга хэмжээ авах шаардлагатай байна.",
-   "published": "2026-11-27T01:19:31Z",
-   "added": "2026-11-29T16:00:50Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "27f1645ed04a4e7e",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "summary_en": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-   "lines": [],
-   "title_mn": "Cacti хэрэгсэлд шинээр илэрсэн синтаксийн алдаа код ажиллуулах эрсдэлтэй байна",
-   "summary_mn": "Cacti сүлжээ хянах хэрэгсэлд шинэ нуледей эмзэгдэл илэрч, хакерууд шууд код ажиллуулах боломжтой болжээ. Судлаачид уг алдааг засах түр зуурын арга хэмжээ авахыг анхааруулж байна.",
-   "body_mn": "Нээлттэй эх сурвалжтай сүлжээ хянах Cacti хэрэгсэлд шинэ нуледей эмзэгдэл илэрсэн тухай мэдээллээ. Энэхүү цоорхой нь хакеруудад ямар нэгэн баталгаажуулалт, нэвтрэлтгүйгээр алсаас код ажиллуулах боломж олгож байгаа аж.\n\nЭнэхүү сул тал нь Cacti Core 1.2.31 хувилбарт голчлон нөлөөлж байгаа бөгөөд зочны эрх (guest account) идэвхтэй үед дөрвөн ширхэг энгийн HTTP хүсэлт илгээх замаар серверт нэвтрэх боломжтойг судлаачид тогтоожээ. Тохиргооны параметр дэх алдаанаас үүдэн SQL түлхүүрийн өөрчлөлт орж, серверийн команд гүйцэтгэх нөхцөл бүрддэг байна.\n\nМэргэжилтнүүд хэрэглэгчдэд зочны эрхийг яаралтай хааж, веб интерфейс рүү хандах хандалтыг хязгаарлахыг зөвлөж байна. Cacti багийнхан холбогдох засруудыг албан ёсны салбар дээр нэгтгэсэн бөгөөд ойрын хугацаанд шинэ хувилбараар гаргахаар ажиллаж байна.",
-   "published": "2026-11-27T05:48:20Z",
-   "added": "2026-11-29T20:50:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "979e934b372966d4",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "summary_en": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-   "lines": [],
-   "title_mn": "Швейцар улсад хиймэл оюун ухаанд суурилсан кибер халдлага бүртгэгджээ",
-   "summary_mn": "Швейцарын кибер аюулгүй байдлын агентлаг тус улсын чухал дэд бүтцийн байгууллагууд руу хиймэл оюун ухааны агентууд ашиглан халдсан болохыг баталжээ.",
-   "body_mn": "Швейцар улсад хиймэл оюун ухааны агентууд ашиглан компьютерийн систем рүү халдсан хэргүүд бүртгэгдсэн тухай тус улсын кибер аюулгүй байдлын агентлаг мэдээллээ. Энэ нь тус улсын түүхэнд анх удаа хиймэл оюун ухаан ашигласан кибер халдлагын тохиолдол болж байна.\n\nБүртгэгдсэн таван халдлагын гурав нь эрчим хүч, ус хангамж, харилцаа холбоо зэрэг чухал дэд бүтцийн операторууд руу чиглэсэн бөгөөд үүний хоёр нь амжилттай хэрэгжжээ. Хакерууд ARTEX болон CyberStrikeAI зэрэг интернэтээр дамжуулан ашиглах боломжтой хиймэл оюун ухааны агентуудыг ашиглан сул талуудыг олон урсгалаар зэрэг сканнердаж, хамгаалалтын хариу үйлдэлд хувьсан өөрчлөгдөх чадвартай байсан аж.\n\nМэргэжилтнүүдийн үзэж байгаагаар энэ нь кибер аюулгүй байдлын салбарт томоохон эргэлт болж байна. Итали, Их Британи зэрэг орнуудын кибер аюулгүй байдлын багууд мөн энэ төрлийн автоматжуулсан, хурдацтай халдлагууд нэмэгдэж байгааг анхааруулсаар байна.",
-   "published": "2026-11-27T06:04:20Z",
-   "added": "2026-11-29T20:50:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6e35637c68a63c75",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "Pandaily",
-   "url": "https://pandaily.com/moonshot-kimi-for-science-research-program",
-   "image": "https://cms-image.pandaily.com/1/kimi_editorial_24618c8bc4.png",
-   "title": "Moonshot AI Opens Applications for the Kimi for Science Research Program",
-   "summary_en": "Moonshot AI Opens Applications for the Kimi for Science Research Program Pandaily",
-   "lines": [],
-   "title_mn": "Moonshot AI компани \"Kimi for Science\" судалгааны хөтөлбөрийг эхлүүллээ",
-   "summary_mn": "Moonshot AI компани судлаачдад зориулсан \"Kimi for Science\" хөтөлбөрийн бүртгэлийг нээлээ. Шалгарсан оролцогчид 150,000 хүртэлх юанийн API эрх авах боломжтой юм.",
-   "body_mn": "Moonshot AI компани шинжлэх ухааны салбарын судлаачдад зориулсан Kimi for Science судалгааны хөтөлбөрийн өргөдлийг хүлээн авч эхэлжээ. Энэхүү хөтөлбөрийн хүрээнд шалгарсан шилдэг судлаачдад 150,000 юань хүртэлх үнэ бүхий API эрх олгохоор төлөвлөөд байна.\n\nЭнэхүү санаачилга нь хиймэл оюун ухааны технологийн боломжийг шинжлэх ухаан, судалгааны ажилд өргөнөөр ашиглахад дэмжлэг үзүүлэх зорилготой юм. Одоогоор сонгон шалгаруулалт дуусаагүй байгаа бөгөөд сонирхсон судлаачид өргөдлөө гаргаж эхлэх боломжтой ажээ.",
-   "published": "2026-11-27T07:20:05Z",
-   "added": "2026-11-30T02:39:18Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "0f84e2352a98ac6f",
    "section": "hacker",
    "subtopic": "security-news",
@@ -1117,6 +885,28 @@
    "ai": "",
    "score": null,
    "card": "articles/2026/12/01/804eb3f5d80e1468.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c9e23b5babfce4a7",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/29110540/library-alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-t-800x450.jpg",
+   "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
+   "summary_en": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model Crypto Briefing",
+   "lines": [],
+   "title_mn": "Alibaba-гийн Qwen загвар Hugging Face дээр Llama-г ардаа орхилоо",
+   "summary_mn": "Hugging Face-ийн тайлангаар Alibaba-гийн Qwen загварууд ердөө зургаан сарын дотор 3 тэрбум таталт давж, Meta-гийн Llama-г хол хаяжээ. Олон төрлийн хэмжээтэй, олон хэлний дэмжлэгтэй Qwen нь хөгжүүлэгчдийн гол сонголт болж байна.",
+   "body_mn": "Хэдхэн жилийн өмнө хөгжүүлэгчид чатбот бүтээхдээ Meta-гийн Llama загварыг түгээмэл ашигладаг байсан бол энэ хандлага өөрчлөгдөж байна. Hugging Face платформ дээрх мэдээллээр Alibaba компанийн бүтээсэн Qwen загварын гэр бүл ердөө зургаан сарын дотор дэлхий даяар 3 тэрбум таталт давжээ. Энэ хугацаанд Meta-гийн Llama загварууд ойролцоогоор 227 сая таталт авсан бол Google-ийн загварууд 418 сая орчим таталттай байна.\n\nЭнэхүү амжилтын гол шалтгаан нь Alibaba компани чат, код бичих, математик болон дүрс боловсруулах чиглэлээр 460 гаруй Qwen загварыг нээлттэй болгосонд оршино. Үүний үр дүнд хөгжүүлэгчид тухайн загварт суурилсан 300,000 гаруй өөрчилсөн хувилбар бүтээжээ. Hugging Face дээр зөвхөн Qwen-д суурилсан 151,000 гаруй хувилбар байршуулсан нь Meta-гийн загваруудынхаас 2.6 дахин олон үзүүлэлт юм.\n\nQwen загваруудын таталтын дийлэнх хэсэг нь жижиг хэмжээтэй загваруудаас бүрдэж байна. Энэ нь хөгжүүлэгчдэд гар утас эсвэл энгийн сервер дээр ажиллуулах боломжийг олгож байгаа юм. Мөн бусад хэлийг илүү хэмнэлттэй боловсруулдаг нь олон улсын хөгжүүлэгчдийн таашаалд нийцэж байна.\n\nТаталтын тоо нь шууд орлого биш бөгөөд төлбөртэй хаалттай системүүдийг төлөөлөхгүй ч нээлттэй эх сурвалжтай загваруудын зах зээлд хятад инженерүүдийн бүтээсэн Qwen тэргүүлж эхэлснийг энэхүү тайлан тодорхой харуулж байна.",
+   "published": "2026-11-29T16:05:46Z",
+   "added": "2026-12-02T04:00:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
   }
  }
 ]
