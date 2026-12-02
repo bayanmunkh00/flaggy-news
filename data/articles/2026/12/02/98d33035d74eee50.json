@@ -1,0 +1,19 @@
+{
+ "id": "98d33035d74eee50",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png",
+ "title": "Vercel Connect adds a managed AWS connector",
+ "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allowlist, and Vercel Connect confirms the subscription with SNS once, then…",
+ "lines": [],
+ "title_mn": "Vercel Connect AWS холбогч нэмлээ",
+ "summary_mn": "Vercel Connect платформ нь хөгжүүлэгчдэд AWS үйлчилгээ рүү түлхүүр хадгалахгүйгээр түр эрхээр хандах боломжийг олгох managed AWS connector нэмжээ.",
+ "body_mn": "Vercel Connect үйлчилгээ нь AWS-ийн Amazon Bedrock, S3, DynamoDB болон Aurora зэрэг үйлчилгээ рүү хандах шинэ холбогчтой боллоо. Ингэснээр хөгжүүлэгчид болон AI агентууд AWS нэвтрэх түлхүүрийг төсөлдөө хадгалах шаардлагагүйгээр OIDC эрхээ түр зуурын STS эрхээр солих боломжтой болж байна.\n\nЭнэхүү холбогч нь нэг төсөлд 100 хүртэлх IAM үүрэг тохируулах боломжийг олгодог бөгөөд SNS сэдвээс ирэх мессежүүдийг баталгаажуулан хүлээн авч ажилладаг байна. Хөгжүүлэгчид Vercel хянах самбар эсвэл CLI ашиглан уг холбогчийг хялбархан үүсгэж төсөвтөө холбох боломжтой.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

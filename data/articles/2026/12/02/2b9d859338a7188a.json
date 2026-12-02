@@ -1,0 +1,19 @@
+{
+ "id": "2b9d859338a7188a",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png",
+ "title": "Vercel Sandbox adds session lifecycle webhooks",
+ "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason ( requested , snapshot , timeout , exited , or error ) and the session's duration, active CPU time, and…",
+ "lines": [],
+ "title_mn": "Vercel Sandbox сессийн амьдралын мөчлөгийн webhook нэмэв",
+ "summary_mn": "Vercel Sandbox нь сесс эхлэх, хугацаа нь дуусах дөхөх эсвэл зогсох үед webhook мэдэгдэл илгээдэг шинэ боломжтой боллоо.",
+ "body_mn": "Vercel Sandbox үйлчилгээнд сессийн төлөв байдлыг хянах webhook мэдээллүүд нэмэгдснээр хөгжүүлэгчид сессийн хугацааг сунгах эсвэл нөөцийг цэвэрлэх ажлыг автоматаар хийх боломжтой боллоо. Тухайлбал sandbox.session.expiring мэдэгдэл нь хугацаа дуусахаас 1 минутын өмнө анхааруулдаг байна.\n\nAI агентууд Vercel MCP ашиглан сессийн төлөвийг хүлээн авч, шаардлагатай тохиолдолд extend_session_timeout функцийг дуудаж сессийн хугацааг сунгах боломжтой. Энэ нь агентуудад ямар нэгэн байнгын шалгалт хийлгүйгээр ажлаа тасралтгүй үргэлжлүүлэх нөхцөлийг бүрдүүлж өгч байна.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

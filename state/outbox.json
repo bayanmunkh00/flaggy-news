@@ -908,5 +908,163 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ed36a6f663ddfbb0",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+   "title": "People must remain in control of the future",
+   "summary_en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "lines": [],
+   "title_mn": "OpenAI: Хүмүүс ирээдүйг хяналтандаа байлгах ёстой",
+   "summary_mn": "AI технологи хөгжихийн хэрээр хүн төрөлхтний хувь заяа, бие даасан байдлыг хадгалахын тулд аюулгүй байдлын нийтлэг стандартыг тогтоох шаардлагатай гэж OpenAI мэдэгдлээ.",
+   "body_mn": "AI технологи нь шинжлэх ухааны нээлт болон бизнесийн хөгжлийг хурдасгаж байгаа хэдий ч хэт ухаалаг системүүд хүний хяналтаас гарч болзошгүй эрсдэлээс сэргийлэх нь чухал юм. OpenAI компани зах зээлд өрсөлдөхөөр зэрэгцэхдээ хиймэл оюун ухааны чадварт тодорхой хязгаар тогтоох ёстой гэж үзэж байна.\n\nТус компаниас дэвшүүлж буй зарчмаар бол загварын чадавх өсөхийн хэрээр аюулгүй байдлын хатуу шаардлага болон хяналт тавих боломжийг урьдчилан бүрдүүлэх ёстой. Ингэснээр олон компани зах зээлд шударгаар өрсөлдөхөөс гадна хүн төрөлхтний ирээдүйг аюулгүй байлгах суурь нөхцөл бүрдэх юм.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a435f3dde9cf1dba",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "summary_en": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "lines": [],
+   "title_mn": "Smart Biz iT компани жижиг бизнесүүдэд зориулсан AI кибер дасгалжуулагч бүтээжээ",
+   "summary_mn": "Detroit хотын Smart Biz iT компани ChatGPT болон dots технологи ашиглан жижиг бизнесүүдэд аюулгүй байдлын төлөвлөгөө гаргахад туслах SecuriNav хэрэгслийг хөгжүүлж байна.",
+   "body_mn": "Smart Biz iT компанийн үүсгэн байгуулагч Шон Торнтон жижиг бизнесүүдэд кибер аюулгүй байдлын үнэлгээ хийхэд туслах SecuriNav хэрэгслийг бүтээж байна. Тэрээр энэхүү төслөө удирдахдаа OpenAI-ийн dots технологийг туслах болгон ашиглаж байгаа ажээ.\n\nТүүний Alfred гэж нэрлэсэн туслах агент нь захиалга ангилах, уулзалт зохицуулах төдийгүй бүтээгдэхүүний хөгжүүлэлтийн явцад гарсан алдааг урьдчилан илрүүлэхэд тусалжээ. Жишээ нь төлбөрийн системд гарсан техникийн алдааг launching хийхээс өмнө олж засварласан нь жижиг багуудад ажлаа хөнгөвчлөхөд ихээхэн тус болсон байна.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98d33035d74eee50",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png",
+   "title": "Vercel Connect adds a managed AWS connector",
+   "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allowlist, and Vercel Connect confirms the subscription with SNS once, then…",
+   "lines": [],
+   "title_mn": "Vercel Connect AWS холбогч нэмлээ",
+   "summary_mn": "Vercel Connect платформ нь хөгжүүлэгчдэд AWS үйлчилгээ рүү түлхүүр хадгалахгүйгээр түр эрхээр хандах боломжийг олгох managed AWS connector нэмжээ.",
+   "body_mn": "Vercel Connect үйлчилгээ нь AWS-ийн Amazon Bedrock, S3, DynamoDB болон Aurora зэрэг үйлчилгээ рүү хандах шинэ холбогчтой боллоо. Ингэснээр хөгжүүлэгчид болон AI агентууд AWS нэвтрэх түлхүүрийг төсөлдөө хадгалах шаардлагагүйгээр OIDC эрхээ түр зуурын STS эрхээр солих боломжтой болж байна.\n\nЭнэхүү холбогч нь нэг төсөлд 100 хүртэлх IAM үүрэг тохируулах боломжийг олгодог бөгөөд SNS сэдвээс ирэх мессежүүдийг баталгаажуулан хүлээн авч ажилладаг байна. Хөгжүүлэгчид Vercel хянах самбар эсвэл CLI ашиглан уг холбогчийг хялбархан үүсгэж төсөвтөө холбох боломжтой.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2b9d859338a7188a",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png",
+   "title": "Vercel Sandbox adds session lifecycle webhooks",
+   "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason ( requested , snapshot , timeout , exited , or error ) and the session's duration, active CPU time, and…",
+   "lines": [],
+   "title_mn": "Vercel Sandbox сессийн амьдралын мөчлөгийн webhook нэмэв",
+   "summary_mn": "Vercel Sandbox нь сесс эхлэх, хугацаа нь дуусах дөхөх эсвэл зогсох үед webhook мэдэгдэл илгээдэг шинэ боломжтой боллоо.",
+   "body_mn": "Vercel Sandbox үйлчилгээнд сессийн төлөв байдлыг хянах webhook мэдээллүүд нэмэгдснээр хөгжүүлэгчид сессийн хугацааг сунгах эсвэл нөөцийг цэвэрлэх ажлыг автоматаар хийх боломжтой боллоо. Тухайлбал sandbox.session.expiring мэдэгдэл нь хугацаа дуусахаас 1 минутын өмнө анхааруулдаг байна.\n\nAI агентууд Vercel MCP ашиглан сессийн төлөвийг хүлээн авч, шаардлагатай тохиолдолд extend_session_timeout функцийг дуудаж сессийн хугацааг сунгах боломжтой. Энэ нь агентуудад ямар нэгэн байнгын шалгалт хийлгүйгээр ажлаа тасралтгүй үргэлжлүүлэх нөхцөлийг бүрдүүлж өгч байна.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "346830de5948a46a",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7j8mZuCava3hzXtnYmLwPg/35f35053f5e998131580efd736d1e773/image__117_.png",
+   "title": "Step 5 now available on AI Gateway",
+   "summary_en": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select stepfun/step-5 in the agent. See…",
+   "lines": [],
+   "title_mn": "AI Gateway үйлчилгээнд StepFun компанийн Step 5 загварыг нэмлээ",
+   "summary_mn": "AI Gateway платфорстоо StepFun компанийн код бичих, дибаг хийх, урт тайлан бэлтгэх зэрэг агентын ажлуудад зориулсан Step 5 загварыг нэмсэн тухай зарлалаа.",
+   "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээнд StepFun компанийн шинэ Step 5 загварыг нэмсэн бөгөөд энэ нь агент маягийн ажлууд болох код бичих, дибаг хийх, тестлэх, судалгаа хийх, вэб дизайн боловсруулах зэрэг олон төрлийн нарийн төвөгтэй үйлдлийг гүйцэтгэхэд зориулагдсан байна.\n\nЭнэхүү загвар нь өмнөх хувилбартай харьцуулахад цөөн токен зарцуулж илүү төвөгтэй ажлыг дуусгах чадвартай бөгөөд текст болон зургаас гадна видео оролт хүлээн авдаг ба 1 сая токенийн контекст цонхтой аж. Хэрэглэгчид Claude Code, Codex, Cursor зэрэг хэрэгслүүдээр дамжуулан Vercel CLI ашиглан уг загварыг тохируулан ашиглах боломжтой.\n\nAI Gateway нь загваруудыг дуудах нэгдсэн API-аар хангаж, хэрэглээ болон өртгийг хянах, алдаа гарсан үед дахин оролдох болон ажиллах чадварыг сайжруулах үйлчилгээ үзүүлдэг. Энэхүү платформоор дамжуулан хэрэглэгчид ямар нэг нэмэлт хураамжгүйгээр өөрсдийн хэрэгцээнд тохируулан загваруудыг ашиглах боломжтой юм.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6eb0de59e42380da",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png",
+   "title": "Centralized firewall management now in public beta",
+   "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized policies add: Shared rules that run before project rules: the…",
+   "lines": [],
+   "title_mn": "Vercel платформ галт хана төвлөрсөн байдлаар удирдах боломжийг танилцууллаа",
+   "summary_mn": "Vercel Enterprise хэрэглэгчдэд зориулсан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд гаргалаа.",
+   "body_mn": "Vercel компани Enterprise хэрэглэгчдэд зориулан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд (public beta) нээжээ. Ингэснээр хэрэглэгчид багийнхаа бүх төслүүдэд нэгдсэн дүрэм журам тохируулах боломжтой болж байна.\n\nӨмнө нь хуваалцсан дүрэм бүрийг төсөл тус бүр дээр хуулж тавих шаардлагатай байсан бол одоо хяналтын самбар эсвэл CLI ашиглан дүрмүүдийг төвлөрсөн байдлаар тодорхойлж, багийн бүх төслийг автоматаар хамгаалах боломжтой болж байна. Энэ нь төслийн түвшний дүрмүүд дээр нэмж багийн түвшний дүрмийг хэрэгжүүлэх давхаргыг үүсгэдэг.\n\nШинэ функцийн тусламжтайгаар тодорхой IP хаяг болон CIDR мужуудыг хаах, хүсэлтүүдийг шалгах зэрэг төслийн түвшинд өөрчлөх боломжгүй нэгдсэн дүрмүүдийг урьдчилан хэрэгжүүлэх боломжтой. Мөн OWASP Core Ruleset зэрэг удирдах боломжтой дүрмүүдийг нэгэн зэрэг идэвхжүүлэх боломжтой байна.",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e2ad5d0fb08666a4",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "image": "",
+   "title": "CVE-2026-125160 added to CISA KEV (exploited in the wild)",
+   "summary_en": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+   "lines": [
+    "TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
+    "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+    "Patch by: 2026-12-14"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T16:00:55Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

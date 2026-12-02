@@ -1,0 +1,19 @@
+{
+ "id": "ed36a6f663ddfbb0",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+ "title": "People must remain in control of the future",
+ "summary_en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+ "lines": [],
+ "title_mn": "OpenAI: Хүмүүс ирээдүйг хяналтандаа байлгах ёстой",
+ "summary_mn": "AI технологи хөгжихийн хэрээр хүн төрөлхтний хувь заяа, бие даасан байдлыг хадгалахын тулд аюулгүй байдлын нийтлэг стандартыг тогтоох шаардлагатай гэж OpenAI мэдэгдлээ.",
+ "body_mn": "AI технологи нь шинжлэх ухааны нээлт болон бизнесийн хөгжлийг хурдасгаж байгаа хэдий ч хэт ухаалаг системүүд хүний хяналтаас гарч болзошгүй эрсдэлээс сэргийлэх нь чухал юм. OpenAI компани зах зээлд өрсөлдөхөөр зэрэгцэхдээ хиймэл оюун ухааны чадварт тодорхой хязгаар тогтоох ёстой гэж үзэж байна.\n\nТус компаниас дэвшүүлж буй зарчмаар бол загварын чадавх өсөхийн хэрээр аюулгүй байдлын хатуу шаардлага болон хяналт тавих боломжийг урьдчилан бүрдүүлэх ёстой. Ингэснээр олон компани зах зээлд шударгаар өрсөлдөхөөс гадна хүн төрөлхтний ирээдүйг аюулгүй байлгах суурь нөхцөл бүрдэх юм.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

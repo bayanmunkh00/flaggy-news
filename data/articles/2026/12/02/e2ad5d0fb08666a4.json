@@ -1,0 +1,23 @@
+{
+ "id": "e2ad5d0fb08666a4",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+ "image": "",
+ "title": "CVE-2026-125160 added to CISA KEV (exploited in the wild)",
+ "summary_en": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+ "lines": [
+  "TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
+  "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+  "Patch by: 2026-12-14"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "",
+ "score": null
+}

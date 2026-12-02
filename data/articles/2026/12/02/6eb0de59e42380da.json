@@ -1,0 +1,19 @@
+{
+ "id": "6eb0de59e42380da",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png",
+ "title": "Centralized firewall management now in public beta",
+ "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized policies add: Shared rules that run before project rules: the…",
+ "lines": [],
+ "title_mn": "Vercel платформ галт хана төвлөрсөн байдлаар удирдах боломжийг танилцууллаа",
+ "summary_mn": "Vercel Enterprise хэрэглэгчдэд зориулсан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд гаргалаа.",
+ "body_mn": "Vercel компани Enterprise хэрэглэгчдэд зориулан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд (public beta) нээжээ. Ингэснээр хэрэглэгчид багийнхаа бүх төслүүдэд нэгдсэн дүрэм журам тохируулах боломжтой болж байна.\n\nӨмнө нь хуваалцсан дүрэм бүрийг төсөл тус бүр дээр хуулж тавих шаардлагатай байсан бол одоо хяналтын самбар эсвэл CLI ашиглан дүрмүүдийг төвлөрсөн байдлаар тодорхойлж, багийн бүх төслийг автоматаар хамгаалах боломжтой болж байна. Энэ нь төслийн түвшний дүрмүүд дээр нэмж багийн түвшний дүрмийг хэрэгжүүлэх давхаргыг үүсгэдэг.\n\nШинэ функцийн тусламжтайгаар тодорхой IP хаяг болон CIDR мужуудыг хаах, хүсэлтүүдийг шалгах зэрэг төслийн түвшинд өөрчлөх боломжгүй нэгдсэн дүрмүүдийг урьдчилан хэрэгжүүлэх боломжтой. Мөн OWASP Core Ruleset зэрэг удирдах боломжтой дүрмүүдийг нэгэн зэрэг идэвхжүүлэх боломжтой байна.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "346830de5948a46a",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7j8mZuCava3hzXtnYmLwPg/35f35053f5e998131580efd736d1e773/image__117_.png",
+ "title": "Step 5 now available on AI Gateway",
+ "summary_en": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select stepfun/step-5 in the agent. See…",
+ "lines": [],
+ "title_mn": "AI Gateway үйлчилгээнд StepFun компанийн Step 5 загварыг нэмлээ",
+ "summary_mn": "AI Gateway платфорстоо StepFun компанийн код бичих, дибаг хийх, урт тайлан бэлтгэх зэрэг агентын ажлуудад зориулсан Step 5 загварыг нэмсэн тухай зарлалаа.",
+ "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээнд StepFun компанийн шинэ Step 5 загварыг нэмсэн бөгөөд энэ нь агент маягийн ажлууд болох код бичих, дибаг хийх, тестлэх, судалгаа хийх, вэб дизайн боловсруулах зэрэг олон төрлийн нарийн төвөгтэй үйлдлийг гүйцэтгэхэд зориулагдсан байна.\n\nЭнэхүү загвар нь өмнөх хувилбартай харьцуулахад цөөн токен зарцуулж илүү төвөгтэй ажлыг дуусгах чадвартай бөгөөд текст болон зургаас гадна видео оролт хүлээн авдаг ба 1 сая токенийн контекст цонхтой аж. Хэрэглэгчид Claude Code, Codex, Cursor зэрэг хэрэгслүүдээр дамжуулан Vercel CLI ашиглан уг загварыг тохируулан ашиглах боломжтой.\n\nAI Gateway нь загваруудыг дуудах нэгдсэн API-аар хангаж, хэрэглээ болон өртгийг хянах, алдаа гарсан үед дахин оролдох болон ажиллах чадварыг сайжруулах үйлчилгээ үзүүлдэг. Энэхүү платформоор дамжуулан хэрэглэгчид ямар нэг нэмэлт хураамжгүйгээр өөрсдийн хэрэгцээнд тохируулан загваруудыг ашиглах боломжтой юм.",
+ "published": "2026-11-30T00:00:00Z",
+ "added": "2026-12-02T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
