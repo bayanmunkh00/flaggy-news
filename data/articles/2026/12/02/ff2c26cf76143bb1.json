@@ -1,0 +1,19 @@
+{
+ "id": "ff2c26cf76143bb1",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png",
+ "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+ "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project . Changes are staged as drafts. Review them with vercel firewall diff ; vercel…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-11-30T05:00:00Z",
+ "added": "2026-12-02T18:10:15Z",
+ "ai": "",
+ "score": null
+}

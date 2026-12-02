@@ -1066,5 +1066,97 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "353ef02b4c99bdba",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "image": "",
+   "title": "CVE-2026-61500 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+   "lines": [
+    "Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+    "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+    "Patch by: 2026-12-03"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-12-02T18:10:15Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4f2451bb2206e192",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/2400/1*WgK3ZZr4r4RWzSs96iHpQg.png",
+   "title": "How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…",
+   "summary_en": "By w0lf3ense — November 2026 Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T00:29:40Z",
+   "added": "2026-12-02T18:10:15Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2a196549e1e9c8dd",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "联合早报",
+   "url": "https://www.zaobao.com.sg/en/news/china/kimi-engineer-who-went-viral-maid-outfit-resigns-asks-anthropic-help-me-out",
+   "image": "https://cassette.sphdigital.com.sg/image/zaobao/dd73434324053bfc9db2ff510a3e8b04907873ab9644b0e3f8317129650c676c",
+   "title": "Kimi engineer who went viral in maid outfit resigns, asks Anthropic to “help me out”",
+   "summary_en": "Kimi engineer who went viral in maid outfit resigns, asks Anthropic to “help me out” 联合早报",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T01:18:48Z",
+   "added": "2026-12-02T18:10:15Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ff2c26cf76143bb1",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png",
+   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+   "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project . Changes are staged as drafts. Review them with vercel firewall diff ; vercel…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-11-30T05:00:00Z",
+   "added": "2026-12-02T18:10:15Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
