@@ -1136,5 +1136,27 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0109f7afc04f8bb8",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3RRS6WESTVxUd2sNayzi7I/d9d0f38735160af982d356b8c721ddbd/vercel-board-og-expanded.png",
+   "title": "Bring your own backend for Vercel Board",
+   "summary_en": "The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team's board in Vercel's API. Postgres is the first backend that ships with the SDK. Mount the board on an API route with postgres() . It requires a blob store for files. vercelBlob() keeps files in a private Vercel Blob store, up to 100 MB each. vercelQueues() runs the board's timers, like scheduled messages, on Vercel Queues. Mount the scheduler in a route of its own, and trigger it from the queue topic: Install pg , @vercel/blob , and…",
+   "lines": [],
+   "title_mn": "Vercel Board SDK нь өөрийн бекенд болон Postgres-ийг дэмждэг боллоо",
+   "summary_mn": "Vercel Board SDK болон CLI хэрэгсэл нь хөгжүүлэгчдэд өөрийн хүссэн бекенд, тухайлбал Postgres өгөгдлийн сан холбох боломжийг олгож байна. Мөн файлын хадгалалтад Vercel Blob, хуваарьт ажлуудад Vercel Queues үйлчилгээг ашиглах юм.",
+   "body_mn": "Vercel компани Board SDK болон vercel board команддаа шинэчлэл хийж, хөгжүүлэгчид өөрсдийн эзэмшлийн бекендийг ашиглах боломжтой болсныг зарлалаа. Энэхүү шинэ боломжийн хүрээнд эхний ээлжинд PostgreSQL өгөгдлийн сангийн дэмжлэгийг нэвтрүүлжээ.\n\nХөгжүүлэгчид board-ийг API маршрут дээр postgres() функцийг ашиглан байрлуулах боломжтой бөгөөд файл хадгалахын тулд Vercel Blob, хуваарьт мессеж болон цаг хэмжигч зэрэг ажлуудад Vercel Queues үйлчилгээг ашиглах шаардлагатай юм. Энэ нь 100 MB хүртэлх хэмжээтэй файлыг хувийн Vercel Blob санд хадгалах боломжийг олгоно.\n\nХолболт хийхдээ DATABASE_URL эсвэл POSTGRES_URL тохиргоог ашиглах ба холболтын сан (pool)-г зөв тохируулах хэрэгтэй. Хэрэглэгчийн баталгаажуулалт анхдагчаар OIDC протоколоор явагдах бөгөөд шаардлагатай бол өөрийн аргаар шалгах функц нэмэх боломжтой.\n\nЭнэхүү боломжийг ашиглахын тулд хөгжүүлэгчид @vercel/board@0.57.0 болон түүнээс хойшхи хувилбар руу шинэчлэх шаардлагатай аж. Дэлгэрэнгүй мэдээллийг Postgres баримт бичгүүдээс үзэх боломжтой.",
+   "published": "2026-11-30T21:03:00Z",
+   "added": "2026-12-03T19:56:06Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
