@@ -1,0 +1,19 @@
+{
+ "id": "d64e01fee33fb902",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+ "image": "https://blog.github.com/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png",
+ "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+ "summary_en": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+ "lines": [],
+ "title_mn": "GitHub Copilot кодын шүүмж: Илүү олон агент, цөөн алдаа",
+ "summary_mn": "GitHub Copilot кодын шүүмжлэх систем нь олон тооны бие даасан AI загваруудыг хослуулан ашигласнаар хуурамч анхааруулгыг бууруулж, жинхэнэ чухал алдаануудыг илүү сайн илрүүлдэг болов.",
+ "body_mn": "Програм хангамж хөгжүүлэлтэд AI агентууд улам бүр түгээмэл болж байгаатай холбоотойгоор кодын шүүмж (code review) хийх ажил чухал байр суурь эзэлж байна. Ганц хүчтэй загварыг ашиглахаас илүүтэй олон жижиг, бие даасан загваруудыг зэрэг ашиглах нь үр дүн сайтай болохыг GitHub судалгаагаар тогтоожээ.\n\nНэг шалгагч алдааг олж илрүүлэх магадлал тодорхой хувьтай байдаг бол хоёр эсвэл гурван бие даасан шалгагч зэрэг ажилласнаар алдааг олж харах магадлал эрс өсдөг байна. Ингэснээр нэг загварын хязгаарлагдмал байдал болон сохор цэгүүдийг бусад загваруудын тусламжтайгаар нөхөж өгдөг аж.\n\nGitHub Copilot-ын шинэчилсэн шатлалууд нь төрөл бүрийн үйлчилгээ үзүүлэгчдийн загваруудыг хослуулан ашиглах боломжийг бүрдүүлсэн бөгөөд ингэснээр хөгжүүлэгчдэд илүү чанартай кодын шүүмжийг хүргэх юм.",
+ "published": "2026-11-30T17:30:00Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

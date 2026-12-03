@@ -1,0 +1,19 @@
+{
+ "id": "fe91bea805c41e33",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Guardian",
+ "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+ "image": "",
+ "title": "Anthropic says it has cracked form of advanced data protection encryption",
+ "summary_en": "Anthropic says it has cracked form of advanced data protection encryption The Guardian",
+ "lines": [],
+ "title_mn": "Anthropic компани дэвшилтэт өгөгдөл хамгаалалтын шифрлэлтийг амжилттай тайлжээ",
+ "summary_mn": "Anthropic компани өгөгдөл хамгаалалтын дэвшилтэт шифрлэлтийг амжилттай тайлж чадсанаа мэдэгдлээ. Энэхүү мэдээлэл нь технологийн салбарт аюулгүй байдал болон нууцлалын шинэ сорилтуудыг авчирч байна.",
+ "body_mn": "Anthropic компани өгөгдөл хамгаалалтын дэвшилтэт шифрлэлтийг амжилттай эвдэж чадсанаа зарлалаа. Энэхүү алхам нь хиймэл оюун ухааны салбарын хөгжил дэвшил болон чадавхын хүрээг улам тэлж байгааг харуулж байна.\n\nШифрлэгдсэн мэдээллийг задлах чадвар нь AI загваруудын аналитик болон тооцоолох өндөр хүчин чадлыг илтгэж буй хэдий ч мэдээллийн аюулгүй байдлын талаарх санаа зовнилыг нэмэгдүүлж байна. Шинжээчид үүнтэй холбоотойгоор цаашид хэрхэн хамгаалалтаа сайжруулах талаар анхаарч эхэлжээ.",
+ "published": "2026-11-30T18:30:00Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

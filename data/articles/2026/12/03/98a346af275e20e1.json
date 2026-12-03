@@ -1,0 +1,19 @@
+{
+ "id": "98a346af275e20e1",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
+ "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+ "summary_en": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+ "lines": [],
+ "title_mn": "Weight2Shell буюу тоног төхөөрөмж дээр суурилсан AI хортой хаалганы арга",
+ "summary_mn": "CertiK компани ижил жинтэй загварууд өөр төхөөрөмж дээр өөрөөр ажиллах Weight2Shell аргыг илрүүлжээ. Энэ нь хөвөгч таслалын тооцооллын ялгааг ашиглан AI загварт далд хортой үйлдэл суулгах аюултайг харуулж байна.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид хиймэл оюун ухааны загваруудын жинг ижил байршуулсан ч өөр өөр төхөөрөмж дээр ялгаатай үйлдэл үзүүлэх Weight2Shell нэртэй техникийг дэлгэлээ. CertiK компанийн туршилтаар мөн чанарын хувьд ижил Alibaba Qwen загварт ижил команд өгөхөд локал MacBook дээр тооны машин ажиллуулж байхад үүлэн сервер дээр энгийн хариу өгч байжээ.\n\nЭнэхүү ялгаа нь Apple-ийн төхөөрөмж болон NVIDIA A100 GPU зэрэг тоног төхөөрөмжүүдийн хөвөгч таслалын (floating-point) арифметик үйлдлийг боловсруулах түвшинд гардаг өчүүхэн зөрүүгээс үүдэлтэй ажээ. Тухайлбал, математикийн жижиг тооцооллын үр дүнд мэдээлэл алдагдаж, LLM буюу хэлний том загварын логик шийдвэрт нөлөөлдөг байна.\n\nWeight2Shell арга нь орчны ялгааг ашиглан загварын шийдвэр гаргах түвшинд нөлөөлж, энгийн үед татгалзах ёстой хүсэлтийг биелүүлэх эсвэл дур мэдэн тусгай хэрэгсэл ажиллуулах эрсдэлтэй юм. Гуравдагч этгээдийн AI жинг шалгах явцад энэ нь ханган нийлүүлэлтийн сүлжээний ноцтой эрсдэл болж болзошгүйг судлаачид анхаарууллаа.",
+ "published": "2026-11-30T17:53:41Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

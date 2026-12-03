@@ -1,0 +1,19 @@
+{
+ "id": "251d917ccb5a39dc",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+ "image": "",
+ "title": "Will AI Break Cryptography This Week?",
+ "summary_en": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational…",
+ "lines": [],
+ "title_mn": "Хиймэл оюун ухаан криптографийн системийг эвдэж чадах уу?",
+ "summary_mn": "AI загварууд криптографийн шинэ нээлт хийж магадгүй гэсэн яриа гарч байгаатай холбогдуулан Шнайер олон нийтийн түлхүүртэй шифрлэлт болон квантын бус системийн эрсдэлийн талаар өөрийн байр суурийг илэрхийллээ.",
+ "body_mn": "Сүүлийн үед хиймэл оюун ухааны загварууд криптографийн салбарт том нээлт хийж болзошгүй гэсэн яриа гарч эхэлсэн билээ. Үүнтэй холбогдуулан байгуулагдсан Криптографийн ослыг хянах бүлэг (CIRG) нь AI системийн илрүүлсэн криптографийн шинэ үр дүнгүүдийг нягталж үзэх юм.\n\nЭкспертүүдийн үзэж байгаагаар тэгш хэмтэй бус (public-key) криптографийн алгоритмууд нь тэгш хэмтэй алгоритмуудаас илүү эмзэг байдаг. Учир нь тэдгээрийн математикийн суурь нь илүү өндөр байдаг тул хиймэл оюун ухааны тооцоолох чадварт амархан өртөх боломжтой аж.\n\nGэхдээ үндсэн тоог үржвэрт задлах асуудал нь олон зууны турш судлагдсан тул AI үүнийг шууд хялбархан шийдчихнэ гэхэд эрт байна. Хэрэв ямар нэг байдлаар олон нийтийн түлхүүртэй шифрлэлт эвдэрсэн ч хүн төрөлхтөн өөр холимог болон тэгш хэмтэй системүүд рүү шилжих боломжтой юм.",
+ "published": "2026-11-30T17:45:16Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

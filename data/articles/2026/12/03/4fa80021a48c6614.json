@@ -1,0 +1,19 @@
+{
+ "id": "4fa80021a48c6614",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+ "title": "How agents are reshaping software engineering",
+ "summary_en": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+ "lines": [],
+ "title_mn": "Google Antigravity: Хиймэл оюун ухааны агентууд програм хангамжийг хэрхэн өөрчилж байна вэ?",
+ "summary_mn": "Google DeepMind компанийн хөгжүүлэгч Варун Мохан Google Antigravity платформд нэвтрүүлсэн шинэ агентын хэрэгслүүд болон Gemini 4 загваруудын талаар ярилаа.",
+ "body_mn": "Google Antigravity багийн ахлагч Варун Мохан програмын кодыг олон алхмаар удирдах, шалгах шинэ боломжуудыг танилцууллаа. Orchestrator, /swarm болон Remote Agents зэрэг хэрэгслүүд нь хөгжүүлэгчдэд Gemini 4 Neon, Hydrogen, Carbon загваруудыг хослуулан ашиглах боломжийг олгож байна.\n\nЭдгээр агентууд нь код бичих явцыг хялбарчилж, алдааг автоматаар шалгах болон олон төрлийн хөгжүүлэлтийн хэрэгслүүдтэй шууд холбогдож ажилладаг байна. Хөгжүүлэгчид урт хугацааны даалгавруудыг агентуудад даатгаж, үр дүнг нь хянах боломжтой болжээ.\n\nGemini 4 загваруудын хувьд өөр өөр даалгавруудад зориулагдсан бөгөөд Neon нь өдөр тутмын ажлыг гүйцэтгэдэг бол Carbon нь хамгийн хүнд бодолт шаардсан асуудлыг шийдвэрлэхэд тусалдаг байна.",
+ "published": "2026-11-30T17:00:00Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

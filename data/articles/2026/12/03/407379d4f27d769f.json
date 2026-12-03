@@ -1,0 +1,19 @@
+{
+ "id": "407379d4f27d769f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+ "image": "",
+ "title": "Reclaiming AI for the Public Good",
+ "summary_en": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded. In my book \" Rewiring Democracy...",
+ "lines": [],
+ "title_mn": "Хиймэл оюун ухааныг олон нийтийн сайн сайхны төлөө эргүүлэн авах нь",
+ "summary_mn": "Технологи нь өөрөө сайн ч биш, муу ч биш бөгөөд гол нь түүнийг бүтээж буй эдийн засгийн системээс шалтгаална хэмээн Брюс Шнайер үзэж байна. AI хөгжүүлэгчид ашгийн төлөө бус ардчилал, хүний эрх чөлөөг дэмжих чиглэлд анхаарах шаардлагатай.",
+ "body_mn": "Хиймэл оюун ухаан нь хүний оролцоо болон ардчиллыг дэмжих эсвэл үгүйсгэх аль алиныг нь хийх чадвартай. 1985 онд түүхч Мелвин Кранзберг технологийн талаар дурдахдаа түүнийг сайн ч биш, муу ч биш боловч эдийн засгийн систем хэрхэн шийдэхээс их зүйл шалтгаална гэж тэмдэглэсэн байдаг.\n\nӨнөө үед томоохон технологийн компаниуд хиймэл оюун ухааны чиглэлийг дангаараа тодорхойлж байгаа нь ашиг олох зорилгод чиглэгдэж байна. Хэрэв бид хүсвэл хиймэл оюун ухааныг хүнийг орлох бус харин хүний чадавхыг нэмэгдүүлэх, эрх мэдлийг төвлөрүүлэхгүй байх байдлаар хөгжүүлэх бүрэн боломжтой.\n\nҮүний тулд технологийн монополуудыг задлах, салбарын зохицуулалтыг чангатгах, олон нийтийн өмчит хиймэл оюун ухааныг бий болгох шаардлагатай. Гэсэн хэдий ч мөнгө улс төрийг удирдаж байгаа цагт энэ бүхэн тийм ч амар биш юм.",
+ "published": "2026-11-30T12:03:29Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

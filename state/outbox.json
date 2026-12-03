@@ -938,5 +938,203 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "407379d4f27d769f",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Schneier on Security",
+   "source_label": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+   "image": "",
+   "title": "Reclaiming AI for the Public Good",
+   "summary_en": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded. In my book \" Rewiring Democracy...",
+   "lines": [],
+   "title_mn": "Хиймэл оюун ухааныг олон нийтийн сайн сайхны төлөө эргүүлэн авах нь",
+   "summary_mn": "Технологи нь өөрөө сайн ч биш, муу ч биш бөгөөд гол нь түүнийг бүтээж буй эдийн засгийн системээс шалтгаална хэмээн Брюс Шнайер үзэж байна. AI хөгжүүлэгчид ашгийн төлөө бус ардчилал, хүний эрх чөлөөг дэмжих чиглэлд анхаарах шаардлагатай.",
+   "body_mn": "Хиймэл оюун ухаан нь хүний оролцоо болон ардчиллыг дэмжих эсвэл үгүйсгэх аль алиныг нь хийх чадвартай. 1985 онд түүхч Мелвин Кранзберг технологийн талаар дурдахдаа түүнийг сайн ч биш, муу ч биш боловч эдийн засгийн систем хэрхэн шийдэхээс их зүйл шалтгаална гэж тэмдэглэсэн байдаг.\n\nӨнөө үед томоохон технологийн компаниуд хиймэл оюун ухааны чиглэлийг дангаараа тодорхойлж байгаа нь ашиг олох зорилгод чиглэгдэж байна. Хэрэв бид хүсвэл хиймэл оюун ухааныг хүнийг орлох бус харин хүний чадавхыг нэмэгдүүлэх, эрх мэдлийг төвлөрүүлэхгүй байх байдлаар хөгжүүлэх бүрэн боломжтой.\n\nҮүний тулд технологийн монополуудыг задлах, салбарын зохицуулалтыг чангатгах, олон нийтийн өмчит хиймэл оюун ухааныг бий болгох шаардлагатай. Гэсэн хэдий ч мөнгө улс төрийг удирдаж байгаа цагт энэ бүхэн тийм ч амар биш юм.",
+   "published": "2026-11-30T12:03:29Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fd82999b9b25ad23",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "PortSwigger Research",
+   "source_label": "PortSwigger Research",
+   "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+   "image": "https://portswigger.net/cms/images/a6/df/3bac-twittercard-trap-article-dark.png",
+   "title": "The bug bounty website that tried to hack me",
+   "summary_en": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover",
+   "lines": [],
+   "title_mn": "Бүртгэл шалгагчдыг хакердах гэж оролдсон урамшууллын сайт",
+   "summary_mn": "Анх удаа bug bounty хөтөлбөрт оролцогч судлаач хамгаалалтын систем шалгаж явцдаа өөрийг нь рублиэр эсвэл бусад мэдээллээр хуурч авах гэсэн вэб сайттай таарчээ. Энэ нь хиймэл оюун ухаант агентуудыг ангуучлах шинэ төрлийн оролдлого болжээ.",
+   "body_mn": "Олон жил вэб сайт шалгаж туршлага хуримтлуулсан судлаач саяхан нэгэн сонирхолтой зүйлтэй тулгарсан нь зорилтот вэб сайт өөрөө түүнийг хакердахыг завдсан явдал байв. Шалгалтын явцад тухайн вэб сайт нь автомат агентуудын команд болон хувийн түлхүүр мэдээллийг олж авах оролдлого хийдэг болохыг тогтоожээ.\n\nЭнэхүү вэб сайт нь HackerOne платформын хувийн VDP хөтөлбөрийн хүрээнд шалгагдаж байсан бөгөөд судлаачдыг шалгаж буй үед нь эргүүлээд мэдээлэл хулгайлахыг оролдсон нь ёс зүйд үл нийцэх үйлдэл юм. Гэсэн хэдий ч энэ нь аюулгүй байдлын салбарт хэрхэн болгоомжтой байх ёстойг сануулсан хэрэг болжээ.\n\nСудлаачид өөрсдийн систем болон AI хэрэгслүүдийг ийм төрлийн шууд бус халдлагаас хамгаалахын тулд сайтар шалгаж байх хэрэгтэйг онцолж байна.",
+   "published": "2026-11-30T15:41:06Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d786a04e5e925c3e",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "summary_en": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+   "lines": [],
+   "title_mn": "easyDNS дэх зөрчлийн улмаас хэрэглэгчдийн AWS түлхүүрүүд алдагджээ",
+   "summary_mn": "Канадын домэйн бүртгэгч easyDNS компанид гарсан аюулгүй байдлын зөрчлийн улмаас хэрэглэгчдийн AWS үүлэн тооцооллын түлхүүрүүд болон шуудангийн нууц үгийн хэш мэдээлэл алдагдсан байна. Компани хэрэглэгчдийг түлхүүр болон нууц үгээ яаралтай солихыг анхаарууллаа.",
+   "body_mn": "easyDNS компанийн AWS системд зөвшөөрөлгүйгээр нэвтэрсэн явдал илэрсний дараа хэрэглэгчдийн хадгалсан AWS түлхүүрүүд болон easyMail үйлчилгээний нууц үгийн хэш мэдээлэл алдагдсан болохыг тогтоожээ. Компанийн зүгээс хэрэглэгчдэд хандан түлхүүрүүдээ яаралтай солихыг уриалсан байна.\n\nАлдагдсан мэдээлэлд хэрэглэгчдийн нэр, цахим шуудан, хаяг, утасны дугаар болон төлбөрийн мэдээллийн зарим хэсэг багтсан байна. Гэхдээ зээлийн картын бүтэн дугаар, админ болон хяналтын самбарын нууц үгс алдагдаагүй болохыг мэдэгдсэн юм. easyMail үйлчилгээний хувьд нууц үгсийг давсгүй SHA-256 алгоритмаар хадгалж байсан тул хакерууд тэдгээрийг тайлж болзошгүй эрсдэлтэй байгаа аж.\n\nЭнэхүү явдлын дараа компани шинэчлэгдсэн хамгаалалтын арга хэрэгслийг ашиглаж эхэлсэн бөгөөд крипто валютын төлбөр тооцоог түр хугацаагаар зогсоогоод байна. Хэрэглэгчид өөрсдийн аюулгүй байдлыг хангах үүднээс холбогдох бүх түлхүүр болон нууц үгээ яаралтай өөрчлөх шаардлагатай байна.",
+   "published": "2026-11-30T16:02:56Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b6dcf4536bc0a74f",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "summary_en": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+   "lines": [],
+   "title_mn": "GreedyRat ботнет халдлагаар Android TV хайрцгуудыг ашиглаж байна",
+   "summary_mn": "Хятадын QiAnXin компанийн судалгаагаар GreedyRat нэртэй ботнет сүлжээ нь халдлагад өртсөн Android TV төхөөрөмжүүдийг ашиглан интернэтийн зурвасын өргөнийг хуваалцах замаар сард зуу гаруй мянган юань олж байна.",
+   "body_mn": "GreedyRat хэмээх хортой програм хангамж нь хямд өртөгтэй Android TV төхөөрөмжүүдийг халдлагаараа дамжуулан Pawns.app, Honeygain зэрэг хууль ёсны интернэт зурвас хуваалцах платформуудын аппликейшнүүдийг ажиллуулж мөнгө олдог болохыг судлаачид тогтоожээ. Идэвхтэй ажиллаж буй зангилааны тоо 100,000-аас давж байна.\n\nУг ботнет нь зөвхөн интернэт урсгал хуваалцахаас гадна DDoS халдлага хийх, апп суулгах, устгах болон алсын удирдлагатай үүлэн утсаар ажиллах 24 төрлийн тушаалыг гүйцэтгэх чадвартай байна. Хакерууд үүний тусламжтайгаар сард хэдэн арван мянган ам долларын орлого олохын тулд криптовалютаар дамжуулан мөнгөө угаадаг аж.\n\nСудлаачид зарим нэг гол домэйн хаягийг түр хугацаанд хяналтандаа авсан хэдий ч хакерууд програм хангамжийн шинэчлэлээр дамжуулан хяналтаа эргүүлэн авах эрсдэлтэй хэвээр байна. Хэрэглэгчид төхөөрөмжөө шинэчлэх болон үл мэдэгдэх апп суулгахаас зайлсхийх хэрэгтэй.",
+   "published": "2026-11-30T16:38:52Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4fa80021a48c6614",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+   "title": "How agents are reshaping software engineering",
+   "summary_en": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "lines": [],
+   "title_mn": "Google Antigravity: Хиймэл оюун ухааны агентууд програм хангамжийг хэрхэн өөрчилж байна вэ?",
+   "summary_mn": "Google DeepMind компанийн хөгжүүлэгч Варун Мохан Google Antigravity платформд нэвтрүүлсэн шинэ агентын хэрэгслүүд болон Gemini 4 загваруудын талаар ярилаа.",
+   "body_mn": "Google Antigravity багийн ахлагч Варун Мохан програмын кодыг олон алхмаар удирдах, шалгах шинэ боломжуудыг танилцууллаа. Orchestrator, /swarm болон Remote Agents зэрэг хэрэгслүүд нь хөгжүүлэгчдэд Gemini 4 Neon, Hydrogen, Carbon загваруудыг хослуулан ашиглах боломжийг олгож байна.\n\nЭдгээр агентууд нь код бичих явцыг хялбарчилж, алдааг автоматаар шалгах болон олон төрлийн хөгжүүлэлтийн хэрэгслүүдтэй шууд холбогдож ажилладаг байна. Хөгжүүлэгчид урт хугацааны даалгавруудыг агентуудад даатгаж, үр дүнг нь хянах боломжтой болжээ.\n\nGemini 4 загваруудын хувьд өөр өөр даалгавруудад зориулагдсан бөгөөд Neon нь өдөр тутмын ажлыг гүйцэтгэдэг бол Carbon нь хамгийн хүнд бодолт шаардсан асуудлыг шийдвэрлэхэд тусалдаг байна.",
+   "published": "2026-11-30T17:00:00Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d64e01fee33fb902",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png",
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "summary_en": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+   "lines": [],
+   "title_mn": "GitHub Copilot кодын шүүмж: Илүү олон агент, цөөн алдаа",
+   "summary_mn": "GitHub Copilot кодын шүүмжлэх систем нь олон тооны бие даасан AI загваруудыг хослуулан ашигласнаар хуурамч анхааруулгыг бууруулж, жинхэнэ чухал алдаануудыг илүү сайн илрүүлдэг болов.",
+   "body_mn": "Програм хангамж хөгжүүлэлтэд AI агентууд улам бүр түгээмэл болж байгаатай холбоотойгоор кодын шүүмж (code review) хийх ажил чухал байр суурь эзэлж байна. Ганц хүчтэй загварыг ашиглахаас илүүтэй олон жижиг, бие даасан загваруудыг зэрэг ашиглах нь үр дүн сайтай болохыг GitHub судалгаагаар тогтоожээ.\n\nНэг шалгагч алдааг олж илрүүлэх магадлал тодорхой хувьтай байдаг бол хоёр эсвэл гурван бие даасан шалгагч зэрэг ажилласнаар алдааг олж харах магадлал эрс өсдөг байна. Ингэснээр нэг загварын хязгаарлагдмал байдал болон сохор цэгүүдийг бусад загваруудын тусламжтайгаар нөхөж өгдөг аж.\n\nGitHub Copilot-ын шинэчилсэн шатлалууд нь төрөл бүрийн үйлчилгээ үзүүлэгчдийн загваруудыг хослуулан ашиглах боломжийг бүрдүүлсэн бөгөөд ингэснээр хөгжүүлэгчдэд илүү чанартай кодын шүүмжийг хүргэх юм.",
+   "published": "2026-11-30T17:30:00Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "251d917ccb5a39dc",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Schneier on Security",
+   "source_label": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "image": "",
+   "title": "Will AI Break Cryptography This Week?",
+   "summary_en": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational…",
+   "lines": [],
+   "title_mn": "Хиймэл оюун ухаан криптографийн системийг эвдэж чадах уу?",
+   "summary_mn": "AI загварууд криптографийн шинэ нээлт хийж магадгүй гэсэн яриа гарч байгаатай холбогдуулан Шнайер олон нийтийн түлхүүртэй шифрлэлт болон квантын бус системийн эрсдэлийн талаар өөрийн байр суурийг илэрхийллээ.",
+   "body_mn": "Сүүлийн үед хиймэл оюун ухааны загварууд криптографийн салбарт том нээлт хийж болзошгүй гэсэн яриа гарч эхэлсэн билээ. Үүнтэй холбогдуулан байгуулагдсан Криптографийн ослыг хянах бүлэг (CIRG) нь AI системийн илрүүлсэн криптографийн шинэ үр дүнгүүдийг нягталж үзэх юм.\n\nЭкспертүүдийн үзэж байгаагаар тэгш хэмтэй бус (public-key) криптографийн алгоритмууд нь тэгш хэмтэй алгоритмуудаас илүү эмзэг байдаг. Учир нь тэдгээрийн математикийн суурь нь илүү өндөр байдаг тул хиймэл оюун ухааны тооцоолох чадварт амархан өртөх боломжтой аж.\n\nGэхдээ үндсэн тоог үржвэрт задлах асуудал нь олон зууны турш судлагдсан тул AI үүнийг шууд хялбархан шийдчихнэ гэхэд эрт байна. Хэрэв ямар нэг байдлаар олон нийтийн түлхүүртэй шифрлэлт эвдэрсэн ч хүн төрөлхтөн өөр холимог болон тэгш хэмтэй системүүд рүү шилжих боломжтой юм.",
+   "published": "2026-11-30T17:45:16Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "98a346af275e20e1",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "summary_en": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+   "lines": [],
+   "title_mn": "Weight2Shell буюу тоног төхөөрөмж дээр суурилсан AI хортой хаалганы арга",
+   "summary_mn": "CertiK компани ижил жинтэй загварууд өөр төхөөрөмж дээр өөрөөр ажиллах Weight2Shell аргыг илрүүлжээ. Энэ нь хөвөгч таслалын тооцооллын ялгааг ашиглан AI загварт далд хортой үйлдэл суулгах аюултайг харуулж байна.",
+   "body_mn": "Кибер аюулгүй байдлын судлаачид хиймэл оюун ухааны загваруудын жинг ижил байршуулсан ч өөр өөр төхөөрөмж дээр ялгаатай үйлдэл үзүүлэх Weight2Shell нэртэй техникийг дэлгэлээ. CertiK компанийн туршилтаар мөн чанарын хувьд ижил Alibaba Qwen загварт ижил команд өгөхөд локал MacBook дээр тооны машин ажиллуулж байхад үүлэн сервер дээр энгийн хариу өгч байжээ.\n\nЭнэхүү ялгаа нь Apple-ийн төхөөрөмж болон NVIDIA A100 GPU зэрэг тоног төхөөрөмжүүдийн хөвөгч таслалын (floating-point) арифметик үйлдлийг боловсруулах түвшинд гардаг өчүүхэн зөрүүгээс үүдэлтэй ажээ. Тухайлбал, математикийн жижиг тооцооллын үр дүнд мэдээлэл алдагдаж, LLM буюу хэлний том загварын логик шийдвэрт нөлөөлдөг байна.\n\nWeight2Shell арга нь орчны ялгааг ашиглан загварын шийдвэр гаргах түвшинд нөлөөлж, энгийн үед татгалзах ёстой хүсэлтийг биелүүлэх эсвэл дур мэдэн тусгай хэрэгсэл ажиллуулах эрсдэлтэй юм. Гуравдагч этгээдийн AI жинг шалгах явцад энэ нь ханган нийлүүлэлтийн сүлжээний ноцтой эрсдэл болж болзошгүйг судлаачид анхаарууллаа.",
+   "published": "2026-11-30T17:53:41Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fe91bea805c41e33",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "image": "",
+   "title": "Anthropic says it has cracked form of advanced data protection encryption",
+   "summary_en": "Anthropic says it has cracked form of advanced data protection encryption The Guardian",
+   "lines": [],
+   "title_mn": "Anthropic компани дэвшилтэт өгөгдөл хамгаалалтын шифрлэлтийг амжилттай тайлжээ",
+   "summary_mn": "Anthropic компани өгөгдөл хамгаалалтын дэвшилтэт шифрлэлтийг амжилттай тайлж чадсанаа мэдэгдлээ. Энэхүү мэдээлэл нь технологийн салбарт аюулгүй байдал болон нууцлалын шинэ сорилтуудыг авчирч байна.",
+   "body_mn": "Anthropic компани өгөгдөл хамгаалалтын дэвшилтэт шифрлэлтийг амжилттай эвдэж чадсанаа зарлалаа. Энэхүү алхам нь хиймэл оюун ухааны салбарын хөгжил дэвшил болон чадавхын хүрээг улам тэлж байгааг харуулж байна.\n\nШифрлэгдсэн мэдээллийг задлах чадвар нь AI загваруудын аналитик болон тооцоолох өндөр хүчин чадлыг илтгэж буй хэдий ч мэдээллийн аюулгүй байдлын талаарх санаа зовнилыг нэмэгдүүлж байна. Шинжээчид үүнтэй холбоотойгоор цаашид хэрхэн хамгаалалтаа сайжруулах талаар анхаарч эхэлжээ.",
+   "published": "2026-11-30T18:30:00Z",
+   "added": "2026-12-03T16:01:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

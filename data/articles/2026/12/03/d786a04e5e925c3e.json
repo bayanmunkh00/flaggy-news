@@ -1,0 +1,19 @@
+{
+ "id": "d786a04e5e925c3e",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+ "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+ "summary_en": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+ "lines": [],
+ "title_mn": "easyDNS дэх зөрчлийн улмаас хэрэглэгчдийн AWS түлхүүрүүд алдагджээ",
+ "summary_mn": "Канадын домэйн бүртгэгч easyDNS компанид гарсан аюулгүй байдлын зөрчлийн улмаас хэрэглэгчдийн AWS үүлэн тооцооллын түлхүүрүүд болон шуудангийн нууц үгийн хэш мэдээлэл алдагдсан байна. Компани хэрэглэгчдийг түлхүүр болон нууц үгээ яаралтай солихыг анхаарууллаа.",
+ "body_mn": "easyDNS компанийн AWS системд зөвшөөрөлгүйгээр нэвтэрсэн явдал илэрсний дараа хэрэглэгчдийн хадгалсан AWS түлхүүрүүд болон easyMail үйлчилгээний нууц үгийн хэш мэдээлэл алдагдсан болохыг тогтоожээ. Компанийн зүгээс хэрэглэгчдэд хандан түлхүүрүүдээ яаралтай солихыг уриалсан байна.\n\nАлдагдсан мэдээлэлд хэрэглэгчдийн нэр, цахим шуудан, хаяг, утасны дугаар болон төлбөрийн мэдээллийн зарим хэсэг багтсан байна. Гэхдээ зээлийн картын бүтэн дугаар, админ болон хяналтын самбарын нууц үгс алдагдаагүй болохыг мэдэгдсэн юм. easyMail үйлчилгээний хувьд нууц үгсийг давсгүй SHA-256 алгоритмаар хадгалж байсан тул хакерууд тэдгээрийг тайлж болзошгүй эрсдэлтэй байгаа аж.\n\nЭнэхүү явдлын дараа компани шинэчлэгдсэн хамгаалалтын арга хэрэгслийг ашиглаж эхэлсэн бөгөөд крипто валютын төлбөр тооцоог түр хугацаагаар зогсоогоод байна. Хэрэглэгчид өөрсдийн аюулгүй байдлыг хангах үүднээс холбогдох бүх түлхүүр болон нууц үгээ яаралтай өөрчлөх шаардлагатай байна.",
+ "published": "2026-11-30T16:02:56Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

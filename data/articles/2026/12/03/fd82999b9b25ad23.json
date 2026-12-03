@@ -1,0 +1,19 @@
+{
+ "id": "fd82999b9b25ad23",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+ "image": "https://portswigger.net/cms/images/a6/df/3bac-twittercard-trap-article-dark.png",
+ "title": "The bug bounty website that tried to hack me",
+ "summary_en": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover",
+ "lines": [],
+ "title_mn": "Бүртгэл шалгагчдыг хакердах гэж оролдсон урамшууллын сайт",
+ "summary_mn": "Анх удаа bug bounty хөтөлбөрт оролцогч судлаач хамгаалалтын систем шалгаж явцдаа өөрийг нь рублиэр эсвэл бусад мэдээллээр хуурч авах гэсэн вэб сайттай таарчээ. Энэ нь хиймэл оюун ухаант агентуудыг ангуучлах шинэ төрлийн оролдлого болжээ.",
+ "body_mn": "Олон жил вэб сайт шалгаж туршлага хуримтлуулсан судлаач саяхан нэгэн сонирхолтой зүйлтэй тулгарсан нь зорилтот вэб сайт өөрөө түүнийг хакердахыг завдсан явдал байв. Шалгалтын явцад тухайн вэб сайт нь автомат агентуудын команд болон хувийн түлхүүр мэдээллийг олж авах оролдлого хийдэг болохыг тогтоожээ.\n\nЭнэхүү вэб сайт нь HackerOne платформын хувийн VDP хөтөлбөрийн хүрээнд шалгагдаж байсан бөгөөд судлаачдыг шалгаж буй үед нь эргүүлээд мэдээлэл хулгайлахыг оролдсон нь ёс зүйд үл нийцэх үйлдэл юм. Гэсэн хэдий ч энэ нь аюулгүй байдлын салбарт хэрхэн болгоомжтой байх ёстойг сануулсан хэрэг болжээ.\n\nСудлаачид өөрсдийн систем болон AI хэрэгслүүдийг ийм төрлийн шууд бус халдлагаас хамгаалахын тулд сайтар шалгаж байх хэрэгтэйг онцолж байна.",
+ "published": "2026-11-30T15:41:06Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "b6dcf4536bc0a74f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
+ "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+ "summary_en": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+ "lines": [],
+ "title_mn": "GreedyRat ботнет халдлагаар Android TV хайрцгуудыг ашиглаж байна",
+ "summary_mn": "Хятадын QiAnXin компанийн судалгаагаар GreedyRat нэртэй ботнет сүлжээ нь халдлагад өртсөн Android TV төхөөрөмжүүдийг ашиглан интернэтийн зурвасын өргөнийг хуваалцах замаар сард зуу гаруй мянган юань олж байна.",
+ "body_mn": "GreedyRat хэмээх хортой програм хангамж нь хямд өртөгтэй Android TV төхөөрөмжүүдийг халдлагаараа дамжуулан Pawns.app, Honeygain зэрэг хууль ёсны интернэт зурвас хуваалцах платформуудын аппликейшнүүдийг ажиллуулж мөнгө олдог болохыг судлаачид тогтоожээ. Идэвхтэй ажиллаж буй зангилааны тоо 100,000-аас давж байна.\n\nУг ботнет нь зөвхөн интернэт урсгал хуваалцахаас гадна DDoS халдлага хийх, апп суулгах, устгах болон алсын удирдлагатай үүлэн утсаар ажиллах 24 төрлийн тушаалыг гүйцэтгэх чадвартай байна. Хакерууд үүний тусламжтайгаар сард хэдэн арван мянган ам долларын орлого олохын тулд криптовалютаар дамжуулан мөнгөө угаадаг аж.\n\nСудлаачид зарим нэг гол домэйн хаягийг түр хугацаанд хяналтандаа авсан хэдий ч хакерууд програм хангамжийн шинэчлэлээр дамжуулан хяналтаа эргүүлэн авах эрсдэлтэй хэвээр байна. Хэрэглэгчид төхөөрөмжөө шинэчлэх болон үл мэдэгдэх апп суулгахаас зайлсхийх хэрэгтэй.",
+ "published": "2026-11-30T16:38:52Z",
+ "added": "2026-12-03T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
