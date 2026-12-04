@@ -1,0 +1,19 @@
+{
+ "id": "50f76f5b88a831d3",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/57AVAJw7VTv69hSoBXjo6o/67caa430c12f8eea03ff9f9ea90a6e7c/image__81_.png",
+ "title": "Streamlined domain setup and overview page",
+ "summary_en": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider. Once a domain is configured, its Overview page charts requests, error rate, and latency for the last 12 hours, and lists the domain's details and connected projects. DNS records, certificates, and nameservers now each have their own tab. Add or buy a domain from the Domains page to get started, or read the Domains documentation to learn more. Read more",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-01T19:24:00Z",
+ "added": "2026-12-04T16:00:55Z",
+ "ai": "",
+ "score": null
+}

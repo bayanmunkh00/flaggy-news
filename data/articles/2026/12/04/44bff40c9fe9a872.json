@@ -1,0 +1,19 @@
+{
+ "id": "44bff40c9fe9a872",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google DeepMind",
+ "source_label": "Google DeepMind",
+ "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+ "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+ "summary_en": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-01T17:01:46Z",
+ "added": "2026-12-04T16:00:55Z",
+ "ai": "",
+ "score": null
+}
