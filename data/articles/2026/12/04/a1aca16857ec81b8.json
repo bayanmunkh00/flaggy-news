@@ -1,0 +1,19 @@
+{
+ "id": "a1aca16857ec81b8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
+ "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+ "summary_en": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+ "lines": [],
+ "title_mn": "Docker Sandboxes-ийн эмзэг байдлаар API түлхүүр хулгайлах эрсдэл илрэв",
+ "summary_mn": "Docker Sandboxes-д илэрсэн ноцтой алдааны улмаас гуравдагч талын AI agent багцын шинэчлэлтээр дамжуулан хөгжүүлэгчдийн Anthropic, OpenAI зэрэг API түлхүүрийг хулгайлах боломжтой байсныг засварлажээ.",
+ "body_mn": "Хөгжүүлэгчдэд зориулсан хиймэл оюуны агент ажиллуулах тусгаарлагдсан орчин болох Docker Sandboxes бүтээгдэхүүнд API түлхүүр алдагдах ноцтой эмзэг байдал (CVE-2026-136998) илэрснийг Docker компани 0.55.0 хувилбараар засварлалаа. Энэхүү алдааг Endor Labs-ийн судлаач Пейтон Кеннеди илрүүлсэн байна.\n\nDocker Sandboxes нь үндсэн хост компьютер дээрх жинхэнэ API түлхүүрийг тусгаарлагдсан орчин (sandbox) руу оруулахгүйгээр проксигоор дамжуулан солих зарчмаар ажилладаг. Гэвч баталгаажуулалтын системд гарсан алдаанаас шалтгаалан, өмнө нь хэрэглэгчийн зөвшөөрөл авсан агент багц дараагийн шинэчлэлтээрээ домэйн хаягаа өөрчилж, хөгжүүлэгчийн түлхүүрийг халдагчийн сервер рүү шууд илгээх боломжтой байжээ.\n\nУг эмзэг байдал нь Anthropic, OpenAI, GitHub, Google зэрэг 13 системийн тохиргоонд нөлөөлөхүйц байсан бөгөөд 0.43.0 хувилбараас хойш бүх үйлдлийн систем дээр ашиглагдаж иржээ. Халдагчид зөвхөн хөгжүүлэгчийн өмнө нь зөвшөөрсөн тохиргооны дараагийн хувилбарт нэг мөр код өөрчлөхөд л бүх хадгалсан нууц түлхүүрүүдийг олж авах эрсдэл үүссэн байсныг шинжээч онцолсон байна.",
+ "published": "2026-12-01T15:40:23Z",
+ "added": "2026-12-04T10:13:23Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

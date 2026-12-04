@@ -1,0 +1,19 @@
+{
+ "id": "0578a492dd719d53",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/openai-aws-reinvent-2026",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+ "title": "OpenAI and AWS expand partnership at re:Invent",
+ "summary_en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+ "lines": [],
+ "title_mn": "OpenAI болон AWS кибер аюулгүй байдлын шинэ загварууд дээр хамтын ажиллагаагаа өргөжүүллээ",
+ "summary_mn": "OpenAI компани AWS-тэй түншлэлээ өргөжүүлж, Amazon Bedrock дээр GPT-6 Cyber тэргүүтэй Daybreak кибер загваруудаа нэвтрүүлэхээр боллоо. Мөн сонгогдсон хэрэглэгчдэд 25 сая долларын кредит олгохоос гадна хамтарсан инженерийн баг ажиллуулна.",
+ "body_mn": "AWS re:Invent арга хэмжээний үеэр OpenAI компани Amazon Web Services (AWS)-тэй хамтын ажиллагаагаа шинэ түвшинд гаргаж буйгаа зарлалаа. Энэ хүрээнд байгууллагуудын аюулгүй байдлыг хангах Daybreak багцын GPT-6 Cyber, GPT-6 Sol, GPT-6 Luna загваруудыг Amazon Bedrock платформд нэвтрүүлж байгаа бөгөөд удахгүй сайжруулсан GPT-6.2 Cyber загварыг нийлүүлэхээр төлөвлөжээ.\n\nУг загваруудыг ашиглан JPMorgan Chase зэрэг томоохон байгууллагууд системдээ нэвтрэх туршилт (red teaming) хийж, эмзэг байдлыг урьдчилан илрүүлж байна. Мөн чухал дэд бүтцийн салбарын байгууллагуудад зориулан нийт 25 сая долларын санхүүжилт бүхий AWS кредит олгож, нэг байгууллагад 50,000 хүртэлх долларын дэмжлэг үзүүлэхээр болжээ.\n\nҮүнээс гадна AWS Continuum хэрэгслийг ашиглан системийн бодит орчин дахь эмзэг цэгүүдийг илрүүлж, Codex-ээр дамжуулан засварын код (patch) санал болгох боломжтой болсон байна. Түүнчлэн хоёр компани хамтарсан инженерүүдийн баг гаргаж, байгууллагуудын дотоод дата төвд OpenAI-ийн загваруудыг AWS AI Factories-ээр дамжуулан аюулгүй байршуулахад шууд дэмжлэг үзүүлэхээр болжээ.",
+ "published": "2026-12-01T16:30:00Z",
+ "added": "2026-12-04T10:13:23Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "b852217eb127e542",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
+ "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+ "summary_en": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+ "lines": [],
+ "title_mn": "Hugging Face болон GitHub-ээр дамжуулан тоглоомын кодоор халдах ажиллагаа гарав",
+ "summary_mn": "Хакерууд Hugging Face болон GitHub дээр 5000 гаруй хуурамч тоглоомын чит байршуулж, хэрэглэгчдийн нууц үг, күүки хулгайлах хортой код тарааж байгааг JFrog илрүүлжээ.",
+ "body_mn": "Кибер гэмт хэрэгтнүүд Hugging Face Spaces болон GitHub платформуудыг ашиглан олон мянган хуурамч тоглоомын чит, бот түгээж, улмаар хэрэглэгчдийн мэдээллийг хулгайлж байгааг аюулгүй байдлын JFrog компани илрүүллээ. Шинжээчдийн тооцоолсноор халдлагад холбогдсон 3501 ширхэг Hugging Face Spaces болон 1559 GitHub репозитор бүртгэгдсэн байна.\n\nХалдагчид эдгээр репозиторуудаа найдвартай харагдуулахын тулд өөр хоорондоо 340,000 орчим GitHub star өгч, хиймлээр үнэлгээ өсгөжээ. Хэрэглэгчид хуурамч хуудаснаас файл татах эсвэл зааварчилгааны дагуу ClickFix аргыг ашиглан PowerShell дээр тушаал хуулж ажиллуулах үед хортой код системд нь нэвтэрдэг байна.\n\nЭнэхүү Go хэл дээр бичигдсэн мэдээлэл хулгайлагч програм нь хөтчийн нууц үг, күүки, Roblox болон Steam хаягийн сесс, дэлгэцийн агшин зэргийг цуглуулах зориулалттай юм. Мөн хортой програм нь өөрийн удирдлагын серверийн хаягийг Ethereum ухаалаг гэрээнд нуусан байсныг шинжээчид тогтоожээ.",
+ "published": "2026-12-01T12:36:27Z",
+ "added": "2026-12-04T10:13:23Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

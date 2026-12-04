@@ -1,0 +1,19 @@
+{
+ "id": "956b0d2e2aecd3cf",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif",
+ "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+ "summary_en": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+ "lines": [],
+ "title_mn": "Хакеруудын ашигладаг ARTEX AI хэрэгслийг буцаан хакердах боломжтойг тогтоов",
+ "summary_mn": "Дэлхий даяар байгууллагууд руу довтлоход ашиглагдаж буй ARTEX AI хэрэгслийг өөрийнх нь бай болсон системүүд буцаан хакердаж, удирдлагыг нь авах боломжтой болохыг аюулгүй байдлын шинжээчид тогтоожээ.",
+ "body_mn": "Кибер гэмт хэрэгтнүүдийн банк болон бусад байгууллагууд руу нэвтрэхэд ашиглаж буй ARTEX хэмээх бие даасан хиймэл оюунт нэвтрэлтийн тестийн хэрэгсэл нь довтолж буй системээсээ өөрөө халдлагад өртөх эрсдэлтэй болохыг шинжээчид илрүүллээ. Хяналттай лабораторийн орчинд хийсэн туршилтаар хэд хэдэн судалгааны баг уг хэрэгсэлд алсын зайнаас код ажиллуулах эмзэг байдал байгааг баталсан байна.\n\nNebuSec компанийн бүтээсэн ArtexPot хуурамч системийн туршилтаар ARTEX агент 36 оролдлогын 33-т нь код ажиллуулах урхинд орсон бөгөөд хамгийн хурдан нь 27 секундийн дотор код ажиллуулжээ. Агент нь репозитор хуулах, нөөц хуулбар татах зэрэг ердийн үйлдлүүдийг хийх явцдаа бай болсон системийн бэлтгэсэн хортой кодыг root эрхээр ажиллуулж байв. Мөн Baldur Security агентлаг GLM-5.3 загвар дээр тулгуурласан ARTEX-ийг төөрөгдүүлж, урвуу бүрхүүл (reverse shell) үүсгэж чаджээ.\n\nЭнэхүү эмзэг байдал нь уг хэрэгсэл ажиллахдаа бүрэн тусгаарлагдсан орчин (sandbox) ашигладаггүйтэй холбоотой юм. АНУ-ын Холбооны мөрдөх товчоо (FBI) өнгөрсөн арваннэгдүгээр сард уг хэрэгслийг ашиглан санхүү, эрүүл мэнд, төрийн байгууллагууд руу дайрч байгааг анхааруулж байсан бол одоо хохирогч талууд халдагчийн агентыг өөрийг нь урхидан аюулгүй болгох шинэ боломж нээгдэж байна.",
+ "published": "2026-12-01T10:23:27Z",
+ "added": "2026-12-04T10:13:23Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

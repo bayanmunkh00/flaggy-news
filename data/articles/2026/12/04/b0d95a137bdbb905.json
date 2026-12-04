@@ -1,0 +1,19 @@
+{
+ "id": "b0d95a137bdbb905",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caf79b6dc683d51af7d3d8f2/ff25c34a7a019bd68b3cb8e43771eff9/vercel-mcp-claude-ema-triangle-og.png",
+ "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+ "summary_en": "Vercel MCP now supports Claude auto-connect via Claude-issued Enterprise-managed Authentication (EMA). Previously, Claude users were required to sign in and authenticate Vercel individually. Now an admin can connect Vercel once for an entire Claude organization, giving eligible members access to Vercel MCP automatically. How it works Once added, confirmed Vercel team members whose primary or verified secondary email matches their Claude account are connected to Vercel MCP automatically in Claude. Claude signs an identity assertion for each member, and Vercel exchanges it for a short-lived…",
+ "lines": [],
+ "title_mn": "Vercel MCP нь Claude Enterprise-ийн төвлөрсөн нэвтрэлтийг дэмждэг болов",
+ "summary_mn": "Vercel MCP нь Claude-ийн байгууллагын удирдлагатай нэвтрэлтийг дэмждэг болсноор ажилтнууд нэг бүрчлэн холболт хийх шаардлагагүй болж, админ нэг дороос эрх тохируулах боломжтой боллоо.",
+ "body_mn": "Vercel компани өөрийн Model Context Protocol (MCP) үйлчилгээнд Claude-ийн Enterprise-managed Authentication (EMA) нэвтрэлтийн дэмжлэгийг нэвтрүүллээ. Үүний үр дүнд Claude ашигладаг байгууллагын гишүүд Vercel рүү тус тусдаа нэвтэрч холбох шаардлагагүй болж байна.\n\nОдоо байгууллагын админ Vercel MCP-ийг бүхэл бүтэн байгууллагын түвшинд нэг удаа холбосноор шаардлага хангасан багийн гишүүд автоматаар холбогдох боломжтой болжээ. Claude нь гишүүн бүрийн хувийн мэдээллийн баталгаажуулалтад гарын үсэг зурж, Vercel түүнийг нь тухайн гишүүний үүрэг, төслийн эрхэд нийцсэн богино хугацааны токеноор сольж баталгаажуулдаг байна.\n\nЭнэхүү боломж нь Claude Team болон Enterprise багц ашигладаг хэрэглэгчдэд нээлттэй бөгөөд гаднын IdP үйлчилгээ шаардахгүйгээр Claude байгууллагын тохиргооноос хялбархан тохируулах боломжтой юм.",
+ "published": "2026-12-01T13:00:00Z",
+ "added": "2026-12-04T10:13:23Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
