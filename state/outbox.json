@@ -2,234 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "a435f3dde9cf1dba",
-   "section": "ai",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "summary_en": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "lines": [],
-   "title_mn": "Smart Biz iT компани жижиг бизнесүүдэд зориулсан AI кибер дасгалжуулагч бүтээжээ",
-   "summary_mn": "Detroit хотын Smart Biz iT компани ChatGPT болон dots технологи ашиглан жижиг бизнесүүдэд аюулгүй байдлын төлөвлөгөө гаргахад туслах SecuriNav хэрэгслийг хөгжүүлж байна.",
-   "body_mn": "Smart Biz iT компанийн үүсгэн байгуулагч Шон Торнтон жижиг бизнесүүдэд кибер аюулгүй байдлын үнэлгээ хийхэд туслах SecuriNav хэрэгслийг бүтээж байна. Тэрээр энэхүү төслөө удирдахдаа OpenAI-ийн dots технологийг туслах болгон ашиглаж байгаа ажээ.\n\nТүүний Alfred гэж нэрлэсэн туслах агент нь захиалга ангилах, уулзалт зохицуулах төдийгүй бүтээгдэхүүний хөгжүүлэлтийн явцад гарсан алдааг урьдчилан илрүүлэхэд тусалжээ. Жишээ нь төлбөрийн системд гарсан техникийн алдааг launching хийхээс өмнө олж засварласан нь жижиг багуудад ажлаа хөнгөвчлөхөд ихээхэн тус болсон байна.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "98d33035d74eee50",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png",
-   "title": "Vercel Connect adds a managed AWS connector",
-   "summary_en": "Vercel Connect now has a managed AWS connector. Apps and agents on Vercel can call AWS services like Amazon Bedrock, S3, DynamoDB, and Aurora with short-lived credentials, without storing an AWS access key. At runtime, apps and agents exchange their OIDC identity for temporary AWS STS credentials, with no keys to rotate. Credentials are scoped to IAM roles, with up to 100 roles per connector, so you can set permissions per app or agent. AWS connectors can also receive events. Add an SNS topic to a connector's allowlist, and Vercel Connect confirms the subscription with SNS once, then…",
-   "lines": [],
-   "title_mn": "Vercel Connect AWS холбогч нэмлээ",
-   "summary_mn": "Vercel Connect платформ нь хөгжүүлэгчдэд AWS үйлчилгээ рүү түлхүүр хадгалахгүйгээр түр эрхээр хандах боломжийг олгох managed AWS connector нэмжээ.",
-   "body_mn": "Vercel Connect үйлчилгээ нь AWS-ийн Amazon Bedrock, S3, DynamoDB болон Aurora зэрэг үйлчилгээ рүү хандах шинэ холбогчтой боллоо. Ингэснээр хөгжүүлэгчид болон AI агентууд AWS нэвтрэх түлхүүрийг төсөлдөө хадгалах шаардлагагүйгээр OIDC эрхээ түр зуурын STS эрхээр солих боломжтой болж байна.\n\nЭнэхүү холбогч нь нэг төсөлд 100 хүртэлх IAM үүрэг тохируулах боломжийг олгодог бөгөөд SNS сэдвээс ирэх мессежүүдийг баталгаажуулан хүлээн авч ажилладаг байна. Хөгжүүлэгчид Vercel хянах самбар эсвэл CLI ашиглан уг холбогчийг хялбархан үүсгэж төсөвтөө холбох боломжтой.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2b9d859338a7188a",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png",
-   "title": "Vercel Sandbox adds session lifecycle webhooks",
-   "summary_en": "Vercel Sandbox now sends webhooks when a sandbox session is ready, is approaching its timeout, or is stopped. Use these notifications to update application state, decide whether to extend an agent session, or trigger cleanup. Subscribe to sandbox.session.started , sandbox.session.expiring , and sandbox.session.stopped in your team's webhook settings . Each event includes sandbox and session details, so your backend can identify the affected session. Stopped events include the stop reason ( requested , snapshot , timeout , exited , or error ) and the session's duration, active CPU time, and…",
-   "lines": [],
-   "title_mn": "Vercel Sandbox сессийн амьдралын мөчлөгийн webhook нэмэв",
-   "summary_mn": "Vercel Sandbox нь сесс эхлэх, хугацаа нь дуусах дөхөх эсвэл зогсох үед webhook мэдэгдэл илгээдэг шинэ боломжтой боллоо.",
-   "body_mn": "Vercel Sandbox үйлчилгээнд сессийн төлөв байдлыг хянах webhook мэдээллүүд нэмэгдснээр хөгжүүлэгчид сессийн хугацааг сунгах эсвэл нөөцийг цэвэрлэх ажлыг автоматаар хийх боломжтой боллоо. Тухайлбал sandbox.session.expiring мэдэгдэл нь хугацаа дуусахаас 1 минутын өмнө анхааруулдаг байна.\n\nAI агентууд Vercel MCP ашиглан сессийн төлөвийг хүлээн авч, шаардлагатай тохиолдолд extend_session_timeout функцийг дуудаж сессийн хугацааг сунгах боломжтой. Энэ нь агентуудад ямар нэгэн байнгын шалгалт хийлгүйгээр ажлаа тасралтгүй үргэлжлүүлэх нөхцөлийг бүрдүүлж өгч байна.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "346830de5948a46a",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7j8mZuCava3hzXtnYmLwPg/35f35053f5e998131580efd736d1e773/image__117_.png",
-   "title": "Step 5 now available on AI Gateway",
-   "summary_en": "Step 5 from StepFun is now available on AI Gateway. Step 5 is built for agentic work: writing, debugging, and testing code, research and long reports, web design, and interactive applications, using tools from your application to carry long tasks through to completion. Step 5 completes complex tasks with fewer tokens than Step 5 Preview, and adds video input alongside text and images with a 1M token context window. Use stepfun/step-5 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select stepfun/step-5 in the agent. See…",
-   "lines": [],
-   "title_mn": "AI Gateway үйлчилгээнд StepFun компанийн Step 5 загварыг нэмлээ",
-   "summary_mn": "AI Gateway платфорстоо StepFun компанийн код бичих, дибаг хийх, урт тайлан бэлтгэх зэрэг агентын ажлуудад зориулсан Step 5 загварыг нэмсэн тухай зарлалаа.",
-   "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээнд StepFun компанийн шинэ Step 5 загварыг нэмсэн бөгөөд энэ нь агент маягийн ажлууд болох код бичих, дибаг хийх, тестлэх, судалгаа хийх, вэб дизайн боловсруулах зэрэг олон төрлийн нарийн төвөгтэй үйлдлийг гүйцэтгэхэд зориулагдсан байна.\n\nЭнэхүү загвар нь өмнөх хувилбартай харьцуулахад цөөн токен зарцуулж илүү төвөгтэй ажлыг дуусгах чадвартай бөгөөд текст болон зургаас гадна видео оролт хүлээн авдаг ба 1 сая токенийн контекст цонхтой аж. Хэрэглэгчид Claude Code, Codex, Cursor зэрэг хэрэгслүүдээр дамжуулан Vercel CLI ашиглан уг загварыг тохируулан ашиглах боломжтой.\n\nAI Gateway нь загваруудыг дуудах нэгдсэн API-аар хангаж, хэрэглээ болон өртгийг хянах, алдаа гарсан үед дахин оролдох болон ажиллах чадварыг сайжруулах үйлчилгээ үзүүлдэг. Энэхүү платформоор дамжуулан хэрэглэгчид ямар нэг нэмэлт хураамжгүйгээр өөрсдийн хэрэгцээнд тохируулан загваруудыг ашиглах боломжтой юм.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6eb0de59e42380da",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png",
-   "title": "Centralized firewall management now in public beta",
-   "summary_en": "Centralized firewall management is now in public beta for Enterprise customers. You can configure shared rules in the Vercel Firewall , and they are applied automatically to all projects in a team. Previously, shared rules had to be copied into each project. Now you can define rules centrally via the dashboard or CLI, and every project is protected under those policies. How it works Centralized configuration adds a layer of team-level rule management on top of project-level rules. Projects keep their own rules, and centralized policies add: Shared rules that run before project rules: the…",
-   "lines": [],
-   "title_mn": "Vercel платформ галт хана төвлөрсөн байдлаар удирдах боломжийг танилцууллаа",
-   "summary_mn": "Vercel Enterprise хэрэглэгчдэд зориулсан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд гаргалаа.",
-   "body_mn": "Vercel компани Enterprise хэрэглэгчдэд зориулан галт ханыг төвлөрсөн байдлаар удирдах боломжийг олон нийтийн туршилтын горимд (public beta) нээжээ. Ингэснээр хэрэглэгчид багийнхаа бүх төслүүдэд нэгдсэн дүрэм журам тохируулах боломжтой болж байна.\n\nӨмнө нь хуваалцсан дүрэм бүрийг төсөл тус бүр дээр хуулж тавих шаардлагатай байсан бол одоо хяналтын самбар эсвэл CLI ашиглан дүрмүүдийг төвлөрсөн байдлаар тодорхойлж, багийн бүх төслийг автоматаар хамгаалах боломжтой болж байна. Энэ нь төслийн түвшний дүрмүүд дээр нэмж багийн түвшний дүрмийг хэрэгжүүлэх давхаргыг үүсгэдэг.\n\nШинэ функцийн тусламжтайгаар тодорхой IP хаяг болон CIDR мужуудыг хаах, хүсэлтүүдийг шалгах зэрэг төслийн түвшинд өөрчлөх боломжгүй нэгдсэн дүрмүүдийг урьдчилан хэрэгжүүлэх боломжтой. Мөн OWASP Core Ruleset зэрэг удирдах боломжтой дүрмүүдийг нэгэн зэрэг идэвхжүүлэх боломжтой байна.",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "e2ad5d0fb08666a4",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-   "image": "",
-   "title": "CVE-2026-125160 added to CISA KEV (exploited in the wild)",
-   "summary_en": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-   "lines": [
-    "TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
-    "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-    "Patch by: 2026-12-14"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T16:00:55Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "353ef02b4c99bdba",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-   "image": "",
-   "title": "CVE-2026-61500 added to CISA KEV (exploited in the wild)",
-   "summary_en": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-   "lines": [
-    "Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-    "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-    "Patch by: 2026-12-03"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T00:00:00Z",
-   "added": "2026-12-02T18:10:15Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4f2451bb2206e192",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty_writeup-5",
-   "image": "https://cdn-images-1.medium.com/max/2400/1*WgK3ZZr4r4RWzSs96iHpQg.png",
-   "title": "How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…",
-   "summary_en": "By w0lf3ense — November 2026 Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T00:29:40Z",
-   "added": "2026-12-02T18:10:15Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2a196549e1e9c8dd",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "联合早报",
-   "url": "https://www.zaobao.com.sg/en/news/china/kimi-engineer-who-went-viral-maid-outfit-resigns-asks-anthropic-help-me-out",
-   "image": "https://cassette.sphdigital.com.sg/image/zaobao/dd73434324053bfc9db2ff510a3e8b04907873ab9644b0e3f8317129650c676c",
-   "title": "Kimi engineer who went viral in maid outfit resigns, asks Anthropic to “help me out”",
-   "summary_en": "Kimi engineer who went viral in maid outfit resigns, asks Anthropic to “help me out” 联合早报",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T01:18:48Z",
-   "added": "2026-12-02T18:10:15Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ff2c26cf76143bb1",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png",
-   "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-   "summary_en": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets vercel firewall managed-rulesets lets agents turn the OWASP Core Ruleset, Bot Protection, and AI Bots on or off, and change actions for individual rule groups. On Pro, the OWASP Core Ruleset requires a Priority project . Changes are staged as drafts. Review them with vercel firewall diff ; vercel…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-11-30T05:00:00Z",
-   "added": "2026-12-02T18:10:15Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "407379d4f27d769f",
    "section": "hacker",
    "subtopic": "security-news",
@@ -885,6 +657,94 @@
    "added": "2026-12-04T16:00:55Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bd56302bba44cae3",
+   "section": "software",
+   "subtopic": "electron",
+   "source": "electron/electron",
+   "source_label": "electron/electron",
+   "url": "https://github.com/electron/electron/releases/tag/v45.6.0",
+   "image": "https://opengraph.githubassets.com/4ff4b098a72f34ab4d98c6ec7e25b90d77a4442928329a256b3b0504e3cff91e/electron/electron/releases/tag/v45.6.0",
+   "title": "electron v45.6.0",
+   "summary_en": "Release Notes for v45.6.0 Fixes Fixed <webview> , DevTools and dialogs using a moved WebContentsView 's old window. #56114 (Also in 44 , 46 ) Fixed dangling pointer when releasing a shared texture. #56054 (Also in 46 ) Fixed menu bar access key underlines being black in dark mode on Windows. #56044 (Also in 44 , 46 ) Fixed Node.js timers in the renderer stopping after a page reload. #56110 (Also in 44 , 46 ) Other Changes Backported fix from upstream zstd. #56134 Updated Chromium to 156.0.8078.114. #56062 Updated Node.js to v24.23.0. #56130",
+   "lines": [],
+   "title_mn": "Electron v45.6.0 хувилбар гарлаа",
+   "summary_mn": "Electron төслийн баг v45.6.0 хувилбарыг гаргаж, Chromium болон Node.js санг шинэчлэн олон алдааг заслаа.",
+   "body_mn": "Electron төслийн хөгжүүлэгчид v45.6.0 шинэчлэлийг танилцууллаа. Энэхүү хувилбараар вэб болон десктоп орчны уялдаа холбоог сайжруулахад чиглэсэн хэд хэдэн чухал засваруудыг багтаасан байна.\n\nТухайлбал, шилжүүлсэн WebContentsView-ийн хуучин цонхыг ашиглаж байсан webview, DevTools болон диалогуудын алдааг зассан байна. Мөн хуваалцсан бүтцийг (shared texture) чөлөөлөх үед үүсдэг байсан dangling pointer асуудал болон хуудсыг дахин ачаалсны дараа рендерер дэх Node.js таймер зогсдог доголдлыг арилгажээ. Түүнчлэн Windows үйлдлийн систем дээр dark mode горимд цэсний доогуур зураас хар өнгөөр харагддаг байсныг зассан байна.\n\nШинэчлэлийн хүрээнд Chromium-ийг 156.0.8078.114, Node.js-ийг v24.23.0 хувилбар руу тус тус шинэчилж, upstream zstd сангаас нэмэлт засварыг оруулжээ.",
+   "published": "2026-12-02T04:18:18Z",
+   "added": "2026-12-05T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3821056ce961c81f",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "summary_en": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+   "lines": [],
+   "title_mn": "AI ашигласан халдлага интернет үйлчилгээ үзүүлэгчийг 13 минутад эвджээ",
+   "summary_mn": "Microsoft-ийн мэдээлснээр халдагчид CyberStrikeAI платформыг ашиглан нэгэн ISP-ийн гурван серверийг ердөө 13 минутын дотор хяналтдаа авсан байна.",
+   "body_mn": "Microsoft Threat Intelligence баг нэр нь үл мэдэгдэх интернет үйлчилгээ үзүүлэгч (ISP) байгууллагад хиймэл оюунд суурилсан түргэн, дасан зохицох чадвартай халдлага гарсныг илрүүлжээ. Халдагчид CyberStrikeAI хэмээх пентестийн зориулалттай хиймэл оюуны платформыг ашиглан ердөө 13 минутын дотор гурван зэрэгцээ серверт PHP shell суулгасан байна.\n\nХалдлага эхлээд Линукс сервер дээрх PHP аппликейшнийг онилсон бөгөөд 7 минутын дараа хэрэглэгчдийн утас, хаяг, сүлжээний мэдээлэл бүхий өгөгдлийн санг шүүж амжжээ. Улмаар шууд гадагш холбогдох оролдлого бүтэлгүйтэхэд хэдхэн минутын дотор дотоод дамжуулах relay үүсгэж, алдаа гарах тоолонд хэрэглэгчийн эрх, порт, арга барилаа шуурхай сольж өөрчилсөн нь хиймэл оюуны чадамжтай халдлагын онцлогийг харуулж байна.\n\nУг халдлагад ашиглагдсан CyberStrikeAI платформыг ThreatBook компани худалдан авсан байсан бөгөөд урвуулан ашиглагдаж эхэлсэнтэй холбогдуулан үйлчилгээг нь нэн даруй зогсоосноо зарласан байна.",
+   "published": "2026-12-02T06:22:12Z",
+   "added": "2026-12-05T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "520aeb5f283a1e94",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5",
+   "image": "",
+   "title": "P3 Missing Rate Limiting on Authentication-Related API Endpoints",
+   "summary_en": "Vulnerability Type: Insufficient Rate Limiting / Unrestricted Resource Consumption Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-02T07:30:13Z",
+   "added": "2026-12-05T04:00:46Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5bd1befd09e03063",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "lines": [],
+   "title_mn": "Технологийн аваргууд пост-квант криптограф руу шилжих хамтарсан мэдэгдэл гаргав",
+   "summary_mn": "OpenAI, Google, Apple, Microsoft зэрэг томоохон компаниуд NIST-ийн пост-квант криптограф стандартууд руу шилжих ажлыг түргэсгэхээр нэгдлээ.",
+   "body_mn": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI болон Oracle зэрэг технологийн салбарын тэргүүлэгч компаниуд пост-квант криптограф (PQC) руу шилжих талаар хамтарсан мэдэгдэл гаргалаа.\n\nАНУ-ын Үндэсний стандарт, технологийн хүрээлэнгээс (NIST) баталсан шинэ криптографын стандартуудыг байгууллагууд үйл ажиллагаандаа яаралтай нэвтрүүлэх тухай засгийн газрын удирдамжийг тэд бүрэн дэмжиж байгаагаа илэрхийлжээ.\n\nЭдгээр компаниуд квант компьютерын аюул заналаас сэргийлэх, интернетийн дэд бүтцийг хамгаалах шилжилтийг засгийн газар болон бусад байгууллагуудад хэрэгжүүлэхэд хамтран ажиллахаа амласан байна.",
+   "published": "2026-12-02T08:00:00Z",
+   "added": "2026-12-05T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
   }
  }
 ]

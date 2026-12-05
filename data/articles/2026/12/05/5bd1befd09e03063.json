@@ -1,0 +1,19 @@
+{
+ "id": "5bd1befd09e03063",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+ "title": "Joint statement on transition to post-quantum cryptography",
+ "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+ "lines": [],
+ "title_mn": "Технологийн аваргууд пост-квант криптограф руу шилжих хамтарсан мэдэгдэл гаргав",
+ "summary_mn": "OpenAI, Google, Apple, Microsoft зэрэг томоохон компаниуд NIST-ийн пост-квант криптограф стандартууд руу шилжих ажлыг түргэсгэхээр нэгдлээ.",
+ "body_mn": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI болон Oracle зэрэг технологийн салбарын тэргүүлэгч компаниуд пост-квант криптограф (PQC) руу шилжих талаар хамтарсан мэдэгдэл гаргалаа.\n\nАНУ-ын Үндэсний стандарт, технологийн хүрээлэнгээс (NIST) баталсан шинэ криптографын стандартуудыг байгууллагууд үйл ажиллагаандаа яаралтай нэвтрүүлэх тухай засгийн газрын удирдамжийг тэд бүрэн дэмжиж байгаагаа илэрхийлжээ.\n\nЭдгээр компаниуд квант компьютерын аюул заналаас сэргийлэх, интернетийн дэд бүтцийг хамгаалах шилжилтийг засгийн газар болон бусад байгууллагуудад хэрэгжүүлэхэд хамтран ажиллахаа амласан байна.",
+ "published": "2026-12-02T08:00:00Z",
+ "added": "2026-12-05T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

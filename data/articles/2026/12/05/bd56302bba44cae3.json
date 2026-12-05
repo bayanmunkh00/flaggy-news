@@ -1,0 +1,19 @@
+{
+ "id": "bd56302bba44cae3",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v45.6.0",
+ "image": "https://opengraph.githubassets.com/4ff4b098a72f34ab4d98c6ec7e25b90d77a4442928329a256b3b0504e3cff91e/electron/electron/releases/tag/v45.6.0",
+ "title": "electron v45.6.0",
+ "summary_en": "Release Notes for v45.6.0 Fixes Fixed <webview> , DevTools and dialogs using a moved WebContentsView 's old window. #56114 (Also in 44 , 46 ) Fixed dangling pointer when releasing a shared texture. #56054 (Also in 46 ) Fixed menu bar access key underlines being black in dark mode on Windows. #56044 (Also in 44 , 46 ) Fixed Node.js timers in the renderer stopping after a page reload. #56110 (Also in 44 , 46 ) Other Changes Backported fix from upstream zstd. #56134 Updated Chromium to 156.0.8078.114. #56062 Updated Node.js to v24.23.0. #56130",
+ "lines": [],
+ "title_mn": "Electron v45.6.0 хувилбар гарлаа",
+ "summary_mn": "Electron төслийн баг v45.6.0 хувилбарыг гаргаж, Chromium болон Node.js санг шинэчлэн олон алдааг заслаа.",
+ "body_mn": "Electron төслийн хөгжүүлэгчид v45.6.0 шинэчлэлийг танилцууллаа. Энэхүү хувилбараар вэб болон десктоп орчны уялдаа холбоог сайжруулахад чиглэсэн хэд хэдэн чухал засваруудыг багтаасан байна.\n\nТухайлбал, шилжүүлсэн WebContentsView-ийн хуучин цонхыг ашиглаж байсан webview, DevTools болон диалогуудын алдааг зассан байна. Мөн хуваалцсан бүтцийг (shared texture) чөлөөлөх үед үүсдэг байсан dangling pointer асуудал болон хуудсыг дахин ачаалсны дараа рендерер дэх Node.js таймер зогсдог доголдлыг арилгажээ. Түүнчлэн Windows үйлдлийн систем дээр dark mode горимд цэсний доогуур зураас хар өнгөөр харагддаг байсныг зассан байна.\n\nШинэчлэлийн хүрээнд Chromium-ийг 156.0.8078.114, Node.js-ийг v24.23.0 хувилбар руу тус тус шинэчилж, upstream zstd сангаас нэмэлт засварыг оруулжээ.",
+ "published": "2026-12-02T04:18:18Z",
+ "added": "2026-12-05T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "3821056ce961c81f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
+ "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+ "summary_en": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+ "lines": [],
+ "title_mn": "AI ашигласан халдлага интернет үйлчилгээ үзүүлэгчийг 13 минутад эвджээ",
+ "summary_mn": "Microsoft-ийн мэдээлснээр халдагчид CyberStrikeAI платформыг ашиглан нэгэн ISP-ийн гурван серверийг ердөө 13 минутын дотор хяналтдаа авсан байна.",
+ "body_mn": "Microsoft Threat Intelligence баг нэр нь үл мэдэгдэх интернет үйлчилгээ үзүүлэгч (ISP) байгууллагад хиймэл оюунд суурилсан түргэн, дасан зохицох чадвартай халдлага гарсныг илрүүлжээ. Халдагчид CyberStrikeAI хэмээх пентестийн зориулалттай хиймэл оюуны платформыг ашиглан ердөө 13 минутын дотор гурван зэрэгцээ серверт PHP shell суулгасан байна.\n\nХалдлага эхлээд Линукс сервер дээрх PHP аппликейшнийг онилсон бөгөөд 7 минутын дараа хэрэглэгчдийн утас, хаяг, сүлжээний мэдээлэл бүхий өгөгдлийн санг шүүж амжжээ. Улмаар шууд гадагш холбогдох оролдлого бүтэлгүйтэхэд хэдхэн минутын дотор дотоод дамжуулах relay үүсгэж, алдаа гарах тоолонд хэрэглэгчийн эрх, порт, арга барилаа шуурхай сольж өөрчилсөн нь хиймэл оюуны чадамжтай халдлагын онцлогийг харуулж байна.\n\nУг халдлагад ашиглагдсан CyberStrikeAI платформыг ThreatBook компани худалдан авсан байсан бөгөөд урвуулан ашиглагдаж эхэлсэнтэй холбогдуулан үйлчилгээг нь нэн даруй зогсоосноо зарласан байна.",
+ "published": "2026-12-02T06:22:12Z",
+ "added": "2026-12-05T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
