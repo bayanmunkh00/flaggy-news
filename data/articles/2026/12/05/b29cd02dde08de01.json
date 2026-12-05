@@ -1,0 +1,19 @@
+{
+ "id": "b29cd02dde08de01",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+ "title": "The demand for frontier intelligence",
+ "summary_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+ "lines": [],
+ "title_mn": "Бизнес хэрэглэгчдийн дунд дэвшилтэт хиймэл оюуны эрэлт өссөөр байна",
+ "summary_mn": "OpenAI-ийн шинэ судалгаагаар бизнес эрхлэгчид болон инженерүүд нарийн төвөгтэй асуудал шийдвэрлэх чадвартай том загваруудыг өмнөхөөсөө гурав дахин олон удаа ашиглаж байна.",
+ "body_mn": "OpenAI Economic Research байгууллагаас гаргасан шинэ тайланд дурдсанаар бизнес хэрэглэгчид дэвшилтэт хэсэгчилсэн загваруудыг (reasoning models) долоон сарын өмнөхөөс гурав дахин их ашиглах болжээ. OpenAI компани энэ онд хэд хэдэн шинэ загварын гэр бүлийг зах зээлд гаргасан бөгөөд үүнийг дагаад байгууллагуудын хиймэл оюун хэрэглэх хандлага өөрчлөгдсөн байна.\n\nСудалгаагаар инженерчлэл, мэдээллийн технологи зэрэг техникийн чиглэлээр ажиллагсад бусад салбарынхантай харьцуулахад дэвшилтэт загваруудыг илүү олон давтамжтайгаар ашигладаг болохыг тогтоожээ. Мөн ажлын байрны онцлог болон хиймэл оюуны гүйцэтгэлийн сайжруулалт хоорондоо нягт уялдаатай байгааг харуулсан байна.\n\nДэвшилтэт загваруудын хэрэглээ цаашид улам өргөжих хандлагатай байгаа бөгөөд компаниуд илүү төвөгтэй бодлого болон бүтээмжийн ажлууд дээр хиймэл оюуныг түлхүү ашиглаж эхэлж байна.",
+ "published": "2026-12-02T20:00:00Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

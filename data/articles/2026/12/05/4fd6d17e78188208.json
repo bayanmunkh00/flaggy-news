@@ -1,0 +1,19 @@
+{
+ "id": "4fd6d17e78188208",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+ "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/hero.png",
+ "title": "How do you build securely when AI is writing more of the code?",
+ "summary_en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+ "lines": [],
+ "title_mn": "GitHub: Хиймэл оюун код бичиж байх үед аюулгүй байдлаа хэрхэн хангах вэ?",
+ "summary_mn": "Хиймэл оюун хөгжүүлэгчдийн ажлыг хурдасгаж байгаа ч эмзэг байдал үүсгэх эрсдэлтэй хэвээр байна. GitHub үүнийг хэрхэн шийдвэрлэх арга замыг танилцууллаа.",
+ "body_mn": "Хиймэл оюуны тусламжтайгаар программ хангамж хөгжүүлэх хурд эрс нэмэгдэж байгаа хэдий ч автомат агентуудын бичсэн код алдаа эсвэл аюулгүй байдлын эрсдэл дагуулж болзошгүй юм. GitHub-ийн мэдээллээр 2026 оны эхний арав гаруй сарын хугацаанд 200 сая гаруй эмзэг байдал илрүүлсэн нь өмнөх оны мөн үеэс хоёр дахин өссөн үзүүлэлт ажээ.\n\nЖишээлбэл, хиймэл оюуны агент PHP хэл дээрх хайлтын хэсгийн кодыг шинэчлэхдээ SQL халдлагад өртөхүйц байдлаар бичих эрсдэлтэй байдаг. Үүнээс урьдчилан сэргийлэхийн тулд код бичиж байх явцдаа болон хувьсах өөрчлөлт оруулахын өмнө локал аюулгүй байдлын шалгалт хийх шаардлагатай байдаг байна.\n\nGitHub нь Copilot хэрэгслээр дамжуулан хөгжүүлэгчдэд ажлын явцдаа аюулгүй байдлын шалгалт хийх, кодын алдааг олж засварлах зөвлөмж авах боломжийг олгодог. Мөн CodeQL болон хиймэл оюуны сканеруудыг хослуулан ашигласнаар кодын сан болон таталцлын хүсэлт (PR) дээр гарах эрсдлийг бууруулах боломжтой ажээ.",
+ "published": "2026-12-02T18:30:34Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

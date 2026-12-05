@@ -1,0 +1,19 @@
+{
+ "id": "ad09a0dbb37cb6ea",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+ "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+ "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+ "summary_en": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+ "lines": [],
+ "title_mn": "Perplexity компани хиймэл оюуны автомат халдлагыг амжилттай таслан зогсоолоо",
+ "summary_mn": "Perplexity компани арваннэгдүгээр сарын эхээр Amazon Bedrock эрхийг олж авах гэсэн хиймэл оюунд суурилсан кибер халдлагыг илрүүлж зогсоожээ.",
+ "body_mn": "Perplexity компани мягмар гарагт нийтэлсэн тайландаа арваннэгдүгээр сарын эхний долоо хоногт хиймэл оюунд суурилсан кибер халдлагатай амжилттай тэмцсэн талаараа мэдээллээ. Халдагчид хэд хоногийн турш мэдээлэл цуглуулж, улмаар компаниудын сервер рүү дайрч Amazon Bedrock бүртгэл рүү нэвтрэх эрх олж авахыг оролдсон байна.\n\nТус халдлагыг явуулахад Cairn хэмээх нээлттэй эх сурвалжтай хэрэгслийг ашигласан бөгөөд хамгийн сонирхолтой нь халдагчдын удирдлагын сервер нь интернэтэд нээлттэй орхигдсон байжээ. Үүний ачаар Perplexity компани халдлагын цар хүрээ, чиглэлийг маш сайн олж харж чадсан байна.\n\nУг тайланд дурдсанаар мөн өөр хоёр компани ижил төрлийн халдлагад өртсөн бөгөөд гол зорилго нь томоохон хиймэл оюуны загварууд руу нэвтрэх эрх олж авах явдал байжээ. Энэхүү явдал нь хиймэл оюуныг ашигласан кибер аюул занал өдөр ирэх тусам нэмэгдэж байгааг сануулсан томоохон анхааруулга боллоо.",
+ "published": "2026-12-02T19:29:16Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

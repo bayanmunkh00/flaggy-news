@@ -1,0 +1,19 @@
+{
+ "id": "825501ea460ea887",
+ "section": "software",
+ "subtopic": "nextjs",
+ "source": "vercel/next.js",
+ "source_label": "vercel/next.js",
+ "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+ "image": "https://opengraph.githubassets.com/9f4fba7ccfb5f09b7ccc822ca692a9449a7c88b5b450a351fd8ab4c5f002a379/vercel/next.js/releases/tag/v16.5.0",
+ "title": "next.js v16.5.0",
+ "summary_en": "Core Changes Add more metadata to agent upgrade telemetry: #99925 perf: reduce build tree view allocations: #99930 fix: classify collapsed generated paths from child routes: #99864 Upgrade React from d75b0697-20261006 to b618bbb4-20261007 : #99879 Reland experimental custom webpack support: #99234 Don't parse error message lines as stack frames in the server error inspector: #99888 Turbopack: Remove webp feature flag, always build with webp enabled: #99964 Gate upgrade reminder rules with agentUpgrade: #99990 Enable network access for Codex upgrades: #100074 Make it possible to disable…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-02T16:19:47Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "",
+ "score": null
+}

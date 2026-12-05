@@ -1,0 +1,19 @@
+{
+ "id": "2441f4b0f06402d6",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Data Center Dynamics",
+ "url": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
+ "image": "https://media.datacenterdynamics.com/media/images/aws-anthropic-amazon-news.2e16d0ba.fill-1200x630.jpg",
+ "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
+ "summary_en": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering Data Center Dynamics",
+ "lines": [],
+ "title_mn": "AWS болон Anthropic компаниуд Claude загварыг байгууллагын дотоод серверт нэвтрүүлнэ",
+ "summary_mn": "Amazon Web Services болон Anthropic компаниуд хамтран Claude загваруудыг AWS AI Factories болон Amazon Bedrock үйлчилгээгээр дамжуулан үйлчлүүлэгчдийн дотоод сервер дээр ажиллуулах боломжтой болголоо.",
+ "body_mn": "AWS болон Anthropic компаниуд Лас Вегас хотод болж буй re:Invent бага хурлын үеэр Claude загваруудыг байгууллагын өөрийнх нь мэдээллийн төвд байрлах дэд бүтцэд ажиллуулах шинэ шийдлийг танилцууллаа. Энэ нь санхүү, хууль эрх зүй, эрчим хүч зэрэг мэдээллийн аюулгүй байдлын хатуу шаардлага тавьдаг салбаруудын хувьд чухал алхам болж байна.\n\nШинэ үйлчилгээний тусламжтайгаар үйлчлүүлэгчид Claude загваруудыг өөрийн дотоод дата төв дэх Nvidia GPU болон Trainium чипүүд дээр ажиллуулах боломжтой болж байна. Ингэснээр хэрэглэгчдийн илгээсэн хүсэлт болон гарсан хариу мэдээлэл үүлэн технологийн орчинд гарахгүйгээр зөвхөн дотоод сүлжээнд хадгалагдах юм.\n\nТуркийн томоохон банк болох Akbank зэрэг байгууллагууд энэхүү шийдлийг ашиглаж эхэлсэн бөгөөд орон нутгийн хууль тогтоомжийн хүрээнд өгөгдлийн бүрэн бүтэн байдал, нууцлалыг хангах боломж бүрдэж байна. Энэхүү хамтын ажиллагаа нь корпорацийн хэрэглэгчдэд хиймэл оюуныг аюулгүйгээр бизнестээ нэвтрүүлэх өргөн боломжийг олгож байна.",
+ "published": "2026-12-02T18:29:55Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

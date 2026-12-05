@@ -1,0 +1,19 @@
+{
+ "id": "76da176a2554d42a",
+ "section": "software",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/next-16-5",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/next-16-5/twitter-card.png",
+ "title": "Next.js 16.5",
+ "summary_en": "Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more.",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-02T18:00:00Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "",
+ "score": null
+}

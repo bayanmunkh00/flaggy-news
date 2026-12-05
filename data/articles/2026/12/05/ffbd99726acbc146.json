@@ -1,0 +1,19 @@
+{
+ "id": "ffbd99726acbc146",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "NCOSE",
+ "url": "https://endsexualexploitation.org/articles/new-nm-lawsuit-against-xais-grok-shows-increasing-backlash-against-ai-generated-sexual-abuse/",
+ "image": "https://endsexualexploitation.org/wp-content/uploads/Press-Statement_ChildPolicy_Blank.png",
+ "title": "New NM Lawsuit Against xAI's Grok Shows Increasing Backlash Against AI-Generated Sexual Abuse",
+ "summary_en": "New NM Lawsuit Against xAI's Grok Shows Increasing Backlash Against AI-Generated Sexual Abuse NCOSE",
+ "lines": [],
+ "title_mn": "Нью-Мексико муж xAI компанийг Grok загварын хэргүй үйлдлийн төлөө шүүхэд өглөө",
+ "summary_mn": "Нью-Мексико мужийн Ерөнхий прокурор X болон xAI компанийг Grok загварын тусламжтайгаар зөвшөөрөлгүй садар самуун болон хүүхдийн хүчирхийллийн шинжтэй зураг үүсгэсэн хэргээр шүүхэд өглөө.",
+ "body_mn": "АНУ-ын Нью-Мексико муж X болон xAI компаниудыг Grok хиймэл оюуны хэрэгслээр дамжуулан насанд хүрэгчид болон насанд хүрээгүй хүмүүсийн зөвшөөрөлгүй садар самуун зураг, хүүхдийн хүчирхийллийн материалыг (CSAM) үүсгэсэн хэмээн буруутгаж шүүхэд нэхэмжлэл гаргажээ. Тус муж болон бусад зарим мужийн хууль сахиулах байгууллагууд технологийн компаниуд аюулгүй байдлын хяналтыг сул орхиж байгааг хатуу шүүмжилж байна.\n\nЭнэхүү хэрэг нь хиймэл оюуны технологийн салбарт ёс зүй, аюулгүй байдлын асуудал хурцаар тавигдаж буйн илрэл юм. Бэлгийн хүчирхийллийн шинжтэй хиймэл контент бүтээх нь хохирогчдод сэтгэл санааны хүнд дарамт учруулж, хууль бус контентын эрэлтийг өдөөж байгааг үндэсний байгууллагууд анхааруулж байна.\n\nҮүнтэй холбогдуулан хууль тогтоогчид хиймэл оюуны хөгжүүлэгчдийг хатуу хариуцлагад татах, хохирогчдод хууль ёсны хамгаалалт олгох хуулийн төслүүдийг батлах шаардлагатай байгааг онцолж байна. Тухайлбал, DEFIANCE Act болон No Fakes Act зэрэг хуулиудыг батлах нь ийм төрлийн зөрчилтэй тэмцэх чухал алхам болох юм.",
+ "published": "2026-12-02T18:10:29Z",
+ "added": "2026-12-05T16:00:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
