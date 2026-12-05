@@ -1076,5 +1076,27 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cb268dfcb2ffdabc",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "summary_en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "lines": [],
+   "title_mn": "Leave a Nest-ийн захирал OpenAI-ийн dot агентаар слайдынхаа алдааг засжээ",
+   "summary_mn": "Leave a Nest компанийн мэдээллийн технологи хариуцсан захирал Жорж Ёшида OpenAI-ийн шинэ dot агентыг ашиглан илтгэлийнхээ хуучирсан мэдээллийг илрүүлж, ажилтнуудын ChatGPT хэрэглээний лимитийг Slack-ээр шууд зохицуулах болсон туршлагаасаа хуваалцлаа.",
+   "body_mn": "Японы Leave a Nest компанийн үүсгэн байгуулагч бөгөөд CIO Жорж Ёшида Salesforce World Tour Tokyo арга хэмжээнд илтгэл тавихаас нэг өдрийн өмнө Google Slides дээрх танилцуулга нь хуучирсан тухай анхааруулгыг өөрийн dot агентаасаа хүлээн авчээ. OpenAI-ийн уг хиймэл оюуны агент нь захиралд зориулж слайд шалгах даалгавар аваагүй байсан ч Slack дээрх өмнөх харилцаанд үндэслэн алдаатай бичвэрийг өөрөө илрүүлж, засах хувилбарыг санал болгосон байна.\n\nЁшида өөрийн dot агентыг Slack, Gmail, Google Calendar болон Salesforce системүүдтэй холбосон бөгөөд уг агент нь өдөр тутмын харилцаа, хуанлийн мэдээлэлд тулгуурлан чухал асуудлуудыг сануулан, дараагийн алхмуудыг зөвлөдөг аж. Түүнчлэн ажилтнууд өөрсдийн ChatGPT хэрэглээний хязгаар дууссан үед Slack-ийн нэг утас (thread) дотор нэмэлт эрх хүсэхэд уг агент шууд удирдан хянаж, Ёшидагийн зөвшөөрлөөр лимитийг автоматаар сунгаж өгдөг байна.\n\nLeave a Nest группт 2026 оны 11-р сарын байдлаар идэвхтэй 44 dot ажиллаж байгаа бөгөөд энэхүү туршлага нь байгууллагын олон төрлийн платформ дээрх ажлыг хиймэл оюуны тусламжтайгаар нэгтгэн удирдах боломжтойг харуулж байна.",
+   "published": "2026-12-02T20:00:00Z",
+   "added": "2026-12-05T18:55:34Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
  }
 ]
