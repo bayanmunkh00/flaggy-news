@@ -1,0 +1,19 @@
+{
+ "id": "504e9a3f9e6ce93b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png",
+ "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+ "summary_en": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+ "lines": [],
+ "title_mn": "Бизнес удирдагчдад зориулсан хиймэл оюун ухааны аюулгүй байдлын чухал асуултууд",
+ "summary_mn": "Хиймэл оюун ухааныг ажлын байранд нэвтрүүлэхэд техникийн бус удирдагчид аюулгүй байдлын талаар ямар үндсэн асуултуудыг зайлшгүй асуух ёстойг The Hacker News онцоллоо.",
+ "body_mn": "Компаниудад хиймэл оюун ухааныг дээд шатнаас нь шахсанаар ажилтнууд болон удирдлагын хооронд аюулгүй байдлын тал дээр үл ойлголцол үүсдэг. Технологийн нарийн төвөгтэй байдлаас шалтгаалж аюулгүй байдлыг хэт төвөгтэй гэж ойлгох нь элбэг байдаг бөгөөд уг асуудлыг энгийн суурь зарчмаар шийдвэрлэх боломжтой.\n\nСудалгаагаар ажилтнуудын бараг дөрөвний нэг нь хиймэл оюун ухаан ажлыг нь орлно гэж эмээдэг болохыг тогтоожээ. Иймд удирдагчид уг технологийг яагаад ашиглаж буйгаа тодорхой тайлбарлаж, ажилтнуудын айдасыг бууруулах шаардлагатай юм. Шинэ хэрэгслийг нэвтрүүлэхдээ үр өгөөжийг нь хянаж, шаардлагатай үед татгалзаж сурах нь чухал.\n\nАюулгүй байдлыг хангахын тулд CIA буюу нууцлагдмал байдал, бүрэн бүтэн байдал, хүртээмжтэй байдал гэсэн үндсэн гурван зарчмыг баримтлах хэрэгтэй. Түүнчлэн AAA буюу баталгаажуулалт, эрх олголт, хариуцлага гэсэн ойлголтуудыг нэвтрүүлж, машин болон хүний ялгааг хянах нь чухал байна.",
+ "published": "2026-12-02T11:30:00Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d5b68a0a440c86cd",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/expanded-font-fallbacks/",
+ "image": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg",
+ "title": "Expanded Font Fallbacks",
+ "summary_en": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations); font-display: swap; font-weight: 200 700; } It’s declared on … Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "CSS хөгжүүлэлт дэх үсгийн фонтын нөөц сонголтууд",
+ "summary_mn": "Вэб дизайн болон фонтын удирдлагад гарч буй шинэ боломж болон болзошгүй алдаануудын талаар CSS-Tricks онцоллоо.",
+ "body_mn": "Вэб хөгжүүлэлтэд шинэ фонт ашиглах явцад үүсдэг асуудлууд болон тэдгээрийг шийдвэрлэх арга замуудын талаар CSS-Tricks сайт мэдээллээ. Тухайлбал, фонт дуудагдаагүй үед гарч ирдэг системчилсэн фонтын хэмжээг тохируулах аргачлалуудыг хөндсөн байна.\n\nГэсэн хэдий ч @font-face дүрмийн хүрээнд local() функцийг ашиглах нь зарим хөтөч дээр төдийлөн сайн дэмжигддэггүй бөгөөд браузерын алдаа байж болзошгүйг судлаачид тэмдэглэжээ. Иймд фонтын хэмжээг хооронд нь уялдуулахын тулд size-adjust болон бусад шинж чанарууд дээр анхаарах шаардлагатай.\n\nЭнэхүү мэдээлэл нь front-end хөгжүүлэгчдэд вэб хуудасны ачаалал болон харагдах байдлыг сайжруулахад хэрэгтэй зөвлөмжүүдийг өгч байна.",
+ "published": "2026-12-02T15:03:43Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

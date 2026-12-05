@@ -1,0 +1,19 @@
+{
+ "id": "423428a9306f6f5b",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "MarkTechPost",
+ "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+ "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8989-3-scaled.png",
+ "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+ "summary_en": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
+ "lines": [],
+ "title_mn": "Alibaba Qwen компани шууд дуудлагын Qwen-Audio-3.1-Live дуу хоолойны загварыг танилцууллаа",
+ "summary_mn": "Alibaba-ийн Qwen баг яриаг хүлээн авч, хариу өгөх зуураа даалгавар гүйцэтгэх чадвартай Qwen-Audio-3.1-Live бүтэн дуплекс ярианы загварыг худалдаанд гаргажээ.",
+ "body_mn": "Alibaba компани шууд дуудлага болон хиймэл оюун ухааны агентын ажилд зориулсан Qwen-Audio-3.1-Live бүтэн дуплекс ярианы үйлчилгээг албан ёosan зарлалаа. Энэхүү загвар нь хэрэглэгчийн яриаг сонсохын зэрэгцээ хариу өгч, ар талд ажиллаж буй системд даалгаврыг дамжуулах чадвартай юм.\n\nСистемийн архитектур нь хоёр давхаргаас бүрдэх бөгөөд урд талын дуу хоолойны загвар нь харилцан яриаг удирдаж, харин арын дэвсгэр загвар нь нарийн төвөгтэй бодолт болон багаж хэрэгслийг ашиглах үүргийг гүйцэтгэдэг. Ингэснээр хэрэглэгч ярьж байх хооронд агент ажлаа үргэлжлүүлж, шинэ мэдээллийг шууд нэгтгэн дүгнэх боломжтой болж байна.\n\nУг загвар нь API хэлбэрээр QwenCloud болон Alibaba Cloud Model Studio дээр ажиллах ба хэрэглэгч хүссэн үедээ даалгавраа өөрчлөх эсвэл цуцлах боломжтой. Үнийн хувьд нэг минутад ойролцоогоор 0.043 ам.доллар байхаар тооцогдож байгаа нь өрсөлдөгч зарим загваруудаас хямд юм.",
+ "published": "2026-12-02T13:42:13Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

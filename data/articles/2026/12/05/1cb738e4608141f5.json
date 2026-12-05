@@ -1,0 +1,19 @@
+{
+ "id": "1cb738e4608141f5",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg",
+ "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+ "summary_en": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+ "lines": [],
+ "title_mn": "Django фреймворкт код алсын зайнаас ажиллуулах ноцтой эмзэг байдал илэрчээ",
+ "summary_mn": "Django төслийн хөгжүүлэгчид GeoDjango модулийн форматын баталгаажуулалтаар дамжуулан код алсын зайнаас ажиллуулах боломжтой Django4shell критикал эмзэг байдлыг засварлалаа.",
+ "body_mn": "Django фреймворкийг бүтээгчид CVE-2026-124827 кодоор бүртгэгдсэн, Django4shell хэмээн нэрлэгдсэн критикал зэрэглэлийн (CVSS оноо: 9.0) эмзэг байдлыг засах зорилгоор 6.1.4, 6.0.11, 5.2.20 хувилбаруудыг гаргажээ. Энэхүү асуудал нь GeoDjango модулийн зураглал боловсруулах хэсэгт байсан өмнөх дутуу засваруудаас үүдэлтэй байна.\n\nХалдагч хүн JSON форматаар бэлтгэсэн хүсэлт ашиглан сервер дээр дурын файлын агуулгыг өөрчлөх болон хортой код байрлуулах боломжтой аж. Тухайлбал Python орчин ажиллаж эхлэхэд автоматаар ажилладаг файлуудыг хуулах замаар вэб серверийн эрхээр код гүйцэтгэх эрсдэлтэй байв. Энэ нь өгөгдлийн сан руу хандах шаардлагагүйгээр шууд системд нэвтрэх боломж олгодог байна.\n\nЭмзэг байдлыг ашиглахын тулд үндсэн шаардлагууд хангагдсан байх шаардлагатай бөгөөд үүнд тусгай эрх бүхий хэрэглэгчийн нэвтрэлт шаардагдаж магадгүй юм. Хөгжүүлэгчид системээ яаралтай шинэчилж, хэрэглэгчийн оруулсан өгөгдлийг сайтар шалгахыг зөвлөж байна.",
+ "published": "2026-12-02T13:30:23Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

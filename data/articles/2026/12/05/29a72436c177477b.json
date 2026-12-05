@@ -1,0 +1,19 @@
+{
+ "id": "29a72436c177477b",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Decoder",
+ "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+ "image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png",
+ "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+ "summary_en": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment The Decoder",
+ "lines": [],
+ "title_mn": "Хэрэглэгч Claude-д бөмбөгдөх тухай хошигносон нь хууль сахиулагчдыг дууджээ",
+ "summary_mn": "Өмнөд Солонгосын нэгэн иргэн Claude чатбот руу бөмбөг дэлбэлнэ хэргээр заналхийлсэн зурвас илгээсний улмаас Холбооны мөрдөх товчоо болон орон нутгийн цагдаагийн тусгай нэгж байранд нь иржээ.",
+ "body_mn": "Өмнөд Солонгосын эрэгтэй Claude-тай харилцах явцдаа Anthropic компанийн төв байрыг бөмбөгдөж, тэсрэх бодис илгээх тухай заналхийлсэн зурвас илгээжээ. Anthropic компани уг мэдээллийг хүлээн авмагц хэрэглэгчийн мэдээллийг Холбооны мөрдөх товчоонд (FBI) дамжуулж, улмаар Өмнөд Солонгосын цагдаа нарт мэдэгдсэн байна.\n\nАрванхоёрдугаар сарын 2-ны өдөр цагдаагийн тусгай нэгж түүний байранд очиж шалгахад ямар нэгэн тэсрэх бодис олдсонгүй. Тухайн иргэн Claude-ийн хариултад бухимдаад хошигнож бичсэн гэдгээ цагдаа нарт тайлбарлажээ. Энэ мэт тохиолдлууд нь хиймэл оюун ухаан хөгжүүлэгч компаниудад хэрэглэгчдийн нууцлал болон аюулгүй байдлын хоорондох заагийг олоход хүндрэлтэй сорилт үүсгэж байна.\n\nХиймэл оюун ухаан үйлчилгээ үзүүлэгчид хэрэглэгчдийн хувийн нууцыг хүндэтгэх болон бодит аюул заналхийллээс урьдчилан сэргийлэх хооронд нарийн тэнцвэрийг барих шаардлага тулгарч байна. Өмнө нь Сан Францискод гарсан өөр нэг тохиолдолд ч хэрэглэгч CEO Дарио Амодейг заналхийлсэн утгатай зурвас бичиж байжээ.",
+ "published": "2026-12-02T12:42:42Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

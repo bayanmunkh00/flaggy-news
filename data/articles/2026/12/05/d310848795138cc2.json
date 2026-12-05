@@ -1,0 +1,19 @@
+{
+ "id": "d310848795138cc2",
+ "section": "software",
+ "subtopic": "node",
+ "source": "Node.js Blog",
+ "source_label": "Node.js Blog",
+ "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+ "image": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Wednesday,%20December%209,%202026%20Security%20Releases",
+ "title": "Wednesday, December 9, 2026 Security Releases",
+ "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+ "lines": [],
+ "title_mn": "Node.js төсөл 12 дугаар сарын 9-нд аюулгүй байдлын шинэчлэлт гаргахаар боллоо",
+ "summary_mn": "Node.js баг 26.x, 24.x болон 22.x хувилбаруудад илэрсэн эмзэг байдлуудыг засварлахаар 12 дугаар сарын 9-нд аюулгүй байдлын шинэ хувилбаруудыг гаргахаар зарлалаа.",
+ "body_mn": "Node.js төслийн хөгжүүлэгчид 26.x, 24.x, 22.x хувилбарын шугамуудад аюулгүй байдлын засваруудыг ойрын өдрүүдэд буюу 2026 оны 12 дугаар сарын 9-ний өдөр эсвэл түүнээс хоёр хоногийн дотор гаргахаар болжээ. Эдгээр шинэчлэлтээр засагдах хамгийн өндөр зэрэглэлийн аюул нь HIGH түвшинтэй байх аж.\n\nДэмжлэг нь дууссан хувилбарууд (End-of-Life) аюулгүй байдлын шинэчлэлт авахгүй тул хэрэглэгчид албан ёсны хуваарийн дагуу дэмжигдэж буй хамгийн сүүлийн үеийн хувилбаруудыг ашиглахыг анхааруулж байна. Шинэчлэлтүүд гармагц албан ёсны вэб сайтаас татаж авах боломжтой болно.\n\nХөгжүүлэгчид болон хэрэглэгчид аюулгүй байдлын мэдээллийг цаг тухайд нь авахын тулд alban ёсны шуудангийн жагсаалтад бүртгүүлэх эсвэл GitHub дээрх аюулгүй байдлын бодлогыг баримтлахыг зөвлөж байна.",
+ "published": "2026-12-02T12:00:00Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

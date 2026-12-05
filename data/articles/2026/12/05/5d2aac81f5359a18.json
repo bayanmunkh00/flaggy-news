@@ -1,0 +1,19 @@
+{
+ "id": "5d2aac81f5359a18",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/hypertext-mischief-language",
+ "image": "https://portswigger.net/cms/images/97/cf/ea82-twittercard-html-sanitizer-twitter.png",
+ "title": "HyperText Mischief Language",
+ "summary_en": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls",
+ "lines": [],
+ "title_mn": "Судлаач HTML цэвэрлэгчдийн эмзэг байдлыг илрүүлжээ",
+ "summary_mn": "PortSwigger-ийн судлаач Symfony, AntiSamy, Loofah зэрэг алдартай 15 HTML цэвэрлэгч сангийн аюулгүй байдлын сул талуудыг илрүүлж тайлагнав.",
+ "body_mn": "ПортСвиггер компаниас алдартай HTML цэвэрлэгч (sanitizer) сангуудад хийсэн судалгааны үр дүнг танилцууллаа. Судлаач Symfony/html-sanitizer, nahsra/antisamy, flavorjones/loofah зэрэг өргөн хэрэглэгддэг номын санд DOM clobbering болон бусад аргаар халдлага хийх боломжтойг харуулсан байна.\n\nХалдагчид DOM функцуудыг өөрчлөх замаар вэб аппликейшний JavaScript кодыг гацаах, хуурамч элемент үүсгэх эсвэл хортой холбоос ажиллуулах боломжтой болох нь тогтоогджээ. Эдгээр сангууд нь оролтын өгөгдлийг шүүх явцдаа зарим тусгай тэмдэгтүүдийг буруу тайлбарладаг зэрэг сул талууд илэрсэн байна.\n\nЭнэхүү судалгаа нь вэб хөгжүүлэгчдэд хэрэглэгчдийн оруулсан HTML өгөгдлийг цэвэрлэхдээ зөвхөн стандарт сангуудад найдах бус, илүү нягт шалгалт хийх шаардлагатайг сануулж байна.",
+ "published": "2026-12-02T14:30:00Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

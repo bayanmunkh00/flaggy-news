@@ -1,0 +1,19 @@
+{
+ "id": "5f5c8126b86d8f50",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Mac Observer",
+ "url": "https://www.macobserver.com/news/anthropic-launches-claude-app-for-apple-watch-with-voice-conversations/",
+ "image": "https://www.macobserver.com/wp-content/uploads/2026/12/Anthropic-Launches-Claude-App-for-Apple-Watch-With-Voice-Conversations.jpg",
+ "title": "Anthropic Launches Claude App for Apple Watch With Voice Conversations",
+ "summary_en": "Anthropic Launches Claude App for Apple Watch With Voice Conversations The Mac Observer",
+ "lines": [],
+ "title_mn": "Anthropic компани Apple Watch-д зориулсан Claude аппликейшнийг гаргалаа",
+ "summary_mn": "Anthropic компани дуут яриаг дэмждэг Apple Watch-д зориулсан Claude аппликейшнийг албан ёсоор гаргалаа.",
+ "body_mn": "Anthropic компани Apple Watch цагнд зориулсан Claude аппликейшнийг албан ёсоор танилцууллаа. Энэхүү шинэ апп нь хэрэглэгчдэд утас руугаа харахгүйгээр бугуйнаасаа шууд хиймэл оюун ухаантай ярилцах, санаа олох болон дуут командуудыг гүйцэтгэх боломжийг олгож байна.\n\nУг апп нь үнэгүй болон төлбөртэй бүх багцын хэрэглэгчдэд нээлттэй бөгөөд watchOS 26 болон түүнээс дээш хувилбарыг шаарддаг. Хэрэглэгчид дуут ярианы хурд, загвар болон хэлээ тохируулах боломжтой ажээ.\n\nЦаг нь интернетэд холбогдсон үед бие даан ажиллах чадвартай боловч аюулгүй байдлын үүднээс ойролцоогоор 14 хоног тутамд хосолсон iPhone утсаараа дамжуулан баталгаажуулалт хийх шаардлагатай байдаг байна.",
+ "published": "2026-12-02T14:22:37Z",
+ "added": "2026-12-05T10:32:59Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
