@@ -1,0 +1,19 @@
+{
+ "id": "5aaea9ffd02216e8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
+ "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+ "summary_en": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+ "lines": [],
+ "title_mn": "CODESYS Control програм хангамжид үйлдвэрийн төхөөрөмжийг эзлэх аюултай сул тал илэрлээ",
+ "summary_mn": "Үйлдвэрлэлийн автоматжуулалтын PLCs төхөөрөмжүүдэд өргөн ашиглагддаг CODESYS Control программ хангамжид нууц үггүйгээр код ажиллуулах боломжтой CVE-2026-127148 шүүмжлэлтэй сул тал илэржээ.",
+ "body_mn": "PLC2SHELL судалгааны төслийн хүрээнд илрүүлсэн уг сул тал нь CODESYS Control runtime программ хангамжид байрлах ба CVSS үнэлгээгээр 9.8 буюу хамгийн өндөр эрсдэлтэйд тооцогдож байна. Халдагчид сүлжээний эрхтэй байхад л ямар нэгэн нууц үг, хэрэглэгчийн оролцоо шаардлагагүйгээр төхөөрөмж дээр дурын код ажиллуулах боломжтой аж.\n\nУг программ хангамжийг дэлхий даяар олон сая PLC төхөөрөмжүүдэд ашигладаг бөгөөд үүнд Beckhoff, WAGO, Schneider Electric болон Raspberry Pi дээр суурилсан үйлдвэрлэлийн төхөөрөмжүүд багтаж байна. Судлаэгчид уг эмзэг байдлын талаар мэдээллийг долдугаар сард үйлдвэрлэгчид хүргүүлсэн байна.\n\nCODESYS компаниас зарим бүтээгдэхүүнд зориулсан 3.5.22.50 хувилбарын засварыг гаргасан бөгөөд бусад хувилбаруудад зориулсан шинэчлэлтийг энэ сард багтаан гаргахаар төлөвлөжээ. Байгууллагууд сүлжээний аюулгүй байдлаа чангатгаж, программ хангамжаа яаралтай шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-03T17:43:10Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

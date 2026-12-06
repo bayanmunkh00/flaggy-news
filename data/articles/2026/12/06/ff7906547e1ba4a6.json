@@ -1,0 +1,19 @@
+{
+ "id": "ff7906547e1ba4a6",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v43.9.0",
+ "image": "https://opengraph.githubassets.com/122caa4b1ec7b9dbb9c253f510d6313a6c0eff807e4a80b278dc5133021db4c6/electron/electron/releases/tag/v43.9.0",
+ "title": "electron v43.9.0",
+ "summary_en": "Release Notes for v43.9.0 Other Changes Backported fix from upstream zstd. #56132 Backported fixes from upstream ANGLE, Chromium, Dawn, dxc, icu, libvpx, Skia and V8. #56148 Updated Node.js to v24.23.0. #56124",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-03T16:47:57Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "",
+ "score": null
+}

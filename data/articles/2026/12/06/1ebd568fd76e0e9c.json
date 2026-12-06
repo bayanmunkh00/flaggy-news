@@ -1,0 +1,19 @@
+{
+ "id": "1ebd568fd76e0e9c",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+ "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+ "summary_en": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+ "lines": [],
+ "title_mn": "GitHub дээрх хуурамч MCP серверүүд хөгжүүлэгчдийн криптог хулгайлж байна",
+ "summary_mn": "Claude, Cursor зэрэг хиймэл оюуны хэрэгслүүдэд зориулсан хуурамч Model Context Protocol (MCP) серверүүд GitHub-аар тархаж, хэрэглэгчдийн крипто хэтэвч болон буфер (clipboard) дахь мэдээллийг хулгайлж байгааг илрүүлжээ.",
+ "body_mn": "Кибер аюулгүй байдлын Apiiro фирмийн мэдээлснээр, Lighter болон Aster крипто биржийн хэрэгсэл нэрийн дор хуурамч MCP серверүүдийг GitHub дээр байршуулсан байна. Хөгжүүлэгчид Эдгээр кодыг өөрийн төхөөрөмж дээр татаж, Claude, Cursor эсвэл Cline зэрэг хиймэл оюуны агент руу зааж өгөх үед хортой код автоматаар ажилладаг аж.\n\nЭнэхүү халдлага нь хиймэл оюуны хэрэгслүүдийн сул тал бус, харин хөгжүүлэгчдийн анхаарлыг татах зорилготой хуурамч репозиторууд болон автомат хандалттай ботуудыг ашигладаг байна. Хортой программ нь системд ажиллаж эхлэхдээ буфер дээр хуулсан крипто хаягуудыг халдагчдын хаягаар солих замаар хөрөнгө хулгайлдаг нь тогтоогджээ.\n\nСудлаачид уг халдлагыг MIOU гэж нэрлэсэн бөгөөд Beretta нэртэй шинэ төрлийн мэдээлэл хулгайлах хортой программ ашиглаж байгааг тогтоосон байна. Хөгжүүлэгчид GitHub-аас гуравдагч талын MCP сервер татаж ашиглахдаа маш болгоомжтой байхыг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-03T17:04:49Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

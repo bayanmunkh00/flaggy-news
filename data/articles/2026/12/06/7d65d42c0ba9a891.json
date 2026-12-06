@@ -1,0 +1,19 @@
+{
+ "id": "7d65d42c0ba9a891",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/functions/t/translate3d/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "translate3d()",
+ "summary_en": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "CSS translate3d() функцийн тухай дэлгэрэнгүй",
+ "summary_mn": "CSS-ийн translate3d() функц нь элементыг гурван хэмжээст орон зайд шилжүүлж, гүнийн эффект үүсгэхэд ашиглагддаг хүчирхэг хэрэгсэл юм. Энэ нь хөдөлгөөнийг сайжруулахад тусалдаг.",
+ "body_mn": "CSS-ийн translate3d() хувиргах функц нь элементыг X, Y, Z тэнхлэгийн дагуу гурван хэмжээст орон зайд хөдөлгөх зориулалттай бөгөөд гүн мэдрэмж олгох хамгийн сайн арга юм. Энэ нь CSS Transforms Module Level 2 спецификацид тодорхойлогдсон байдаг ба хэвтээ, босоо болон гүний чиглэлд элементүүдийг байрлуулахад хэрэглэгддэг.\n\nЭнэхүү функц нь гурван аргумент шаарддаг бөгөөд Z тэнхлэгийн дагуу хөдөлгөөн хийхэд эцэг элементийн perspective шинж чанарыг заавал ашиглах хэрэгтэй болдог. Эс бөгөөс Z тэнхлэгийн хөдөлгөөн ямар нэгэн үр дүнгүй байх болно. Мөн translate3d()-ийг ашиглах нь хөтөч програмыг элементыг GPU дээр байрлуулахад хүргэдэг бөгөөд энэ нь анимацийн гүйцэтгэлийг мэдэгдэхүйц сайжруулдаг.\n\nГэсэн хэдий ч орчин үеийн хөтөчүүд өөрөө маш ухаалаг болсон тул үүнийг хэтрүүлэн ашиглах нь санах ой үрэх эрсдэлтэй. Тиймээс гүний эффект, карт эргүүлэх болон parallax хөдөлгөөн хийхэд зориулж хэрэглэх нь хамгийн зохимжтой юм.",
+ "published": "2026-12-03T16:26:16Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

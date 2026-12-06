@@ -1,0 +1,19 @@
+{
+ "id": "1d02f67ec82dda9c",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
+ "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+ "summary_en": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+ "lines": [],
+ "title_mn": "PyPI сан дахь 8 багц хөгжүүлэгчийн орчныг ашиглан хортой код нууцалжээ",
+ "summary_mn": "Python Package Index (PyPI) сан руу чиглэсэн хортой халдлагын үеэр хөгжүүлэгчийн суулгасан бусад Python санг түлхүүр болгон ашиглаж нууц кодыг тайлдаг 'DevGating' шинэ арга илрүүлжээ.",
+ "body_mn": "Island фирмийн судлаачдын мэдээлснээр, энэхүү халдлага нь өнгөрсөн есдүгээр сараас эхэлсэн бөгөөд нийт дөрвөн үе шаттайгаар хөгжүүлэгчдийг хор хохиролд учруулахаар чиглэжээ. Халдлагын гол онцлог нь хортой кодыг шууд илрүүлэх боломжгүйгээр хөгжүүлэгчийн систем дэх Python хамаарлуудыг (dependencies) ашиглан түлхүүр гаргаж авч тайлдагт оршино.\n\nТухайлбал, 'mailreader' гэх хэрэгцээтэй номын сангийн цаана хортой код нуугдсан байх ба түүнийг ажиллуулахын тулд өөр данснаас нийтлэгдсэн 'confext' гэх туслах багц шаардлагатай байдаг. Энэ нь кодын хяналт болон автомат сканнер хийх үед хортой үйлдлийг илрүүлэхэд маш хүндрэлтэй болгодог байна.\n\nКод амжилттай ажиллаж эхэлсний дараа Linux систем дээр санах ойноос шууд Python код гүйцэтгэж, алсын серверээс нэмэлт заавар татаж авдаг аж. Хөгжүүлэгчид гуравдагч талын сангууд татаж суулгахдаа шаардлагагүй зөвшөөрөл өгөхгүй байхыг анхааруулж байна.",
+ "published": "2026-12-03T17:24:41Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

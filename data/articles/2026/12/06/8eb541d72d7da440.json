@@ -1,0 +1,19 @@
+{
+ "id": "8eb541d72d7da440",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+ "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+ "summary_en": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+ "lines": [],
+ "title_mn": "Женсен Хуанг Nvidia компани Малайзын Megaspeed компанитай хамтарсныг зогсоосон шалтгаанаа тайлбарлажээ",
+ "summary_mn": "Nvidia-гийн гүйцэтгэх захирал Женсен Хуанг Малайзын Megaspeed компани руу чип хууль бусаар нийлүүлэхээс сэргийлж, тоног төхөөрөмжөө шалгах оролдлогыг эсэргүүцсэний улмаас хамтын ажиллагааг зогсоосон гэдгээ мэдэгдэв.",
+ "body_mn": "Nvidia компани 2025 оны зургадугаар сард Малайзын дата төвийн оператор Megaspeed компанид хиймэл оюун ухааны чип нийлүүлэхээ зогсоосон талаар Nvidia-гийн гүйцэтгэх захирал Женсен Хуанг пүрэв гарагт хууль тогтоогчдод мэдээлжээ. Энэхүү шийдвэр нь чипийг Хятад руу хууль бусаар дамжуулахтай холбоотой байж болзошгүй гэсэн болгоомжлолоос үүдэлтэй ажээ.\n\nСенатын банкны хорооны сонсголын үеэр Хуанг энэ шийдвэрийг компанийн ерөнхий хуулийн зөвлөх Тим Тетертэй хамтран гаргаснаа дурдаад, тус компани хайрцагласан төхөөрөмжүүдээ шалгаруулахаас татгалзсан нь уг хоригийг тавих үндэслэл болсон гэдгийг онцолжээ.\n\nЭнэхүү асуудал нь технологийн салбарын экспорт болон нийлүүлэлтийн сүлжээний аюулгүй байдлын хяналт ямар хатуу түвшинд хүрч байгааг харуулж байна.",
+ "published": "2026-12-03T16:40:08Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

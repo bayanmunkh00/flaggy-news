@@ -1,0 +1,19 @@
+{
+ "id": "6910ed02ad1ceb3b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+ "image": "",
+ "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+ "summary_en": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure…",
+ "lines": [],
+ "title_mn": "NSA үндэсний аюулгүй байдлын системүүдийг шуурхай шилжүүлэхийг уриаллаа",
+ "summary_mn": "Үндэсний аюулгүй байдлын агентлаг (NSA) криптографийн системүүдийг квантын дараах үеийн криптографид (PQC) яаралтай шилжүүлэх тухай мэдэгдэл гаргав. Технологийн томоохон компаниуд болон засгийн газар үүнийг дэ дэмжиж байна.",
+ "body_mn": "АНУ-ын Үндэсний аюулгүй байдлын агентлаг (NSA) үндэсний аюулгүй байдлын системүүдийг квантын дараах үеийн криптографид (PQC) нэн даруй шилжүүлэх шаардлагатай байгааг анхааруулсан шинэ мэдэгдэл гаргажээ. Орчин үеийн чухал дэд бүтцүүд болон мэдээллийн аюулгүй байдал нь криптографийн систем дээр тогтдог бөгөөд дайснууд ирээдүйд тайлж унших зорилгоор шифрлэгдсэн мэдээллийг хэдийнэ цуглуулж эхэлсэн байна.\n\nЭнэхүү шилжилт нь одоо ашиглагдаж буй зарим алгоритмууд, ялангуяа зарим эллипт муруйн системүүдийг сулруулж болзошгүйг шинжээчид тэмдэглэжээ. Тус агентлаг X25519MLKEM768 зэрэг эрлийз түлхүүр солилцооны аргуудыг хэрэглэхийг зөвшөөрч байгаа бөгөөд энэ нь өргөн тархсан шийдлүүдийн нэг юм.\n\nCISA болон технологийн салбарын аварга компаниуд болох Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle зэрэг компаниуд хамтарсан мэдэгдэл гаргаж, NIST-ээс баталсан квантын дараах криптографийн стандартуудыг нэвтрүүлэх үйл явцыг дэмжиж буйгаа илэрхийлжээ.",
+ "published": "2026-12-03T12:25:37Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

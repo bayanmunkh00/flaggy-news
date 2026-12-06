@@ -1,0 +1,19 @@
+{
+ "id": "f4cfc3f045847f34",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
+ "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+ "summary_en": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+ "lines": [],
+ "title_mn": "Jensen Huang: Компанийн дүрэм зөрчсөн тул би өөрийн хүсэлтээр огцорсон",
+ "summary_mn": "Nvidia компанийн гүйцэтгэх захирал Jensen Huang Сенатын хороонд өгсөн мэдүүлгийн үеэр өөрийнх нь огцорсон шалтгаан болон борлуулалтын асуудлаар тайлбар өглөө.",
+ "body_mn": "АНУ-ын Сенатын Банкны хорооны хуралдааны үеэр Nvidia компанийн гүйцэтгэх захирал Jensen Huang компанийн ёс зүйн дүрэм зөрчиж, ажилтантай харилцаа тогтоосны улмаас өөрийн хүсэлтээр албан тушаалаасаа огцрох өргөдлөө өгсөн гэдгээ мэдэгдэв. Тэрээр удирдах зөвлөлөөс түүнийг явахыг шаардаагүй бөгөөд шийдвэрийг өөрөө гаргасан гэдгээ онцолжээ.\n\nТүүнийг огцорсноос хойш ердөө 11 хоногийн дараа удирдах зөвлөл буцаан томилсон бөгөөд үүнд ажилтнууд болон түншүүдийн зүгээс үзүүлсэн дэмжлэг гол нөлөө үзүүлсэн гэж тайлбарлав. Компанийн ажилтнууд болон салбарынхан түүнийг эргэн ирэхийг шаардсан өргөдөлд олон зуун мянган хүн гарын үсэг зурсан байна.\n\nГэвч зарим хууль тогтоогчид энэхүү шийдвэрийг шүүмжилж, компанийн удирдлага ёс зүйн өндөр стандарт баримтлах ёстойг сануулжээ. Nvidia компанийн хувьд энэ үйл явдал зах зээлд тодорхой хэмжээний нөлөө үзүүлсэн хэвээр байна.",
+ "published": "2026-12-03T17:36:34Z",
+ "added": "2026-12-06T16:00:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
