@@ -1,0 +1,19 @@
+{
+ "id": "12537d4c8d2c9d01",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@priyanshbhadoria5/how-three-unsigned-integers-let-me-read-employee-data-on-a-multinationals-advocacy-platform-deb6238b0938?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1672/1*8Yw7CvFDyTBMs5HPI3yTLw.png",
+ "title": "How Three Unsigned Integers Let Me Read Employee Data on a Multinational’s Advocacy Platform",
+ "summary_en": "A “secure” link token that was never signed, never expired, and never really verified handed me employee names, corporate emails… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Баталгаажуулалтгүй токен ашиглан олон үндстэн дамс корпорацийн ажилтнуудын мэдээллийг олж авсан нь",
+ "summary_mn": "Халдагч гарын үсэг зурагдаагүй, хугацаа нь дуусдаггүй, зохих ёсоор шалгагддаггүй холбоосын токеныг ашиглан олон улсын томоохон корпорацийн ажилтнуудын нэр, цахим шуудангийн мэдээллийг хэрхэн уншсан талаар дэлгэрэнгүй хуваалцжээ.",
+ "body_mn": "Судлаач томоохон корпорацийн сурталчилгааны платформ дээр аюулгүй байдлын шалгалт хийх явцад ноцтой сул тал илрүүлжээ. Уг платформ нь хэрэглэгчийн эрхийг шалгахдаа ямар ч криптографийн гарын үсэггүй, хугацааны хязгаарлалтгүй, төдийлөн сайн шалгагддаггүй холбоосын токеныг ашигладаг байсан байна.\n\nЭнэхүү сул талын улмаас халдагч дур мэдэн хүсэлт илгээж, системийн дотоод ажилтнуудын нэр, корпорацийн цахим шуудан болон бусад хувийн шинж чанартай мэдээллийг саадгүйгээр татаж авах боломжтой байжээ. Токенийг зохих ёсоор баталгаажуулж, хугацааг нь хянадаггүй байсан нь уг эрсдэлийг үүсгэсэн гол шалтгаан болсон байна.\n\nЭнэ төрлийн сул тал нь байгууллагын дотоод өгөгдлийг хамгаалах механизм хчн чухал болохыг дахин харуулж байна. Хөгжүүлэгчид болон аюулгүй байдлын багууд хэрэглэгчийн хандалтын токен бүрийг найдвартай гарын үсэгтэй болгох, хугацааны хязгаар тогтоох шаардлагатайг уг тохиолдол сануулж байна.",
+ "published": "2026-12-03T10:25:10Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "f02bf9bff12c3445",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+ "image": "",
+ "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+ "summary_en": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 253 of the Investigatory Powers Act 2016 , which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the Investigatory Powers Tribunal has ruled that the UK government ...",
+ "lines": [],
+ "title_mn": "Их Британийн засгийн газар Apple-д нууц шаардлага хүргүүлснээ хүлээн зөвшөөрөв",
+ "summary_mn": "Их Британийн шүүхийн шийдвэрээр тус улсын эрх баригчид Apple компанид шифрлэлтийг сулруулах нууц шаардлага тавьснаа албан ёсоор хүлээн зөвшөөрөхөөс өөр аргагүй болов.",
+ "body_mn": "Их Британийн Investigatory Powers Tribunal шүүхээс гаргасан шийдвэрийн дагуу тус улсын засгийн газар Apple компанид нууц шаардлага (Technical Capability Notice) хүргүүлснээ албан ёсоор хүлээн зөвшөөрөхөөр боллоо. Өмнө нь эрх баригчид энэ талаар тайлбар өгөхөөс эрс татгалзаж байсан юм.\n\nЭдгээр мэдэгдэл нь Investigatory Powers Act 2016 хуулийн 253-р хэсэгт үндэслэгддэг бөгөөд засгийн газарт технологийн компаниудыг мөрдөн шалгах ажиллагаанд зориулж үйлчилгээнийхээ хамгаалалтыг өөрчлөхийг тулгах эрх мэдэл олгодог.\n\nЧухам энэхүү нууц тушаалын улмаас Apple компани Их Британийн хэрэглэгчдэд зориулсан Advanced Data Protection буюу төгсгөл хоорондын шифрлэлттэй хамгаалалтын функцээ цуцлахад хүрсэн гэж шинжээчид үзэж байна.",
+ "published": "2026-12-03T12:07:51Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

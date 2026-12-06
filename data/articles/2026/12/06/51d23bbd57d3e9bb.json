@@ -1,0 +1,19 @@
+{
+ "id": "51d23bbd57d3e9bb",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png",
+ "title": "Patches Take Weeks, Here's What to Do Until Then",
+ "summary_en": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+ "lines": [],
+ "title_mn": "Сул талын засвар гарахаас өмнө байгууллагууд эрсдэлээ хэрхэн бууруулах вэ?",
+ "summary_mn": "Аюулгүй байдлын сул талыг нөхөх засвар (patch) гарахад дунджаар олон долоо хоног шаардагддаг тул тэр хооронд эрсдэлийг сааруулах, дүрмүүдийг баталгаажуулах алхмууд нэн чухал болоод байна.",
+ "body_mn": "Verizon-ий 2026 оны тайланд дурдсанаар системийн сул талыг ашиглах нь халдлага үйлдэгчдийн хамгийн түгээмэл арга болж, нийт зөрчлийн 31 хувийг эзэлж байна. Халдлагууд өмнө нь дөрвөн долоо хоног үргэлжилдэг байсан бол одоо дунджаар ердөө 18 цагийн дотор явагддаг болжээ. Гэтэл санхүү, даатгалын салбарт эгзэгтэй сул талыг засахад дунджаар 62 хоног шаардагдсаар байна.\n\nAnthropic-ийн мэдээлснээр хиймэл оюуны загваруудын илрүүлсэн 37,966 боломжит сул талын зөвхөн 629 нь л үндсэн системүүд дээрээ засагдсан байна. Энэ нь албан ёсны patch гарах хүртэл байгууллагууд эрсдэлийг бие даан түр сааруулах зайлшгүй шаардлагатайг харуулж буй хэрэг юм.\n\nМэргэжилтнүүд зөвхөн нэвтрэлтийн шалгалт (pentest) хийгээд орхих биш, хамгаалалтын дүрмүүд халдлагын замыг үнэхээр хааж чадаж байгаа эсэхийг практикт туршиж, баталгаажуулах нь хамгийн чухал гэдгийг анхааруулж байна.",
+ "published": "2026-12-03T12:03:32Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

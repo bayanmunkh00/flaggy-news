@@ -1,0 +1,19 @@
+{
+ "id": "56f63d45e10ca98b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
+ "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+ "summary_en": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+ "lines": [],
+ "title_mn": "vBulletin-ий ноцтой эмзэг байдлын RCE эксплойт нийтэд ил боллоо",
+ "summary_mn": "vBulletin платформын серверийг нэвтрэх эрхгүйгээр зайнаас удирдах боломж олгодог CVE-2026-137330 эмзэг байдлын PoC код цацагдлаа. Үүний үнэлгээ CVSS 9.8-д хүрсэн байна.",
+ "body_mn": "vBulletin форумын платформд зөвшөөрөлгүй хэрэглэгч серверийн үйлдлийн систем дээр дурын комманд ажиллуулах (RCE) боломжтой CVE-2026-137330 эмзэг байдлын proof-of-concept эксплойт нийтэд ил боллоо. Аюулгүй байдлын судлаач Duarte Santos уг асуудлыг бүрэн нийтэлсэн бөгөөд одоогоор бодит халдлагад өртсөн тохиолдол бүртгэгдээгүй байна.\n\nЭнэхүү алдаа нь BBCode хавсралтын тохиргоог боловсруулах үед PHP object injection үүсдэгээс болдог аж. Үүний үр дүнд халдагчид ганцхан хүсэлт илгээж серверийн тохиргооны файл, өгөгдлийн сангийн нууц мэдээлэлд нэвтрэх боломж бүрддэг байна. VulnCheck уг эмзэг байдалд CVSS 3.1-ээр 9.8 буюу онц ноцтой үнэлгээ өгчээ.\n\nКомпани уг асуудлыг 11 дүгээр сарын 19-нд гаргасан Patch Level 1 шинэчлэлтээр зассан тул хөгжүүлэгчид серверийн хувилбараа яаралтай 6.2.4 Patch Level 1 болгож ахиулах шаардлагатай. Хэрэв шууд шинэчлэх боломжгүй бол WAF дүрмээр түр хаахыг судлаач зөвлөж байгаа бол vBulletin Cloud үйлчилгээ аль хэдийн автомат шинэчлэгдсэн байна.",
+ "published": "2026-12-03T09:33:45Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

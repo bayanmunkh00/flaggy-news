@@ -1,0 +1,19 @@
+{
+ "id": "173ee0971a66b215",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v44.12.1",
+ "image": "https://opengraph.githubassets.com/63d75799c43f691bfe444f2a30ad45e2fff6b1b028b77e12eaac73dc3222ac95/electron/electron/releases/tag/v44.12.1",
+ "title": "electron v44.12.1",
+ "summary_en": "Release Notes for v44.12.1 Other Changes Backported fixes from upstream ANGLE, Chromium, Dawn, dxc, icu, leveldb, libvpx, Skia and V8. #56149",
+ "lines": [],
+ "title_mn": "Electron v44.12.1 хувилбар нийтлэгдлээ",
+ "summary_mn": "Electron v44 салбарын 44.12.1 шинэчлэлт гарч, Chromium, Skia, V8 зэрэг олон бүрэлдэхүүн хэсгийн алдааны засваруудыг багтаав.",
+ "body_mn": "Electron баг өмнөх дэмжигдэж буй 44-р хувилбарынхаа ээлжит засвар бүхий v44.12.1 хувилбарыг гаргалаа.\n\nЭнэ хувилбарт ANGLE, Chromium, Dawn, dxc, icu, leveldb, libvpx, Skia болон V8 сангуудын upstream засваруудыг backport байдлаар оруулж тогтвортой байдлыг сайжруулсан байна.",
+ "published": "2026-12-03T11:04:51Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

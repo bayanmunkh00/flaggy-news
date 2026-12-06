@@ -1,0 +1,19 @@
+{
+ "id": "61d37d05af8a79ef",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+ "image": "https://vercel.com/api/dynamic-og?title=Builds%20now%20initialize%20up%20to%2014s%20faster&format=changelog",
+ "title": "Builds now initialize up to 14s faster",
+ "summary_en": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster. Two examples from real builds, measured before and after the change: A small Python backend: build initialization is now ~35% faster The build cache restore went from 1.3s to 3ms One of our largest Next.js docs sites: build initialization is now ~30%…",
+ "lines": [],
+ "title_mn": "Vercel төслийн бүтээх процессыг 14 секунд хүртэл хурдасгалаа",
+ "summary_mn": "Vercel бүтээлтийн кэш сэргээх хурдыг сайжруулснаар нийт багцуудын ажиллах хурд дунджаар 2.3 секундээр, P99 түвшинд 14 секундээр нэмэгдлээ.",
+ "body_mn": "Vercel платформ өөрийн build cache сэргээх технологийг шинэчилснээр бүтээх процесс эхлэх хугацааг ихээхэн хурдасгаснаа зарлалаа. Өмнө нь хэдэн секунд зарцуулдаг байсан кэш сэргээлт одоо миллисекундэд багтан хийгддэг болсон байна.\n\nЭнэхүү сайжруулалтын үр дүнд төслийн бүтээлт эхлэхээс тушаал биелэгдэх хүртэлх хугацаа бүх багцын хувьд дунджаар 2.3 секундээр, P90 үзүүлэлтээр 6.5 секундээр, хамгийн том төслүүд буюу P99 түвшинд 14 секундээр тус тус хурдассан байна.\n\nТухайлбал, бодит Python бэкэнд төслийн хувьд кэш сэргээлт 1.3 секунд байснаас 3 миллисекунд болж багассан бол томоохон Next.js баримтжуулалтын сайтын кэш сэргээлт 8.6 секундээс ердөө 8 миллисекунд болж буурчээ.",
+ "published": "2026-12-03T11:52:44Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

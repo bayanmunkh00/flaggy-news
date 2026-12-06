@@ -1,0 +1,19 @@
+{
+ "id": "6baf700f54bc50ba",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v45.6.1",
+ "image": "https://opengraph.githubassets.com/ab664601a7c0c846111ba6a27ad920c9a9f43b9d6ee1f329bc9ae0b55da90e67/electron/electron/releases/tag/v45.6.1",
+ "title": "electron v45.6.1",
+ "summary_en": "Release Notes for v45.6.1 Other Changes Backported fixes from upstream ANGLE, Chromium, Dawn, dxc, leveldb, Skia and V8. #56151 Updated Chromium to 156.0.8078.129. #56144",
+ "lines": [],
+ "title_mn": "Electron v45.6.1 гарлаа",
+ "summary_mn": "Electron десктоп сангийн v45.6.1 хувилбар гарч, Chromium 156.0.8078.129 болон бусад туслах сангуудын засваруудыг нэвтрүүллээ.",
+ "body_mn": "Ширээний компьютерын аппликейшн хөгжүүлэхэд өргөн ашиглагддаг Electron төслийн баг v45.6.1 хувилбарыг албан ёсоор нийтэллээ.\n\nШинэ хувилбарт Chromium хөдөлгүүрийг 156.0.8078.129 хувилбар хүртэл ахиулснаас гадна ANGLE, Dawn, dxc, leveldb, Skia болон V8 зэрэг үндсэн сангуудын аюулгүй байдал, тогтвортой байдлын засваруудыг тусгасан байна.",
+ "published": "2026-12-03T10:02:44Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

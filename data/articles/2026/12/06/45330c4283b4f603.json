@@ -1,0 +1,19 @@
+{
+ "id": "45330c4283b4f603",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Digg",
+ "url": "https://digg.com/tech/esewniqk",
+ "image": "https://digg.com/tech/esewniqk/opengraph-image?6a9dc854e855d953",
+ "title": "Anthropic’s logic-bug test: Claude Code rediscovers 11 of 21, two fussier setups find zero",
+ "summary_en": "Anthropic’s logic-bug test: Claude Code rediscovers 11 of 21, two fussier setups find zero Digg",
+ "lines": [],
+ "title_mn": "Claude Code логик алдааг илрүүлэх туршилтаар уламжлалт аргуудаас илүү үр дүн үзүүлэв",
+ "summary_mn": "Anthropic-ийн судалгаагаар Claude Mythos 5 нь өмнө гарч байсан 21 логик алдаанаас 11-ийг нь шууд кодын шинжилгээгээр олж, fuzzing болон symbolic execution тохиргоонуудыг ардаа орхижээ.",
+ "body_mn": "Anthropic компани хиймэл оюуны код хөгжүүлэгч Claude Code ашиглан программ хангамжийн нарийн логик алдаануудыг хайх туршилтынхаа үр дүнг тайлагналаа. Тус судалгаанд SQLite, zstd, brotli, image-png зэрэг төслүүдэд өмнө нь гарч байсан 21 түүхэн алдааг ашигласан байна.\n\nСудалгааны дүнгээр Claude Mythos 5 загвар ямар нэг нэмэлт зааварчилгаагүйгээр эх кодыг шууд хянаж, эмзэг байдлын 11-ийг нь бие даан илрүүлжээ. Харин AI-д суурилсан fuzzing болон symbolic-execution зэрэг тусгай зориулалтын нарийн тохиргоотой аргууд нь ямар нэг алдаа оновчтой илрүүлж чадаагүй байна.\n\nТүүнчлэн Anthropic-ийн уг загвар Caliptra, macOS, Rust болон eBPF зэрэг бодит нээлттэй төслүүдээс өмнө нь мэдэгдээгүй байсан шинэ алдаануудыг олж илрүүлснээ зарласан юм. Гэсэн хэдий ч судлаачид загварууд эдгээр түүхэн алдааг сургалтын өгөгдлөөсөө санасан байх магадлалыг үгүйсгэхгүй байгаагаа онцолжээ.",
+ "published": "2026-12-03T11:24:35Z",
+ "added": "2026-12-06T08:45:47Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
