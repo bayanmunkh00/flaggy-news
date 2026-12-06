@@ -1,0 +1,19 @@
+{
+ "id": "8d7e8118d55610f7",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+ "image": "https://opengraph.githubassets.com/02e70e00fb5ef83e1fee6a9e5469cc1e9d98c3c292352325c3b8eba2afd92480/openai/openai-python/releases/tag/v3.63.0",
+ "title": "openai-python v3.63.0",
+ "summary_en": "3.63.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #4366 ) ( 83f5849 ) Chores api: clarify blocking agent context compaction ( #4361 ) ( f0ec4f9 ) api: clarify environment file uploads and model examples ( #4364 ) ( ccc5732 )",
+ "lines": [],
+ "title_mn": "openai-python сангийн 3.63.0 хувилбарт API түлхүүрийн сарын зардлын хязгаар нэмэгдлээ",
+ "summary_mn": "OpenAI албан ёсны Python SDK-ийн 3.63.0 хувилбараа гаргалаа. Шинэ хувилбарт төслийн API түлхүүрүүдэд сарын зардлын хязгаар (monthly spend limits) тохируулах боломж нэмэгдсэн байна.",
+ "body_mn": "OpenAI-ийн албан ёсны openai-python сангийн 3.63.0 хувилбар гарлаа. Энэхүү хувилбараар төслийн түвшний API түлхүүрүүдэд сарын зардлын хязгаар (monthly spend limits) тогтоох шинэ боломжийг албан ёсоор нэмж өгсөн байна.\n\nТүүнчлэн агентын контекст шахалтын (blocking agent context compaction) тайлбар болон орчны тохиргооны файл байршуулах, моделийн жишээ кодуудын тодорхойлолтуудад багахан засвар оруулжээ. Энэхүү өөрчлөлт нь байгууллагуудад төсөл тус бүрийн API зардлыг автомат хязгаараар хянах боломжийг олгож байна.",
+ "published": "2026-12-03T05:40:40Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

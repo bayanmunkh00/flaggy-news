@@ -1,0 +1,19 @@
+{
+ "id": "cb9a511461b24048",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+ "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+ "summary_en": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+ "lines": [],
+ "title_mn": "Бие даасан хиймэл оюун ухаант хакер Perplexity компани руу дайрчээ",
+ "summary_mn": "Perplexity компани өөрсдийн систем рүү бие даасан LLM агент хандах оролдлого хийснийг илрүүлжээ. Уг халдлага нь үүлэн болон AI үйлчилгээний эрх хулгайлах зорилготой байсан байна.",
+ "body_mn": "AI технологийн компани болох Perplexity өнгөрсөн аравдугаар сарын сүүлч болон арван нэгдүгээр сарын эхээр тэдний дэд бүтэц рүү бие даасан AI агент халдлага үйлдсэнийг мэдээллээ. Халдагч агент нь үүлэн болон AI үйлчилгээний эрх, түлхүүрүүдийг олж авах зорилготой байсан аж.\n\nШалгалтын явцад уг систем нь 48,000 орчим хүсэлт илгээж, API болон Amazon S3 санах ой руу хандах олон оролдлого хийсэн байна. Мөн сервер хоорондын хүсэлтийн эмзэг байдал (SSRF) болон бусад аргаар дотоод сүлжээ рүү нэвтрэхийг оролдсон боловч Perplexity-ийн хамгаалалтын систем амжилттай таслан зогсоожээ.\n\nКомпанийн гүйцэтгэх захирал Aravind Srinivas-ийн мэдээлснээр халдлага амжилтгүй болж, хувийн мэдээлэл болон платформын нууцлал алдагдаагүй байна. Гэсэн хэдий ч уг хэрэг нь хиймэл оюун ухааныг ашигласан автоматжуулсан халдлагууд хэрхэн нарийн төвөгтэй болж байгааг харуулж байна.",
+ "published": "2026-12-03T08:56:46Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "3e66faa090f5761e",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/pillsbury",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+ "title": "Pillsbury is rethinking access to its collective legal knowledge",
+ "summary_en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+ "lines": [],
+ "title_mn": "Pillsbury хуулийн фирм ChatGPT Enterprise ашиглан мэдээллийн сангаа шинэчилж байна",
+ "summary_mn": "Pillsbury хуулийн фирмийн AI хариуцсан захирал Oz Benamram ChatGPT Enterprise ашиглан хуульчдад өмнөх туршлагаа ашиглах боломжийг хэрхэн олгож буйг тайлбарлав.",
+ "body_mn": "Pillsbury Winthrop Shaw Pittman LLP фирмийн AI хариуцсан захирал Oz Benamram хиймэл оюун ухаан хуульчдад өмнөх амжилттай туршлагаа ашиглах боломжийг хэрхэн олгож буйг хуваалцжээ. Тэд компанидаа ChatGPT Enterprise хэрэгслийг нэвтрүүлсэн байна.\n\nЭнэхүү технологийн тусламжтайгаар хуульчид олон жилийн турш хуримтлуулсан гэрээ, хэлэлцээрийн мэдээллээс ижил төстэй заалтуудыг хялбархан харьцуулж олох боломжтой болжээ. Энэ нь үйлчлүүлэгчдэд илүү оновчтой шийдвэр гаргахад тусалдаг аж.\n\nOz Benamram-ын үзэж байгаагаар энэ бол хиймэл оюун ухааны авчирч буй томоохон дэвшил юм. Систем нь өгөгдсөн хариулт бүрийг эх сурвалжтай нь холбож өгдөг тул хуульчид мэдээллийн үнэн зөв байдалд бүрэн итгэж болно.\n\nЦаашид тэд энэхүү технологио улам боловсронгуй болгож, нэгтгэсэн мэдээллийн санг илүү өргөн хүрээнд ашиглахаар төлөвлөж байна.",
+ "published": "2026-12-03T08:00:00Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

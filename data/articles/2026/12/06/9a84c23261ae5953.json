@@ -1,0 +1,19 @@
+{
+ "id": "9a84c23261ae5953",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+ "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+ "summary_en": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+ "lines": [],
+ "title_mn": "Ирантай холбоотой хакерууд АНУ, Их Британийн дэд бүтэц рүү чиглэсэн халдлагаа эрчимжүүлэв",
+ "summary_mn": "TGR-STA-1128 буюу Cyber Av3ngers бүлэглэл АНУ, Их Британийн ус, эрчим хүчний үйлдвэрлэлийн удирдлагын системүүдийг (ICS/SCADA) онилж эхэлснийг Palo Alto Networks анхаарууллаа. Хакерууд интернэтэд ил задгай холбогдсон PLC төхөөрөмжүүдэд хууль ёсны протоколоор халдаж байна.",
+ "body_mn": "Ираны Исламын хувьсгалт гвардын корпус (IRGC)-тай холбоотой гэгддэг TGR-STA-1128 буюу Cyber Av3ngers хакерын бүлэглэл АНУ болон Их Британийн чухал дэд бүтэц, тэр дундаа ус, бохир ус боловсруулах үйлдвэр, эрчим хүчний системүүдийг системтэйгээр онилж байна гэж Palo Alto Networks-ийн Unit 42 баг мэдээлэв.\n\nӨмнө нь энэхүү бүлэглэл дэлгэцийн зураг солих зэрэг үзэл суртлын шинжтэй хөнгөн халдлага хийдэг байсан бол сүүлийн 18 сарын хугацаанд олон төрлийн үйлдвэрлэлийн тоног төхөөрөмж рүү нэвтрэх мэргэжлийн хэрэгслүүдийг ашиглаж эхэлсэн нь тогтоогджээ. Халдагчид интернэтэд ил задгай холбогдсон програмчлагддаг логик хянагчууд (PLC) руу албан ёсны харилцааны протоколуудаар холбогдож, системийн логикийг устгах, өөрчлөх, SCADA дэлгэцийн тоон утгыг сарниулах эрсдэлтэй үйлдлүүд хийж байна.\n\nЭнэхүү халдлагын дэд бүтэц нь Европын VPS серверүүдээр дамжин зохион байгуулагддаг бөгөөд тэд урьдчилан анхааруулга өгч, сэтгэл зүйн дайралтыг олон нийтийн сүлжээгээр давхар түгээдэг тактик баримталж байна. Аюулгүй байдлын шинжээчид чухал дэд бүтцийн байгууллагуудыг удирдлагын төхөөрөмжүүдээ интернэтэд шууд нээлттэй байлгахгүй байхыг сануулж байна.",
+ "published": "2026-12-03T05:44:47Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

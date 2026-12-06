@@ -1,0 +1,19 @@
+{
+ "id": "a56779e076a6c40a",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png",
+ "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+ "summary_en": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography. The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices: Domains hosted on Vercel already follow current TLS best practices using post-quantum cryptography by default Current Vercel runtimes already support post-quantum TLS for outgoing connections Still, preparation for a post-quantum…",
+ "lines": [],
+ "title_mn": "Vercel квантын дараах криптограф руу шилжих NSA-ийн зөвлөмжид хариу арга хэмжээ авчээ",
+ "summary_mn": "АНУ-ын NSA-аас квантын дараах криптограф руу шилжих зөвлөмж гаргасантай холбогдуулан Vercel систем дэх хамгаалалтуудаа танилцууллаа. Тус платформ хэрэглэгчийн вэбүүдэд X25519MLKEM768 алгоритмыг хэдийнэ анхдагчаар нэвтрүүлсэн бөгөөд OIDC токен болон сертификатуудаа үе шаттай шинэчилж байна.",
+ "body_mn": "АНУ-ын Үндэсний аюулгүй байдлын агентлаг (NSA) хиймэл оюуны математик болон криптографын чадамж эрчимтэй хөгжиж байгаатай холбогдуулан квантын дараах криптограф руу шилжих зөвлөмж гаргасан билээ. Үүний дагуу Vercel платформ өөрсдийн аюулгүй байдлын бэлтгэл ажлуудаа дэлгэрэнгүй тайлагналаа. Тус компани одоогийн байдлаар шууд аюул занал учраагүй ч урьдчилан сэргийлэх хамгаалалтуудыг бүрэн хэрэгжүүлж эхэлснээ мэдэгдэв.\n\nVercel дээр байршсан домэйнууд TLS 1.3 стандартыг голлон ашигладаг бөгөөд 2025 оны 11 дүгээр сараас эхлэн X25519MLKEM768 эрлийз алгоритмыг анхдагчаар идэвхжүүлсэн байна. Энэ нь уламжлалт болон квантын хамгаалалтыг хослуулсан тул орчин үеийн Chrome, Firefox, Safari хөтчүүдтэй шууд нийцэн ажилладаг. Түүнчлэн одоогийн RSA-2048 сертификатын түлхүүрүүдийг хугацаа нь дуусах үед илүү бат бөх ECDSA P-384 түлхүүр рүү автомат байдлаар сольж эхэлжээ.\n\nГадагш чиглэсэн сүлжээний холболтын хувьд Vercel дээрх Node.js-ийн бүх дэмжигдсэн хувилбарууд X25519MLKEM768 хамгаалалттай бөгөөд Python ажиллах орчинд ч квантын дараах шифрлэлтийг нэвтрүүлж байна. Хөгжүүлэгчдийн зүгээс гаднын API болон серверүүд нь квантын дараах TLS дэмждэг эсэхийг шалгах, мөн Node.js хувилбараа хамгийн сүүлийн хувилбар луу шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-03T05:00:00Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

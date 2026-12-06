@@ -1,0 +1,19 @@
+{
+ "id": "87e1aebeeeb96a38",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "WTVB",
+ "url": "https://wtvbam.com/2026/12/02/openai-spacex-reach-deal-to-bring-openai-models-to-grok-build/",
+ "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/03/2026-12-03T000408Z_1_LYNXMPEMB2007_RTROPTP_3_OPENAI-DATACENTERS-SB-ENERGY.JPG",
+ "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+ "summary_en": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models WTVB",
+ "lines": [],
+ "title_mn": "OpenAI компани SpaceX-ийн Grok Build хэрэгсэлд загваруудаа үргэлжлүүлэн нийлүүлэхээр болов",
+ "summary_mn": "OpenAI өмнө нь Cursor нэртэй байсан, өдгөө SpaceX-ийн эзэмшилд шилжсэн Grok Build хэрэгсэл рүү загваруудаа хаах шийдвэрээ цуцалж, шинэ гэрээ байгууллаа. Тохиролцооны хүрээнд тус платформд GPT-6, Astra болон Sol 6.2 зэрэг загварууд нээлттэй хэвээр байхаар боллоо.",
+ "body_mn": "OpenAI компани SpaceX-тэй шинэ тохиролцоонд хүрч, өмнө нь Cursor нэртэй байсан кодын засварлагч Grok Build-д өөрсдийн хиймэл оюуны загваруудыг үргэлжлүүлэн ашиглах боломжийг олгохоор боллоо. Мөн Astra зэрэг дэвшилтэт загваруудын хүртээмжийг хөгжүүлэгчдэд илүү өргөнөөр санал болгох юм.\n\nӨнгөрсөн наймдугаар сард OpenAI уг гэрээг цуцалж, 11 дүгээр сарын 12-ноор үйлчилгээг бүрэн зогсоохоо мэдэгдэж байсан юм. Тухайн үед тэд SpaceX-ийг өөрсдийн технологи, үйлчилгээний нөхцөлийг зохих журмын дагуу ашиглаж чадах эсэхэд эргэлзэж байсан ч шинэ хэлэлцээрийн хүрээнд аюулгүй байдлын шаардлагуудыг чангатгаснаар шийдвэрээ өөрчилжээ.\n\nШинэ гэрээний дагуу Grok Build платформ дээр OpenAI-ийн шинэ үеийн GPT-6 цуврал болон Sol 6.2 загваруудыг сонгон ашиглах боломж бүрдлээ. Элон Маск болон Сэм Альтман нарын хоорондох шүүхийн маргаан үргэлжилж байгаа ч хөгжүүлэгчдийн бүтээмжийн хэрэгсэлд хамтын ажиллагаагаа ийнхүү хадгалж үлдлээ.",
+ "published": "2026-12-03T05:18:58Z",
+ "added": "2026-12-06T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
