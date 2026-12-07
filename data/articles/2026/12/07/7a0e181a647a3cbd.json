@@ -1,0 +1,19 @@
+{
+ "id": "7a0e181a647a3cbd",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/hospital.jpg",
+ "title": "OpenEMR healthcare software bugs exploited for credential theft",
+ "summary_en": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+ "lines": [],
+ "title_mn": "OpenEMR эмнэлгийн программ хангамжийн сул талыг хакеруд ашиглаж эхэлжээ",
+ "summary_mn": "Нээлттэй эх сурвалжтай OpenEMR цахим эрүүл мэндийн бүртгэлийн систем дэх олон сул талууд олон нийтэд зарлагдсанаас хойш 24 цагийн дотор халдагчдын бай болжээ.",
+ "body_mn": "VulnCheck аюулгүй байдлын платформын мэдээлснээр, нээлттэй эх сурвалжтай OpenEMR систем дэх найман сул талыг хакеруд идэвхтэй ашиглаж эхэлсэн байна. Уг сул талууд олон нийтэд зарлагдсанаас хойшхи богино хугацаанд 1,000 гаруй халдлагын оролдлого бүртгэгджээ.\n\nOpenEMR программ хангамжийг дэлхий даяар 100,000 гаруй эмнэлэг, эрүүл мэндийн байгууллага өвчтөний мэдээлэл, цаг авах систем болон эмийн жор удирдахад ашигладаг бөгөөд 200 сая гаруй өчтөний мэдээллийг хариуцдаг байна. Халдагчид эдгээр сул талыг ашиглан итгэмжлэл хулгайлах болон PHP shell байрлуулах үйлдэл хийсэн бөгөөд зарим тохиолдолд SSH backdoor суурилуулсан байна.\n\nСудлаачид систем хэрэглэгчдийг нэн даруй 8.5.0 хувилбар руу шинэчлэх эсвэл интернэт хандалтыг түр хугацаанд хязгаарлахыг зөвлөж байна.",
+ "published": "2026-12-04T13:05:24Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

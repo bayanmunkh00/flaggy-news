@@ -1,0 +1,19 @@
+{
+ "id": "6dcd4befc65ad7fc",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
+ "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+ "summary_en": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+ "lines": [],
+ "title_mn": "ARTEX хэрэгсэл хаагдсан ч хор хохирол нь үргэлжилсээр байна",
+ "summary_mn": "AI суурьтай нэвтрэлт шалгах ARTEX хэрэгсэл GitHub-аас устгагдсан ч мөн чанарыг нь дуурайсан мянга мянган шинэ консолууд интернэтэд гарч иржээ. Судлаачид кибер халдлагад хиймэл оюун ухаан хэрхэн хурдацтай тархаж байгааг анхааруулж байна.",
+ "body_mn": "Хакердах зорилготой AI хэрэгсэл болох ARTEX-ийг бүтээгч нь уг кодыг хааж, GitHub-аас татан авсан ч уг хэрэгслийн тархалт зогссонгүй. Аюулгүй байдлын судлаачид уг код устахаас өмнө болон хойшхи хугацаанд интернэтэд ил гарсан ARTEX консолуудыг хянахад, нийт 8,427 консол бүртгэгдсэний дийлэнх нь уг кодыг олон нийтээс татсаны дараа гарч ирсэн байна.\n\nARTEX нь уг хэрэгслийг ашигладаг операторуудад веб консолоо өөрсдөө байршуулахыг шаарддаг бөгөөд ижил төстэй өөр хувилбарууд болон салбарын бусад хэрэгслүүд (PentAGI, Cairn гэх мэт) мөн адил загвараар тархаж байна. Хакерын бүлэглэлүүд уг хэрэгслүүдийг ашиглан миллион гаруй нэвтрэх оролдлого хийж, систем рүү нэвтрэх хурдаа эрс нэмэгдүүлжээ.\n\nМэргэжилтнүүд зөвхөн хаяг, IP блоклохоос илүүтэйгээр системийн бодит үйл ажиллагааг хянах, зан төлөвт суурилсан хамгаалалтыг сайжруулах шаардлагатайг сануулж байна.",
+ "published": "2026-12-04T11:01:47Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

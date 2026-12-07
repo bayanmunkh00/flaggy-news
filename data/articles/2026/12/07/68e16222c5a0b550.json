@@ -1,0 +1,19 @@
+{
+ "id": "68e16222c5a0b550",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+ "image": "https://image.theregister.com/261161.jpg?imageId=261161&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+ "summary_en": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions",
+ "lines": [],
+ "title_mn": "Европын цагдаа нар Conti, Trickbot бүлэглэлийн мөнгө угаах сүлжээг таслав",
+ "summary_mn": "Герман болон бусад Европын улсуудын хамтарсан ажиллагаагаар кибер гэмт хэрэгтнүүдийн ашиглаж байсан SEVA криптовалют угаах үйлчилгээг хааж, 4 хүнийг баривчилжээ.",
+ "body_mn": "Герман болон Европын холбооны хууль сахиулах байгууллагууд хамтран Орос хэлтэй кибер гэмт хэрэгтнүүдийн голчлон ашигладаг байсан SEVA криптовалют мөнгө угаах үйлчилгээний дэд бүтцийг устгаж, дөрвөн хүнийг саатууллаа. Уг үйлчилгээг Conti, Rhysida, Trickbot зэрэг алдартай ransomware бүлэглэлүүд мөнгөө угаахад ашигладаг байжээ.\n\nMөрдөн байцаалтын явцаар SEVA нь 2015 оноос хойш олон тэрбум долларын гүйлгээ хийсэн байж болзошгүй бөгөөд зөвхөн Bitcoin-оор л гэхэд 620 сая долларын эргэлт хийсэн нь тогтоогджээ. Цагдаа нар 270 сая еврогоос дээш үнэ бүхий хөрөнгийг хураан авчээ.\n\nСерби улсын нийслэл Белград хотод уг сүлжээг удирдаж байсан гэх Оросын хоёр иргэнийг баривчилсан бол Чех болон бусад улсад мөн холбогдох этгээдүүдийг саатуулсан байна. Мөрдөгчид хураан авсан 12 сая хувийн мессеж болон санхүүгийн баримтуудад үндэслэн цаашид нэмэлт баривчилгаанууд хийгдэнэ гэж мэдэгдлээ.",
+ "published": "2026-12-04T12:29:00Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

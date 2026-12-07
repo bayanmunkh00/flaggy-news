@@ -1,0 +1,19 @@
+{
+ "id": "b28747164e9327a5",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
+ "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+ "summary_en": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+ "lines": [],
+ "title_mn": "GitHub дээр Хятад гаралтай хакеруудын 80 мянга гаруй команд илэрчээ",
+ "summary_mn": "Operation ShadowCloud нэртэй кибер тагнуулын кампанит ажлын хүрээнд Хятад хэлтэй хакерууд GitHub-ийг команд удирдлагын (C2) зорилгоор ашиглаж, 80 мянга гаруй команд илгээсэн болохыг тогтоожээ.",
+ "body_mn": "Apiiro компаниас гаргасан шинэ тайланд дурдсанаар, Ази болон Африк тивийн засгийн газрын салбаруудыг байгласан Operation ShadowCloud кибер халдлагын үеэр GitHub ашиглан команд дамжуулж байсныг илрүүлжээ. GitDoor болон GraphDoor зэрэг ар талын хаалга (backdoor)-уудыг ашигласан уг кампанит ажил нь хоёр гаруй жилийн турш үргэлжилсэн байна.\n\nШинжилгээгээр 104 операторын сангуудаас нийт 80,409 тагнуулын команд илэрсэн байна. Хакерууд засгийн газар, дипломат алба, цэрэг армийн мэдээллүүдээс гадна LINE, Signal, Telegram, WhatsApp зэрэг мессеж програмын датаг голчлон сонирхжээ. Халдлагад өртсөн улс орнуудын тоонд АНУ, Филиппин, Тайвань болон бусад 23 орны нэр багтсан байна.\n\nМөрдөн байцаалтын явцад хакерууд олон тооны Windows програмууд болон кэрнэл эксплойтуудыг байршуулж байсан нь тогтоогдсон байна. Түүнчлэн GitHub-ийн аюулгүй байдлын хязгаарлалтаас зайлсхийхийн тулд GitLab рүү шилжих бэлтгэл хийж байж болзошгүй шинж тэмдэг илэржээ.",
+ "published": "2026-12-04T12:02:04Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

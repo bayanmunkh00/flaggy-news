@@ -1,0 +1,19 @@
+{
+ "id": "51f8b7560fc9c1e3",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "MarkTechPost",
+ "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+ "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-5-scaled.png",
+ "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+ "summary_en": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context MarkTechPost",
+ "lines": [],
+ "title_mn": "Alibaba Qwen4-35B-A3B загварыг нээлттэй болголоо",
+ "summary_mn": "Alibaba компани Qwen4 семейний анхны нээлттэй жинтэй MoE загвар болох Qwen4-35B-A3B-г гаргалаа. Энэхүү загвар нь 1 сая токений контекстийг дэмжиж, текст, зуун, видео боловсруулах чадвартай.",
+ "body_mn": "Alibaba-гийн Qwen баг Qwen4 архитектурт суурилсан анхны open-weight загвар болох Qwen4-35B-A3B-г олон нийтэд танилцууллаа. Загварын жинг Hugging Face болон ModelScope дээр Apache 2.0 лицензтэйгээр байршуулжээ.\n\nЭнэхүү шинэ Mixture-of-Experts (MoE) загвар нь токен тутамд ойролцоогоор 3 тэрбум параметрийг идэвхжүүлдэг бөгөөд текст, зураг, видео оролтыг хүлээн авч текст үүсгэх чадвартай. Түүнчлэн 1,048,576 токений урт контекстийг уугуул байдлаар дэмждэг нь урт баримт бичиг болон байгууллагын мэдээллийн сантай ажиллахад илүү тохиромжтой болгож байна.\n\nЗагвар нь 4 түвшний сэтгэн бодох чадвартай бөгөөд хөгжүүлэгчид Transformers, vLLM, Ollama зэрэг олон төрлийн хэрэгслүүдээр дамжуулан шууд ашиглах боломжтой юм.",
+ "published": "2026-12-04T10:50:28Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

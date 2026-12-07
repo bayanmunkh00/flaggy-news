@@ -1,0 +1,19 @@
+{
+ "id": "2688ff6b01a71ec0",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "TestingCatalog AI News",
+ "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
+ "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/New-session-Claude-12-04-2026_02_34_PM.jpg",
+ "title": "Anthropic rolling out a new look for Claude on the web",
+ "summary_en": "Anthropic rolling out a new look for Claude on the web TestingCatalog AI News",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude вэб хувилбарын шинэ загварыг туршиж байна",
+ "summary_mn": "Anthropic компани Claude хиймэл оюуны вэб интерфейст зориулсан шинэ загварыг туршилтын журмаар гаргалаа. Шинэчлэлтээр хажуугийн цэс болон чатын зохион байгуулалт илүү боловсронгуй болсон байна.",
+ "body_mn": "Anthropic компани Claude хиймэл оюуны вэб хувилбарт зориулсан шинэ загварын интерфейсийг хэрэглэгчдэд санал болгож эхэлжээ. Хэрэглэгчид шинэ харагдах байдлыг туршиж үзэх эсвэл хуучин хэлбэр рүүгээ буцах боломжтой бөгөөд тохиргоог тухайн хэрэглэгчийн бүртгэлд хадгалдаг байна.\n\nМобайл аппликэйшний шинэчлэлийн дараа хийгдэж буй энэхүү вэб интерфэйсийн өөрчлөлт нь годуу хажуугийн цэс болон навигацийн хэсэгт түлхүү төвлөрчээ. Тодруулбал, хэрэглэгчид чатуудаа Work, Saved for later, Ideas and Personal зэргээр хэсэгчлэн бүлэглэх боломжтой болсон бөгөөд чухал зүйлсийг дээд хэсэгт тогтоох боломжтой.\n\nТүүнчлэн Library, Projects, Explore зэрэг хэсгүүдийн байршил шинэчлэгдэж, олон тооны чат зэрэг ашигладаг хэрэглэгчдэд илүү хялбар байдлаар зохион байгуулагдсан байна. Шинэ интерфейсийг хэрхэн ашиглах талаарх зааварчилгааг хэрэглэгчид нэвтрэх үедээ харах боломжтой.",
+ "published": "2026-12-04T13:55:13Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

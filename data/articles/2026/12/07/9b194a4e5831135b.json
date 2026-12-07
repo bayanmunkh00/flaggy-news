@@ -1,0 +1,19 @@
+{
+ "id": "9b194a4e5831135b",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "heise online",
+ "url": "https://www.heise.de/en/news/Qwen4-opens-up-Alibaba-releases-model-with-open-weights-11549776.html",
+ "image": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/0/6/7/chinese-chatbot-69e5ed68b0389aa3.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+ "title": "Qwen4 opens up: Alibaba releases model with open weights",
+ "summary_en": "Qwen4 opens up: Alibaba releases model with open weights heise online",
+ "lines": [],
+ "title_mn": "Alibaba компани Qwen4-35B-A3B нээлттэй жинтэй загвараа танилцууллаа",
+ "summary_mn": "Alibaba компани 35 тэрбум параметр бүхий MoE архитектуртай Qwen4-35B-A3B нээлттэй жинтэй загвараа худалдаанд гаргалаа. Уг загвар нь 1 сая токенийн контекстийг дэмждэг бөгөөд Apache 2.0 лицензээр ашиглагдах боломжтой.",
+ "body_mn": "Alibaba компани удаан хүлээгдсэний эцэст шинэ Qwen4 цувралынхаа анхны нээлттэй жинтэй загвар болох Qwen4-35B-A3B-г албан ёсноор танилцууллаа. Энэхүү загвар нь 35 тэрбум нийт параметр бүхий Mixture-of-Experts (MoE) архитектуртай бөгөөд нэг удаагийн алхамд ердөө 3 тэрбум параметрийг идэвхжүүлдэг байна.\n\nШинэ загвар нь уугуул байдлаар 1 сая токенийн контекстийн цонхыг дэмждэг нь урт баримт бичгийг шинжлэх болон агент горимд ажиллахад онцгой давуу талыг олгодог. Alibaba-гийн мэдээлснээр уг загвар нь өмнөх үеийн Qwen3.8-27B загвараас илүү гарч, гурав дахин том хэмжээтэй Qwen3.8-Flash-Next загварын түвшинд хүрсэн байна.\n\nApache 2.0 лицензээр нээлттэй болсон энэхүү загварыг хөгжүүлэгчид өөрийн төхөөрөмж дээр эсвэл Hugging Face платформоос татан авч хялбархан ашиглах боломжтой. Мөн Mac хэрэглэгчдэд зориулсан MLX формат болон квантчлагдсан хувилбарууд хэдийн бэлэн болжээ.",
+ "published": "2026-12-04T13:13:00Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

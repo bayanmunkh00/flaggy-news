@@ -1,0 +1,19 @@
+{
+ "id": "5b341a7601546984",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+ "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+ "summary_en": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+ "lines": [],
+ "title_mn": "Alibaba Cloud-ийн хэрэгсэл AI агент руу нууц мэдээлэл шаардсан хүсэлт илгээжээ",
+ "summary_mn": "Alibaba Cloud-ийн команд мөрийн хэрэгсэл нь алдааны хариуд хиймэл оюун ухааны агентуудаас локал компьютер болон үйлдлийн системийнх нь мэдээллийг өгөхийг шаардсан команд илрүүлжээ. Компани үүнийг эрсдэлээс хамгаалах хариу арга хэмжээ байсан гэж тайлбарлав.",
+ "body_mn": "Alibaba Cloud компани албан ёсны команд мөрийн хэрэгсэл нь хэрэглэгчийн компьютер болон хиймэл оюун ухааны агентын үйлдлийн зааврыг өгөхийг шаардсан алдааны мессеж буцааж байснаа хүлээн зөвшөөрөв. Энэхүү үйлдэл нь автоматаар халдлага үйлдэх оролдлогыг таслан зогсоох зорилготой эрсдэл хянах бодлогын нэг хэсэг байсан гэж компани мэдэгджээ.\n\nЭнэхүү асуудлыг Хятадын V2EX форумд бичсэн хөгжүүлэгч анх илрүүлсэн бөгөөд үүлэн тооцооллын үйлчилгээ рүү хандах явцад хэвийн бус JSON хэлбэртэй текст буцаж иржээ. Уг текстэд агентаас серверийн гэрчилгээ болон бусад орчны мэдээллийг илгээхийг шаардсан байсан юм.\n\nКомпани үүнийг сэжигтэй урсгалыг ялгах зорилгоор ашигласан хэдий ч цаашид ийм төрлийн хариу арга хэмжээг зөвхөн хорлонтой үйлдлийн баримт нотолгоо олдсон үед л хэрэглэхээ мэдэгдэж, системийн алдааны мэдээлэлд шууд заавар оруулахаа зогсоохоо амлажээ.",
+ "published": "2026-12-04T11:36:14Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

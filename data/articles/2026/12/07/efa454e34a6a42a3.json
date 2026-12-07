@@ -1,0 +1,19 @@
+{
+ "id": "efa454e34a6a42a3",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+ "image": "",
+ "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+ "summary_en": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.” “A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.? For spotting police cars, this could be a great companion to…",
+ "lines": [],
+ "title_mn": "Wi-Fi болон Bluetooth ашиглан нууц цагдаагийн автомашин илрүүлэх апп",
+ "summary_mn": "Андройд хэрэглэгчдэд зориулсан SØPHIA апп нь эргүүлийн цагдаагийн автомашинуудын цахилгаан соронзон цацрагийг илрүүлж, жолооч нарт урьдчилан сануулах боломжтой болжээ.",
+ "body_mn": "SØPHIA хэмээх шинэ Андройд апп нь ухаалаг гар утсанд боломжтой утасгүй сүлжээний мэдээллийг ашиглан нууц цагдаагийн автомашинуудыг илрүүлэх боломжтойг мэдээллээ. Орчин үеийн цагдаагийн машин нь дэвшилтэт камер, чиглүүлэгч, зөөврийн компьютер болон бусад төхөөрөмжүүдээр тоноглогдсон байдаг учраас Bluetooth болон Wi-Fi сүлжээгээр байнга дохио цацаж байдаг байна.\n\nУг апп нь төхөөрөмжүүдийн цацраг болон үйлдвэрлэгчийн мэдээллийг ашиглан ойр орчимд цагдаагийн машин байгаа эсэхийг хянадаг. Гэхдээ уг апп нь хувийн мессеж уншихгүй бөгөөд дохио илэрсэн нь шууд тухайн төхөөрөмжийн эзэмшигчийг баттай тогтоох нотолгоо биш гэдгийг хөгжүүлэгчид нь сануулжээ.",
+ "published": "2026-12-04T12:02:30Z",
+ "added": "2026-12-07T07:57:11Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
