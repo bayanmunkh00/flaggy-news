@@ -1,0 +1,19 @@
+{
+ "id": "007148da0fadc07f",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1Oq6gsJHPYRDYbUP3eJmwk/5bec679412a119876c2c964d1a4da038/image__85_.png",
+ "title": "Elastic build machines can now select a 14 vCPU machine",
+ "summary_en": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types . Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and cost. No action is required. This size is automatically considered in your project's next Elastic decision. Build CPU-minute pricing is unchanged, starting at $0.0035 per CPU minute. Learn more in the build machines documentation . Read more",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-04T18:00:00Z",
+ "added": "2026-12-07T16:00:58Z",
+ "ai": "",
+ "score": null
+}
