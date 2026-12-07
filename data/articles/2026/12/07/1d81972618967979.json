@@ -1,0 +1,19 @@
+{
+ "id": "1d81972618967979",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+ "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+ "summary_en": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+ "lines": [],
+ "title_mn": "Zimbra системд нууц үг солисон ч шуудангийн хаягт хандах эрх үлдэх ноцтой эмзэг байдал илэржээ",
+ "summary_mn": "Zimbra Collaboration Suite платформд хэрэглэгч нууц үгээ солисон ч халдлагад өртсөн шуудангийн хаяг руу хандах эрх хэвээр үлдэх аюултай сул тал илэрлээ. Судлаачид уг тайланг танилцуулсан бөгөөд одоогоор зарим эмзэг байдалд албан ёсны засвар гаргаагүй байна.",
+ "body_mn": "Zimbra Collaboration Suite буюу цахим шуудан, хуанлийн системд халдлагад өртсөн шуудангийн хаягийн нууц үгийг өөрчилсөн ч этгээдүүд хандах эрхээ хадгалсаар байх боломжтой ноцтой эмзэг байдал илэрснийг Rapid7 компанийн судлаачид мэдээллээ.\n\nУг арга нь loginAs гэсэн эрхийг ашигладаг бөгөөд нэг бүртгэл нь өөрийн итгэмжлэлийг ашиглан бусад хэрэглэгчийн шуудангийн хайрцгийг нээх боломжийг олгодог байна. Үүний үр дүнд хэрэглэгч нууц үгээ сольж, сессээ цуцалсан ч халдлага үргэлжилсээр байх эрсдэлтэй аж.\n\nZimbra компани зарим шинэчлэлтүүдийг гаргасан хэдий ч судалгаанд дурдсан олон эмзэг байдалд бүрэн засвар хийгдээгүй байна. Ялангуяа XSS буюу скрипт таслах халдлагууд болон тодорхой CVE дугаартай сул талууд нь хэрэглэгчдийн аюулгүй байдалд томоохон эрсдэл учруулж байгаа тул холбогдох арга хэмжээг яаралтай авахыг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-04T07:26:58Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "67db35caaadf9a18",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+ "image": "https://opengraph.githubassets.com/751b7cb9e276564dd94e956497978a4b3fca43c830a5a7dfdad2b8030ea56a72/ollama/ollama/releases/tag/v0.40.21",
+ "title": "ollama v0.40.21",
+ "summary_en": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors @mintlify [bot] made their first contribution in #20125 @sarahwu185 made their first contribution in #20138 Full Changelog : v0.40.20...v0.40.21-rc0",
+ "lines": [],
+ "title_mn": "Ollama v0.40.21 хувилбар гарч, Qwen4-35B-A3B загварыг дэмждэг боллоо",
+ "summary_mn": "Ollama хэрэгслийн шинэ v0.40.21 хувилбар гарч, Alibaba-гийн шинэ Qwen4-35B-A3B загварыг дэмжих боломжтой боллоо. Мөн CUDA хувилбарын бүтэц болон бусад сайжруулалтуудыг багтаасан байна.",
+ "body_mn": "Ollama төсөл v0.40.21 шинэ хувилбараа гаргалаа. Энэхүү шинэчлэлтээр Alibaba-гийн саяхан танилцуулсан Qwen4-35B-A3B нээлттэй хиймэл оюун ухааны загварыг системд нэгтгэж, албан ёсоор дэмждэг болсон байна.\n\nШинэ хувилбарт build процессод cuda woa preset-д sm120 нэмэх болон llama.cpp санд хувилбарын шинэчлэлт хийх зэрэг техникийн өөрчлөлтүүд багтжээ. Мөн мэдээллийн санд лицензийн талбарыг баримтжуулах ажил хийгдсэн бөгөөд шинэ хөгжүүлэгчид хувь нэмрээ оруулсан байна.\n\nЭнэхүү шинэ хувилбар нь хөгжүүлэгчдэд орон нутгийн орчинд шинэ загваруудыг илүү хялбар ажиллуулах, турших боломжийг бүрдүүлж байгаагаараа ач холбогдолтой юм.",
+ "published": "2026-12-04T05:22:25Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

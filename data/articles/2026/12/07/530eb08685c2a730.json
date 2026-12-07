@@ -1,0 +1,19 @@
+{
+ "id": "530eb08685c2a730",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Pandaily",
+ "url": "https://pandaily.com/alibaba-qwen-research-model-system-opens-scientists",
+ "image": "https://cms-image.pandaily.com/1/research_llm_9583c09bff.png",
+ "title": "Alibaba Opens a Qwen-Based Research Model System to Global Scientists",
+ "summary_en": "Alibaba Opens a Qwen-Based Research Model System to Global Scientists Pandaily",
+ "lines": [],
+ "title_mn": "Alibaba компани Qwen суурьтай шинжлэх ухааны судалгааны загварыг нээлттэй болголоо",
+ "summary_mn": "Alibaba компани Qwen загварт суурилсан шинжлэх ухааны судалгааны загварын системийг дэлхийн эрдэмтэн судлаачдад нээлттэй болгож байгаагаа зарлав. Судлагчид уг системийг ашиглан төрөл бүрийн судалгаа шинжилгээ хийх боломжтой болж байна.",
+ "body_mn": "Alibaba компани Qwen загварт суурилсан шинжлэх ухааны судалгааны загварын системийг дэлхий даяарх эрдэмтэд, судлаачдад нээлттэй болгож байна. Xinhua агентлагийн мэдээлснээр, уг санаачилга нь судлаачдыг гол цөмд байлгаж, тэдний бүтээмжийг нэмэгдүүлэх зорилготой аж.\n\nЭнэхүү алхам нь Хятадын технологийн аварга компаниудын хувьд хиймэл оюун ухааны нээлттэй экосистемийг өргөжүүлэх, олон улсын шинжлэх ухааны хамтын ажиллагааг дэмжих томоохон алхам болж байна. Судлаачид Qwen загварын дэвшилтэт боломжуудыг ашиглан шинжлэх ухааны нарийн төвөгтэй тооцоолол болон өгөгдлийн шинжилгээг илүү хурдан хийх боломж бүрдэж байна.",
+ "published": "2026-12-04T06:55:04Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ecab3a88a5b8652d",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "The Decoder",
+ "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+ "image": "https://the-decoder.com/wp-content/uploads/2026/08/qwenlogo.png",
+ "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+ "summary_en": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
+ "lines": [],
+ "title_mn": "Alibaba компани шинэ Qwen4-35B-A3B загвараа танилцууллаа",
+ "summary_mn": "Qwen компани агент маягийн урт хугацааны даалгаварт зориулсан Qwen4-35B-A3B нээлттэй хиймэл оюун ухааны загварыг гаргалаа. Уг загвар нь өмнөх хувилбараасаа даруй 6 дахин хямд буюу нэг даалгавар нь 0.55 ам доллар болжээ.",
+ "body_mn": "Qwen компани агент маягийн урт хугацааны даалгаварт зориулсан шинэ Qwen4-35B-A3B нээлттэй хиймэл оюун ухааны загвараа танилцууллаа. Энэхүү загвар нь 35 тэрбум параметр бүгээс ердөө 3 тэрбумыг нь идэвхжүүлдэг архитектуртай бөгөөд 1 сая хүртэлх токен оролтыг дэмжих чадвартай юм. Ингэснээр фронтэнд, 3D загварчлал болон тоглоом хөгжүүлэлтийн ажлуудыг илүү хурдан гүйцэтгэх боломжтой болжээ.\n\nArtificial Analysis байгууллагын мэдээлснээр уг загвар нь 150 тэрбум параметр хүртэлх ангилалдаа хамгийн хүчтэй нь болж, Intelligence Index үнэлгээгээр 25 оноо авсан байна. Энэ нь Inkling 2 Mini болон Nanbeige4.3-33B зэрэг ижил төстэй хэмжээтэй загваруудаас дээгүүр үзүүлэлт юм.\n\nҮнийн хувьд нэг даалгаврыг гүйцэтгэхэд 0.55 ам доллар зарцуулж байгаа нь өмнөх Qwen3.8-27B загвараас (3.53 ам доллар) даруй 6 дахин хямд болсныг харуулж байна. Шинэ загварын жинг Apache 2.0 лицензээр гаргасан бөгөөд Ollama, vLLM, SGLang зэрэг хэрэгслүүдээр дамжуулан дотоод орчинд ажиллуулах боломжтой ажээ.",
+ "published": "2026-12-04T10:17:36Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

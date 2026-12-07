@@ -1,0 +1,19 @@
+{
+ "id": "7dc9a163ecc1c162",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+ "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+ "lines": [],
+ "title_mn": "Acronis Backup-ийн cPanel болон Plesk-д зориулсан залгуурт CVE-2026-87887 ноцтой эмзэг илэрчээ",
+ "summary_mn": "CISA байгууллага Acronis Backup-ийн cPanel, WHM болон Plesk-д зориулсан залгуурын эмзэг байдлыг ашиглаж буйг анхааруулж КEV каталогт нэмлээ. CVE-2026-87887 дугаартай уг алдаа нь мэдээлэл алдагдахад хүргэх аюултай бөгөөд холбогдох байгууллагуудад засвар хийх хугацаа тогтоожээ.",
+ "body_mn": "Америкийн Нэгдсэн Улсын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг (CISA) пүрэв гарагт Acronis Backup-ийн cPanel, WebHost Manager (WHM) болон Plesk-д зориулсан залгуурт илэрсэн өндөр эрсдэлтэй сул талыг Идэвхтэй ашиглагдсан эмзэг байдлын (KEV) жагсаалтад орууллаа. Уг эмзэг байдал нь зөвшөөрлийн алдаанаас үүдэн нууц мэдээлэл задрах эрсдэлтэй бөгөөд CVSS үнэлгээ нь 7.5 байна.\n\nЭнэхүү сул тал нь Acronis Backup plugin зарим хувилбаруудад нөлөөлж байгаа бөгөөд 1.9.4 хувилбарыг ашиглаж буй хэрэглэгчдэд албан ёсны шинэчлэлт гартлаа 1.9.3 хувилбар руу буцаахыг зөвлөж байна. Компанийн зүгээс уг эмзэг байдлыг бодит халдлагад ашигласан тохиолдлууд цөөн хэдэн зорилтот системд илэрснийг мэдэгдсэн хэдий ч дэлгэрэнгүй мэдээлэл өгөөгүй байна.\n\nХолбогдох холбооны болон төрийн байгууллагуудад энэхүү алдааг засварлах арга хэмжээг 2026 оны 12 дугаар сарын 17-ны өдрийн дотор багтаан авахыг үүрэг болгожээ. Энэ нь тус бүтээгдэхүүнд илэрч, бодит халдлагад ашиглагдаж буй хоёр дахь тохиолдол болж байна.",
+ "published": "2026-12-04T04:19:14Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

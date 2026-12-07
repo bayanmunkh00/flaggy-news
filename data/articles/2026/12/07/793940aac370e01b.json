@@ -1,0 +1,19 @@
+{
+ "id": "793940aac370e01b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
+ "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+ "summary_en": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+ "lines": [],
+ "title_mn": "Их Британи эмнэлэг, сургууль болон дэд бүтцийн байгууллагуудад ransom төлөхийг хориглоно",
+ "summary_mn": "Их Британийн засгийн газар кибер гэмт хэрэгтэй тэмцэх зорилгоор эмнэлэг, сургууль болон дэд бүтцийн чухал байгууллагуудад барьцааны мөнгө (ransomware) төлөхийг хориглохоор төлөвлөжээ. Мөн дунд, томоохон аж ахуйн нэгжүүдэд халдлагын тухай заавал мэдэгдэх үүрэг хүлээлгэх аж.",
+ "body_mn": "Их Британийн засгийн газар кибер гэмт хэрэгтэй тэмцэх, гэмт этгээдүүдийн санхүүгийн эх үүсвэрийг таслах зорилгоор төрийн болон дэд бүтцийн чухал байгууллагуудад барьцааны мөнгө төлөхийг хуулиар хориглох төлөвлөгөө зарлалаа.\n\nЭнэ сард зарлагдахаар төлөвлөгдсөн Үндэсний кибер үйл ажиллагааны төлөвлөгөөний хүрээнд эмнэлэг, орон нутгийн зөвлөлүүд болон сургуулиуд халдлагад өртсөн үедээ барьцааны мөнгө төлөхийг хориглох юм. Түүнчлэн дунд болон том хэмжээний хувийн хэвшлийн байгууллагууд кибер халдлага илэрсэн тохиолдолд 72 цагийн дотор мэдээлэх, 28 хоногийн дотор нарийвчилсан тайлан гаргах үүрэг хүлээх аж.\n\nЭнэхүү бодлогыг хэрэгжүүлэхэд жижиг, дунд бизнесүүдэд зориулсан 90 сая фунт стерлингийн хөрөнгө оруулалт хийхээр төлөвлөжээ. Их Британид кибер халдлагын улмаас жил бүр бараг 15 тэрбум фунт стерлингийн хохирол учирдаг судалгаа байдаг бөгөөд шинэ арга хэмжээ нь улс орны кибер аюулгүй байдлыг эрс сайжруулах зорилготой юм.",
+ "published": "2026-12-04T07:08:57Z",
+ "added": "2026-12-07T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
