@@ -1,0 +1,19 @@
+{
+ "id": "c35a2012f81e6001",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1700/state.png",
+ "title": "The State of Cybersecurity in the Age of AI",
+ "summary_en": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+ "lines": [],
+ "title_mn": "Хиймэл оюун ухааны эрин үе дэх кибер аюулгүй байдлын төлөв",
+ "summary_mn": "Үүлэн орчин болон хиймэл оюун ухааны агентууд хөгжихийн хэрээр байгууллагын аюулгүй байдлын цар хүрээ өргөжиж, хамгаалалтын шинэ арга барил шаардагдаж байна.",
+ "body_mn": "Технологийн дэвшил, ялангуяа хиймэл оюун ухааны агентуудын тархалт нь байгууллагуудын аюулгүй байдлын удирдлагад цоо шинэ сорилтуудыг авчирч байна. Системүүд хоорондоо холбогдож, бие даасан шийдвэр гаргах болсноор эмзэг цэгүүд болон таних тэмдгийн удирдлагын асуудал хурцаар тавигдаж байна.\n\nТайланд дурдсанаар, кибер аюулгүй байдлын салбар формаль баталгаажуулалт, автоматжуулсан аюулын илрүүлэлт болон хиймэл оюун ухааны засаглалыг сайжруулахад анхаарлаа хандуулж байна. AI агентуудын гүйцэтгэх үйлдэл бүрийг бодит цаг хугацаанд хянаж, хариуцлагажуулах нь чухал юм.\n\nБайгууллагууд зөвхөн хиймэл оюун ухаан ашиглаад зогсохгүй, түүний үйл ажиллагаанд итгэх итгэлцлийг бий болгох замаар аюулгүй байдлаа бэхжүүлэх шаардлагатай байгаа аж.",
+ "published": "2026-12-05T11:16:48Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

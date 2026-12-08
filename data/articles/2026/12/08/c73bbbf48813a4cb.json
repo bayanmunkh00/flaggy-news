@@ -1,0 +1,19 @@
+{
+ "id": "c73bbbf48813a4cb",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+ "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+ "summary_en": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+ "lines": [],
+ "title_mn": "Хакерууд Veeam болон OpenEMR сул талуудыг идэвхтэй ашиглаж байна",
+ "summary_mn": "Канадын Кибер аюулгүй байдлын төв Veeam болон OpenEMR системүүдийн эмзэг байдлыг хакерууд кибер халдлагад ашиглаж байгааг анхаарууллаа.",
+ "body_mn": "Канадын Кибер аюулгүй байдлын төвөөс гаргасан сэрэмжлүүлгээр, Veeam Service Provider Console-ийн өмнө нь засварлагдсан хоёр ч чухал сул тал (CVE-2026-58072, CVE-2026-58073) бодит халдлагад идэвхтэй ашиглагдаж эхэлжээ. Эдгээр эмзэг байдлууд нь Европын холбооны мэдэгдэж буй ашиглагдсан эмзэг байдлуудын каталогид бүртгэгдсэн байна.\n\nҮүний зэрэгцээ, OpenEMR эрүүл мэндийн программ хангамжийн олон тооны сул талуудыг ашиглан хакерууд мэдээллийн сангийн нууц үг хулгайлах, вэб шэл байрлуулах болон системд алсын зайнаас нэвтрэх SSH хаалга үүсгэх оролдлогууд хийсэн болохыг VulnCheck судалгааны баг илрүүлжээ. Хакерууд олон үе шаттай халдлагын хэрэгслүүдийг ашигласан байна.\n\nМэргэжилтнүүд хэрэглэгчдэд системийг яаралтай шинэчлэх, интернетэд шууд холбогдох хандалтыг хязгаарлах, мөн сэжигтэй шэл болон SSH түлхүүрүүд байгаа эсэхийг шалгахыг зөвлөж байна.",
+ "published": "2026-12-05T11:04:59Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

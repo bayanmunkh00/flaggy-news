@@ -1,0 +1,19 @@
+{
+ "id": "4ee5c50e2b361485",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+ "image": "",
+ "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+ "summary_en": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+ "lines": [],
+ "title_mn": "Google Research: 1024-битийн RSA түлхүүрийг эвдэх шинэ аргууд",
+ "summary_mn": "Google Research-ийн судлаачид 1024-битийн RSA гарын үсгийг хуурамчаар үйлдэх болон багц факторинг хийх зардлыг эрс бууруулах хоёр үр дүнг танилцууллаа.",
+ "body_mn": "Google Research-ийн лабораტორიоос 1024-битийн RSA шифрлэлттэй холбоотой хоёр шинэ судалгааны үр дүнг олон нийтэд зарлалаа. Эдгээр нь 1024-битийн RSA гарын үсгийг бага зардлаар хуурамчаар үйлдэх болон RSA модульуудыг багц хэлбэрээр хүчин зүйлд задалж тооцоолох зардлыг мэдэгдэхүйц бууруулах боломжтойг харуулжээ.\n\nСудлаачдын үзүүлж буйгаар тодорхой нөхцөлд RSA модульуудын багц факторингын өртгийг нэг модулийг задалсны 1.7 хувь буюу даруй 60 дахин бага зардал гаргахаар хэмжээнд хүртэл бууруулах боломжтой аж. Гэсэн хэдий ч энэ нь одоогийн байдлаар бүрэн хянагдаж баталгаажаагүй байгаа бөгөөд 1024-битийн RSA стандартыг ашиглаж буй системүүдэд анхааруулга болж байна.\n\nЭнэхүү ололт нь криптографийн аюулгүй байдал, ялангуяа квантын өмнөх үеийн алгоритмуудын шилжилт хөдөлгөөнийг эрчимжүүлэх шаардлагатайг дахин сануулж байна. Мэргэжилтнүүд хуучирсан криптографийн протоколуудаас татгалзаж, илүү найдвартай систем рүү шилжихийг зөвлөж байна.",
+ "published": "2026-12-04T22:03:12Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

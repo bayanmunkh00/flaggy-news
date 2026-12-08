@@ -1,0 +1,19 @@
+{
+ "id": "400e7dc88988082e",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+ "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+ "summary_en": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+ "lines": [],
+ "title_mn": "Google Chrome 2027 оны 3 дугаар сараас P-256 CA түлхүүрүүдийг хүлээн зөвшөөрөхгүй",
+ "summary_mn": "Google Chrome браузер криптографийн аюулгүй байдлыг хангах зорилгоор 2027 оны 3 дугаар сарын 15-наас эхлэн ECDSA P-256 гэрчилгээ олгогчдын түлхүүрийг блоклоно.",
+ "body_mn": "Google компани криптографийн салбарт гарч буй шинэ эрсдэлүүд болон АНУ-ын засгийн газрын сэрэмжлүүлгийн дагуу Chrome браузерийн аюулгүй байдлын бодлогоо чангатгахаа зарлалаа. Тодруулбал, 2027 оны 3 дугаар сарын 15-наас эхлэн гэрчилгээний сүлжээндээ ECDSA P-256 (secp256r1) түлхүүр ашигладаг гэрчилгээ олгогчдын (CA) сайтуудыг итгэмжлэгдээгүй гэж үзэж, хэрэглэгчдэд бүтэн хуудасны анхааруулга харуулах ажээ.\n\nЭнэхүү өөрчлөлт нь вэб сайтын өөрийн гэрчилгээний түлхүүрт бус, харин уг гэрчилгээг олгосон газрын түлхүүрийн гинжин хэлхээнд хамаарах юм. Шинэ шаардлагын дагуу нөлөөлөлд өртсөн сайтууд хугацаанаас өмнө гэрчилгээгээ шинэчилж, өөр алгоритм руу шилжих шаардлагатай байна.\n\nСудалгаагаар өнгөрсөн сард шинээр олгогдсон TLS гэрчилгээний мэдэгдэхүйц хувь нь P-256 түлхүүр бүхий олгогчдоор дамжсан болох нь тогтоогджээ. Google Trust Services зэрэг томоохон олгогчид аль хэдийнэ шинэ стандарт руу шилжих ажлыг эхлүүлсэн бөгөөд вэб сайт болон үйлчилгээ эрхлэгчдэд гэрчилгээний гинжин хэлхээгээ нягтлахыг зөвлөж байна.",
+ "published": "2026-12-05T11:17:01Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

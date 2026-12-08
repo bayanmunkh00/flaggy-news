@@ -1,0 +1,19 @@
+{
+ "id": "94e9de71ee04d29f",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "MLQ.ai",
+ "url": "https://mlq.ai/news/bytedances-seed-tts-30-edges-alibabas-qwen-for-no-1-in-a-voice-arena/",
+ "image": "",
+ "title": "ByteDance's Seed TTS 3.0 edges Alibaba's Qwen for No. 1 in a voice arena",
+ "summary_en": "ByteDance's Seed TTS 3.0 edges Alibaba's Qwen for No. 1 in a voice arena MLQ.ai",
+ "lines": [],
+ "title_mn": "ByteDance-ийн Seed TTS 3.0 дуу хоолойн загваруудын жагсаалтыг тэргүүллээ",
+ "summary_mn": "ByteDance компанийн Seed TTS 3.0 дуу хоолой үүсгэх загвар Alibaba-гийн Qwen загварыг ардаа орхиж жагсаалтын эхэнд бичигджээ.",
+ "body_mn": "Хиймэл оюун ухааны салбарт дуу хоолой боловсруулах болон яриа үүсгэх технологиуд эрчимтэй хөгжиж байгаагийн илрэл болж ByteDance компанийн бүтээсэн Seed TTS 3.0 загвар дуу хоолойн үнэлгээний аренад тэргүүлж эхэлжээ.\n\nMLQ.ai платформын мэдээлснээр уг загвар нь өрсөлдөгч Alibaba компанийн Qwen загварыг бага зэрэг давуу үзүүлэлтээр ардаа орхиж чадсан байна. Энэ нь хятадын технологийн аварга компаниудын дуу хоолойн хиймэл оюун ухааны зах зээл дэх өрсөлдөөн улам ширүүсч байгааг харуулж байна.\n\nSeed TTS 3.0 нь хүний яриаг маш байгалийн бөгөөд ойлгомжтойгоор хувиргах чадвараараа салбартаа өндөр үнэлгээ авч байгаа аж.",
+ "published": "2026-12-05T12:01:45Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

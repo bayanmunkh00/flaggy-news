@@ -1,0 +1,19 @@
+{
+ "id": "bb51ac8deb58c0da",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Vox",
+ "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
+ "image": "",
+ "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
+ "summary_en": "Anthropic wants to teach Claude morality. Religious scholars have doubts. Vox",
+ "lines": [],
+ "title_mn": "Claude загварын ёс зүйн хүмүүжилд шашин судлаачид эргэлзэж байна",
+ "summary_mn": "Anthropic компани Claude загвартаа ёс зүйн хэм хэмжээ сургахыг зорьж байгаа ч шашин судлаачид үүнд эргэлзээтэй хандаж байна.",
+ "body_mn": "Anthropic компани хиймэл оюун ухааны загвар болох Claude-д хүний ёс зүй, үнэт зүйлсийг суулгах зорилготой ажиллаж байна. Гэсэн хэдий ч энэхүү санаачилга нь шашин судлаачид болон мэргэжилтнүүдийн дунд маргаан дагуулж байна.\n\nСудлаачдын үзэж байгаагаар шашин хоорондын ялгаатай үзэл баримтлал, соёлын олон янз байдлыг хиймэл оюун ухаанд нэг мөр ойлгуулах нь маш төвөгтэй юм. Ёс зүйн хэм хэмжээг хэрхэн тодорхойлох, хэний үнэт зүйлийг гол болгох вэ гэдэг нь тодорхойгүй хэвээр байна.\n\nЭнэхүү асуудал нь хиймэл оюун ухааныг хөгжүүлэгчид болон нийгмийн салбарынхан хамтран ажиллах зайлшгүй шаардлагатайг харуулж байна. Технологийн компаниуд загварынхаа хариуцлагатай байдлыг сайжруулахад анхаарлаа хандуулсаар байна.",
+ "published": "2026-12-05T12:30:00Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

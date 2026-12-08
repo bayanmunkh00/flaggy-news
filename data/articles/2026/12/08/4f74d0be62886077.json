@@ -1,0 +1,19 @@
+{
+ "id": "4f74d0be62886077",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+ "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+ "summary_en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+ "lines": [],
+ "title_mn": "OpenAI болон Anthropic компаниудын хамтарсан мэдэгдэл",
+ "summary_mn": "OpenAI болон Anthropic компаниуд туршилтын явцад интернетийн криптографийн хамгаалалтад суурь сул талууд илрүүлснээ албан ёсоор мэдэгдлээ.",
+ "body_mn": "OpenAI болон Anthropic компаниуд саяхан шинэ загваруудаа турших явцдаа интернетийн аюулгүй байдлыг хангадаг криптографийн математик суурь зарчимд анхаарал татсан сул талууд байгааг тус тус илрүүлжээ. Эдгээр сул тал нь зөвхөн тэдний загваруудад хамааралгүй бөгөөд математикийн суурь шинж чанартай холбоотой аж.\n\nКомпаниуд энэхүү нээлтээ АНУ-ын засгийн газарт даруй мэдэгдэж, олон нийтэд хохирол учруулахаас сэргийлэн зохих арга хэмжээнүүдийг авч хэрэгжүүлж байна. Энэхүү ололт нь NIST-ийн квантын дараах стандартуудад шууд заналхийлэхгүй ч гэсэн криптографийн шилжилтийг илүү хурдавчлах шаардлагатайг харуулж байна.\n\nҮүнтэй холбогдуулан OpenAI болон Anthropic компаниуд өөрсдийн системүүдийг квантын дараах криптографи руу шилжүүлэх хугацааг наашлуулж, 2027 оны эхний хагаст багтаан бүрэн шинэчлэхээр төлөвлөж байгаагаа зарлалаа.",
+ "published": "2026-12-05T09:00:00Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

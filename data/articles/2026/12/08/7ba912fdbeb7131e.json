@@ -1,0 +1,19 @@
+{
+ "id": "7ba912fdbeb7131e",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@sebasvargas2/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/600/1*a2iFkwggYHIl0krCz4vYbA.png",
+ "title": "How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program",
+ "summary_en": "UI-Level Privilege Escalation & Internal Information Disclosure via Cookie and response Manipulation Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Хакероне платформоос админ эрх олж авсан туршлага",
+ "summary_mn": "Хакер куки болон хариу мессежийг өөрчлөх замаар интерфейсийн түвшний эрхээ ахиулж, дотоод админ хэсэгт нэвтэрчээ.",
+ "body_mn": "Аюулгүй байдал судлаач Hackerone платформын хүрээнд хийсэн шалгалтаараа ROLE_ADMIN түвшинд хүртлээ эрхээ хэрхэн ахиулсан тухайгаа хуваалцлаа. Энэхүү эмзэг байдал нь хэрэглэгчийн эрхийг шалгах явцад гарсан дутагдалтай холбоотой юм.\n\nСудлаач вэб хуудасны күүки болон серверээс ирэх хариу файлыг амжилттай манипуляци хийснээр интерфэйсийн түвшний эрхийн шалгалтыг тойрч гарч чаджээ. Үүний үр дүнд систем дэх нууц мэдээлэл болон дотоод админы удирдлагын хэсэгт хандах эрхтэй болсон байна.\n\nЭнэ төрлийн сул тал нь програм хангамжийн хандалтын хяналтыг хэр чухал болохыг сануулж байна. Хөгжүүлэгчид зөвхөн хэрэглэгчийн интерфэйс төдийгүй сервер талдаа бүрэн эрх шалгалтыг хийх шаардлагатайг уг тохиолдол харуулж байна.",
+ "published": "2026-12-05T12:31:45Z",
+ "added": "2026-12-08T07:36:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
