@@ -1,0 +1,19 @@
+{
+ "id": "2447f64264438f02",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1200/1*4ViAcliRI5HMV6zEbZhALw.jpeg",
+ "title": "Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.",
+ "summary_en": "Ditemukan kerentanan SQL Injection berbasis error (error-based SQLi) pada endpoint GeoServer WFS milik U.S. Small Business Administration… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-06T08:16:28Z",
+ "added": "2026-12-08T16:00:53Z",
+ "ai": "",
+ "score": null
+}
