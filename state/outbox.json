@@ -1076,5 +1076,40 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3a931ca16625bd91",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879212",
+   "image": "",
+   "title": "Everton 2–2 Fulham",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Thierno Barry 19' [Everton], Hugo Larsson 22' [Fulham], Kiernan Dewsbury-Hall 68' [Everton], Kenny Tete 82' [Fulham]",
+    "",
+    "Stats (home – away)",
+    "Possession: 49% – 51%",
+    "Shots (on target): 20 (6) – 15 (6)",
+    "Corners: 11 – 5",
+    "Passes: 368/438 – 422/484",
+    "Fouls: 5 – 12",
+    "Yellow cards: 1 – 2 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-06T14:00:00Z",
+   "added": "2026-12-08T19:45:25Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/08/3a931ca16625bd91.png"
+  }
  }
 ]
