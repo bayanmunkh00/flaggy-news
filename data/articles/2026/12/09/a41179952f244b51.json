@@ -1,0 +1,19 @@
+{
+ "id": "a41179952f244b51",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+ "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+ "summary_en": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+ "lines": [],
+ "title_mn": "Apache Submarine системээс 9.8 үнэлгээтэй ноцтой эмзэг байдал илэрлээ",
+ "summary_mn": "Apache Submarine платформоос API хандалтын хяналтыг тойрон гарах боломжтой 9.8 үнэлгээтэй CVE-2026-129817 цоорхой илэрсэн ба төсөл хаагдсан тул засвар гарахгүй болохыг анхаарууллаа.",
+ "body_mn": "Apache Software Foundation байгууллага машин сургалтын системүүдийг удирддаг Submarine платформд 9.8 CVSS үнэлгээтэй, аюулын зэрэг өндөр ноцтой эмзэг байдал илэрснийг зарлалаа. CVE-2026-129817 гэж бүртгэгдсэн уг алдаа нь баталгаажуулалтын алдаатай холбоотой бөгөөд халдагчдад API-ийн хамгаалалтын дүрмийг тойрон гарч, зөвшөөрөлгүй үйлдэл хийх боломжийг олгодог байна.\n\nУг эмзэг байдал нь Apache Submarine-ийн бүх хувилбарт хамааралтай юм. Гэвч уг төсөл нь 2024 оны 7-р сараас эхлэн бүрэн хаагдаж, Apache Attic архив руу шилжсэн тул уг цоорхойг засах шинэчлэлт хийгдэхгүй болохыг хөгжүүлэгчид анхаарууллаа.\n\nИймд уг системийг ашигладаг байгууллагуудад гадаад сүлжээнээс хандах хандалтыг яаралтай хязгаарлах, API бүртгэлийг шалгах, мөн Kubeflow, MLflow, Ray зэрэг дэмжлэгтэй бусад нээлттэй эхийн шийдлүүд рүү шилжихийг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-07T05:42:14Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

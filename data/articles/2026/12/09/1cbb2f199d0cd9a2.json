@@ -1,0 +1,19 @@
+{
+ "id": "1cbb2f199d0cd9a2",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "TIKR.com",
+ "url": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic",
+ "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792087305/images/@Kaspars-Grinvalds-via-Canva-@Karola-G-from-Pexels-via-Canva-2/@Kaspars-Grinvalds-via-Canva-@Karola-G-from-Pexels-via-Canva-2.png?_i=AA",
+ "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+ "summary_en": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic TIKR.com",
+ "lines": [],
+ "title_mn": "Qwen4 загвар нягтлан бодох бүртгэлийн тестээр Claude Sonnet-той эн тэнцэв",
+ "summary_mn": "Alibaba-гийн нээлттэй Qwen4-35B-A3B загвар DualEntry-гийн нягтлан бодох бүртгэлийн бенчмарк дээр Claude Sonnet 5.5-тай дүйцэх үр дүн үзүүллээ. Түүний ажиллах зардал Anthropic-ийн төлбөртэй хувилбараас даруй 167 дахин хямд гарсан байна.",
+ "body_mn": "Alibaba компани 12-р сарын 4-нд нээлттэй жинтэй Qwen4-35B-A3B хиймэл оюуны загвараа нийтэд үнэгүй татаж авах боломжтойгоор танилцуулсан. Санхүүгийн DualEntry компанийн явуулсан 101 кейс бүхий туршилтаар уг загвар Anthropic-ийн Claude Sonnet 5.5-тай эн зэрэгцэхүйц түвшинд даалгавруудыг гүйцэтгэжээ.\n\nХамгийн анхаарал татсан үзүүлэлт нь зардал бөгөөд Qwen нь Sonnet-оос 167 дахин бага зардлаар ажиллаж байна. Үүний үр дүнд зарим хөгжүүлэгчид өдөр тутмын ердийн ажлууддаа Qwen ашиглаж, өндөр өртөгтэй Claude захиалгаа бууруулж эхэлжээ. Энэ нь орлогынхоо ихээхэн хувийг төлбөрт үйлчилгээнээс олдог Anthropic-ийн хувьд томоохон өрсөлдөөн үүсгэж болзошгүй юм.\n\nГэсэн хэдий ч Qwen4 бүх талаар төгс биш байна. Бенчмаркийн хүнд даалгавруудад 64.3 хувийн амжилт үзүүлсэн бол авлагын тооцоотой холбоотой ажлуудын 50 хувьд нь алдаа гаргажээ. Иймд хариуцлагатай санхүүгийн салбарт бүрэн шилжүүлэхээс өмнө нарийн нягтлах шаардлагатайг мэргэжилтнүүд онцолж байна.",
+ "published": "2026-12-06T21:33:22Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

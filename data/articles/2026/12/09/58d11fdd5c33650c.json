@@ -1,0 +1,19 @@
+{
+ "id": "58d11fdd5c33650c",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "explainx.ai",
+ "url": "https://explainx.ai/blog/kimi-k3-1-pro-together-ai-api-2-10-pricing-lora-b200-job-cost-december-2026",
+ "image": "https://explainx.ai/images/blog-library/fine-tuning-adapters.webp",
+ "title": "Kimi K3.1 Pro on Together AI: $2 / $10 Pricing, LoRA on B200 and What a Job Costs",
+ "summary_en": "Kimi K3.1 Pro on Together AI: $2 / $10 Pricing, LoRA on B200 and What a Job Costs explainx.ai",
+ "lines": [],
+ "title_mn": "Together AI платформ Kimi K3.1 Pro загварыг сервергүй API-аар санал болгож эхэллээ",
+ "summary_mn": "Together AI платформ Moonshot AI-ийн Kimi K3.1 Pro загварыг 1 сая контекст цонхтойгоор серверийн үйлчилгээндээ нэвтрүүллээ. Үнэ нь 1 сая оролтын токенд $2, гаралтын токенд $10 байх аж.",
+ "body_mn": "Together AI компани Moonshot AI-ийн Kimi K3.1 Pro загварыг сервергүй дэд бүтцээр дамжуулан ашиглах боломжтой болгосноо зарлалаа. Уг загвар нь 1 сая токены контекст цонхтой бөгөөд үнийн хувьд 1 сая оролтын токенд $2.00, кэшлэгдсэн оролтод $0.20, харин гаралтын токенд $10.00-ийн тариф тогтоожээ.\n\nТүүнчлэн АНУ-ын бүс нутагт өгөгдөл боловсруулах шаардлагатай хэрэглэгчдэд зориулан 1.25 дахин өндөр үнэтэй тусгай endpoint болон NVIDIA B200 GPU дээр цагийн $11-оор LoRA fine-tuning хийх сонголтуудыг нээсэн байна. Дэд бүтцийн кэшлэх систем нь давтагдах урт context-ийн зардлыг 10 дахин бууруулах давуу талтай.\n\nKimi K3.1 Pro нь өмнөх K3 загвартай харьцуулахад үнийн хувьд гуравны нэгээр хямд бөгөөд урт хугацааны кодчиллын тест болох Kimi Code Bench 3.0 дээр 61.2 хувийн оноо авч, бүтээмж нь мэдэгдэхүйц сайжирсан үзүүлэлттэй байна.",
+ "published": "2026-12-07T00:00:00Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

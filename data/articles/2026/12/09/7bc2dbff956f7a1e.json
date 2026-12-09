@@ -1,0 +1,19 @@
+{
+ "id": "7bc2dbff956f7a1e",
+ "section": "software",
+ "subtopic": "tauri",
+ "source": "Tauri Blog",
+ "source_label": "Tauri Blog",
+ "url": "https://v2.tauri.app/blog/tauri-2.13/",
+ "image": "https://v2.tauri.app/og.png?v=1",
+ "title": "Announcing Tauri 2.13",
+ "summary_en": "The Tauri team is happy to announce the 2.13 release.",
+ "lines": [],
+ "title_mn": "Tauri 2.13 хувилбар гарлаа",
+ "summary_mn": "Tauri 2.13 шинэчлэлтээр MSRV-г 1.92 болгож нэмэгдүүлсэн бөгөөд Android дээрх Activity Requested зохицуулалт, Arch Linux-ийн pacman bundle дэмжлэг зэрэг өргөн хүрээний боломжуудыг нэмжээ.",
+ "body_mn": "Аппликейшн хөгжүүлэлтийн алдартай фрэймворк болох Tauri-ийн 2.13 хувилбар албан ёсоор гарлаа. Энэхүү хувилбараар gtk болон glib сангуудын аюулгүй байдлын эмзэг байдлыг засаж, Rust-ийн хамгийн бага шаардагдах хувилбарыг (MSRV) 1.92 болгон ахиулсан байна.\n\nМобайл хөгжүүлэлтийн хувьд Android платформ дээр цонхгүй үүссэн Activity-г удирдах RunEvent::ActivityRequested үйл явдал болон autofill үйлчилгээтэй холбогдох боломжтой androidTauriProtocolHostname тохиргоог нэвтрүүллээ. Түүнчлэн мобайл плагинуудаас шууд тухайн үеийн UIViewController болон Activity-тай харилцаж цонх гаргах contextual дуудлагуудыг дэмждэг болжээ.\n\nҮүнээс гадна Linux хэрэглэгчдэд зориулж Arch Linux-ийн pacman багцыг үүсгэх дэмжлэг нэмэгдсэн ба deb, rpm, pacman багцуудад GStreamer плагиныг багтааснаар медиа контент тоглуулалтыг сайжруулсан байна.",
+ "published": "2026-12-07T00:00:00Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

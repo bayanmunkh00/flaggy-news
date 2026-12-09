@@ -1,0 +1,19 @@
+{
+ "id": "b463a1e7f4e1dfa9",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca9faa861120fafe9dbbcf34/110ee5b5535ccf0bbfd9b5a87b2c5590/og-card.jpg",
+ "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+ "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. Stream a Sandbox desktop to your browser Install the Sandbox CLI 4.12.0 or later and sign in with sandbox login . Then create a sandbox from the prebuilt screen-relay image: Start the sandbox's desktop. The…",
+ "lines": [],
+ "title_mn": "Vercel Sandbox-ийн десктоп дэлгэцийг хөтөч рүүгээ дамжуулах боломжтой боллоо",
+ "summary_mn": "Vercel Labs-аас танилцуулсан screen-relay хэрэгслийн тусламжтайгаар Vercel Sandbox доторх виртуал десктопыг хөтөч эсвэл чат клиент дотроо шууд удирдаж, AI агенттай хамтран ажиллах боломж бүрдлээ.",
+ "body_mn": "Vercel Labs нээлттэй эхийн screen-relay нэртэй шинэ хэрэгсэл гаргаснаар хөгжүүлэгчид Vercel Sandbox-ийн график десктопыг вэб хөтөч эсвэл чат клиент рүүгээ шууд дамжуулах (stream) боломжтой боллоо. Үүгээр дамжуулан сэндбокс дотор ажиллаж буй хөтөч, Blender, терминал зэрэг график интерфэйстэй ямар ч программыг зайнаас харах болон удирдах боломжтой.\n\nЭнэхүү хэрэгслийг ашиглахын тулд Sandbox CLI 4.12.0 эсвэл түүнээс дээш хувилбарыг суулгаж, бэлэн screen-relay дүрсээс сэндбокс үүсгэхэд хангалттай. Үүсгэсэн десктопын холбоосыг Chrome, Edge эсвэл Safari хөтөч дээрээ нээж хулгана, гар ашиглан удирдаж болох бөгөөд аюулгүй байдлыг хангах үүднээс холбоос бүр тусгай access token-той байна.\n\nТүүнчлэн уг системийг Vercel MCP-тэй холбосноор AI чат дотроосоо шууд сэндбокс десктопыг нээж ашиглах боломжтой. Хиймэл оюуны агент дэлгэцийн зургийг авч, товшиж, тушаал бичиж байх үед хэрэглэгч зэрэгцэн ажиллаж, шаардлагатай үед хяналтыг гартаа авах бүрэн нөхцөл бүрджээ.",
+ "published": "2026-12-07T05:00:00Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

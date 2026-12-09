@@ -1,0 +1,19 @@
+{
+ "id": "e905cdda43e51be5",
+ "section": "vibe",
+ "subtopic": "vibe-coding",
+ "source": "Cursor Changelog",
+ "source_label": "Cursor Changelog",
+ "url": "https://cursor.com/changelog/multiplayer-slack",
+ "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
+ "title": "Multiplayer Agents Everywhere you Work",
+ "summary_en": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+ "lines": [],
+ "title_mn": "Cursor Cloud Agents олон хэрэглэгч хамтран ажиллах боломжтой боллоо",
+ "summary_mn": "Cursor-ийн Cloud Agents нь Slack, Teams болон GitHub дээр багаараа хамтран удирдах горимыг дэмждэг боллоо. Агентыг өдөөсөн хүн биш, тухайн агшинд чиглүүлж буй багийн гишүүний эрх, дансаар даалгаврыг аюулгүй гүйцэтгэнэ.",
+ "body_mn": "Cursor платформын Cloud Agents систем олон хэрэглэгч нэгэн зэрэг харилцаж, хамтран чиглүүлэх (multiplayer steering) боломжтой боллоо. Одоо хөгжүүлэгчид Slack, Microsoft Teams сувгууд дээр @Build гэж дуудах эсвэл GitHub дээрх PR хэлэлцүүлэгт @cursor гэж бичин агентыг дуудаж, багийн бусад гишүүд тухайн ажилд шууд нэмэлт контекст өгч чиглүүлэх боломжтой.\n\nАюулгүй байдлыг хангах үүднээс агентууд хувь хүний биш, харин багийн дундын үйлчилгээний эрхээр (service account) виртуал машин дээр ажиллана. Ингэснээр хувийн файл, нууц түлхүүрүүд (secrets) багийн бусад гишүүдэд ил гарах эрсдэлгүй болжээ. Мөн ажлын явцад гарсан PR болон кодын өөрчлөлтүүд (commit) нь агентыг тухайн үед чиглүүлж буй хэрэглэгчийн нэрээр бүртгэгдэнэ.\n\nЭнэхүү шинэ боломжийг туршиж үзэхийн тулд Cloud Agents тохиргоо доторх Team Followups хэсгийг идэвхжүүлэх шаардлагатай. Хэрэв та хувийн secrets ашигладаг байсан бол тэдгээрийг багийн эсвэл орчны тохиргоо руу шилжүүлснээр Slack болон бусад платформ дээр багаараа AI ашиглан код бүтээх үйл явц илүү жигд болох юм.",
+ "published": "2026-12-07T00:00:00Z",
+ "added": "2026-12-09T04:42:51Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
