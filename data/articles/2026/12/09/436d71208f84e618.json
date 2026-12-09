@@ -1,0 +1,19 @@
+{
+ "id": "436d71208f84e618",
+ "section": "software",
+ "subtopic": "react-native",
+ "source": "facebook/react-native",
+ "source_label": "facebook/react-native",
+ "url": "https://github.com/react/react-native/releases/tag/v0.88.2",
+ "image": "https://opengraph.githubassets.com/f1ebdd94b50f2bbb119d6e3e6c2373c663603e97b62f940d032d5b8354b906f2/react/react-native/releases/tag/v0.88.2",
+ "title": "react-native 0.88.2",
+ "summary_en": "Changed Android specific Networking : fetch responses are no longer Base64-encoded for DevTools when no debugger is attached ( fc9c8a7bc6 by @hryhoriiK97 ) Fixed Runtime : Fix deadlock in RuntimeScheduler when a task destructor schedules work while the queues are cleared after an error ( 3181abc5c9 by @hcbylmz ) Touch Handling : Fix the responder not being released when a touch ends after its view unmounted ( f754dbd20a by @lazerg ) Android specific Accessibility : Removing accessibilityValue no longer leaves its text in the content description or drops the accessibilityLabel ( 25b05acd73 by…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-07T16:29:30Z",
+ "added": "2026-12-09T16:00:56Z",
+ "ai": "",
+ "score": null
+}

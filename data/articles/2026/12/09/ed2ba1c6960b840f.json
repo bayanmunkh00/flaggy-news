@@ -1,0 +1,19 @@
+{
+ "id": "ed2ba1c6960b840f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+ "image": "",
+ "title": "Privacy Violations in LLMs",
+ "summary_en": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-07T12:03:20Z",
+ "added": "2026-12-09T16:00:56Z",
+ "ai": "",
+ "score": null
+}
