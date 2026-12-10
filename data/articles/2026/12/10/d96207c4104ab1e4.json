@@ -1,0 +1,19 @@
+{
+ "id": "d96207c4104ab1e4",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
+ "title": "Muse Ember 1.1 now available on AI Gateway for free",
+ "summary_en": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential tool calling , including CI triage, reading files, making targeted edits, running tests, and carrying tool results across multi-step automation workflows. It also handles request routing, document summarization…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-08T00:00:00Z",
+ "added": "2026-12-10T16:00:58Z",
+ "ai": "",
+ "score": null
+}

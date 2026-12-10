@@ -1,0 +1,19 @@
+{
+ "id": "c4a9eb42b1afa60c",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1CMopU7C5JQ7qIo3kkoYYl/79ca6d20bb9cd5693e290200a4d695d7/2-light-large.png",
+ "title": "Workflow SDK adds durable rate limits",
+ "summary_en": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The most common use case is keeping your calls to an API under that API's own rate limit. Call experimental_rateLimit() in a workflow before the step that makes the call. A call whose slot is free resolves at once. With limit: 60 and period: \"1m\" , calls on a key go ahead at most one…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-08T01:00:00Z",
+ "added": "2026-12-10T16:00:58Z",
+ "ai": "",
+ "score": null
+}

@@ -1,0 +1,19 @@
+{
+ "id": "006ca70de252d14d",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/38lhFWswSQd6xdOwRCNNKC/9d4006e436aba2c29c165b60f58e816a/image.png",
+ "title": "Gemini Nano Banana 3 now available on AI Gateway",
+ "summary_en": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( 1K , 2K , or 4K ) and aspect ratio in a responseFormat image entry. For a transparent background, add background: 'transparent' to the same entry, and the model returns a PNG with an alpha channel. The model reasons about the prompt before it generates the image. Set…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-08T00:00:00Z",
+ "added": "2026-12-10T16:00:58Z",
+ "ai": "",
+ "score": null
+}
