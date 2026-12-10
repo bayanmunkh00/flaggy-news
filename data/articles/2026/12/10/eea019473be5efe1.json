@@ -1,0 +1,19 @@
+{
+ "id": "eea019473be5efe1",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Investor's Business Daily",
+ "url": "https://www.investors.com/research/how-to-find-the-best-stocks-to-buy/anthropic-claude-post-ipo-openai-crypto-joint-statement-in-focus/",
+ "image": "https://www.investors.com/wp-content/uploads/2026/12/stock-anthropic-market-adobe.jpg",
+ "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
+ "summary_en": "Claude Parent Anthropic Survives Post-IPO Crash. Now What? Investor's Business Daily",
+ "lines": [],
+ "title_mn": "Anthropic компанийн хувьцаа өсөлт үзүүлж, зах зээлийн үнэлгээ нь 1.68 их наяд ам.долларт хүрэв",
+ "summary_mn": "Хиймэл оюун ухааны салбарын Anthropic компани анхдагч олон нийтийн хувьцаа гаргасныхаа (IPO) дараах уналтыг амжилттай давж, Investor's Business Daily-ийн жагсаалтад багтжээ.",
+ "body_mn": "Өнгөрсөн сард анхдагч олон нийтийн хувьцаа гаргасан хиймэл оюун ухааны томоохон тоглогч Anthropic компанийн хувьцааны ханш эхэндээ буурч байсан хэдий ч удалгүй эргэн сэргэжээ. Ингэснээр тус компанийн зах зээлийн үнэлгээ ойролцоогоор 1.68 их наяд ам.долларт хүрсэн байна.\n\nЭнэхүү зах зээлийн үнэлгээ болон хувьцааны хөдөлгөөн нь Claude загварын хөгжүүлэгч тус компанийн хөрөнгө оруулагчдын дундах байр суурь бэхжиж байгааг илтгэж байна. Федерал Резерв хүүгийн түвшнийг өсгөсний дараа хөрөнгийн зах зээл дэх алдагдлыг нөхөх явцад тус компани зах зээлд өөрийн байр сууриа хадгалсаар байна.",
+ "published": "2026-12-07T21:16:00Z",
+ "added": "2026-12-10T08:13:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

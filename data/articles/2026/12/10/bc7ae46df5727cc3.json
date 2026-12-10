@@ -1,0 +1,19 @@
+{
+ "id": "bc7ae46df5727cc3",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+ "image": "https://opengraph.githubassets.com/f0f16ea0a9a533625c735f37a4e7bfa7d5a9714356cd8117afa2a17bd4313cb9/openai/openai-python/releases/tag/v3.66.0",
+ "title": "openai-python v3.66.0",
+ "summary_en": "3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access programs on agent sessions ( #4378 ) ( 05bd7a3 ) websockets: add opt-in SDK errors on connect ( #4386 ) ( 5dd0459 ) Chores deps-dev: bump the python-maintenance group with 2 updates ( #4381 ) ( a165b8a ) deps-dev: update Pydantic v2 to 2.14.4 and preserve v1 coverage ( #4382 ) ( 7806bfb ) deps: bump the codeql group with 2 updates ( #4383 ) ( 3b41851 )",
+ "lines": [],
+ "title_mn": "openai-python v3.66.0 хувилбар шинэ боломжуудтайгаар гарлаа",
+ "summary_mn": "OpenAI Python сангийн v3.66.0 хувилбар гарч, зураг засварлахад зориулсан модерацийн сонголтууд, дэд агентын токен ашиглалт болон бусад шинэ боломжууд нэмэгджээ.",
+ "body_mn": "OpenAI-ийн албан ёсны Python хөгжүүлэлтийн сан (openai-python) v3.66.0 хувилбартаа шинэчлэгдлээ. Энэхүү шинэ хувилбарт хөгжүүлэгчдийн ажилд хэрэгтэй хэд хэдэн чухал боломж, сайжруулалтууд орсон байна.\n\nТухайлбал, зураг засварлах үйлдэл дээр модерацийн сонголтуудыг нэмж өгсөн бөгөөд дэд агентуудын токен ашиглалтыг хянах боломжтой болжээ. Мөн агент сессүүд дээр кибер хандалтын хөтөлбөрүүдийг дэмжих боломжтой болсноороо онцлог юм. Вебсокет холболтын хувьд хөгжүүлэгчдэд алдааг илрүүлэхэд туслах нэмэлт тохиргоонууд оржээ.\n\nҮүнээс гадна Pydantic v2 болон бусад хөгжүүлэлтийн хамаарлуудыг шинэчилж, кодыг илүү тогтвортой ажиллах нөхцөлийг бүрдүүлсэн байна. Хөгжүүлэгчид уг шинэ хувилбар руу төслүүдээ шилжүүлж туршиж үзэх боломжтой.",
+ "published": "2026-12-07T20:09:43Z",
+ "added": "2026-12-10T08:13:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

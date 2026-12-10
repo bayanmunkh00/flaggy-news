@@ -1,0 +1,19 @@
+{
+ "id": "bfb02061effd3d93",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+ "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+ "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+ "summary_en": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+ "lines": [],
+ "title_mn": "GitHub Copilot Fusion: Шинэ үеийн код бичих агент",
+ "summary_mn": "GitHub компани Copilot Fusion хэрэгслийг олон нийтэд зарлалаа. Энэхүү систем нь даалгаврын түвшнээс хамааран тохирох загвар болон ажлын урсгалыг автоматаар сонгож ажилладаг юм.",
+ "body_mn": "GitHub Copilot Fusion нь кодыг агент хэлбэрээр бичих явцыг сайжруулахаар бүтээгдсэн бөгөөд Artificial Analysis Coding Agent Index жагсаалтад тэргүүлж эхэлжээ. Энэхүү хэрэгсэл нь энгийн засвар, алдаа олох болон томоохон хэмжээний рефакторинг хийх зэрэг олон төрлийн даалгаврыг гүйцэтгэхдээ тухайн алхам бүрт хамгийн оновчтой загвар болон сэтгэхүйн түвшнийг сонгож өгдөг.\n\nСистемийн гол давуу тал нь зардлыг хэмнэх явдал юм. Бүх хүсэлтийг хамгийн хүчирхэг бөгөөд үнэтэй загвараар явуулахын оронд энгийн ажлуудад хэмнэлттэй загваруудыг ашиглаж, хүндрэлтэй хэсгүүдэд нь илүү өндөр түвшний чадамжийг ашигладаг. Ингэснээр гарч буй зардлыг эрс бууруулж, бүтээмжийг нэмэгдүүлж байна.\n\nХэрэглэгчид Standard, High болон Max гэсэн гурван түвшнээс сонгох боломжтой. Fusion Standard-ийг өдөр тутмын энгийн засварт ашиглах бол, Fusion Max-ийг томоохон шилжилт болон олон алхамт терминалын хүнд даалгаварт ашиглахыг зөвлөж байна. Энэхүү шинэ боломж нь Copilot-ын бүх багц дээр албан ёсоор ашиглалтад оржээ.",
+ "published": "2026-12-07T16:54:29Z",
+ "added": "2026-12-10T08:13:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

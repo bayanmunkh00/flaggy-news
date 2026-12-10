@@ -1,0 +1,19 @@
+{
+ "id": "a9ce05899658510e",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+ "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339",
+ "title": "claude-code v2.1.339",
+ "summary_en": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety check…",
+ "lines": [],
+ "title_mn": "Claude Code v2.1.339 хувилбар шинэ боломжуудтайгаар гарлаа",
+ "summary_mn": "Claude Code хэрэгслийн шинэ шинэчлэлтээр Bedrock, Vertex болон Foundry дээр Haiku 5.5 загварыг нэмж, алсын удирдлага болон фолк хийх зэрэг хэрэгтэй функцуудыг нэмжээ.",
+ "body_mn": "Claude Code хэрэгслийн v2.1.339 шинэ хувилбар албан ёсоор гарч, хөгжүүлэгчдэд зориулсан олон шинэ боломж болон алдаа заслуудыг багтаажээ. Тодруулбал, Bedrock, Vertex болон Foundry платформ дээрх /model тушаалд Haiku 5.5 загварыг нэмсэн байна.\n\nМөн Code горимд алсын удирдлага (Remote Control), /background болон /fork зэрэг шинэ боломжуудыг нэмж өгсөн бөгөөд ажиллаж буй командуудын шууд үр дүнг хянах боломжтой болжээ.\n\nҮүнээс гадна аюулгүй байдлын анхааруулгууд, диск дээрх ажил болон салбаруудын (worktrees) менежмент, мөн япон, хятад, солонгос хэлээр бичихэд үсэг алдагдах зэрэг олон арван жижиг алдааг амжилттай зассан байна.",
+ "published": "2026-12-07T21:23:46Z",
+ "added": "2026-12-10T08:13:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

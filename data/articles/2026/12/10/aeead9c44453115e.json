@@ -1,0 +1,19 @@
+{
+ "id": "aeead9c44453115e",
+ "section": "vibe",
+ "subtopic": "vibe-coding",
+ "source": "Builder.io Blog",
+ "source_label": "Builder.io Blog",
+ "url": "https://www.builder.io/blog/cursor-updates",
+ "image": "https://cdn.builder.io/api/v1/image/assets/YJIGb4i01jvw0SRdL5Bt/34a3b123904949a3ae65cf06a9d9e17f?width=1200",
+ "title": "Every Grok Build (Cursor) Update From November 2026, Explained",
+ "summary_en": "Grok Build’s November 2026 updates explained: Cursor’s rename and new plans, the 2.0 CLI, Live Apps, voice chat with agents, multiplayer Projects and more.",
+ "lines": [],
+ "title_mn": "Grok Build: Cursor засварлагчийн шинэ өөрчлөлтүүд",
+ "summary_mn": "SpaceX компани Cursor-ийг худалдаж авсны дараа Grok Build гэж нэрлэж, шинэ төлбөрийн багцуудыг танилцууллаа. Шинэчлэлт болон багцуудын талаарх дэлгэрэнгүй мэдээлэл гарлаа.",
+ "body_mn": "SpaceX компани Cursor засварлагчийг худалдаж авсныхаа дараа Grok Build хэмээн нэрээ өөрчилж, өөрийн хиймэл оюун ухааны үйлчилгээтэй нэгтгэсэн байна. Шинэ нэршлийн хүрээнд хэрэглэгчид Grok болон бусад хэрэгслүүдийг нэгдсэн багцаар ашиглах боломжтой болжээ.\n\nҮнийн хувьд хуучин хэрэглэгчид өмнөх нөхцөлөөрөө үргэлжлүүлэн ашиглах боломжтой хэдий ч шинээр бүртгүүлэх хүмүүст Free, Plus, Premium, Super болон Ultra зэрэг багцуудыг санал болгож байна. Багцын төрлөөс шалтгаалан гуравдагч талын загварууд буюу Claude, GPT зэрэг модель руу хандах эрх болон токен ашиглалтын нөхцөл өөр өөр байх юм.\n\nMөн сануулахад, өмнө нь зарим хэрэглэгчийн татаж авсан өргөтгөлүүдтэй холбоотой аюулгүй байдлын асуудлууд гарч байсан тул хөгжүүлэгчид албан ёсны шинэ хувилбаруудыг татаж суулгахыг зөвлөж байна. Grok Build-ийн шинэ хувилбарууд болон тохиргооны талаарх дэлгэрэнгүйг албан ёсны сайтаас нь шалгах боломжтой.",
+ "published": "2026-12-07T19:00:00Z",
+ "added": "2026-12-10T08:13:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
