@@ -2,230 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "1cbb2f199d0cd9a2",
-   "section": "ai",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "TIKR.com",
-   "url": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic",
-   "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792087305/images/@Kaspars-Grinvalds-via-Canva-@Karola-G-from-Pexels-via-Canva-2/@Kaspars-Grinvalds-via-Canva-@Karola-G-from-Pexels-via-Canva-2.png?_i=AA",
-   "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
-   "summary_en": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic TIKR.com",
-   "lines": [],
-   "title_mn": "Qwen4 загвар нягтлан бодох бүртгэлийн тестээр Claude Sonnet-той эн тэнцэв",
-   "summary_mn": "Alibaba-гийн нээлттэй Qwen4-35B-A3B загвар DualEntry-гийн нягтлан бодох бүртгэлийн бенчмарк дээр Claude Sonnet 5.5-тай дүйцэх үр дүн үзүүллээ. Түүний ажиллах зардал Anthropic-ийн төлбөртэй хувилбараас даруй 167 дахин хямд гарсан байна.",
-   "body_mn": "Alibaba компани 12-р сарын 4-нд нээлттэй жинтэй Qwen4-35B-A3B хиймэл оюуны загвараа нийтэд үнэгүй татаж авах боломжтойгоор танилцуулсан. Санхүүгийн DualEntry компанийн явуулсан 101 кейс бүхий туршилтаар уг загвар Anthropic-ийн Claude Sonnet 5.5-тай эн зэрэгцэхүйц түвшинд даалгавруудыг гүйцэтгэжээ.\n\nХамгийн анхаарал татсан үзүүлэлт нь зардал бөгөөд Qwen нь Sonnet-оос 167 дахин бага зардлаар ажиллаж байна. Үүний үр дүнд зарим хөгжүүлэгчид өдөр тутмын ердийн ажлууддаа Qwen ашиглаж, өндөр өртөгтэй Claude захиалгаа бууруулж эхэлжээ. Энэ нь орлогынхоо ихээхэн хувийг төлбөрт үйлчилгээнээс олдог Anthropic-ийн хувьд томоохон өрсөлдөөн үүсгэж болзошгүй юм.\n\nГэсэн хэдий ч Qwen4 бүх талаар төгс биш байна. Бенчмаркийн хүнд даалгавруудад 64.3 хувийн амжилт үзүүлсэн бол авлагын тооцоотой холбоотой ажлуудын 50 хувьд нь алдаа гаргажээ. Иймд хариуцлагатай санхүүгийн салбарт бүрэн шилжүүлэхээс өмнө нарийн нягтлах шаардлагатайг мэргэжилтнүүд онцолж байна.",
-   "published": "2026-12-06T21:33:22Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "58d11fdd5c33650c",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "explainx.ai",
-   "url": "https://explainx.ai/blog/kimi-k3-1-pro-together-ai-api-2-10-pricing-lora-b200-job-cost-december-2026",
-   "image": "https://explainx.ai/images/blog-library/fine-tuning-adapters.webp",
-   "title": "Kimi K3.1 Pro on Together AI: $2 / $10 Pricing, LoRA on B200 and What a Job Costs",
-   "summary_en": "Kimi K3.1 Pro on Together AI: $2 / $10 Pricing, LoRA on B200 and What a Job Costs explainx.ai",
-   "lines": [],
-   "title_mn": "Together AI платформ Kimi K3.1 Pro загварыг сервергүй API-аар санал болгож эхэллээ",
-   "summary_mn": "Together AI платформ Moonshot AI-ийн Kimi K3.1 Pro загварыг 1 сая контекст цонхтойгоор серверийн үйлчилгээндээ нэвтрүүллээ. Үнэ нь 1 сая оролтын токенд $2, гаралтын токенд $10 байх аж.",
-   "body_mn": "Together AI компани Moonshot AI-ийн Kimi K3.1 Pro загварыг сервергүй дэд бүтцээр дамжуулан ашиглах боломжтой болгосноо зарлалаа. Уг загвар нь 1 сая токены контекст цонхтой бөгөөд үнийн хувьд 1 сая оролтын токенд $2.00, кэшлэгдсэн оролтод $0.20, харин гаралтын токенд $10.00-ийн тариф тогтоожээ.\n\nТүүнчлэн АНУ-ын бүс нутагт өгөгдөл боловсруулах шаардлагатай хэрэглэгчдэд зориулан 1.25 дахин өндөр үнэтэй тусгай endpoint болон NVIDIA B200 GPU дээр цагийн $11-оор LoRA fine-tuning хийх сонголтуудыг нээсэн байна. Дэд бүтцийн кэшлэх систем нь давтагдах урт context-ийн зардлыг 10 дахин бууруулах давуу талтай.\n\nKimi K3.1 Pro нь өмнөх K3 загвартай харьцуулахад үнийн хувьд гуравны нэгээр хямд бөгөөд урт хугацааны кодчиллын тест болох Kimi Code Bench 3.0 дээр 61.2 хувийн оноо авч, бүтээмж нь мэдэгдэхүйц сайжирсан үзүүлэлттэй байна.",
-   "published": "2026-12-07T00:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d46886757902f8d6",
-   "section": "ai",
-   "subtopic": "ai-news",
-   "source": "Hugging Face",
-   "source_label": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
-   "title": "Harness Adapters for All, Now!",
-   "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "lines": [],
-   "title_mn": "Harness Adapters: Нээлттэй загваруудын хэрэгсэл ашиглах чадварыг сайжруулах шинэ арга",
-   "summary_mn": "Hugging Face болон судлаачид нээлттэй жинтэй загваруудыг тусгай орчин, хэрэгслүүдтэй үр дүнтэй ажиллахад зориулсан 'harness adapter' сургах аргыг танилцууллаа. Энэхүү LoRA адаптер нь даалгавар биелүүлэх чадварыг эрс өсгөжээ.",
-   "body_mn": "Хиймэл оюуны нээлттэй жинтэй загварууд янз бүрийн CLI болон агентын орчинд (harness) ажиллахдаа хэрэгслүүдийг туршиж үзэх гэж илүүдэл токен зарцуулах сул талтай байдаг. Үүнийг шийдвэрлэхийн тулд хөгжүүлэгчид үндсэн жинг өөрчлөхгүйгээр тухайн орчинд тохируулсан LoRA хэмээх жижиг жин буюу harness adapter сургах туршилтуудыг хийж байна.\n\nТуршилтаар Terminal-Bench 2.1 бенчмарк дээр Inkling 2 Mini суурь загвар 56.2 хувийн гүйцэтгэл үзүүлж байсан бол Pi адаптер суулгаснаар 70.8 хувь болж мэдэгдэхүйц өсжээ. Адаптер нь цөөн тооны хэрэгсэл дуудаж, оновчтой токеноор ажлыг гүйцэтгэх чадварыг сурдаг тул хугацааны хязгаартай ажлуудад илүү найдвартай ажилладаг байна.\n\nСургалтыг TRL сангийн AsyncGRPOTrainer ашиглан сэндбокс орчинд алдаа дутагдлыг автомат шалгах замаар хэрэгжүүлсэн бөгөөд үр дүн, жоруудыг Hugging Face платформ дээр нээлттэй нийтэлжээ. Хөгжүүлэгчид эдгээр адаптерийг суурь загвартай нь зэрэгцүүлэн ачаалж эсвэл нэгтгэн ашиглах боломжтой.",
-   "published": "2026-12-07T00:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7bc2dbff956f7a1e",
-   "section": "software",
-   "subtopic": "tauri",
-   "source": "Tauri Blog",
-   "source_label": "Tauri Blog",
-   "url": "https://v2.tauri.app/blog/tauri-2.13/",
-   "image": "https://v2.tauri.app/og.png?v=1",
-   "title": "Announcing Tauri 2.13",
-   "summary_en": "The Tauri team is happy to announce the 2.13 release.",
-   "lines": [],
-   "title_mn": "Tauri 2.13 хувилбар гарлаа",
-   "summary_mn": "Tauri 2.13 шинэчлэлтээр MSRV-г 1.92 болгож нэмэгдүүлсэн бөгөөд Android дээрх Activity Requested зохицуулалт, Arch Linux-ийн pacman bundle дэмжлэг зэрэг өргөн хүрээний боломжуудыг нэмжээ.",
-   "body_mn": "Аппликейшн хөгжүүлэлтийн алдартай фрэймворк болох Tauri-ийн 2.13 хувилбар албан ёсоор гарлаа. Энэхүү хувилбараар gtk болон glib сангуудын аюулгүй байдлын эмзэг байдлыг засаж, Rust-ийн хамгийн бага шаардагдах хувилбарыг (MSRV) 1.92 болгон ахиулсан байна.\n\nМобайл хөгжүүлэлтийн хувьд Android платформ дээр цонхгүй үүссэн Activity-г удирдах RunEvent::ActivityRequested үйл явдал болон autofill үйлчилгээтэй холбогдох боломжтой androidTauriProtocolHostname тохиргоог нэвтрүүллээ. Түүнчлэн мобайл плагинуудаас шууд тухайн үеийн UIViewController болон Activity-тай харилцаж цонх гаргах contextual дуудлагуудыг дэмждэг болжээ.\n\nҮүнээс гадна Linux хэрэглэгчдэд зориулж Arch Linux-ийн pacman багцыг үүсгэх дэмжлэг нэмэгдсэн ба deb, rpm, pacman багцуудад GStreamer плагиныг багтааснаар медиа контент тоглуулалтыг сайжруулсан байна.",
-   "published": "2026-12-07T00:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "e905cdda43e51be5",
-   "section": "vibe",
-   "subtopic": "vibe-coding",
-   "source": "Cursor Changelog",
-   "source_label": "Cursor Changelog",
-   "url": "https://cursor.com/changelog/multiplayer-slack",
-   "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
-   "title": "Multiplayer Agents Everywhere you Work",
-   "summary_en": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
-   "lines": [],
-   "title_mn": "Cursor Cloud Agents олон хэрэглэгч хамтран ажиллах боломжтой боллоо",
-   "summary_mn": "Cursor-ийн Cloud Agents нь Slack, Teams болон GitHub дээр багаараа хамтран удирдах горимыг дэмждэг боллоо. Агентыг өдөөсөн хүн биш, тухайн агшинд чиглүүлж буй багийн гишүүний эрх, дансаар даалгаврыг аюулгүй гүйцэтгэнэ.",
-   "body_mn": "Cursor платформын Cloud Agents систем олон хэрэглэгч нэгэн зэрэг харилцаж, хамтран чиглүүлэх (multiplayer steering) боломжтой боллоо. Одоо хөгжүүлэгчид Slack, Microsoft Teams сувгууд дээр @Build гэж дуудах эсвэл GitHub дээрх PR хэлэлцүүлэгт @cursor гэж бичин агентыг дуудаж, багийн бусад гишүүд тухайн ажилд шууд нэмэлт контекст өгч чиглүүлэх боломжтой.\n\nАюулгүй байдлыг хангах үүднээс агентууд хувь хүний биш, харин багийн дундын үйлчилгээний эрхээр (service account) виртуал машин дээр ажиллана. Ингэснээр хувийн файл, нууц түлхүүрүүд (secrets) багийн бусад гишүүдэд ил гарах эрсдэлгүй болжээ. Мөн ажлын явцад гарсан PR болон кодын өөрчлөлтүүд (commit) нь агентыг тухайн үед чиглүүлж буй хэрэглэгчийн нэрээр бүртгэгдэнэ.\n\nЭнэхүү шинэ боломжийг туршиж үзэхийн тулд Cloud Agents тохиргоо доторх Team Followups хэсгийг идэвхжүүлэх шаардлагатай. Хэрэв та хувийн secrets ашигладаг байсан бол тэдгээрийг багийн эсвэл орчны тохиргоо руу шилжүүлснээр Slack болон бусад платформ дээр багаараа AI ашиглан код бүтээх үйл явц илүү жигд болох юм.",
-   "published": "2026-12-07T00:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b078bc0a2c845011",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-   "image": "",
-   "title": "CVE-2026-145693 added to CISA KEV (exploited in the wild)",
-   "summary_en": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-   "lines": [
-    "Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-    "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-    "Patch by: 2026-12-10"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-07T00:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b463a1e7f4e1dfa9",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca9faa861120fafe9dbbcf34/110ee5b5535ccf0bbfd9b5a87b2c5590/og-card.jpg",
-   "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
-   "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it with the screen-relay CLI, or work alongside your agent in the sandbox. Stream a Sandbox desktop to your browser Install the Sandbox CLI 4.12.0 or later and sign in with sandbox login . Then create a sandbox from the prebuilt screen-relay image: Start the sandbox's desktop. The…",
-   "lines": [],
-   "title_mn": "Vercel Sandbox-ийн десктоп дэлгэцийг хөтөч рүүгээ дамжуулах боломжтой боллоо",
-   "summary_mn": "Vercel Labs-аас танилцуулсан screen-relay хэрэгслийн тусламжтайгаар Vercel Sandbox доторх виртуал десктопыг хөтөч эсвэл чат клиент дотроо шууд удирдаж, AI агенттай хамтран ажиллах боломж бүрдлээ.",
-   "body_mn": "Vercel Labs нээлттэй эхийн screen-relay нэртэй шинэ хэрэгсэл гаргаснаар хөгжүүлэгчид Vercel Sandbox-ийн график десктопыг вэб хөтөч эсвэл чат клиент рүүгээ шууд дамжуулах (stream) боломжтой боллоо. Үүгээр дамжуулан сэндбокс дотор ажиллаж буй хөтөч, Blender, терминал зэрэг график интерфэйстэй ямар ч программыг зайнаас харах болон удирдах боломжтой.\n\nЭнэхүү хэрэгслийг ашиглахын тулд Sandbox CLI 4.12.0 эсвэл түүнээс дээш хувилбарыг суулгаж, бэлэн screen-relay дүрсээс сэндбокс үүсгэхэд хангалттай. Үүсгэсэн десктопын холбоосыг Chrome, Edge эсвэл Safari хөтөч дээрээ нээж хулгана, гар ашиглан удирдаж болох бөгөөд аюулгүй байдлыг хангах үүднээс холбоос бүр тусгай access token-той байна.\n\nТүүнчлэн уг системийг Vercel MCP-тэй холбосноор AI чат дотроосоо шууд сэндбокс десктопыг нээж ашиглах боломжтой. Хиймэл оюуны агент дэлгэцийн зургийг авч, товшиж, тушаал бичиж байх үед хэрэглэгч зэрэгцэн ажиллаж, шаардлагатай үед хяналтыг гартаа авах бүрэн нөхцөл бүрджээ.",
-   "published": "2026-12-07T05:00:00Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "a41179952f244b51",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "summary_en": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
-   "lines": [],
-   "title_mn": "Apache Submarine системээс 9.8 үнэлгээтэй ноцтой эмзэг байдал илэрлээ",
-   "summary_mn": "Apache Submarine платформоос API хандалтын хяналтыг тойрон гарах боломжтой 9.8 үнэлгээтэй CVE-2026-129817 цоорхой илэрсэн ба төсөл хаагдсан тул засвар гарахгүй болохыг анхаарууллаа.",
-   "body_mn": "Apache Software Foundation байгууллага машин сургалтын системүүдийг удирддаг Submarine платформд 9.8 CVSS үнэлгээтэй, аюулын зэрэг өндөр ноцтой эмзэг байдал илэрснийг зарлалаа. CVE-2026-129817 гэж бүртгэгдсэн уг алдаа нь баталгаажуулалтын алдаатай холбоотой бөгөөд халдагчдад API-ийн хамгаалалтын дүрмийг тойрон гарч, зөвшөөрөлгүй үйлдэл хийх боломжийг олгодог байна.\n\nУг эмзэг байдал нь Apache Submarine-ийн бүх хувилбарт хамааралтай юм. Гэвч уг төсөл нь 2024 оны 7-р сараас эхлэн бүрэн хаагдаж, Apache Attic архив руу шилжсэн тул уг цоорхойг засах шинэчлэлт хийгдэхгүй болохыг хөгжүүлэгчид анхаарууллаа.\n\nИймд уг системийг ашигладаг байгууллагуудад гадаад сүлжээнээс хандах хандалтыг яаралтай хязгаарлах, API бүртгэлийг шалгах, мөн Kubeflow, MLflow, Ray зэрэг дэмжлэгтэй бусад нээлттэй эхийн шийдлүүд рүү шилжихийг мэргэжилтнүүд зөвлөж байна.",
-   "published": "2026-12-07T05:42:14Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7ba5cdccf5e30270",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "summary_en": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-   "lines": [],
-   "title_mn": "Microsoft Exchange-ийн шинэ zero-day цоорхой (CVE-2026-145693) халдлагад өртөж эхэлжээ",
-   "summary_mn": "Microsoft Exchange Server-ийн Outlook Web Access веб интерфэйс дэх CVE-2026-145693 дугаартай, засвар гараагүй zero-day цоорхойг хакерууд бодитоор ашиглаж эхэлснийг Microsoft анхаарууллаа. Энэхүү CVSS 9.3 үнэлгээтэй XSS эмзэг байдал нь халдагчид хохирогчийн өмнөөс имэйл унших, илгээх боломж олгодог.",
-   "body_mn": "Microsoft компани газар дээрх (on-premises) Exchange Server-ийн Outlook Web Access веб интерфэйсэд хамаарах өмнө нь мэдэгдээгүй байсан эмзэг байдал бодит халдлагад өртөж байгааг анхаарууллаа. CVE-2026-145693 дугаартай, 9.3 CVSS үнэлгээтэй уг цоорхой нь Exchange Server Subscription Edition-ий бүх хувилбарт нөлөөлөх бөгөөд одоогоор албан ёсны засварын багц гараагүй байна. Харин үүлэн технологийн Exchange Online үйлчилгээ үүнд өртөөгүй юм.\n\nУг алдаа нь хэрэглэгч тусгайлан бэлтгэсэн хортой имэйлийг веб интерфэйсээрээ нээж үзэх үед браузер дээр хортой JavaScript код ажиллуулах XSS хэлбэрийн цоорхой юм. Халдагчид Exchange дээр бүртгэлтэй байх шаардлагагүй бөгөөд хохирогчийн браузер дахь вебмэйл сессийг ашиглан тэдний өмнөөс имэйл унших, шинээр захидал илгээх боломжтой болно.\n\nMicrosoft компани албан ёсны засвар гаргах хүртэл өнгөрсөн тавдугаар сард ижил төстэй цоорхойд ашиглаж байсан түр зуурын хамгаалалтын дүрмийг (mitigation) дахин идэвхжүүлсэн байна. Exchange Emergency Mitigation (EM) үйлчилгээ асаалттай серверүүд уг хамгаалалтыг автоматаар татаж авах боловч интернетээс тусгаарлагдсан орчинд админууд EOMT скриптээр гараар тохируулах шаардлагатай.\n\nДэмжлэг үзүүлэх хугацаа нь дууссан Exchange Server 2016 болон 2019 хувилбаруудад ямар нэг засвар хийгдэхгүй бөгөөд байнга эмзэг хэвээр үлдэнэ гэдгийг компани онцоллоо. Энэхүү цоорхойг Proofpoint компанийн аюулгүй байдлын судлаач Gregory Lesnewich илрүүлэн мэдээлсэн байна.",
-   "published": "2026-12-07T06:16:21Z",
-   "added": "2026-12-09T04:42:51Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "3f519ec696cbf699",
-   "section": "ai",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "MLQ.ai",
-   "url": "https://mlq.ai/news/tag/qwen/",
-   "image": "",
-   "title": "Qwen news",
-   "summary_en": "Qwen news MLQ.ai",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-07T08:10:09Z",
-   "added": "2026-12-09T16:00:56Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "3b2f098769486fa4",
    "section": "hacker",
    "subtopic": "security-news",
@@ -881,6 +657,182 @@
    "added": "2026-12-10T16:00:58Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "63908ac8f9c0d2af",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "summary_en": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+   "lines": [],
+   "title_mn": "WhatsApp төхөөрөмж дээр ажиллах луйвар илрүүлэгч шинэ функцийг нэвтрүүлж эхэллээ",
+   "summary_mn": "WhatsApp хэрэглэгчдийг луйврын шинжтэй мессежээс хамгаалах Scam Alert нэртэй шинэ функцийг танилцууллаа. Энэ нь төгсгөл хоорондын шифрлэлтийг алдагдуулахгүйгээр зөвхөн хэрэглэгчийн төхөөрөмж дээр ажилладаг байна.",
+   "body_mn": "Meta компанийн эзэмшдэг WhatsApp мессенжер танихгүй дугаараас ирсэн сэжигтэй мессежийг хэрэглэгчдэд урьдчилан анхааруулдаг Scam Alert функцийг нэвтрүүлж эхэллээ. Энэхүү функц нь сэжигтэй чатыг түр зогсоож, илгээгч хаанаас бичиж буй болон дундын ямар бүлэгт байгаа зэрэг нэмэлт мэдээллийг харуулдаг байна.\n\nScam Alert нь төгсгөл хоорондын шифрлэлтийг (end-to-end encryption) хөндөхгүйгээр бүрэн хэрэглэгчийн төхөөрөмж дээр ажилладаг machine learning загварт суурилсан байна. Мессежийн бүтэц, хэл шинжлэлийн өгөгдлийг шалгадаг бөгөөд WhatsApp болон Meta руу хувийн чатын агуулгыг дамжуулдаггүй тул нууцлал бүрэн хадгалагдана.\n\nХэрэглэгчид тохиргооны хэсгээс (Settings > Account > Scam Alert) уг боломжийг идэвхжүүлэх боломжтой. Эхний ээлжинд англи хэлээр ярьдаг орнуудад нэвтэрч байгаа ба ирэх жил бусад хэлүүдийг дэмжихээр төлөвлөжээ.",
+   "published": "2026-12-08T07:44:42Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6e720a665ec56d08",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "lines": [],
+   "title_mn": "Perplexity компани Codex болон Daybreak-ийг бүтээгдэхүүн хөгжүүлэлтдээ ашиглаж байна",
+   "summary_mn": "Perplexity-ийн инженерийн баг программ хангамжаа хөгжүүлэх, тест бичих болон кибер аюулгүй байдлаа хангахад OpenAI Codex болон Daybreak платформыг идэвхтэй ашиглаж байна.",
+   "body_mn": "Хиймэл оюунд суурилсан хайлтын Perplexity платформ системийнхээ найдвартай байдлыг сайжруулах, кодын хөгжүүлэлтийг хурдасгах зорилгоор OpenAI-ийн технологиудыг өргөнөөр ашиглаж эхэлснээ хуваалцлаа. Тус компанийн Computer платформ нь GPT-6 Astra, GPT-6 Sol зэрэг олон төрлийн загваруудыг зохицуулан нарийн төвөгтэй даалгавруудыг гүйцэтгэдэг байна.\n\nPerplexity-ийн инженерийн баг код бичих, тестлэх, PR шалгах бүхий л явцаа Codex агент болон бусад загваруудад даатгаж байгаа бөгөөд инженерүүд Slack эсвэл гар утаснаасаа шууд команд илгээн код үүсгүүлдэг ажээ.\n\nТүүнчлэн дэд бүтэц болон бүтээгдэхүүнийхээ эмзэг байдлыг илрүүлэхийн тулд OpenAI-ийн кибер аюулгүй байдлын Daybreak платформыг туршиж байна. Энэ нь бие даасан системүүдийн дундах эрсдэлүүдийг нэгтгэн дүгнэхэд чухал үүрэг гүйцэтгэж буйг Perplexity-ийн дэд бүтцийн дэд ерөнхийлөгч онцолжээ.",
+   "published": "2026-12-08T08:00:00Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "70d03caf778b3247",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "summary_en": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+   "lines": [],
+   "title_mn": "CI халдлагын улмаас Terraform болон Vault-ийн автомат шинэчлэлтийг түр зогсоохыг сануулав",
+   "summary_mn": "HashiCorp компанийн CI системд халдаж нууц түлхүүрүүдийг хулгайлахыг завдсан халдлага гарсны дараа хэрэглэгчдийг Terraform болон Vault-ийн автомат шинэчлэлтийг түр зогсоохыг зөвлөлөө.",
+   "body_mn": "Дэд бүтцийн программ хангамж хөгжүүлэгч HashiCorp компани өөрийн бүтээгдэхүүний шинэ хувилбар гаргах явцаа хязгаарлаж, Terraform, Vault зэрэг системийнхээ автомат шинэчлэлтийг түр зогсоохыг хэрэглэгчдэдээ анхаарууллаа. Энэ нь өнгөрсөн долоо хоногийн сүүлээр тэдний CI (Continuous Integration) систем рүү халдлага гарсантай холбоотой юм.\n\nАюулгүй байдлын шинжээчдийн тогтоосноор халдагчид компанийн автоматжуулалтын хоёр ботыг ашиглан Vault, Packer болон AWS, GCP, Azure-ийн Terraform провайдер зэрэг нийт 12 GitHub репозиторт хортой код бүхий салбар (branch) үүсгэсэн байна. Уг кодоор дамжуулан систем дэх нууц түлхүүр, гарын үсэг зурах итгэмжлэлийг гадагш хулгайлахыг оролджээ.\n\nОдоогоор нийтэд гарсан болон байгууллагын хувилбарууд хортой кодоор бохирдсон баримт нотолгоо олдоогүй гэж HashiCorp мэдэгдсэн байна. Гэсэн ч алдагдсан байж болзошгүй түлхүүрүүдийг ашигласан эсэхийг тогтоохоор дотоод шалгалтыг үргэлжлүүлж байгаа аж.",
+   "published": "2026-12-08T08:48:17Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "59a461208c8ff20c",
+   "section": "uiux",
+   "subtopic": "motion",
+   "source": "motiondivision/motion",
+   "source_label": "motiondivision/motion",
+   "url": "https://github.com/motiondivision/motion/releases/tag/v15.0.2",
+   "image": "https://repository-images.githubusercontent.com/157846876/2a38d0a3-269e-45b1-bd76-d95cdc971579",
+   "title": "motion v15.0.2",
+   "summary_en": "v15.0.2",
+   "lines": [],
+   "title_mn": "Motion санг v15.0.2 хувилбар болгон шинэчиллээ",
+   "summary_mn": "Вэб хөдөлгөөнт дүрсийн Motion сангийн ээлжит v15.0.2 хувилбар гарлаа.",
+   "body_mn": "Вэб хөгжүүлэгчдийн дунд өргөн хэрэглэгддэг анимацын Motion (хуучнаар Framer Motion) сан v15.0.2 хувилбараа гаргалаа.\n\nЭнэхүү шинэчлэлттэй холбоотой дэлгэрэнгүй өөрчлөлтийн бүртгэлийг албан ёсны төслөөс харах боломжтой юм.",
+   "published": "2026-12-08T09:16:48Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 2
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3c7201042042c42b",
+   "section": "uiux",
+   "subtopic": "design-systems",
+   "source": "Smashing Magazine",
+   "source_label": "Smashing Magazine",
+   "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+   "image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+   "title": "How To Make Your Design System Documentation AI-Ready",
+   "summary_en": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+   "lines": [],
+   "title_mn": "Дизайн системийн баримт бичгийг хиймэл оюуны агентуудад бэлтгэх нь",
+   "summary_mn": "Багууд хиймэл оюунаар код бичүүлэхэд дизайн системээ зөв уншуулах шаардлага үүсжээ. Төлөөлөгч агентуудын алдаа ихэнхдээ техникийн тохиргооноос биш, бичсэн баримт бичгийн агуулгаас шалтгаалж байна.",
+   "body_mn": "Хиймэл оюуны тусламжтай код бичих хэрэгслүүд өргөн тархахын хэрээр олон хөгжүүлэгчид дизайн системээс гадуур UI бүрэлдэхүүн үүсгэх асуудалтай тулгарч эхэллээ. zeroheight-ийн судалгаагаар дизайн системийн багуудын 82 хувь нь AI ашиглаж байгаа ч 59 хувь нь системээс гадуур UI кодлогдож байгаад санаа зовж байна.\n\nҮүнийг шийдэхийн тулд багууд MCP (Model Context Protocol) сервер ашиглан AI агентуудад дизайн системээ уншуулахыг зорьж байна. Гэвч судалгаанд оролцогчдын зөвхөн 17 хувь нь өөрсдийн баримт бичгийг хиймэл оюунд хангалттай ойлгомжтой буюу \"AI-ready\" түвшинд хүрсэн гэж үзжээ.\n\nТуршилтаас харахад агентууд алдаа гаргах гол шалтгаан нь техникийн холболт биш, харин хүмүүст зориулан товчилж бичсэн баримт бичиг байв. Хүн ойлгоод өнгөрөх дутуу мэдээллийг агент үгчлэн ойлгож алдаа гаргадаг тул текстийн тайлбарыг бүрэн, шууд утгаар нь тодорхой бичих нь хамгийн чухал болоод байна.",
+   "published": "2026-12-08T10:00:00Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7fdfd15714b31317",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "summary_en": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+   "lines": [],
+   "title_mn": "Android 18 Beta 1 гарлаа: NFC дайралтаас хамгаалах тохиргоо ба Rust PNG декодер нэмэгдэв",
+   "summary_mn": "Google компани Android 18 Beta 1 хувилбарыг танилцууллаа. Шинэ системд NFC төлбөрийн релей халдлагаас хамгаалах шинэ зөвшөөрлийн бүтэц болон Rust хэл дээрх найдвартай PNG декодерийг нэвтрүүлжээ.",
+   "body_mn": "Google компани Android 18 үйлдлийн системийн анхны бета хувилбарыг олон нийтэд дэлгэлээ. Энэхүү хувилбарт зайнаас төлбөр тооцоо хийх явцад картын өгөгдлийг барьж авахаас сэргийлсэн хамгаалалтууд багтсан байна. Ялангуяа терминал эсвэл АТМ дээрх гүйлгээг дундаас нь замагладаг NFC relay халдлагаас сэргийлэх тусгай зөвшөөрлийн шинэ бүтцийг танилцууллаа.\n\nАюулгүй байдлыг сайжруулах хүрээнд WebView-ийн WebSettings.getAllowContentAccess() тохиргооны анхдагч утгыг false болгож, аппликэйшнээр дамжин дотоод өгөгдөлд зөвшөөрөлгүй хандахаас хамгаалжээ. Мөн Skia график сан дахь C++ дээр бичигдсэн libpng санг санах ойн алдаанаас найдвартай хамгаалагдсан Rust хэл дээрх шийдлээр сольсон байна.\n\nҮүнээс гадна Google компани Android хөгжүүлэгчдийн биеийн байцаалтыг шалгах журмыг 2027 оны нэгдүгээр сараас эхлэн дэлхий даяар хэрэгжүүлнэ гэдгээ зарлав. Энэ нь залилагчид болон нэрээ нууцалсан этгээдүүд хортой аппликэйшн түгээхээс сэргийлэх чухал алхам болох юм.",
+   "published": "2026-12-08T10:49:13Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cb0be675e5d0824c",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "summary_en": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+   "lines": [],
+   "title_mn": "Linux цөмд 9 жилийн настай TCP порт барьцаалах ноцтой эмзэг байдал илэрчээ",
+   "summary_mn": "Linux цөмд 9 жилийн турш оршсон TCP портыг замаас нь булаан авах боломжтой CVE-2026-143532 эмзэг байдал илэрч, албан ёсны засварууд гарлаа. Сүүлийн хоёр долоо хоногт 2300 гаруй CVE бүртгэгджээ.",
+   "body_mn": "Linux үйлдлийн системийн цөмд ердийн хэрэглэгчийн эрхтэй этгээд бусад үйлчилгээний ашиглаж буй TCP портыг булаан авах боломж олгодог 9 жилийн настай ноцтой алдаа илэрлээ. CVE-2026-143532 кодоор бүртгэгдсэн энэхүү эмзэг байдлын улмаас сүлжээгээр ирж буй холболтууд жинхэнэ үйлчилгээнд хүрэлгүй халдагчийн хяналтад шилжих эрсдэлтэй байжээ.\n\nУг алдаа нь анх 2017 онд гарсан Linux kernel 4.11 хувилбарт давтан порт холболтыг хурдасгах кэш нэмсэнтэй холбоотой аж. Шалгалтын явцад тухайн кэш нь IPv6 болон сүлжээний төхөөрөмжийн зарим тохиргоог бүрэн шалгадаггүй байснаас үүдэн порт давхардал үүсэх боломж бүрдсэн байна.\n\nЭнэхүү алдааг засварласан 6.1.194, 6.6.164, 6.12.121, 6.18.67 болон 7.3.8 хувилбарууд хэдийнэ нийтлэгдсэн тул системээ яаралтай шинэчлэхийг зөвлөж байна. Түүнчлэн сүүлийн хоёр долоо хоногийн дотор Linux төслөөс 2,300 гаруй CVE-ийн мэдэгдэл гаргасан бөгөөд үүний заримыг нь Claude зэрэг AI хэрэгслүүдийн тусламжтай илрүүлсэн гэдгийг тэмдэглэжээ.",
+   "published": "2026-12-08T11:20:18Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b0cc228482dbf093",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "summary_en": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+   "lines": [],
+   "title_mn": "2026 оны хиймэл оюуны халдлагууд: Вэб системээ хэрхэн шалгах вэ?",
+   "summary_mn": "Кибер гэмт хэрэгтнүүд олон төрлийн хиймэл оюуны агентуудыг ашиглан байгууллагуудын эмзэг цэгийг автоматаар илрүүлж, мэдээлэл хулгайлах нь эрс нэмэгджээ. Судлаачид төлбөрийн систем, API болон дотоод порталуудыг яаралтай шалгахыг зөвлөж байна.",
+   "body_mn": "2026 онд цахим халдлага үйлдэгчид нээлттэй эхийн хиймэл оюуны агентуудыг өргөнөөр ашиглаж эхэлснийг аюулгүй байдлын шинжээчид анхааруулж байна. Тухайлбал, Strix, Cairn, Hermes зэрэг агентуудыг холбон ашигласан нэгэн халдагч 27 байгууллагын сүлжээнд нэвтэрч, хэрэглэгчдийн картын мэдээллийг хулгайлсан кард-скиммер суулгажээ. Үүний улмаас хоёр компаниас 600,000 гаруй картын мэдээлэл алдагдсан байна.\n\nМөн Тайваньд BOSSAI нэртэй 12 хиймэл оюуны агентаас бүрдсэн сүлжээ онцгой байдал, их сургууль болон санхүүгийн байгууллагууд руу довтолж, нэвтрэх эрх шаардлагагүй ил задгай байсан API-аар дамжуулан иргэдийн эмзэг мэдээллийг хулгайлжээ. Үүнээс гадна Өмнөд Солонгосын банк, санхүүгийн байгууллагууд ARTEX болон бусад загваруудад суурилсан агентуудын дайралтад өртөж, Shinhan Bank-ны 25,000 орчим харилцагчийн мэдээлэл алдагдсан байна.\n\nЭдгээр халдлагуудаас сэргийлэхийн тулд байгууллагууд төлбөрийн урсгал дахь скриптүүд, гаднын сангуудыг сайтар шалгах шаардлагатай. Түүнчлэн нэвтрэх эрхгүйгээр хүрч болох API болон ажилтнуудын дотоод портал, брокерын системүүдийн баталгаажуулалт, хандалтын хязгаарыг бүрэн хянахыг мэргэжилтнүүд зөвлөж байна.",
+   "published": "2026-12-08T11:39:46Z",
+   "added": "2026-12-11T04:00:46Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
   }
  }
 ]

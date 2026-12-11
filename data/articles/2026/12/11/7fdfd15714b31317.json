@@ -1,0 +1,19 @@
+{
+ "id": "7fdfd15714b31317",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+ "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+ "summary_en": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+ "lines": [],
+ "title_mn": "Android 18 Beta 1 гарлаа: NFC дайралтаас хамгаалах тохиргоо ба Rust PNG декодер нэмэгдэв",
+ "summary_mn": "Google компани Android 18 Beta 1 хувилбарыг танилцууллаа. Шинэ системд NFC төлбөрийн релей халдлагаас хамгаалах шинэ зөвшөөрлийн бүтэц болон Rust хэл дээрх найдвартай PNG декодерийг нэвтрүүлжээ.",
+ "body_mn": "Google компани Android 18 үйлдлийн системийн анхны бета хувилбарыг олон нийтэд дэлгэлээ. Энэхүү хувилбарт зайнаас төлбөр тооцоо хийх явцад картын өгөгдлийг барьж авахаас сэргийлсэн хамгаалалтууд багтсан байна. Ялангуяа терминал эсвэл АТМ дээрх гүйлгээг дундаас нь замагладаг NFC relay халдлагаас сэргийлэх тусгай зөвшөөрлийн шинэ бүтцийг танилцууллаа.\n\nАюулгүй байдлыг сайжруулах хүрээнд WebView-ийн WebSettings.getAllowContentAccess() тохиргооны анхдагч утгыг false болгож, аппликэйшнээр дамжин дотоод өгөгдөлд зөвшөөрөлгүй хандахаас хамгаалжээ. Мөн Skia график сан дахь C++ дээр бичигдсэн libpng санг санах ойн алдаанаас найдвартай хамгаалагдсан Rust хэл дээрх шийдлээр сольсон байна.\n\nҮүнээс гадна Google компани Android хөгжүүлэгчдийн биеийн байцаалтыг шалгах журмыг 2027 оны нэгдүгээр сараас эхлэн дэлхий даяар хэрэгжүүлнэ гэдгээ зарлав. Энэ нь залилагчид болон нэрээ нууцалсан этгээдүүд хортой аппликэйшн түгээхээс сэргийлэх чухал алхам болох юм.",
+ "published": "2026-12-08T10:49:13Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

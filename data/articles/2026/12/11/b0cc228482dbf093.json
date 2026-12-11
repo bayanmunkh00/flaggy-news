@@ -1,0 +1,19 @@
+{
+ "id": "b0cc228482dbf093",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
+ "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+ "summary_en": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+ "lines": [],
+ "title_mn": "2026 оны хиймэл оюуны халдлагууд: Вэб системээ хэрхэн шалгах вэ?",
+ "summary_mn": "Кибер гэмт хэрэгтнүүд олон төрлийн хиймэл оюуны агентуудыг ашиглан байгууллагуудын эмзэг цэгийг автоматаар илрүүлж, мэдээлэл хулгайлах нь эрс нэмэгджээ. Судлаачид төлбөрийн систем, API болон дотоод порталуудыг яаралтай шалгахыг зөвлөж байна.",
+ "body_mn": "2026 онд цахим халдлага үйлдэгчид нээлттэй эхийн хиймэл оюуны агентуудыг өргөнөөр ашиглаж эхэлснийг аюулгүй байдлын шинжээчид анхааруулж байна. Тухайлбал, Strix, Cairn, Hermes зэрэг агентуудыг холбон ашигласан нэгэн халдагч 27 байгууллагын сүлжээнд нэвтэрч, хэрэглэгчдийн картын мэдээллийг хулгайлсан кард-скиммер суулгажээ. Үүний улмаас хоёр компаниас 600,000 гаруй картын мэдээлэл алдагдсан байна.\n\nМөн Тайваньд BOSSAI нэртэй 12 хиймэл оюуны агентаас бүрдсэн сүлжээ онцгой байдал, их сургууль болон санхүүгийн байгууллагууд руу довтолж, нэвтрэх эрх шаардлагагүй ил задгай байсан API-аар дамжуулан иргэдийн эмзэг мэдээллийг хулгайлжээ. Үүнээс гадна Өмнөд Солонгосын банк, санхүүгийн байгууллагууд ARTEX болон бусад загваруудад суурилсан агентуудын дайралтад өртөж, Shinhan Bank-ны 25,000 орчим харилцагчийн мэдээлэл алдагдсан байна.\n\nЭдгээр халдлагуудаас сэргийлэхийн тулд байгууллагууд төлбөрийн урсгал дахь скриптүүд, гаднын сангуудыг сайтар шалгах шаардлагатай. Түүнчлэн нэвтрэх эрхгүйгээр хүрч болох API болон ажилтнуудын дотоод портал, брокерын системүүдийн баталгаажуулалт, хандалтын хязгаарыг бүрэн хянахыг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-08T11:39:46Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

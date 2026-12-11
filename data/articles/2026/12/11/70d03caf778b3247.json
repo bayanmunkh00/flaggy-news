@@ -1,0 +1,19 @@
+{
+ "id": "70d03caf778b3247",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
+ "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+ "summary_en": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+ "lines": [],
+ "title_mn": "CI халдлагын улмаас Terraform болон Vault-ийн автомат шинэчлэлтийг түр зогсоохыг сануулав",
+ "summary_mn": "HashiCorp компанийн CI системд халдаж нууц түлхүүрүүдийг хулгайлахыг завдсан халдлага гарсны дараа хэрэглэгчдийг Terraform болон Vault-ийн автомат шинэчлэлтийг түр зогсоохыг зөвлөлөө.",
+ "body_mn": "Дэд бүтцийн программ хангамж хөгжүүлэгч HashiCorp компани өөрийн бүтээгдэхүүний шинэ хувилбар гаргах явцаа хязгаарлаж, Terraform, Vault зэрэг системийнхээ автомат шинэчлэлтийг түр зогсоохыг хэрэглэгчдэдээ анхаарууллаа. Энэ нь өнгөрсөн долоо хоногийн сүүлээр тэдний CI (Continuous Integration) систем рүү халдлага гарсантай холбоотой юм.\n\nАюулгүй байдлын шинжээчдийн тогтоосноор халдагчид компанийн автоматжуулалтын хоёр ботыг ашиглан Vault, Packer болон AWS, GCP, Azure-ийн Terraform провайдер зэрэг нийт 12 GitHub репозиторт хортой код бүхий салбар (branch) үүсгэсэн байна. Уг кодоор дамжуулан систем дэх нууц түлхүүр, гарын үсэг зурах итгэмжлэлийг гадагш хулгайлахыг оролджээ.\n\nОдоогоор нийтэд гарсан болон байгууллагын хувилбарууд хортой кодоор бохирдсон баримт нотолгоо олдоогүй гэж HashiCorp мэдэгдсэн байна. Гэсэн ч алдагдсан байж болзошгүй түлхүүрүүдийг ашигласан эсэхийг тогтоохоор дотоод шалгалтыг үргэлжлүүлж байгаа аж.",
+ "published": "2026-12-08T08:48:17Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

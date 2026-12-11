@@ -1,0 +1,19 @@
+{
+ "id": "59a461208c8ff20c",
+ "section": "uiux",
+ "subtopic": "motion",
+ "source": "motiondivision/motion",
+ "source_label": "motiondivision/motion",
+ "url": "https://github.com/motiondivision/motion/releases/tag/v15.0.2",
+ "image": "https://repository-images.githubusercontent.com/157846876/2a38d0a3-269e-45b1-bd76-d95cdc971579",
+ "title": "motion v15.0.2",
+ "summary_en": "v15.0.2",
+ "lines": [],
+ "title_mn": "Motion санг v15.0.2 хувилбар болгон шинэчиллээ",
+ "summary_mn": "Вэб хөдөлгөөнт дүрсийн Motion сангийн ээлжит v15.0.2 хувилбар гарлаа.",
+ "body_mn": "Вэб хөгжүүлэгчдийн дунд өргөн хэрэглэгддэг анимацын Motion (хуучнаар Framer Motion) сан v15.0.2 хувилбараа гаргалаа.\n\nЭнэхүү шинэчлэлттэй холбоотой дэлгэрэнгүй өөрчлөлтийн бүртгэлийг албан ёсны төслөөс харах боломжтой юм.",
+ "published": "2026-12-08T09:16:48Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 2
+}

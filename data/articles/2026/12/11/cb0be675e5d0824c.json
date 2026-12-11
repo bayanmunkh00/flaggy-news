@@ -1,0 +1,19 @@
+{
+ "id": "cb0be675e5d0824c",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+ "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+ "summary_en": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+ "lines": [],
+ "title_mn": "Linux цөмд 9 жилийн настай TCP порт барьцаалах ноцтой эмзэг байдал илэрчээ",
+ "summary_mn": "Linux цөмд 9 жилийн турш оршсон TCP портыг замаас нь булаан авах боломжтой CVE-2026-143532 эмзэг байдал илэрч, албан ёсны засварууд гарлаа. Сүүлийн хоёр долоо хоногт 2300 гаруй CVE бүртгэгджээ.",
+ "body_mn": "Linux үйлдлийн системийн цөмд ердийн хэрэглэгчийн эрхтэй этгээд бусад үйлчилгээний ашиглаж буй TCP портыг булаан авах боломж олгодог 9 жилийн настай ноцтой алдаа илэрлээ. CVE-2026-143532 кодоор бүртгэгдсэн энэхүү эмзэг байдлын улмаас сүлжээгээр ирж буй холболтууд жинхэнэ үйлчилгээнд хүрэлгүй халдагчийн хяналтад шилжих эрсдэлтэй байжээ.\n\nУг алдаа нь анх 2017 онд гарсан Linux kernel 4.11 хувилбарт давтан порт холболтыг хурдасгах кэш нэмсэнтэй холбоотой аж. Шалгалтын явцад тухайн кэш нь IPv6 болон сүлжээний төхөөрөмжийн зарим тохиргоог бүрэн шалгадаггүй байснаас үүдэн порт давхардал үүсэх боломж бүрдсэн байна.\n\nЭнэхүү алдааг засварласан 6.1.194, 6.6.164, 6.12.121, 6.18.67 болон 7.3.8 хувилбарууд хэдийнэ нийтлэгдсэн тул системээ яаралтай шинэчлэхийг зөвлөж байна. Түүнчлэн сүүлийн хоёр долоо хоногийн дотор Linux төслөөс 2,300 гаруй CVE-ийн мэдэгдэл гаргасан бөгөөд үүний заримыг нь Claude зэрэг AI хэрэгслүүдийн тусламжтай илрүүлсэн гэдгийг тэмдэглэжээ.",
+ "published": "2026-12-08T11:20:18Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "3c7201042042c42b",
+ "section": "uiux",
+ "subtopic": "design-systems",
+ "source": "Smashing Magazine",
+ "source_label": "Smashing Magazine",
+ "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+ "image": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+ "title": "How To Make Your Design System Documentation AI-Ready",
+ "summary_en": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+ "lines": [],
+ "title_mn": "Дизайн системийн баримт бичгийг хиймэл оюуны агентуудад бэлтгэх нь",
+ "summary_mn": "Багууд хиймэл оюунаар код бичүүлэхэд дизайн системээ зөв уншуулах шаардлага үүсжээ. Төлөөлөгч агентуудын алдаа ихэнхдээ техникийн тохиргооноос биш, бичсэн баримт бичгийн агуулгаас шалтгаалж байна.",
+ "body_mn": "Хиймэл оюуны тусламжтай код бичих хэрэгслүүд өргөн тархахын хэрээр олон хөгжүүлэгчид дизайн системээс гадуур UI бүрэлдэхүүн үүсгэх асуудалтай тулгарч эхэллээ. zeroheight-ийн судалгаагаар дизайн системийн багуудын 82 хувь нь AI ашиглаж байгаа ч 59 хувь нь системээс гадуур UI кодлогдож байгаад санаа зовж байна.\n\nҮүнийг шийдэхийн тулд багууд MCP (Model Context Protocol) сервер ашиглан AI агентуудад дизайн системээ уншуулахыг зорьж байна. Гэвч судалгаанд оролцогчдын зөвхөн 17 хувь нь өөрсдийн баримт бичгийг хиймэл оюунд хангалттай ойлгомжтой буюу \"AI-ready\" түвшинд хүрсэн гэж үзжээ.\n\nТуршилтаас харахад агентууд алдаа гаргах гол шалтгаан нь техникийн холболт биш, харин хүмүүст зориулан товчилж бичсэн баримт бичиг байв. Хүн ойлгоод өнгөрөх дутуу мэдээллийг агент үгчлэн ойлгож алдаа гаргадаг тул текстийн тайлбарыг бүрэн, шууд утгаар нь тодорхой бичих нь хамгийн чухал болоод байна.",
+ "published": "2026-12-08T10:00:00Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

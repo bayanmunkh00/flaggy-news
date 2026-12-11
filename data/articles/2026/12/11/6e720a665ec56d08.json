@@ -1,0 +1,19 @@
+{
+ "id": "6e720a665ec56d08",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+ "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+ "summary_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+ "lines": [],
+ "title_mn": "Perplexity компани Codex болон Daybreak-ийг бүтээгдэхүүн хөгжүүлэлтдээ ашиглаж байна",
+ "summary_mn": "Perplexity-ийн инженерийн баг программ хангамжаа хөгжүүлэх, тест бичих болон кибер аюулгүй байдлаа хангахад OpenAI Codex болон Daybreak платформыг идэвхтэй ашиглаж байна.",
+ "body_mn": "Хиймэл оюунд суурилсан хайлтын Perplexity платформ системийнхээ найдвартай байдлыг сайжруулах, кодын хөгжүүлэлтийг хурдасгах зорилгоор OpenAI-ийн технологиудыг өргөнөөр ашиглаж эхэлснээ хуваалцлаа. Тус компанийн Computer платформ нь GPT-6 Astra, GPT-6 Sol зэрэг олон төрлийн загваруудыг зохицуулан нарийн төвөгтэй даалгавруудыг гүйцэтгэдэг байна.\n\nPerplexity-ийн инженерийн баг код бичих, тестлэх, PR шалгах бүхий л явцаа Codex агент болон бусад загваруудад даатгаж байгаа бөгөөд инженерүүд Slack эсвэл гар утаснаасаа шууд команд илгээн код үүсгүүлдэг ажээ.\n\nТүүнчлэн дэд бүтэц болон бүтээгдэхүүнийхээ эмзэг байдлыг илрүүлэхийн тулд OpenAI-ийн кибер аюулгүй байдлын Daybreak платформыг туршиж байна. Энэ нь бие даасан системүүдийн дундах эрсдэлүүдийг нэгтгэн дүгнэхэд чухал үүрэг гүйцэтгэж буйг Perplexity-ийн дэд бүтцийн дэд ерөнхийлөгч онцолжээ.",
+ "published": "2026-12-08T08:00:00Z",
+ "added": "2026-12-11T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
