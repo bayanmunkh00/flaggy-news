@@ -1,0 +1,19 @@
+{
+ "id": "99c96eadf8833aab",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v43.9.2",
+ "image": "https://opengraph.githubassets.com/2cafbc589b4cc4672b3ad348b1fb119e03253edc6f30b52b276320734aa8e132/electron/electron/releases/tag/v43.9.2",
+ "title": "electron v43.9.2",
+ "summary_en": "Release Notes for v43.9.2",
+ "lines": [],
+ "title_mn": "Electron v43.9.2 хувилбар гарлаа",
+ "summary_mn": "Electron төслийн баг дэмжигдэж буй v43 салбарын ээлжит засвар бүхий v43.9.2 хувилбарыг нийтэллээ. Энэхүү шинэчлэлтээр алдааны засварууд болон тогтвортой ажиллагааны сайжруулалтууд хийгдсэн байна.",
+ "body_mn": "Electron төслийн хөгжүүлэгчид дэмжигдэж буй v43 салбарын хүрээнд ээлжит шинэчлэл болох v43.9.2 хувилбарыг албан ёсоор танилцууллаа. Энэ нь өмнөх хувилбаруудад илэрсэн жижиг алдаануудыг зассан ээлжит засварын хувилбар (patch release) юм.\n\nХөгжүүлэгчид өөрсдийн Electron суурьтай ширээний аппликейшний найдвартай, тогтвортой ажиллагааг хангахын тулд шинэчлэлтийг хийхийг зөвлөж байна.",
+ "published": "2026-12-08T18:27:07Z",
+ "added": "2026-12-11T17:59:41Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
