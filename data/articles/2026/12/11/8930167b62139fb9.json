@@ -1,0 +1,19 @@
+{
+ "id": "8930167b62139fb9",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+ "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+ "summary_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+ "lines": [],
+ "title_mn": "Google Search-д Nano Banana 3 зураг бүтээх шинэ загвар нэвтэрлээ",
+ "summary_mn": "Google компани өөрсдийн хамгийн нарийвчлал сайтай Nano Banana 3 загварыг Google Search хайлтад бүрэн нэвтрүүлж эхэллээ. Шинэ загвар нь тунгалаг фон болон дүрийн тогтвортой байдлыг сайтар дэмждэг болжээ.",
+ "body_mn": "Google өөрийн хамгийн дэвшилтэт, өндөр нарийвчлалтай зураг үүсгэгч Nano Banana 3 загвараа Google Search хайлтын системд дэлхий даяар нэвтрүүлж эхэллээ. Уг загвар нь хэрэглэгчдэд зургийг хүссэнээрээ засаж сайжруулах, илүү нарийн хянах боломжийг олгохоор бүтээгдсэн байна.\n\nNano Banana 3 нь хэрэглэгчийн өгсөн зааврыг дагах, нэг дүр төрхийг олон зурагт тогтвортой хадгалах болон бодит ертөнцийн логикийг ойлгох чадвараараа өмнөх хувилбаруудаасаа эрс сайжирсан аж. Түүнчлэн тунгалаг (transparent) дэвсгэртэй зураг бүтээх боломжтой болсон нь хайлтаас шууд бэлэн график контент боловсруулахад ихээхэн дөхөм болжээ.\n\nХэрэглэгчид уг загварыг ашиглахын тулд Google Search-ээс шууд зураг үүсгэх заавар өгөх, эсвэл зураг хуулан засварлах, мөн Google Lens-ийн Create цэсийг сонгох боломжтой юм. Энэхүү шинэ боломж нь AI Mode дэмждэг бүс нутгуудад нэвтэрсэн 18 ба түүнээс дээш насны бүртгэлтэй хэрэглэгчдэд нээлттэй ажиллаж байна.",
+ "published": "2026-12-08T17:00:00Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

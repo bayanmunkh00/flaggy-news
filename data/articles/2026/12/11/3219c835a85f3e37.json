@@ -1,0 +1,19 @@
+{
+ "id": "3219c835a85f3e37",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "PYMNTS.com",
+ "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/",
+ "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Intuit-Anthropic-QuickBooks.jpeg",
+ "title": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude",
+ "summary_en": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude PYMNTS.com",
+ "lines": [],
+ "title_mn": "Intuit болон Anthropic хамтран QuickBooks-ийг Claude дотор ашиглах боломжтой болгов",
+ "summary_mn": "АНУ-ын хэрэглэгчид Intuit-ийн QuickBooks болон санхүүгийн хэрэгслүүдийг Claude чатбот дотроос шууд ашиглах боломжтой боллоо. Энэхүү нэгтгэлийг Model Context Protocol (MCP) технологиор шийджээ.",
+ "body_mn": "Бизнес эрхлэгчид болон нягтлан бодогчид одооноос эхлэн Anthropic-ийн Claude хиймэл оюун дотроос Intuit-ийн QuickBooks платформыг шууд удирдах боломжтой болсныг хоёр компани хамтран зарлалаа. Энэхүү хамтын ажиллагааны хүрээнд АНУ-ын бүх Claude хэрэглэгчдэд QuickBooks болон Intuit Accountant Suite залгаасууд нээлттэй болж байна.\n\nШинэ функцийн тусламжтайгаар бизнес эрхлэгчид Claude-той энгийн ярианы хэлээр харилцаж гүйлгээ ангилах, данс тулгах, төлбөрийн нэхэмжлэх удирдах зэрэг санхүүгийн өдөр тутмын үйлдлүүдийг хийлгэх боломжтой болж байна. Мөн нягтлан бодогчид өөрсдийн харилцагчдын бүх дансыг нэг цонхоор зохицуулах боломж нээгдэж байгаа юм. Энэ нь Intuit-ийн хувьд ерөнхий дансны дэвтэртээ AI түншээр дамжуулан шууд хандах боломж олгосон анхны тохиолдол болж байна.\n\nЭнэхүү интеграцийг нээлттэй Model Context Protocol (MCP) стандартад тулгуурлан хэрэгжүүлсэн бөгөөд цаашид TurboTax, Credit Karma болон Mailchimp зэрэг бусад үйлчилгээнүүдийг ийм хэлбэрээр нэгтгэхээр төлөвлөжээ. Ингэснээр жижиг бизнесүүд том корпорацуудын түвшний дэвшилтэт хиймэл оюуны туслахыг санхүүгийн ажилдаа шууд ашиглах боломж бүрдэж байна.",
+ "published": "2026-12-08T16:47:31Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

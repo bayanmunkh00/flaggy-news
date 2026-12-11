@@ -1,0 +1,19 @@
+{
+ "id": "9e7abf914a46cf65",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v45.6.2",
+ "image": "https://opengraph.githubassets.com/7d6780be5a0dbb1c5cdb6433b6c1a9bb99aa6837caeae7b9ef49bd00e3629eee/electron/electron/releases/tag/v45.6.2",
+ "title": "electron v45.6.2",
+ "summary_en": "Release Notes for v45.6.2 Fixes Fixed an issue on Windows where child console processes spawned from an Electron app launched detached would ignore Ctrl+C. #56198 (Also in 44 , 46 ) Fixed slow loading of scripts from the V8 code cache. #56248",
+ "lines": [],
+ "title_mn": "Electron v45.6.2 хувилбар гарч, V8 cache болон консолын алдааг заслаа",
+ "summary_mn": "Electron v45.6.2 шинэчлэлтээр Windows системд detached төлөвтэй консолын процесс Ctrl+C товчлолыг үл тоодог алдаа болон V8 code cache-аас скрипт удаан дуудагдах асуудлыг засжээ.",
+ "body_mn": "Дэлгэцийн программ хангамж хөгжүүлэгчдийн өргөн ашигладаг Electron фрэймворкийн v45.6.2 хувилбар албан ёсоор гарлаа. Энэхүү хувилбарт хэд хэдэн чухал алдааны засваруудыг тусгасан байна.\n\nТодруулбал, Windows систем дээр Electron аппаас detached төлөвт салбарлан үүссэн хүү консол процессууд Ctrl+C товчлолын коммандыг үл тоодог байсан #56198 дугаартай асуудлыг зассан байна. Энэхүү засвар нь мөн 44 болон 46 хувилбаруудад хамт хийгдсэн аж.\n\nМөн V8 системийн код хадгалах кэшээс (code cache) скриптүүд хэт удаан ачааллагддаг байсан доголдлыг (#56248) шийдвэрлэснээр аппликейшний ажиллах хурдыг сайжруулжээ.",
+ "published": "2026-12-08T16:38:42Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

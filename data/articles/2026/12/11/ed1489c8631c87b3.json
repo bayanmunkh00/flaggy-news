@@ -1,0 +1,19 @@
+{
+ "id": "ed1489c8631c87b3",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/vulnerability-response-with-ai",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+ "title": "Scaling a coordinated response to critical vulnerabilities",
+ "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+ "lines": [],
+ "title_mn": "OpenAI: Codex болон Daybreak загварууд .NET-ийн ноцтой цоорхойг илрүүлжээ",
+ "summary_mn": "Searchlight Cyber болон OpenAI компаниуд Codex, Daybreak загваруудын тусламжтайгаар Windows .NET-ийн ноцтой цоорхойг илрүүлж, хамгаалалт бэлтгэхэд хамтран ажилласан байна. NemesIIS нэртэй энэхүү эмзэг байдал нь Exchange Server болон SharePoint-д нөлөөлжээ.",
+ "body_mn": "OpenAI компани кибер аюулгүй байдлын судлаачидтай хамтран програм хангамжийн ноцтой цоорхойнуудыг илрүүлэх, урьдчилан хамгаалах чиглэлээр ажиллаж буй туршлагаасаа хуваалцлаа. Searchlight Cyber багийн шинжээч Адам Күэс Codex болон Daybreak загваруудыг ашиглан Windows-ийн .NET систем дэх ноцтой алдааг олж илрүүлжээ.\n\nNemesIIS хэмээн нэрлэсэн энэхүү эмзэг байдал нь Microsoft Exchange Server болон SharePoint Server-ийн аль алинд ашиглагддаг дундын программ хангамжийн логик алдаанаас үүдэлтэй юм. Codex загварыг хоёр бүтээгдэхүүний хоёртын (binary) файлуудыг шинжлэхэд ашиглахад Exchange Server дээр нэвтрэх эрх шаардахгүйгээр алсаас код ажиллуулах (RCE) боломжтой байсан бол SharePoint дээр сайт засварлах эрхтэй байх шаардлагатай байжээ.\n\nСудлаачид уг олдвороо Microsoft компани болон АНУ-ын CISA агентлагт албан ёсоор мэдээлсэн байна. Microsoft албан ёсны засвар (patch) бэлтгэх хооронд OpenAI баг лабораторийн орчинд Codex ашиглан түр зуурын хамгаалалтын шийдлүүдийг боловсруулж туршсан бөгөөд энэ нь өргөн хэрэглэгддэг системүүдэд засвар суулгах хүртэлх эрсдэлийг бууруулахад чухал ач холбогдолтой юм.",
+ "published": "2026-12-08T18:00:00Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

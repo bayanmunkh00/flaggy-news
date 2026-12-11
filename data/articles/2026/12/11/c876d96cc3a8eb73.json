@@ -1,0 +1,19 @@
+{
+ "id": "c876d96cc3a8eb73",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+ "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+ "summary_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+ "lines": [],
+ "title_mn": "Google Analytics Gemini суурьтай Ask Advisor туслахыг танилцууллаа",
+ "summary_mn": "Google Analytics платформд Gemini загварт суурилсан Ask Advisor харилцан ярианы туслах туршилтын горимоор нэвтэрлээ. Хэрэглэгчид өгөгдлөө энгийн асуултаар шинжлүүлж, борлуулалтын өөрчлөлтийн шалтгааныг оношлох боломжтой боллоо.",
+ "body_mn": "Google Analytics платформ 2026 оны үр дүнгээ дүгнэж, дараа оны төлөвлөгөөгөө гаргахад туслах зорилгоор Gemini загварт суурилсан Ask Advisor агентийг танилцууллаа. Энэхүү хэрэгсэл нь энгийн тайлан харуулахаас гадна бизнесийн өгөгдлийг чат хэлбэрээр шинжлэн дүгнэх боломжийг олгож байна.\n\nХэрэглэгчид сар бүрийн орлого, насны бүлгүүдийн хөрвүүлэлтийг харахаас гадна Cyber Week-ийн үеэр хөрвүүлэлтийн хувь яагаад буурсан, хэрэглэгчид ямар шатанд худалдан авалтаа орхисон зэргийг шууд асууж, нарийвчилсан шалтгааныг нь оношлох боломжтой. Мөн шинэ аудитори үүсгэх эсвэл мэдээллийн урсгалын тоог шалгах зэрэг платформын тохиргооны талаар ч лавлаж болно.\n\nAsk Advisor нь одоогоор Google Analytics-ийн англи хэл дээрх пропертиудад бета хувилбараар ажиллаж эхлээд байна.",
+ "published": "2026-12-08T17:00:00Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

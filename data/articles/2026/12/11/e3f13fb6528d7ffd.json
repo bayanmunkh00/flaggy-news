@@ -1,0 +1,19 @@
+{
+ "id": "e3f13fb6528d7ffd",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4i0RIiPGD0CsqJpvNOhYWQ/c26b1801502218e34bf220da4467b6d3/custom-commands-in-the-vercel-toolbar.png",
+ "title": "Vercel Toolbar now supports custom commands",
+ "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the @vercel/toolbar package and define a command with the useCommand hook from @vercel/toolbar/react or use createCommand from @vercel/toolbar/commands outside React. See the custom commands documentation for more information. Read…",
+ "lines": [],
+ "title_mn": "Vercel Toolbar хэрэглэгчийн тохируулгат команд үүсгэх боломжтой боллоо",
+ "summary_mn": "Vercel Toolbar-т өөрсдийн хүссэн линк болон үйлдлийг код хэлбэрээр тодорхойлон ажиллуулах custom commands дэмжлэг нэмэгдлээ. Энэхүү үйлдлүүд зөвхөн багийн гишүүдэд л харагдана.",
+ "body_mn": "Vercel систем хөгжүүлэгчдэд зориулсан Vercel Toolbar хэрэгсэлдээ өөрсдийн тохируулсан командууд (custom commands) нэмэх шинэ боломжийг танилцууллаа. Эдгээр командууд нь багийн дотоод хэрэгцээнд зориулсан үйлдлүүд бөгөөд тухайн хуудаснаас CMS рүү шууд шилжих эсвэл форм автоматаар бөглөх зэрэг олон төрлийн даалгаврыг цэсээс шууд гүйцэтгэх боломжтой.\n\nХамгийн чухал нь эдгээр командууд нь зөвхөн төслийн багийн гишүүдэд харагдах бөгөөд гаднын зочид болон хөндлөнгийн хэрэглэгчдэд огт харагдахгүй тул аюулгүй байдал хангагдсан байна. Жишээлбэл, хөгжүүлэгчид тухайн үзэж буй хуудсыг localhost болон production орчны хооронд шууд шилжүүлэн нээх команд үүсгэж болох аж.\n\nУг боломжийг ашиглахын тулд @vercel/toolbar багцыг суулгаж, React орчинд useCommand хөкийг ашиглах эсвэл React-аас гадуур createCommand функцийг дуудан ашиглах боломжтой юм.",
+ "published": "2026-12-08T16:25:00Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

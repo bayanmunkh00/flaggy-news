@@ -1,0 +1,19 @@
+{
+ "id": "ffef9a5b257c138c",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/racing-past-https-first",
+ "image": "https://portswigger.net/cms/images/98/5c/8d08-twittercard-racing-post-twitter.png",
+ "title": "Racing past HTTPS-First",
+ "summary_en": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
+ "lines": [],
+ "title_mn": "Chrome-ийн HTTPS-First горимыг алгасах уралдааны эмзэг байдлыг илрүүлэв",
+ "summary_mn": "Google Chrome хөтчийн HTTPS-Upgrades шалгалтуудын зөрүүг ашиглан сүлжээний траффикийг энгийн HTTP рүү албадан шилжүүлэх боломжтой race condition эмзэг байдлыг PortSwigger судалгаагаар илрүүлжээ.",
+ "body_mn": "Chrome 154 хувилбараас эхлэн бүх холболтыг анхдагчаар HTTPS рүү автомат шинэчлэх хамгаалалт ажилладаг болсон билээ. Гэвч PortSwigger судалгааны баг Chrome-ийн HTTPS-Upgrades эх кодоос тушаал биелүүлэх дарааллын зөрүү (race condition) илрүүлснээ зарлалаа. Энэхүү алдааг ашигласнаар хэрэглэгчид ямар нэгэн анхааруулга өгөлгүйгээр үндсэн цонхыг энгийн HTTP протоколоор нээх боломжтой байжээ.\n\nЭмзэг байдал нь HttpsUpgradesInterceptor болон HttpsUpgradesNavigationThrottle гэсэн хоёр өөр шалгалтын үед хөтчийн түүх буцах (back/forward) төлөвийг өөр өөрөөр тооцдогоос үүдэлтэй аж. Халдагч нэг домэйны iframe ашиглан арын горимд history.back() дуудах үед HSTS шалгалтын саатлын зөрүүг ашиглан HTTPS шинэчлэлтийг алгасуулж чадсан байна.\n\nЭнэхүү техникийг бодит жишээн дээр туршихад маш амжилттай болсон бөгөөд веб хуудсыг 80 дугаар портоор дамжуулан энгийн HTTP дээр дуудан ажиллуулжээ. Ингэснээр хөтөч найдвартай домэйн гэж үзэж, нууцлалтай мэдээлэл бүхий cookies болон бусад өгөгдлийг хамгаалалтгүй сүлжээгээр задлах боломжийг бүрдүүлдэг байна.",
+ "published": "2026-12-08T14:28:00Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

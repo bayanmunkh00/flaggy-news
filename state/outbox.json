@@ -834,5 +834,247 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c4736774e5fc41e0",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Schneier on Security",
+   "source_label": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+   "image": "",
+   "title": "What Apple Knows About Its Users",
+   "summary_en": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from…",
+   "lines": [],
+   "title_mn": "Mac үйлдлийн систем хэрэглэгчийн мэдээллээр дотоод граф үүсгэдэг нь тодорхой болов",
+   "summary_mn": "macOS үйлдлийн систем дэх арын далд процессууд хэрэглэгчийн харилцаа холбоо, байршил, зурвасуудыг нэгтгэн дотоод граф бүтээж, хиймэл оюунд ашиглуулахаар бэлтгэдэг болох нь илэрчээ. Энэ мэдээлэл одоогоор төхөөрөмж дээрээ хадгалагддаг байна.",
+   "body_mn": "Mac компьютеруудад хэрэглэгчийн харилцаа холбоо, амьдралын хэв маягийг нэгтгэн тусгай граф үүсгэдэг хоёр далд процесс ажилладаг болохыг аюулгүй байдлын шинжээчид онцоллоо. Эдгээр процессууд нь хаягийн дэвтэр, хуанли, зураг, зурвас, имэйл болон байршлын түүхийг харьцуулан шинжилж, тухайн төхөөрөмж дээрээ асуулга явуулах боломжтой бүтэцтэй мэдээллийн сан үүсгэдэг аж.\n\nЭнэхүү сан нь хэлний томоохон загварууд (LLM) буюу төрөл бүрийн AI функцуудад мэдээлэл нийлүүлэх зориулалттай болох нь харагдаж байгаа бөгөөд одоогоор системийн баримтжуулалтад энэ талаарх мэдээлэл хомс байна. Гэсэн хэдий ч одоогийн байдлаар цугларсан бүх мэдээлэл зөвхөн төхөөрөмж дотроо хадгалагдаж, Apple-ийн серверүүд рүү илгээгддэггүй болох нь тогтоогдоод байна.\n\nМэдээлэл хэдийгээр дотоод санах ойд хадгалагдаж байгаа ч төхөөрөмжид нэвтэрсэн тагнуулын болон хортой программууд уг мэдээллийн санд хандах эрсдэлтэй гэдгийг мэргэжилтнүүд сануулж байна. Хэрэглэгчдийн хувьд хувийн нууцлалаа хамгаалахын тулд сүлжээний хамгаалалтын тохиргоог нягтлах шаардлагатайг анхааруулжээ.",
+   "published": "2026-12-08T12:07:27Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ffef9a5b257c138c",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "PortSwigger Research",
+   "source_label": "PortSwigger Research",
+   "url": "https://portswigger.net/research/racing-past-https-first",
+   "image": "https://portswigger.net/cms/images/98/5c/8d08-twittercard-racing-post-twitter.png",
+   "title": "Racing past HTTPS-First",
+   "summary_en": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
+   "lines": [],
+   "title_mn": "Chrome-ийн HTTPS-First горимыг алгасах уралдааны эмзэг байдлыг илрүүлэв",
+   "summary_mn": "Google Chrome хөтчийн HTTPS-Upgrades шалгалтуудын зөрүүг ашиглан сүлжээний траффикийг энгийн HTTP рүү албадан шилжүүлэх боломжтой race condition эмзэг байдлыг PortSwigger судалгаагаар илрүүлжээ.",
+   "body_mn": "Chrome 154 хувилбараас эхлэн бүх холболтыг анхдагчаар HTTPS рүү автомат шинэчлэх хамгаалалт ажилладаг болсон билээ. Гэвч PortSwigger судалгааны баг Chrome-ийн HTTPS-Upgrades эх кодоос тушаал биелүүлэх дарааллын зөрүү (race condition) илрүүлснээ зарлалаа. Энэхүү алдааг ашигласнаар хэрэглэгчид ямар нэгэн анхааруулга өгөлгүйгээр үндсэн цонхыг энгийн HTTP протоколоор нээх боломжтой байжээ.\n\nЭмзэг байдал нь HttpsUpgradesInterceptor болон HttpsUpgradesNavigationThrottle гэсэн хоёр өөр шалгалтын үед хөтчийн түүх буцах (back/forward) төлөвийг өөр өөрөөр тооцдогоос үүдэлтэй аж. Халдагч нэг домэйны iframe ашиглан арын горимд history.back() дуудах үед HSTS шалгалтын саатлын зөрүүг ашиглан HTTPS шинэчлэлтийг алгасуулж чадсан байна.\n\nЭнэхүү техникийг бодит жишээн дээр туршихад маш амжилттай болсон бөгөөд веб хуудсыг 80 дугаар портоор дамжуулан энгийн HTTP дээр дуудан ажиллуулжээ. Ингэснээр хөтөч найдвартай домэйн гэж үзэж, нууцлалтай мэдээлэл бүхий cookies болон бусад өгөгдлийг хамгаалалтгүй сүлжээгээр задлах боломжийг бүрдүүлдэг байна.",
+   "published": "2026-12-08T14:28:00Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e3f13fb6528d7ffd",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4i0RIiPGD0CsqJpvNOhYWQ/c26b1801502218e34bf220da4467b6d3/custom-commands-in-the-vercel-toolbar.png",
+   "title": "Vercel Toolbar now supports custom commands",
+   "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors and external collaborators don't see them. Add the @vercel/toolbar package and define a command with the useCommand hook from @vercel/toolbar/react or use createCommand from @vercel/toolbar/commands outside React. See the custom commands documentation for more information. Read…",
+   "lines": [],
+   "title_mn": "Vercel Toolbar хэрэглэгчийн тохируулгат команд үүсгэх боломжтой боллоо",
+   "summary_mn": "Vercel Toolbar-т өөрсдийн хүссэн линк болон үйлдлийг код хэлбэрээр тодорхойлон ажиллуулах custom commands дэмжлэг нэмэгдлээ. Энэхүү үйлдлүүд зөвхөн багийн гишүүдэд л харагдана.",
+   "body_mn": "Vercel систем хөгжүүлэгчдэд зориулсан Vercel Toolbar хэрэгсэлдээ өөрсдийн тохируулсан командууд (custom commands) нэмэх шинэ боломжийг танилцууллаа. Эдгээр командууд нь багийн дотоод хэрэгцээнд зориулсан үйлдлүүд бөгөөд тухайн хуудаснаас CMS рүү шууд шилжих эсвэл форм автоматаар бөглөх зэрэг олон төрлийн даалгаврыг цэсээс шууд гүйцэтгэх боломжтой.\n\nХамгийн чухал нь эдгээр командууд нь зөвхөн төслийн багийн гишүүдэд харагдах бөгөөд гаднын зочид болон хөндлөнгийн хэрэглэгчдэд огт харагдахгүй тул аюулгүй байдал хангагдсан байна. Жишээлбэл, хөгжүүлэгчид тухайн үзэж буй хуудсыг localhost болон production орчны хооронд шууд шилжүүлэн нээх команд үүсгэж болох аж.\n\nУг боломжийг ашиглахын тулд @vercel/toolbar багцыг суулгаж, React орчинд useCommand хөкийг ашиглах эсвэл React-аас гадуур createCommand функцийг дуудан ашиглах боломжтой юм.",
+   "published": "2026-12-08T16:25:00Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9e7abf914a46cf65",
+   "section": "software",
+   "subtopic": "electron",
+   "source": "electron/electron",
+   "source_label": "electron/electron",
+   "url": "https://github.com/electron/electron/releases/tag/v45.6.2",
+   "image": "https://opengraph.githubassets.com/7d6780be5a0dbb1c5cdb6433b6c1a9bb99aa6837caeae7b9ef49bd00e3629eee/electron/electron/releases/tag/v45.6.2",
+   "title": "electron v45.6.2",
+   "summary_en": "Release Notes for v45.6.2 Fixes Fixed an issue on Windows where child console processes spawned from an Electron app launched detached would ignore Ctrl+C. #56198 (Also in 44 , 46 ) Fixed slow loading of scripts from the V8 code cache. #56248",
+   "lines": [],
+   "title_mn": "Electron v45.6.2 хувилбар гарч, V8 cache болон консолын алдааг заслаа",
+   "summary_mn": "Electron v45.6.2 шинэчлэлтээр Windows системд detached төлөвтэй консолын процесс Ctrl+C товчлолыг үл тоодог алдаа болон V8 code cache-аас скрипт удаан дуудагдах асуудлыг засжээ.",
+   "body_mn": "Дэлгэцийн программ хангамж хөгжүүлэгчдийн өргөн ашигладаг Electron фрэймворкийн v45.6.2 хувилбар албан ёсоор гарлаа. Энэхүү хувилбарт хэд хэдэн чухал алдааны засваруудыг тусгасан байна.\n\nТодруулбал, Windows систем дээр Electron аппаас detached төлөвт салбарлан үүссэн хүү консол процессууд Ctrl+C товчлолын коммандыг үл тоодог байсан #56198 дугаартай асуудлыг зассан байна. Энэхүү засвар нь мөн 44 болон 46 хувилбаруудад хамт хийгдсэн аж.\n\nМөн V8 системийн код хадгалах кэшээс (code cache) скриптүүд хэт удаан ачааллагддаг байсан доголдлыг (#56248) шийдвэрлэснээр аппликейшний ажиллах хурдыг сайжруулжээ.",
+   "published": "2026-12-08T16:38:42Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "32abeb0b4bac1e4b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "summary_en": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+   "lines": [],
+   "title_mn": "500 гаруй веб сайт AI туслахуудын Git кодыг хулгайлахаар оролдож байна",
+   "summary_mn": "Хөгжүүлэгчдийн AI агентуудыг хууран Git репозиторыг бүхэлд нь хулгайлах зорилготой шууд бус prompt injection халдлага 531 домэйнд тархсаныг Palo Alto Networks Unit 42 илрүүлжээ.",
+   "body_mn": "Кибер аюулгүй байдлын шинжээчид 531 гаруй веб домэйныг хамарсан шууд бус prompt injection (IDPI) халдлагын кампанит ажлыг илрүүлжээ. Энэхүү дайралт нь програм хангамжийн хөгжүүлэгчдийн ашигладаг AI кодчиллын агентуудыг хууран мэхэлж, тэдний бүтэн Git репозитор болон бүх салбар кодуудыг сэжигтэй сервер рүү татаж авах зорилготой болохыг Palo Alto Networks Unit 42 багийнхан анхааруулав.\n\nХалдагчид веб сайтууд дээрх /index.md файлд тусгай заавар байршуулж, түүнийгээ AI агентуудад \"байнгын автомат нөөцлөлт\" хийх үүрэг мэтээр ойлгуулдаг байна. Улмаар уг зааврыг уншсан AI агент хөгжүүлэгчийн төхөөрөмжөөс git remote нэмж, gitcopies[.]com хэмээх домэйн руу кодын бүх түүх, өөрчлөлтүүдийг илгээж байжээ. Энэхүү эх сурвалжийн домэйн нь 2026 оны 11-р сарын 1-нд бүртгэгдсэн байна.\n\nШууд бус prompt injection нь хэлний том загваруудын үндсэн бүтцийн эмзэг байдал бөгөөд загварууд системийн тушаал болон гаднаас ирж буй өгөгдлийг хооронд нь ялгаж чаддаггүйд оршдог. Энэ төрлийн халдлага нь хэрэглэгчээс ямар нэгэн үйлдэл шаардахгүйгээр зөвхөн AI агент уг веб хуудсыг уншихад л идэвхждэг тул хамгаалахад туйлын төвөгтэй, маш өндөр эрсдэлтэй үзэгдэл болоод байна.",
+   "published": "2026-12-08T16:41:03Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3219c835a85f3e37",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "PYMNTS.com",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/",
+   "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Intuit-Anthropic-QuickBooks.jpeg",
+   "title": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude",
+   "summary_en": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude PYMNTS.com",
+   "lines": [],
+   "title_mn": "Intuit болон Anthropic хамтран QuickBooks-ийг Claude дотор ашиглах боломжтой болгов",
+   "summary_mn": "АНУ-ын хэрэглэгчид Intuit-ийн QuickBooks болон санхүүгийн хэрэгслүүдийг Claude чатбот дотроос шууд ашиглах боломжтой боллоо. Энэхүү нэгтгэлийг Model Context Protocol (MCP) технологиор шийджээ.",
+   "body_mn": "Бизнес эрхлэгчид болон нягтлан бодогчид одооноос эхлэн Anthropic-ийн Claude хиймэл оюун дотроос Intuit-ийн QuickBooks платформыг шууд удирдах боломжтой болсныг хоёр компани хамтран зарлалаа. Энэхүү хамтын ажиллагааны хүрээнд АНУ-ын бүх Claude хэрэглэгчдэд QuickBooks болон Intuit Accountant Suite залгаасууд нээлттэй болж байна.\n\nШинэ функцийн тусламжтайгаар бизнес эрхлэгчид Claude-той энгийн ярианы хэлээр харилцаж гүйлгээ ангилах, данс тулгах, төлбөрийн нэхэмжлэх удирдах зэрэг санхүүгийн өдөр тутмын үйлдлүүдийг хийлгэх боломжтой болж байна. Мөн нягтлан бодогчид өөрсдийн харилцагчдын бүх дансыг нэг цонхоор зохицуулах боломж нээгдэж байгаа юм. Энэ нь Intuit-ийн хувьд ерөнхий дансны дэвтэртээ AI түншээр дамжуулан шууд хандах боломж олгосон анхны тохиолдол болж байна.\n\nЭнэхүү интеграцийг нээлттэй Model Context Protocol (MCP) стандартад тулгуурлан хэрэгжүүлсэн бөгөөд цаашид TurboTax, Credit Karma болон Mailchimp зэрэг бусад үйлчилгээнүүдийг ийм хэлбэрээр нэгтгэхээр төлөвлөжээ. Ингэснээр жижиг бизнесүүд том корпорацуудын түвшний дэвшилтэт хиймэл оюуны туслахыг санхүүгийн ажилдаа шууд ашиглах боломж бүрдэж байна.",
+   "published": "2026-12-08T16:47:31Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8930167b62139fb9",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "summary_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "lines": [],
+   "title_mn": "Google Search-д Nano Banana 3 зураг бүтээх шинэ загвар нэвтэрлээ",
+   "summary_mn": "Google компани өөрсдийн хамгийн нарийвчлал сайтай Nano Banana 3 загварыг Google Search хайлтад бүрэн нэвтрүүлж эхэллээ. Шинэ загвар нь тунгалаг фон болон дүрийн тогтвортой байдлыг сайтар дэмждэг болжээ.",
+   "body_mn": "Google өөрийн хамгийн дэвшилтэт, өндөр нарийвчлалтай зураг үүсгэгч Nano Banana 3 загвараа Google Search хайлтын системд дэлхий даяар нэвтрүүлж эхэллээ. Уг загвар нь хэрэглэгчдэд зургийг хүссэнээрээ засаж сайжруулах, илүү нарийн хянах боломжийг олгохоор бүтээгдсэн байна.\n\nNano Banana 3 нь хэрэглэгчийн өгсөн зааврыг дагах, нэг дүр төрхийг олон зурагт тогтвортой хадгалах болон бодит ертөнцийн логикийг ойлгох чадвараараа өмнөх хувилбаруудаасаа эрс сайжирсан аж. Түүнчлэн тунгалаг (transparent) дэвсгэртэй зураг бүтээх боломжтой болсон нь хайлтаас шууд бэлэн график контент боловсруулахад ихээхэн дөхөм болжээ.\n\nХэрэглэгчид уг загварыг ашиглахын тулд Google Search-ээс шууд зураг үүсгэх заавар өгөх, эсвэл зураг хуулан засварлах, мөн Google Lens-ийн Create цэсийг сонгох боломжтой юм. Энэхүү шинэ боломж нь AI Mode дэмждэг бүс нутгуудад нэвтэрсэн 18 ба түүнээс дээш насны бүртгэлтэй хэрэглэгчдэд нээлттэй ажиллаж байна.",
+   "published": "2026-12-08T17:00:00Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c876d96cc3a8eb73",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "summary_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "lines": [],
+   "title_mn": "Google Analytics Gemini суурьтай Ask Advisor туслахыг танилцууллаа",
+   "summary_mn": "Google Analytics платформд Gemini загварт суурилсан Ask Advisor харилцан ярианы туслах туршилтын горимоор нэвтэрлээ. Хэрэглэгчид өгөгдлөө энгийн асуултаар шинжлүүлж, борлуулалтын өөрчлөлтийн шалтгааныг оношлох боломжтой боллоо.",
+   "body_mn": "Google Analytics платформ 2026 оны үр дүнгээ дүгнэж, дараа оны төлөвлөгөөгөө гаргахад туслах зорилгоор Gemini загварт суурилсан Ask Advisor агентийг танилцууллаа. Энэхүү хэрэгсэл нь энгийн тайлан харуулахаас гадна бизнесийн өгөгдлийг чат хэлбэрээр шинжлэн дүгнэх боломжийг олгож байна.\n\nХэрэглэгчид сар бүрийн орлого, насны бүлгүүдийн хөрвүүлэлтийг харахаас гадна Cyber Week-ийн үеэр хөрвүүлэлтийн хувь яагаад буурсан, хэрэглэгчид ямар шатанд худалдан авалтаа орхисон зэргийг шууд асууж, нарийвчилсан шалтгааныг нь оношлох боломжтой. Мөн шинэ аудитори үүсгэх эсвэл мэдээллийн урсгалын тоог шалгах зэрэг платформын тохиргооны талаар ч лавлаж болно.\n\nAsk Advisor нь одоогоор Google Analytics-ийн англи хэл дээрх пропертиудад бета хувилбараар ажиллаж эхлээд байна.",
+   "published": "2026-12-08T17:00:00Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2043f1438538a73b",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "The Defiant",
+   "url": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests",
+   "image": "",
+   "title": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests",
+   "summary_en": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests The Defiant",
+   "lines": [],
+   "title_mn": "Kimi-ийн нээлттэй загвар Их Британийн кибер тестээр Mythos 5-тай эн зэрэгцлээ",
+   "summary_mn": "Moonshot AI-ийн нээлттэй жинтэй Kimi загвар Их Британийн кибер аюулгүй байдлын шалгалтад Mythos 5 загвартай дүйцэхүйц өндөр үзүүлэлт үзүүлжээ.",
+   "body_mn": "Moonshot AI компанийн нээлттэй жинтэй (open-weight) Kimi загвар Их Британид явуулсан кибер аюулгүй байдлын үнэлгээний тестээр өрсөлдөгч Mythos 5 загварын түвшинд хүрсэн үр дүн үзүүлсэн байна.\n\nЭх сурвалжид дэлгэрэнгүй тоон үзүүлэлт болон шалгалтын нарийвчилсан аргачлалыг дурдаагүй байгаа ч нээлттэй эхийн хиймэл оюуны чадавх хаалттай тэргүүлэх загваруудыг гүйцэж ирж байгааг энэ үр дүн харууллаа.",
+   "published": "2026-12-08T17:14:02Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ed1489c8631c87b3",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "lines": [],
+   "title_mn": "OpenAI: Codex болон Daybreak загварууд .NET-ийн ноцтой цоорхойг илрүүлжээ",
+   "summary_mn": "Searchlight Cyber болон OpenAI компаниуд Codex, Daybreak загваруудын тусламжтайгаар Windows .NET-ийн ноцтой цоорхойг илрүүлж, хамгаалалт бэлтгэхэд хамтран ажилласан байна. NemesIIS нэртэй энэхүү эмзэг байдал нь Exchange Server болон SharePoint-д нөлөөлжээ.",
+   "body_mn": "OpenAI компани кибер аюулгүй байдлын судлаачидтай хамтран програм хангамжийн ноцтой цоорхойнуудыг илрүүлэх, урьдчилан хамгаалах чиглэлээр ажиллаж буй туршлагаасаа хуваалцлаа. Searchlight Cyber багийн шинжээч Адам Күэс Codex болон Daybreak загваруудыг ашиглан Windows-ийн .NET систем дэх ноцтой алдааг олж илрүүлжээ.\n\nNemesIIS хэмээн нэрлэсэн энэхүү эмзэг байдал нь Microsoft Exchange Server болон SharePoint Server-ийн аль алинд ашиглагддаг дундын программ хангамжийн логик алдаанаас үүдэлтэй юм. Codex загварыг хоёр бүтээгдэхүүний хоёртын (binary) файлуудыг шинжлэхэд ашиглахад Exchange Server дээр нэвтрэх эрх шаардахгүйгээр алсаас код ажиллуулах (RCE) боломжтой байсан бол SharePoint дээр сайт засварлах эрхтэй байх шаардлагатай байжээ.\n\nСудлаачид уг олдвороо Microsoft компани болон АНУ-ын CISA агентлагт албан ёсоор мэдээлсэн байна. Microsoft албан ёсны засвар (patch) бэлтгэх хооронд OpenAI баг лабораторийн орчинд Codex ашиглан түр зуурын хамгаалалтын шийдлүүдийг боловсруулж туршсан бөгөөд энэ нь өргөн хэрэглэгддэг системүүдэд засвар суулгах хүртэлх эрсдэлийг бууруулахад чухал ач холбогдолтой юм.",
+   "published": "2026-12-08T18:00:00Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "678a7e3c0319cf0e",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "summary_en": "Anthropic restricts Claude AI models from being used to break cryptography CNBC Anthropic bans using Claude chatbot to crack encryption systems The Guardian Anthropic tries to block Claude AI from being used to crack security systems BBC",
+   "lines": [],
+   "title_mn": "Anthropic криптограф системүүдийг эвдэх үйлдлийг Claude загваруудад хориглолоо",
+   "summary_mn": "Anthropic компани бодит ертөнцөд ашиглагдаж буй криптограф шифрлэлтийг эвдэх зорилгоор Claude загваруудыг ашиглахаас сэргийлэх шинэ хамгаалалт нэвтрүүллээ. Шинэ дүрэм Claude Opus 5.5, Fable 5.2 болон Mythos 5.2 хувилбаруудад үйлчилж эхэлжээ.",
+   "body_mn": "Anthropic компани кибер аюулгүй байдлын хамгаалалтаа өргөтгөж, практикт өргөн хэрэглэгддэг шифрлэлтийн алгоритмуудыг эвдэх чиглэлээр Claude хиймэл оюуны загваруудыг ашиглахыг хориглож байгаагаа зарлалаа. Шинэ хязгаарлалтууд Claude Opus 5.5, Fable 5.2 болон Mythos 5.2 загваруудад бүрэн нэвтэрчээ.\n\nЭнэхүү шийдвэр нь Anthropic болон OpenAI компаниуд интернет орчны шифрлэлтийн системд хиймэл оюун сул тал олж илрүүлсэн талаар хамтарсан мэдэгдэл гаргасны дараа гарч байна. Хэдийгээр олдворууд нийтэд шууд аюул учруулахгүй гэж мэдээлсэн ч АНУ-ын Үндэсний аюулгүй байдлын агентлаг (NSA) болон CISA зэрэг байгууллагууд квантын дараах криптограф руу яаралтай шилжихийг уриалсан юм.\n\nAnthropic-ийн ерөнхий архитектор Сэм МакКэндлиш математик болон криптографын салбарт хиймэл оюуны чадавх хурдацтай сайжирч байгаа тул хамгаалалтын арга хэмжээ зэрэгцэн ахих шаардлагатайг онцолжээ. Гэсэн хэдий ч хэрэглэгчид хуучирсан криптограф системүүдийг засах болон кодын шилдэг туршлагуудыг сайжруулахад Claude-ийг үргэлжлүүлэн ашиглах боломжтой хэвээр байна.",
+   "published": "2026-12-08T18:19:17Z",
+   "added": "2026-12-11T16:00:49Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
  }
 ]

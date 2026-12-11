@@ -1,0 +1,19 @@
+{
+ "id": "678a7e3c0319cf0e",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "CNBC",
+ "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+ "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+ "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+ "summary_en": "Anthropic restricts Claude AI models from being used to break cryptography CNBC Anthropic bans using Claude chatbot to crack encryption systems The Guardian Anthropic tries to block Claude AI from being used to crack security systems BBC",
+ "lines": [],
+ "title_mn": "Anthropic криптограф системүүдийг эвдэх үйлдлийг Claude загваруудад хориглолоо",
+ "summary_mn": "Anthropic компани бодит ертөнцөд ашиглагдаж буй криптограф шифрлэлтийг эвдэх зорилгоор Claude загваруудыг ашиглахаас сэргийлэх шинэ хамгаалалт нэвтрүүллээ. Шинэ дүрэм Claude Opus 5.5, Fable 5.2 болон Mythos 5.2 хувилбаруудад үйлчилж эхэлжээ.",
+ "body_mn": "Anthropic компани кибер аюулгүй байдлын хамгаалалтаа өргөтгөж, практикт өргөн хэрэглэгддэг шифрлэлтийн алгоритмуудыг эвдэх чиглэлээр Claude хиймэл оюуны загваруудыг ашиглахыг хориглож байгаагаа зарлалаа. Шинэ хязгаарлалтууд Claude Opus 5.5, Fable 5.2 болон Mythos 5.2 загваруудад бүрэн нэвтэрчээ.\n\nЭнэхүү шийдвэр нь Anthropic болон OpenAI компаниуд интернет орчны шифрлэлтийн системд хиймэл оюун сул тал олж илрүүлсэн талаар хамтарсан мэдэгдэл гаргасны дараа гарч байна. Хэдийгээр олдворууд нийтэд шууд аюул учруулахгүй гэж мэдээлсэн ч АНУ-ын Үндэсний аюулгүй байдлын агентлаг (NSA) болон CISA зэрэг байгууллагууд квантын дараах криптограф руу яаралтай шилжихийг уриалсан юм.\n\nAnthropic-ийн ерөнхий архитектор Сэм МакКэндлиш математик болон криптографын салбарт хиймэл оюуны чадавх хурдацтай сайжирч байгаа тул хамгаалалтын арга хэмжээ зэрэгцэн ахих шаардлагатайг онцолжээ. Гэсэн хэдий ч хэрэглэгчид хуучирсан криптограф системүүдийг засах болон кодын шилдэг туршлагуудыг сайжруулахад Claude-ийг үргэлжлүүлэн ашиглах боломжтой хэвээр байна.",
+ "published": "2026-12-08T18:19:17Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

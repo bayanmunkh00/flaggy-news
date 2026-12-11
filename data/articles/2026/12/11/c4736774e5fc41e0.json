@@ -1,0 +1,19 @@
+{
+ "id": "c4736774e5fc41e0",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+ "image": "",
+ "title": "What Apple Knows About Its Users",
+ "summary_en": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from…",
+ "lines": [],
+ "title_mn": "Mac үйлдлийн систем хэрэглэгчийн мэдээллээр дотоод граф үүсгэдэг нь тодорхой болов",
+ "summary_mn": "macOS үйлдлийн систем дэх арын далд процессууд хэрэглэгчийн харилцаа холбоо, байршил, зурвасуудыг нэгтгэн дотоод граф бүтээж, хиймэл оюунд ашиглуулахаар бэлтгэдэг болох нь илэрчээ. Энэ мэдээлэл одоогоор төхөөрөмж дээрээ хадгалагддаг байна.",
+ "body_mn": "Mac компьютеруудад хэрэглэгчийн харилцаа холбоо, амьдралын хэв маягийг нэгтгэн тусгай граф үүсгэдэг хоёр далд процесс ажилладаг болохыг аюулгүй байдлын шинжээчид онцоллоо. Эдгээр процессууд нь хаягийн дэвтэр, хуанли, зураг, зурвас, имэйл болон байршлын түүхийг харьцуулан шинжилж, тухайн төхөөрөмж дээрээ асуулга явуулах боломжтой бүтэцтэй мэдээллийн сан үүсгэдэг аж.\n\nЭнэхүү сан нь хэлний томоохон загварууд (LLM) буюу төрөл бүрийн AI функцуудад мэдээлэл нийлүүлэх зориулалттай болох нь харагдаж байгаа бөгөөд одоогоор системийн баримтжуулалтад энэ талаарх мэдээлэл хомс байна. Гэсэн хэдий ч одоогийн байдлаар цугларсан бүх мэдээлэл зөвхөн төхөөрөмж дотроо хадгалагдаж, Apple-ийн серверүүд рүү илгээгддэггүй болох нь тогтоогдоод байна.\n\nМэдээлэл хэдийгээр дотоод санах ойд хадгалагдаж байгаа ч төхөөрөмжид нэвтэрсэн тагнуулын болон хортой программууд уг мэдээллийн санд хандах эрсдэлтэй гэдгийг мэргэжилтнүүд сануулж байна. Хэрэглэгчдийн хувьд хувийн нууцлалаа хамгаалахын тулд сүлжээний хамгаалалтын тохиргоог нягтлах шаардлагатайг анхааруулжээ.",
+ "published": "2026-12-08T12:07:27Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

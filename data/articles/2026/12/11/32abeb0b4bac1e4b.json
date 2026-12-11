@@ -1,0 +1,19 @@
+{
+ "id": "32abeb0b4bac1e4b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+ "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+ "summary_en": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+ "lines": [],
+ "title_mn": "500 гаруй веб сайт AI туслахуудын Git кодыг хулгайлахаар оролдож байна",
+ "summary_mn": "Хөгжүүлэгчдийн AI агентуудыг хууран Git репозиторыг бүхэлд нь хулгайлах зорилготой шууд бус prompt injection халдлага 531 домэйнд тархсаныг Palo Alto Networks Unit 42 илрүүлжээ.",
+ "body_mn": "Кибер аюулгүй байдлын шинжээчид 531 гаруй веб домэйныг хамарсан шууд бус prompt injection (IDPI) халдлагын кампанит ажлыг илрүүлжээ. Энэхүү дайралт нь програм хангамжийн хөгжүүлэгчдийн ашигладаг AI кодчиллын агентуудыг хууран мэхэлж, тэдний бүтэн Git репозитор болон бүх салбар кодуудыг сэжигтэй сервер рүү татаж авах зорилготой болохыг Palo Alto Networks Unit 42 багийнхан анхааруулав.\n\nХалдагчид веб сайтууд дээрх /index.md файлд тусгай заавар байршуулж, түүнийгээ AI агентуудад \"байнгын автомат нөөцлөлт\" хийх үүрэг мэтээр ойлгуулдаг байна. Улмаар уг зааврыг уншсан AI агент хөгжүүлэгчийн төхөөрөмжөөс git remote нэмж, gitcopies[.]com хэмээх домэйн руу кодын бүх түүх, өөрчлөлтүүдийг илгээж байжээ. Энэхүү эх сурвалжийн домэйн нь 2026 оны 11-р сарын 1-нд бүртгэгдсэн байна.\n\nШууд бус prompt injection нь хэлний том загваруудын үндсэн бүтцийн эмзэг байдал бөгөөд загварууд системийн тушаал болон гаднаас ирж буй өгөгдлийг хооронд нь ялгаж чаддаггүйд оршдог. Энэ төрлийн халдлага нь хэрэглэгчээс ямар нэгэн үйлдэл шаардахгүйгээр зөвхөн AI агент уг веб хуудсыг уншихад л идэвхждэг тул хамгаалахад туйлын төвөгтэй, маш өндөр эрсдэлтэй үзэгдэл болоод байна.",
+ "published": "2026-12-08T16:41:03Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

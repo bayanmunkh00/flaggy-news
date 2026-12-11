@@ -1,0 +1,19 @@
+{
+ "id": "2043f1438538a73b",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "The Defiant",
+ "url": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests",
+ "image": "",
+ "title": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests",
+ "summary_en": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests The Defiant",
+ "lines": [],
+ "title_mn": "Kimi-ийн нээлттэй загвар Их Британийн кибер тестээр Mythos 5-тай эн зэрэгцлээ",
+ "summary_mn": "Moonshot AI-ийн нээлттэй жинтэй Kimi загвар Их Британийн кибер аюулгүй байдлын шалгалтад Mythos 5 загвартай дүйцэхүйц өндөр үзүүлэлт үзүүлжээ.",
+ "body_mn": "Moonshot AI компанийн нээлттэй жинтэй (open-weight) Kimi загвар Их Британид явуулсан кибер аюулгүй байдлын үнэлгээний тестээр өрсөлдөгч Mythos 5 загварын түвшинд хүрсэн үр дүн үзүүлсэн байна.\n\nЭх сурвалжид дэлгэрэнгүй тоон үзүүлэлт болон шалгалтын нарийвчилсан аргачлалыг дурдаагүй байгаа ч нээлттэй эхийн хиймэл оюуны чадавх хаалттай тэргүүлэх загваруудыг гүйцэж ирж байгааг энэ үр дүн харууллаа.",
+ "published": "2026-12-08T17:14:02Z",
+ "added": "2026-12-11T16:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
