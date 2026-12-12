@@ -1,0 +1,19 @@
+{
+ "id": "bfb90c4e807ad617",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png",
+ "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+ "summary_en": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+ "lines": [],
+ "title_mn": "2027 оны AI нэвтрэлтийн шалгалтын (Penetration Testing) 5 таамаг",
+ "summary_mn": "Кибер аюулгүй байдлын шинжээчид 2027 он гэхэд нэвтрэлтийн шалгалт жилд нэг удаа хийдэг аудитаас тасралтгүй, автоматжуулсан загвар руу шилжинэ гэж таамаглав.",
+ "body_mn": "Дэд бүтцийн хурдацтай өөрчлөлт болон хиймэл оюуны хөгжлөөс шалтгаалан байгууллагууд нэвтрэлтийн шалгалтыг (pentest) жилд нэг удаа хийдэг хуучин арга барилаа халах шаардлагатай болж байна. Цоорхой илрэхээс ашиглагдах хүртэлх хугацаа гурван өдөр хүртэл богиноссон тул тасралтгүй шалгалт хийх хандлага нэмэгдэж байна.\n\n2027 онд хүлээгдэж буй гол чиг хандлагуудад агент AI-д суурилсан туршилтууд тогтмол явагдах, LLM загварууд болон prompt injection зэрэг AI өртөмтгий байдлыг шалгалтын үндсэн цар хүрээнд оруулах явдал багтаж байна. Түүнчлэн гипервайзор (hypervisor) болон виртуалчлалын админ эрхүүдийг онилох халдлага өссөн тул шалгалтын хамрах хүрээг дэд бүтцийн гүн рүү тэлэх шаардлага гарчээ.\n\nAI дайралтын хэрэгслүүдийг бодит орчинд ажиллуулах үед хяналт тавих, аливаа эрх ахиулах алхмын өмнө баталгаажуулалт шаарддаг аюулгүй байдлын стандартууд ирэх жилүүдэд голлох байр суурийг эзлэхээр байна.",
+ "published": "2026-12-09T11:30:00Z",
+ "added": "2026-12-12T09:25:20Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

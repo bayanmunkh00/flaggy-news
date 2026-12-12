@@ -1,0 +1,19 @@
+{
+ "id": "73e283f9ebc99267",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png",
+ "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+ "summary_en": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+ "lines": [],
+ "title_mn": "WordPress залгаасуудын мэдэгдлийн урсгалыг хордуулж админ эрх хулгайлжээ",
+ "summary_mn": "ExtendThemes-ийн найман WordPress залгаасын зар сурталчилгааны мэдэгдлийн урсгалыг хакерууд хордуулж, wp-admin дээр хортой скрипт ажиллуулан далд админ эрх үүсгэсэн байна.",
+ "body_mn": "Аюулгүй байдлын шинжээчид ExtendThemes экосистемийн найман WordPress залгаасыг чиглэсэн нийлүүлэлтийн сүлжээний (supply chain) халдлагыг илрүүлжээ. Хакерууд залгаасын эх кодыг өөрчлөх бус, админ самбарт гарч ирдэг мэдэгдлийн REST API урсгалыг хордуулах замаар халдсан байна.\n\nАдмин хэрэглэгч wp-admin хуудас руу нэвтрэх үед хортой JavaScript ажиллаж, шинэ админ хаягууд болон хуурамч залгаас үүсгэн, нэвтрэх мэдээллийг халдагчдын C2 сервер рүү илгээдэг аж. Мэдэгдлийн API-д өгөгдлийг цэвэрлэхгүй (output escaping) алдаа байснаас үүдэн XSS цоорхой үүссэн байна.\n\nWordPress Plugins баг холбогдох 6 залгаасын таталтыг түр зогсоосон бөгөөд Kubio залгаасын 2.9.5.1 хувилбарт засвар оржээ. Вэбсайт хянагч нарт сэжигтэй админ эрх болон нэмэлт файл үүссэн эсэхийг яаралтай шалгахыг зөвлөж байна.",
+ "published": "2026-12-09T11:07:42Z",
+ "added": "2026-12-12T09:25:20Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

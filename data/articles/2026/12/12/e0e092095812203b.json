@@ -1,0 +1,19 @@
+{
+ "id": "e0e092095812203b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg",
+ "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+ "summary_en": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+ "lines": [],
+ "title_mn": "Google gVisor хамгаалалтыг нэвтрэн хост компьютерын root эрх авчээ",
+ "summary_mn": "Xint платформын шинжээчид Google-ийн gVisor хамгаалалтын дөрвөн цоорхойг холбон ашигласнаар контейнероос зугтаж хост серверийн root эрхийг авах боломжтойг баталлаа.",
+ "body_mn": "Google-ээс итгэмжлэгдээгүй кодуудыг тусгаарлан ажиллуулахад зориулан хөгжүүлсэн нээлттэй эхийн gVisor хамгаалалтын хайрцагт (sandbox) олдсон дөрвөн эмзэг байдлыг холбож, хост системийн бүрэн удирдлагыг авах боломжтойг Xint-ийн шинжээчид илрүүлжээ.\n\ngVisor нь контейнерын үйлдлийн системийн дуудлагуудыг Линукс цөм рүү шууд дамжуулахгүйгээр өөрийн Sentry цөмөөр дамжуулан шүүдэг бүтэцтэй. Гэвч уг системийн systrap бүрэлдэхүүн болон DirectFS боломжид байсан алдаануудыг хавсарган ашигласнаар нэмэлт тохиргоогүй, үндсэн төлөвт нь хост компьютерын root диск рүү бичих эрх авсан байна.\n\nЭнэхүү асуудал нь release-20261019.0-ээс release-20261109.0 хүртэлх хувилбаруудад хамаарч байсан бөгөөд хэрэглэгчдийг release-20261130.0 болон түүнээс хойших шинэ хувилбар луу яаралтай шинэчлэхийг уриалж байна. gVisor нь Google-ийн GKE Sandbox болон Cloud Run зэрэг үүлэн үйлчилгээнүүдийн суурь хамгаалалтад ашиглагддаг билээ.",
+ "published": "2026-12-09T12:40:00Z",
+ "added": "2026-12-12T09:25:20Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

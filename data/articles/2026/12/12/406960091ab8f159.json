@@ -1,0 +1,19 @@
+{
+ "id": "406960091ab8f159",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Yahoo Finance",
+ "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-establishes-enterprise-ai-division-110726016.html",
+ "image": "https://s.yimg.com/lo/mysterio/api/2106a6a7dc1218b95d3dc8352fa4f8949093321ebc2fcda68f6da9bcbc1e6e09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finvestorshub_458%2Fd82e3ee3c6a5ca3fd2603e78fe194119.jpg",
+ "title": "Alibaba Establishes Enterprise AI Division to Consolidate Software Businesses, Report Says",
+ "summary_en": "Alibaba Establishes Enterprise AI Division to Consolidate Software Businesses, Report Says Yahoo Finance",
+ "lines": [],
+ "title_mn": "Alibaba байгууллагын программ хангамжаа нэгтгэсэн шинэ AI хэлтэс байгууллаа",
+ "summary_mn": "Alibaba компани байгууллагын зах зээлд зориулсан хиймэл оюуны шийдлүүд болон QwenWork, Qoder зэрэг программ хангамжуудаа нэгтгэсэн шинэ бие даасан хэлтэс байгуулжээ.",
+ "body_mn": "Хятадын технологийн аварга Alibaba групп байгууллагын хэрэглэгчдэд зориулсан хиймэл оюуны бүтээгдэхүүн, үйлчилгээг хариуцсан шинэ бизнес нэгж байгуулсан талаар салбарын эх сурвалжууд мэдээллээ.\n\nЭнэхүү шинэ бүтэц нь Alibaba-гийн одоо байгаа хэд хэдэн программ хангамжийн бизнес, түүний дотор QwenWork болон Qoder зэрэг хэрэгслүүдийг нэгтгэн нэг удирдлагад оруулах зорилготой юм. Ингэснээр байгууллагын хэрэглэгчдэд илүү уялдаатай хиймэл оюуны цогц үйлчилгээ үзүүлэх боломж бүрдэнэ.\n\nAI код бичигч болон AI агент технологи хурдацтай хөгжиж байгаа нь уламжлалт программ хангамжийн салбар болон байгууллагуудын ажлын урсгалыг үндсээр нь өөрчилж байгаа тул энэхүү бүтцийн өөрчлөлтийг хийсэн гэж тайлбарлаж байна.",
+ "published": "2026-12-09T11:07:26Z",
+ "added": "2026-12-12T09:25:20Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

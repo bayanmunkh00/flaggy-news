@@ -1,0 +1,19 @@
+{
+ "id": "39733d752a9cdc23",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg",
+ "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+ "summary_en": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+ "lines": [],
+ "title_mn": "ASP.NET-ийн ноцтой NemesIIS цоорхой руу халдаж эхэллээ",
+ "summary_mn": "Microsoft-ын зассан ASP.NET-ийн 9.8 үнэлгээтэй NemesIIS (CVE-2026-142748) ноцтой цоорхойг ил болсноос хэдхэн цагийн дотор хакерууд бодитоор ашиглаж эхэлжээ.",
+ "body_mn": "Сонгодог ASP.NET орчинд алсаас код ажиллуулах (RCE) боломж олгодог CVE-2026-142748 буюу NemesIIS нэртэй эмзэг байдал ил болсноос хойш 24 цаг ч хүрээгүй байхад хакерууд дайралт хийж эхэлсэн байна. Microsoft энэхүү 9.8 үнэлгээтэй цоорхойг 12 дугаар сарын Patch Tuesday-ээр засварласан юм.\n\nЭнэхүү эмзэг байдлыг OpenAI-ийн Daybreak загварыг ашиглан Searchlight Cyber компани илрүүлжээ. Асуудал нь зөвхөн нэг аппликейшнд бус, харин .NET Framework-ийн runtime compilation бүтэцтэй холбоотой тул ASP.NET ажиллаж буй IIS серверүүд болон гуравдагч талын олон системд шууд нөлөөлж байна. .NET 5+ болон .NET Core хувилбарууд үүнд өртөөгүй.\n\nPrevidian, watchTowr зэрэг кибер аюулгүй байдлын багууд аль хэдийн халдлагын оролдлогууд бүртгэгдсэнийг баталлаа. Интернетэд IIS, ASP.NET, Exchange болон SharePoint ашиглаж буй 2.2 сая гаруй нээлттэй сервер байгаа тул байгууллагууд засварыг яаралтай суулгах шаардлагатай байна.",
+ "published": "2026-12-09T11:26:24Z",
+ "added": "2026-12-12T09:25:20Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
