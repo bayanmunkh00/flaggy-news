@@ -834,5 +834,203 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0812396af39ef714",
+   "section": "software",
+   "subtopic": "electron",
+   "source": "electron/electron",
+   "source_label": "electron/electron",
+   "url": "https://github.com/electron/electron/releases/tag/v45.7.0",
+   "image": "https://opengraph.githubassets.com/1ecfe3b7df86b41e61c53fc9ad99429e0687b72bd945b268ed0d8c26c4eab78d/electron/electron/releases/tag/v45.7.0",
+   "title": "electron v45.7.0",
+   "summary_en": "Release Notes for v45.7.0 Other Changes Backported fixes from upstream ANGLE, Chromium, Dawn, icu, Skia, V8 and WebRTC. #56260 Documentation Documentation changes: #56057",
+   "lines": [],
+   "title_mn": "Electron v45.7.0 хувилбар гарлаа",
+   "summary_mn": "Electron фрэймворкийн v45.7.0 шинэ хувилбар гарч, Chromium, V8 болон бусад суурь бүрэлдэхүүн хэсгүүдийн алдааг засаж, шинэчлэлтүүдийг хийжээ.",
+   "body_mn": "Electron баг v45.7.0 хувилбарыг албан ёсоор гаргаснаа зарлалаа. Энэхүү шинэ хувилбарт Chromium, V8, WebRTC, Skia болон Dawn зэрэгupstream төслүүдээс чухал засвар, сайжруулалтуудыг оруулсан байна.\n\nМөн хөгжүүлэгчдэд зориулсан баримт бичгийн шинэчлэлтүүдийг хийсэн бөгөөд аппликейшн хөгжүүлэлтийн тогтвортой байдлыг сайжруулахад анхаарчээ.",
+   "published": "2026-12-09T16:46:04Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "68198ff7b36f8691",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass__Students_Th.max-1440x810.jpg",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "summary_en": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "lines": [],
+   "title_mn": "Google болон ӨАБНУ бодлого боловсруулагчдад зориулсан AI хэрэгсэл бүтээж байна",
+   "summary_mn": "Google Research байгууллага Өмнөд Африкийн Ерөнхийлөгчийн тамгын газар болон Стелленбошийн их сургуультай хамтран төрийн бодлого боловсруулагчдад зориулсан AI судалгааны туслах бүтээж эхэлжээ.",
+   "body_mn": "Google Research болон Өмнөд Африкийн удирдлагууд хамтран бодлого боловсруулагчдад зориулсан Policy Compass хэмээх эрт үеийн хиймэл оюун ухааны судалгааны туслахыг хамтран хөгжүүлэхээр болжээ. Энэхүү хоёр жилийн хамтын ажиллагааны хүрээнд бодлогын төслүүдийг бодит өгөгдөлтэй харьцуулан шалгах боломжийг бүрдүүлэх юм.\n\nТөслийн хүрээнд мөн Google Earth AI загваруудыг ашиглан албан бус эдийн засгийн үйл ажиллагаа зэрэг уламжлалт төрийн мэдээллээр олж харахад хүндрэлтэй зүйлсийг илрүүлэх аж. Системд аюулгүй байдлын хатуу хязгаарлалтуудыг анхнаас нь суулгасан бөгөөд эцсийн шийдвэрийг хүн өөрөө гаргах зарчмаар ажиллах юм.",
+   "published": "2026-12-09T17:00:00Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "43db9794c5546acd",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "Hugging Face",
+   "source_label": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "summary_en": "A Blog post by IBM Research on Hugging Face",
+   "lines": [],
+   "title_mn": "Өөрөө сэрж ажилладаг шинэ үеийн CUGA хиймэл оюун ухааны агентууд",
+   "summary_mn": "IBM-ийн хөгжүүлсэн CUGA агент нь хүний хүсэлт хүлээхгүйгээр өөрөө сэрж, GitHub дээрх өөрчлөлтүүдийг шалган Discord болон Slack руу тайлан илгээдэг болжээ.",
+   "body_mn": "Ихэнх хиймэл оюун ухааны агентууд хүн асуулт асуухыг хүлээж чат цонхонд зогсдог бол шинэ арга барил нь үүнийг өөрчилж байна. IBM-ийн бүтээсэн Configurable Generalist Agent буюу CUGA нь хуваарь болон вэбхукаар өөрөө сэрж ажилладаг чадвартай болжээ.\n\nЖишээлбэл, CUGA агент GitHub санг хянаж, шинэ асуудал эсвэл код хүлээн авмагц багийн гишүүдэд Discord эсвэл Slack сувгаар автоматаар мэдээлдэг байна. Энэ нь агентуудыг зөвхөн асуултад хариулдаг төдийгүй багийн идэвхтэй гишүүн болгож байна.",
+   "published": "2026-12-09T17:04:49Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9b045f468c57ce15",
+   "section": "software",
+   "subtopic": "react-native",
+   "source": "facebook/react-native",
+   "source_label": "facebook/react-native",
+   "url": "https://github.com/react/react-native/releases/tag/v0.89.0",
+   "image": "https://opengraph.githubassets.com/253e9b2a5e1bc7d55ce5dad69d9657dc04fce33fe117d8257f7bd29c77b40884/react/react-native/releases/tag/v0.89.0",
+   "title": "react-native 0.89.0",
+   "summary_en": "Breaking Accessibility : AccessibilityState::selected is now std::optional<bool> in C++ props, preserving an unset selected instead of coercing it to false ( af4d8eb08a by Calvin Liu) Assets : Remove react-native/assets-registry . Use AssetRegistry from react-native and react-native/asset-utils instead. ( 56c48ac0eb by @huntie ) Babel : Turn off babel/plugin-transform-destructuring plugin ( 73711b301e by @retyui ) C++ : Remove deprecated react/renderer/graphics/Geometry.h and react/renderer/graphics/conversions.h ; include <React/Graphics.h> or <React/RendererCore.h> instead ( 1449daad5e by…",
+   "lines": [],
+   "title_mn": "React Native 0.89.0 хувилбар шинэ боломжуудтайгаар гарлаа",
+   "summary_mn": "React Native 0.89.0 хувилбар гарч, шинэ архитектурын өөрчлөлтүүд, хүртээмжийн сайжруулалт болон Android платформд зориулсан шинэ шинж чанарууд нэмэгджээ.",
+   "body_mn": "React Native баг 0.89.0 хувилбарыг албан ёсоор гаргалаа. Энэхүү хувилбарт хөгжүүлэлтийг хялбарчлах олон чухал өөрчлөлт болон хуучирсан кодыг цэвэрлэх ажлуудыг хийсэн байна.\n\nТухайлбал, AccessibilityState::selected нь C++ хэсэгт std::optional<bool> болж өөрчлөгдсөн бөгөөд New Architecture горимд bridgeless горимыг үндсэн болгожээ. Мөн Android платформд зориулж Text элементэд lineBreak болон wordBreak пропсуудыг нэмсэн байна.",
+   "published": "2026-12-09T17:27:36Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "be42a82a217addd4",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "summary_en": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+   "lines": [],
+   "title_mn": "Caspian Raven хакерууд Төв Азийн байгууллагууд руу кибер тагнуулын ажиллагаа явуулж байна",
+   "summary_mn": "Check Point судалгаагаар Оростой холбоотой Caspian Raven бүлэглэл Казахстан, Узбекистан зэрэг Төв Ази болон Кавказын орнуудын эрчим хүч, засгийн газрын байгууллагууд руу довтолж байна.",
+   "body_mn": "Кибер аюулгүй байдлын Check Point Research компани Төв Ази болон Кавказын бүс нутгийн эрчим хүч, батлан хамгаалах, засгийн газрын 36 байгууллага руу чиглэсэн кибер тагнуулын ажиллагааг илрүүлжээ. Caspian Raven гэж нэрлэгдсэн энэхүү бүлэглэл нь Оросын төрийн дэмжлэгтэй APT28 бүлэглэлтэй холбоотой байж болзошгүй гэж үзэж байна.\n\nХакерууд системд нэвтрэхийн тулд урвуу SSH хонгил (reverse SSH tunnel) болон Windows орчинд Cloudflare Tunnel хэрэгслийг ашигладаг аж. Мөн Microsoft Exchange шуудангийн хайрцгуудаас мэдээлэл цуглуулах, алдартай фишинг болон нууц үг таах аргыг өргөнөөр ашиглаж байна.\n\nХортой програм бүхий Word баримт бичгийг ашиглан макро ажиллуулж, алсын зайнаас команд гүйцэтгэх сувгийг бий болгодог бөгөөд халдлагын мөрөө балгахын тулд хэд хэдэн виртуал серверийн IP хаягаар дамжуулан холболтоо нууцалдаг байна.",
+   "published": "2026-12-09T17:28:54Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9aaa3714ce73d712",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "summary_en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "lines": [],
+   "title_mn": "OpenAI болон Moonshot компани хэрэглэгчдийг хүчирхийллээс урьдчилан сэргийлэх шинэ арга хэмжээг нэвтрүүлжээ",
+   "summary_mn": "OpenAI компани ChatGPT хэрэглэгчдийг хүчирхийллийн шинж тэмдгээс эрт сэрэмжлүүлэх, харилцан яриаг зогсоох болон түр хугацаагаар эрхийг нь хязгаарлах шинэ хамгаалалтын аргуудыг танилцууллаа.",
+   "body_mn": "OpenAI компани online аюулгүй байдал, хүчирхийллээс урьдчилан сэргийлэх чиглэлээр ажилладаг Moonshot байгууллагатай хамтран ChatGPT систем дэх аюулгүй байдлын шинэ механизмыг нэвтрүүлж эхэлснийг мэдэгдлээ. Энэхүү шинэчлэлт нь хүчирхийлэл үйлдэх сдэлтэй эсвэл тийм чиглэлд хэт анхаарсан харилцан яриаг эрт шатанд нь таслан зогсоох зорилготой юм.\n\nШинэ функцийн хүрээнд хэрэглэгч хүчирхийллийн шинжтэй зүйл сонирхвол систем автоматаар сануулга өгч, шаардлагатай тохиолдолд уг яриаг шууд хаах ажээ. Мөн тухайн ярианы агуулга бусдын аюулгүй байдалд заналхийлж байвал хэрэглэгчид ямар учраас хаасныг тайлбарласан зурвас харуулахын зэрэгцээ холбогдох тусламжийн үйлчилгээ эсвэл өсвөр насныхны хувьд эцэг эх, багш руу хандахыг зөвлөдөг байна.\n\nХэрэв холбогдох эрсдэлтэй яриа олон дахин давтагдвал тухайн хэрэглэгчийн эрхийг 24 цагийн хугацаатай түр хязгаарлах арга хэмжээ авна. Уг шинэ хамгаалалтын систем нь загварын татгалзах хариу болон хууль хяналтын байгууллагатай хамтрах ажлуудын дараагийн шат болж байгаа бөгөөд хэрэглэгчдийн аюулгүй байдлыг сайжруулахад чухал алхам болох юм.",
+   "published": "2026-12-09T18:00:00Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e64a18e0b8f3bcde",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-17.52.12-1796838864.png?resize=1200%2C675",
+   "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+   "summary_en": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab Al Jazeera",
+   "lines": [],
+   "title_mn": "Идэвхтэн эмэгтэй Илон Маскийн xAI компанийг хиймэл оюун ухааны дипфэйк контент бүтээсэн хэргээр шүүхэд өглөө",
+   "summary_mn": "Муслим идэвхтэн Амани Аль-Хататбе хиймэл оюун ухаан ашиглан толгойн алчуурыг нь авсан хуурамч зураг буюу дипфэйк бүтээсэн хэмээн xAI болон X Corp компаниудыг шүүхэд өгчээ.",
+   "body_mn": "Муслим идэвхтэн Аmani Аль-Хататбе Аль Жазира агентлагт мэдээлснээр, Илон Маскийн эзэмшдэг xAI болон X Corp компаниудын эсрэг шүүхэд хандсан байна. Тэрээр Grok хиймэл оюун ухааны хэрэгсэл нь түүний толгойн алчуур буюу хижабгүйгээр харуулсан хуурамч дипфэйк зураг зохиож гаргасныг буруутгажээ.\n\nЭнэхүү хэрэг нь интернэт орчин дахь шашин шүтлэг, үндэс угсааны онцлогийг хамгаалах болон хиймэл оюун ухаанаар үүсгэгдсэн хүчирхийллээс урьдчилан сэргийлэх тал дээр томоохон эрх зүйн жишиг тогтоож магадгүй гэж үзэж байна. Компаниуд хиймэл оюун ухааны ёс зүй, аюулгүй байдлын хяналтаа чангатгах шаардлагатай байгааг уг маргаан дахин сануулж байна.",
+   "published": "2026-12-09T18:16:19Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "99388ff09bc15d87",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Anthropic",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "image": "https://assets.claude.com/3e17e043f2f20fab8b91a618c3976072441a6412.jpg",
+   "title": "The political economy of multi-agent governance",
+   "summary_en": "The political economy of multi-agent governance Anthropic",
+   "lines": [],
+   "title_mn": "Anthropic компани олон агентийн засаглал ба улс төрийн эдийн засгийн хамаарлыг судлав",
+   "summary_mn": "Anthropic компанийн судлаачид олон тооны хиймэл оюун ухааны агентууд хамтран ажиллах явцад үүсдэг бүлгийн алдаа болон тэдгээрийг шийдвэрлэх арга замуудыг судалжээ.",
+   "body_mn": "Anthropic компанийн судлаачид хүний нийгмийн хамтын шийдвэр гаргах үйл явц буюу улс төрийн эдийн засгийн ухагдахууныг хиймэл оюун ухааны олон агентийн системд (multi-agent systems) хэрхэн хэрэгжиж буй талаар судлан шинжилжээ. Олон тооны агентууд хамтран ажиллах үед хувь хүний зөв гэж үзсэн үйлдэл нь бүлгийн хувьд сөрөг үр дүнд хүргэж болзошгүйг тэд онцолсон байна.\n\nСудалгааны хүрээнд нийт таван үндсэн хамтын алдааг судалсны дотор нийтийн эзэмшлийн нөөцийг шавхах (Tragedy of the commons), ажлын давхцал үүсэх, бусдын алдааг хуулбарлах зэрэг асуудлууд багтаж байна. Жишээлбэл, агентууд GitHub API-ийн цагийн хязгаарлалтыг богино хугацаанд шавхаж дуусгасан тохиолдол гарч байжээ.\n\nСудлаачид эдгээр асуудлыг шийдвэрлэхэд мөнгөн урамшуулал эсвэл торгууль гэхээс илүүтэйгээр агентуудад тодорхой бөгөөд чиглүүлсэн зааварчилгаа өгөх нь хамгийн үр дүнтэй болохыг тогтоожээ. Тэд эдгээр туршилтын үр дүнгээ бусад судлаачидтай хуваалцаж, хиймэл оюун ухааны агентуудын засаглалыг сайжруулахад хувь нэмэр оруулахыг зорьж байна.",
+   "published": "2026-12-09T18:28:01Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b20a55b77d7d0e3b",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5",
+   "image": "",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "summary_en": "Claude’s new explore page will let you find artifacts created by your colleagues TechCrunch",
+   "lines": [],
+   "title_mn": "Claude-ийн шинэ explore хуудас хамтран ажиллагсдынхаа бүтээлийг олох боломжийг олгоно",
+   "summary_mn": "TechCrunch сайтаас мэдээлснээр Claude-ийн шинэ explore хуудас нь хэрэглэгчдэд хамтран ажиллагсдынхаа үүсгэсэн артифактуудыг хялбархан олох боломжийг олгох аж.",
+   "body_mn": "Anthropic компанийн Claude хэрэгсэлд хамтран ажиллагсдын бүтээсэн төрөл бүрийн артифактуудыг хайж олох боломжтой шинэ explore хуудас нэмэгдэж байгаа ажээ. Энэхүү шинэ боломж нь багийн гишүүдийн хоорондын хамтын ажиллагааг сайжруулах зорилготой юм.\n\nХэрэглэгчид уг хуудсаар дамжуулан бусдын бүтээсэн кодын хэсэг, баримт бичиг болон бусад бүтээлүүдийг хялбархан олж харах боломжтой болно. Технологийн хөгжлийн явцад хиймэл оюун ухааны туслах хэрэгслүүд нь дан ганц хувь хүнд үйлчлэх бус, харин багийн хамтын ажиллагааны платформ болж өргөжиж буйн бас нэгэн илрэл юм.",
+   "published": "2026-12-09T19:00:00Z",
+   "added": "2026-12-12T16:00:46Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]

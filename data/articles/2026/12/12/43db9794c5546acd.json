@@ -1,0 +1,19 @@
+{
+ "id": "43db9794c5546acd",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+ "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+ "summary_en": "A Blog post by IBM Research on Hugging Face",
+ "lines": [],
+ "title_mn": "Өөрөө сэрж ажилладаг шинэ үеийн CUGA хиймэл оюун ухааны агентууд",
+ "summary_mn": "IBM-ийн хөгжүүлсэн CUGA агент нь хүний хүсэлт хүлээхгүйгээр өөрөө сэрж, GitHub дээрх өөрчлөлтүүдийг шалган Discord болон Slack руу тайлан илгээдэг болжээ.",
+ "body_mn": "Ихэнх хиймэл оюун ухааны агентууд хүн асуулт асуухыг хүлээж чат цонхонд зогсдог бол шинэ арга барил нь үүнийг өөрчилж байна. IBM-ийн бүтээсэн Configurable Generalist Agent буюу CUGA нь хуваарь болон вэбхукаар өөрөө сэрж ажилладаг чадвартай болжээ.\n\nЖишээлбэл, CUGA агент GitHub санг хянаж, шинэ асуудал эсвэл код хүлээн авмагц багийн гишүүдэд Discord эсвэл Slack сувгаар автоматаар мэдээлдэг байна. Энэ нь агентуудыг зөвхөн асуултад хариулдаг төдийгүй багийн идэвхтэй гишүүн болгож байна.",
+ "published": "2026-12-09T17:04:49Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

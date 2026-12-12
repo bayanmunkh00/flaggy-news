@@ -1,0 +1,19 @@
+{
+ "id": "9aaa3714ce73d712",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+ "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+ "summary_en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+ "lines": [],
+ "title_mn": "OpenAI болон Moonshot компани хэрэглэгчдийг хүчирхийллээс урьдчилан сэргийлэх шинэ арга хэмжээг нэвтрүүлжээ",
+ "summary_mn": "OpenAI компани ChatGPT хэрэглэгчдийг хүчирхийллийн шинж тэмдгээс эрт сэрэмжлүүлэх, харилцан яриаг зогсоох болон түр хугацаагаар эрхийг нь хязгаарлах шинэ хамгаалалтын аргуудыг танилцууллаа.",
+ "body_mn": "OpenAI компани online аюулгүй байдал, хүчирхийллээс урьдчилан сэргийлэх чиглэлээр ажилладаг Moonshot байгууллагатай хамтран ChatGPT систем дэх аюулгүй байдлын шинэ механизмыг нэвтрүүлж эхэлснийг мэдэгдлээ. Энэхүү шинэчлэлт нь хүчирхийлэл үйлдэх сдэлтэй эсвэл тийм чиглэлд хэт анхаарсан харилцан яриаг эрт шатанд нь таслан зогсоох зорилготой юм.\n\nШинэ функцийн хүрээнд хэрэглэгч хүчирхийллийн шинжтэй зүйл сонирхвол систем автоматаар сануулга өгч, шаардлагатай тохиолдолд уг яриаг шууд хаах ажээ. Мөн тухайн ярианы агуулга бусдын аюулгүй байдалд заналхийлж байвал хэрэглэгчид ямар учраас хаасныг тайлбарласан зурвас харуулахын зэрэгцээ холбогдох тусламжийн үйлчилгээ эсвэл өсвөр насныхны хувьд эцэг эх, багш руу хандахыг зөвлөдөг байна.\n\nХэрэв холбогдох эрсдэлтэй яриа олон дахин давтагдвал тухайн хэрэглэгчийн эрхийг 24 цагийн хугацаатай түр хязгаарлах арга хэмжээ авна. Уг шинэ хамгаалалтын систем нь загварын татгалзах хариу болон хууль хяналтын байгууллагатай хамтрах ажлуудын дараагийн шат болж байгаа бөгөөд хэрэглэгчдийн аюулгүй байдлыг сайжруулахад чухал алхам болох юм.",
+ "published": "2026-12-09T18:00:00Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

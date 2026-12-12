@@ -1,0 +1,19 @@
+{
+ "id": "9b045f468c57ce15",
+ "section": "software",
+ "subtopic": "react-native",
+ "source": "facebook/react-native",
+ "source_label": "facebook/react-native",
+ "url": "https://github.com/react/react-native/releases/tag/v0.89.0",
+ "image": "https://opengraph.githubassets.com/253e9b2a5e1bc7d55ce5dad69d9657dc04fce33fe117d8257f7bd29c77b40884/react/react-native/releases/tag/v0.89.0",
+ "title": "react-native 0.89.0",
+ "summary_en": "Breaking Accessibility : AccessibilityState::selected is now std::optional<bool> in C++ props, preserving an unset selected instead of coercing it to false ( af4d8eb08a by Calvin Liu) Assets : Remove react-native/assets-registry . Use AssetRegistry from react-native and react-native/asset-utils instead. ( 56c48ac0eb by @huntie ) Babel : Turn off babel/plugin-transform-destructuring plugin ( 73711b301e by @retyui ) C++ : Remove deprecated react/renderer/graphics/Geometry.h and react/renderer/graphics/conversions.h ; include <React/Graphics.h> or <React/RendererCore.h> instead ( 1449daad5e by…",
+ "lines": [],
+ "title_mn": "React Native 0.89.0 хувилбар шинэ боломжуудтайгаар гарлаа",
+ "summary_mn": "React Native 0.89.0 хувилбар гарч, шинэ архитектурын өөрчлөлтүүд, хүртээмжийн сайжруулалт болон Android платформд зориулсан шинэ шинж чанарууд нэмэгджээ.",
+ "body_mn": "React Native баг 0.89.0 хувилбарыг албан ёсоор гаргалаа. Энэхүү хувилбарт хөгжүүлэлтийг хялбарчлах олон чухал өөрчлөлт болон хуучирсан кодыг цэвэрлэх ажлуудыг хийсэн байна.\n\nТухайлбал, AccessibilityState::selected нь C++ хэсэгт std::optional<bool> болж өөрчлөгдсөн бөгөөд New Architecture горимд bridgeless горимыг үндсэн болгожээ. Мөн Android платформд зориулж Text элементэд lineBreak болон wordBreak пропсуудыг нэмсэн байна.",
+ "published": "2026-12-09T17:27:36Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

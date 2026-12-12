@@ -1,0 +1,19 @@
+{
+ "id": "be42a82a217addd4",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+ "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+ "summary_en": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+ "lines": [],
+ "title_mn": "Caspian Raven хакерууд Төв Азийн байгууллагууд руу кибер тагнуулын ажиллагаа явуулж байна",
+ "summary_mn": "Check Point судалгаагаар Оростой холбоотой Caspian Raven бүлэглэл Казахстан, Узбекистан зэрэг Төв Ази болон Кавказын орнуудын эрчим хүч, засгийн газрын байгууллагууд руу довтолж байна.",
+ "body_mn": "Кибер аюулгүй байдлын Check Point Research компани Төв Ази болон Кавказын бүс нутгийн эрчим хүч, батлан хамгаалах, засгийн газрын 36 байгууллага руу чиглэсэн кибер тагнуулын ажиллагааг илрүүлжээ. Caspian Raven гэж нэрлэгдсэн энэхүү бүлэглэл нь Оросын төрийн дэмжлэгтэй APT28 бүлэглэлтэй холбоотой байж болзошгүй гэж үзэж байна.\n\nХакерууд системд нэвтрэхийн тулд урвуу SSH хонгил (reverse SSH tunnel) болон Windows орчинд Cloudflare Tunnel хэрэгслийг ашигладаг аж. Мөн Microsoft Exchange шуудангийн хайрцгуудаас мэдээлэл цуглуулах, алдартай фишинг болон нууц үг таах аргыг өргөнөөр ашиглаж байна.\n\nХортой програм бүхий Word баримт бичгийг ашиглан макро ажиллуулж, алсын зайнаас команд гүйцэтгэх сувгийг бий болгодог бөгөөд халдлагын мөрөө балгахын тулд хэд хэдэн виртуал серверийн IP хаягаар дамжуулан холболтоо нууцалдаг байна.",
+ "published": "2026-12-09T17:28:54Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

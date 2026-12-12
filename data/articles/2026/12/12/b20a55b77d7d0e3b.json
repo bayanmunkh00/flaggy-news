@@ -1,0 +1,19 @@
+{
+ "id": "b20a55b77d7d0e3b",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "TechCrunch",
+ "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5",
+ "image": "",
+ "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+ "summary_en": "Claude’s new explore page will let you find artifacts created by your colleagues TechCrunch",
+ "lines": [],
+ "title_mn": "Claude-ийн шинэ explore хуудас хамтран ажиллагсдынхаа бүтээлийг олох боломжийг олгоно",
+ "summary_mn": "TechCrunch сайтаас мэдээлснээр Claude-ийн шинэ explore хуудас нь хэрэглэгчдэд хамтран ажиллагсдынхаа үүсгэсэн артифактуудыг хялбархан олох боломжийг олгох аж.",
+ "body_mn": "Anthropic компанийн Claude хэрэгсэлд хамтран ажиллагсдын бүтээсэн төрөл бүрийн артифактуудыг хайж олох боломжтой шинэ explore хуудас нэмэгдэж байгаа ажээ. Энэхүү шинэ боломж нь багийн гишүүдийн хоорондын хамтын ажиллагааг сайжруулах зорилготой юм.\n\nХэрэглэгчид уг хуудсаар дамжуулан бусдын бүтээсэн кодын хэсэг, баримт бичиг болон бусад бүтээлүүдийг хялбархан олж харах боломжтой болно. Технологийн хөгжлийн явцад хиймэл оюун ухааны туслах хэрэгслүүд нь дан ганц хувь хүнд үйлчлэх бус, харин багийн хамтын ажиллагааны платформ болж өргөжиж буйн бас нэгэн илрэл юм.",
+ "published": "2026-12-09T19:00:00Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

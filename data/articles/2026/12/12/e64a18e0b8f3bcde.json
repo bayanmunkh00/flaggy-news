@@ -1,0 +1,19 @@
+{
+ "id": "e64a18e0b8f3bcde",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Al Jazeera",
+ "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab",
+ "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-17.52.12-1796838864.png?resize=1200%2C675",
+ "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
+ "summary_en": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab Al Jazeera",
+ "lines": [],
+ "title_mn": "Идэвхтэн эмэгтэй Илон Маскийн xAI компанийг хиймэл оюун ухааны дипфэйк контент бүтээсэн хэргээр шүүхэд өглөө",
+ "summary_mn": "Муслим идэвхтэн Амани Аль-Хататбе хиймэл оюун ухаан ашиглан толгойн алчуурыг нь авсан хуурамч зураг буюу дипфэйк бүтээсэн хэмээн xAI болон X Corp компаниудыг шүүхэд өгчээ.",
+ "body_mn": "Муслим идэвхтэн Аmani Аль-Хататбе Аль Жазира агентлагт мэдээлснээр, Илон Маскийн эзэмшдэг xAI болон X Corp компаниудын эсрэг шүүхэд хандсан байна. Тэрээр Grok хиймэл оюун ухааны хэрэгсэл нь түүний толгойн алчуур буюу хижабгүйгээр харуулсан хуурамч дипфэйк зураг зохиож гаргасныг буруутгажээ.\n\nЭнэхүү хэрэг нь интернэт орчин дахь шашин шүтлэг, үндэс угсааны онцлогийг хамгаалах болон хиймэл оюун ухаанаар үүсгэгдсэн хүчирхийллээс урьдчилан сэргийлэх тал дээр томоохон эрх зүйн жишиг тогтоож магадгүй гэж үзэж байна. Компаниуд хиймэл оюун ухааны ёс зүй, аюулгүй байдлын хяналтаа чангатгах шаардлагатай байгааг уг маргаан дахин сануулж байна.",
+ "published": "2026-12-09T18:16:19Z",
+ "added": "2026-12-12T16:00:46Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
