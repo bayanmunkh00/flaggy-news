@@ -1,0 +1,19 @@
+{
+ "id": "0d4c10a6a3f8c545",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+ "image": "",
+ "title": "Character.ai Wants to Sell Its Personal Data",
+ "summary_en": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding.",
+ "lines": [],
+ "title_mn": "Булгаж буй Character.ai хэрэглэгчдийнхээ хувийн чатыг зарахыг зорьж байна",
+ "summary_mn": "Дампуурлын процесс нь эхэлсэн Character.ai компани олон сая хэрэглэгчийн чатын бичлэгийг зарах гэж байгааг АНУ-ын 42 мужийн ерөнхий прокурор эсэргүүцэн шүүхэд хандлаа.",
+ "body_mn": "Хиймэл оюунд суурилсан чатбот хөгжүүлэгч Character.ai компани дампуурлын процесст орсон бөгөөд санхүүгийн хүндрэлээ шийдвэрлэхийн тулд сая сая хувийн чатын өгөгдлийг худалдахаар зорьж байна.\n\nАНУ-ын 42 мужийн ерөнхий прокуроруудаас бүрдсэн эвсэл уг борлуулалтыг зогсоохоор шүүхэд гомдол гаргажээ. Шалтгаан нь зарах гэж буй чатуудын дунд хэрэглэгчдийн сэтгэцийн эрүүл мэнд зэрэг туйлын эмзэг, хувийн шинжтэй нууц мэдээллүүд багтсан байгаа явдал юм.\n\nКомпаниуд дампуурлын үеэр хэрэглэгчийн өгөгдлийг үнэ цэнтэй хөрөнгө хэмээн тооцож худалдахыг завддаг тохиолдол өмнө нь ч гарч байсан бөгөөд энэ удаагийн үйл явдал нь хиймэл оюуны үйлчилгээний нууцлал ямар эрсдэлтэй болохыг харуулж байна.",
+ "published": "2026-12-10T12:03:43Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

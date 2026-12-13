@@ -1,0 +1,19 @@
+{
+ "id": "67479833374d2026",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The New Stack",
+ "url": "https://thenewstack.io/claude-code-bun-aot/",
+ "image": "",
+ "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+ "summary_en": "Anthropic found a way to speed up Claude Code without a Rust rewrite The New Stack",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-10T16:03:04Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "",
+ "score": null
+}

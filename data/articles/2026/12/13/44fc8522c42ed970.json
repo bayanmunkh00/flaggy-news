@@ -1,0 +1,19 @@
+{
+ "id": "44fc8522c42ed970",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "MLQ.ai",
+ "url": "https://mlq.ai/news/alibabas-qwen-svg-packs-images-video-and-audio-into-one-code-file/",
+ "image": "",
+ "title": "Alibaba's Qwen-SVG packs images, video and audio into one code file",
+ "summary_en": "Alibaba's Qwen-SVG packs images, video and audio into one code file MLQ.ai",
+ "lines": [],
+ "title_mn": "Alibaba зураг, видео, аудиог нэг код файлд багтаах Qwen-SVG загварыг танилцуулав",
+ "summary_mn": "Alibaba компани мультимедиа өгөгдлийг нэгтгэн SVG хэлбэрээр кодчилох боломжтой Qwen-SVG төслөө нийтэд зарлалаа.",
+ "body_mn": "Alibaba компани мультимодал контентыг кодын түвшинд нэгтгэх шинэлэг чадвартай Qwen-SVG загварыг танилцууллаа.\n\nУг шийдэл нь зураг, видео болон аудио өгөгдлийг дан ганц кодын файлд нэгтгэн боловсруулах боломжийг олгож байгаа бөгөөд одоогоор дэлгэрэнгүй техникийн үзүүлэлтүүд болон эх кодыг ээлж дараалан нийтэлж байна.",
+ "published": "2026-12-10T15:27:26Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

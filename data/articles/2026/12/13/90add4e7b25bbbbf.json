@@ -1,0 +1,19 @@
+{
+ "id": "90add4e7b25bbbbf",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+ "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+ "summary_en": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+ "lines": [],
+ "title_mn": "Meta-ийн Muse бизнес туслах Adobe, HubSpot-той нэгдлээ",
+ "summary_mn": "Meta компани Muse хиймэл оюуны туслахаа Adobe, HubSpot зэрэг бизнесийн платформуудтай холбож, Meta One багцын хэрэглэгчдэд нэмэлт боломжуудыг санал болгож эхэллээ.",
+ "body_mn": "Meta компани өөрийн Muse хэмээх хиймэл оюунт бизнесийн агентаа Adobe, HubSpot, Airtable, Zendesk зэрэг түгээмэл ашиглагддаг платформуудтай нэгтгэснээ зарлалаа. Өмнө нь зөвхөн Shopify, Slack-тэй холбогддог байсан бол шинэ холболтууд нэмэгдсэнээр бизнес эрхлэгчид борлуулалт, маркетинг, үйл ажиллагаагаа нэг дороос хянах боломжтой болж байна.\n\nMuse нь хэд хэдэн системээс өгөгдөл цуглуулан дүн шинжилгээ хийж, бизнес эрхлэгчдэд боломжуудыг тодорхойлоход тусалдаг. Тус компани аюулгүй байдлын үүднээс хэрэглэгчийн зөвшөөрөлгүйгээр аливаа пост нийтлэх эсвэл төлбөр зарцуулалт хийхгүй байхаар зохион бүтээжээ.\n\nMuse-ийн үндсэн үйлчилгээ үнэ төлбөргүй хэвээр байх ч сарын 14.99 ам.долларын үнэтэй Meta One мэргэжлийн багц хэрэглэгчдэд зориулсан ажлын талбар, хэрэглээний өндөр лимит зэрэг нэмэлт функцуудыг туршиж эхэлсэн байна.",
+ "published": "2026-12-10T16:00:00Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

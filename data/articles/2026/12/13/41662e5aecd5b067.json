@@ -1,0 +1,19 @@
+{
+ "id": "41662e5aecd5b067",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/investing-in-san-francisco-housing",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+ "title": "Investing in San Francisco",
+ "summary_en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+ "lines": [],
+ "title_mn": "OpenAI Сан-Францискод орон сууц барихад зориулж 100 сая ам.долларын зээл олгоно",
+ "summary_mn": "OpenAI компани төрөлх Сан-Франциско хотынхоо орон сууцны хомсдолыг шийдвэрлэхэд хувь нэмэр оруулах зорилгоор 100 хүртэлх сая ам.долларын санхүүжилт гаргахаар боллоо.",
+ "body_mn": "OpenAI компани өөрийн төв байр байрладаг Сан-Франциско хотын SF Housing Catalyst Fund санаачилгыг дэмжиж, 100 сая хүртэлх ам.долларын хөнгөлөлттэй зээл олгохоо зарлалаа. Энэхүү санг орон нутгийн засаг захиргааны дэмжлэгтэйгээр Housing Accelerator Fund (HAF) удирдан явуулж байна.\n\nУг хөрөнгө оруулалтын эхний шатанд Mercy Housing California байгууллагад Treasure Island дээр өндөр настнуудад зориулсан хямд орон сууц барихад зориулж 30 сая ам.доллар олгохоор төлөвлөжээ. Сан-Францискод барилгын болон санхүүжилтийн зардал хэт өссөнөөс болж зөвшөөрөл нь гарсан ч гацсан олон төсөл байгаа юм.\n\nТүүнчлэн OpenAI санхүүгийн тусламжаас гадна орон нутгийн жижиг бизнес эрхлэгчид болон иргэдэд хиймэл оюуны боловсрол олгох сургалтуудыг хамтран зохион байгуулахаар төлөвлөж байна.",
+ "published": "2026-12-10T15:00:00Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

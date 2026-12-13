@@ -1,0 +1,19 @@
+{
+ "id": "33270ab39ee3c0db",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+ "title": "Training the next Olmo with Google Cloud TPUs",
+ "summary_en": "A Blog post by Ai2 on Hugging Face",
+ "lines": [],
+ "title_mn": "Ai2 болон Google Cloud шинэ Olmo MoE загварыг TPU дээр амжилттай сургав",
+ "summary_mn": "Ai2 байгууллага Google Cloud-тай хамтран 72.6 тэрбум параметртэй дараагийн Olmo загварыг 3,072 Cloud TPU v4 чип дээр 17.8 хоногт сургаж дуусгажээ.",
+ "body_mn": "Нээлттэй эхийн хиймэл оюун хөгжүүлэгч Ai2 (Allen Institute for AI) байгууллага Google Cloud-тай хамтран Olmo төслийн дараагийн үеийн загварын урьдчилсан үр дүнгээ NeurIPS хурал дээр танилцууллаа. Шинэ Olmo нь нийт 72.6 тэрбум параметртэй хэдий ч нэг токенд 4.1 тэрбум параметр идэвхждэг Mixture-of-Experts (MoE) бүтэцтэй юм.\n\nУг загварыг нийт 3,072 ширхэг Cloud TPU v4 чип бүхий кластер ашиглан 14 их наяд токен дээр ердөө 17.8 хоногийн дотор сургасан байна. Эхний үнэлгээнүүдээр шинэ загвар нь өмнөх Olmo 3 32B загвартай тэнцүү буюу түүнээс илүү үр дүн үзүүлсэн бөгөөд тооцооллын зардлыг 70 орчим хувиар бууруулж чаджээ.\n\nЭнэхүү сургалтыг явуулахад Ai2-ийн PyTorch дээр суурилсан Olmo-core болон Google-ийн MaxText, JAX фреймворкуудыг уялдуулж, өндөр бүтээмжтэй архитектурын туршилтуудыг хийсэн нь нээлттэй загвар бүтээгчдэд том туршлага болж байна.",
+ "published": "2026-12-10T15:05:52Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

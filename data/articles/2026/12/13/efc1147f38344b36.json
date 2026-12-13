@@ -1,0 +1,19 @@
+{
+ "id": "efc1147f38344b36",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp",
+ "title": "::highlight()",
+ "summary_en": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "CSS ::highlight() псевдо-элементийг текст загварчлахад ашиглах нь",
+ "summary_mn": "CSS Pseudo-Elements Module Level 4 стандартад багтсан ::highlight() элементийн тусламжтайгаар хуудсан дээрх сонгосон бичвэрийг JavaScript-тэй хослуулан хялбар загварчлах боломжтой боллоо.",
+ "body_mn": "Вэб хөгжүүлэлтэд зориулсан CSS ::highlight() псевдо-элемент нь хуудас дээрх тодорхой бичвэр, текстийн хэсгүүдэд хэв маяг зааж өгөх боломжийг олгодог. Энэ нь хөтчийн хайлтын функц дээр ажилладаг ::target-text зэрэг бусад селекторуудаас ялгаатай бөгөөд JavaScript дээр тодорхойлсон тусгай муж (range)-ийг загварчилдгаараа онцлог юм.\n\nУг шийдэл нь CSS Custom Highlight API-ийн нэг хэсэг бөгөөд JavaScript дээр текстийн эхлэл болон төгсгөлийн цэгийг зааж, CSS.highlights санд шинэ Highlight үүсгэн нэр оноодог. Дараа нь CSS код дотроос ::highlight(тусгай-нэр) гэж дуудан өнгө, фонт зэрэг зөвшөөрөгдсөн цөөн шинж чанаруудыг өөрчлөх боломжтой.\n\nЭнэ арга нь вэб хуудас дээрх бичвэрт өнгө нэмэхийн тулд HTML бүтэц дотор илүү олон span таг нэмэх шаардлагагүй болгож, гүйцэтгэлийг үлэмж сайжруулдгаараа давуу талтай юм.",
+ "published": "2026-12-10T15:11:28Z",
+ "added": "2026-12-13T14:58:48Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
