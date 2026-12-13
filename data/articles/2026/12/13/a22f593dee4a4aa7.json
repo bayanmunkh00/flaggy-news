@@ -1,0 +1,19 @@
+{
+ "id": "a22f593dee4a4aa7",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "www.tokenpost.com",
+ "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icnNkaDhsZ095T2xhUGRwSDNOTnRZdDJocFQ4RjZtMnBTUzV0dUVxaHlYNHVXSWNyRmltbHhGLUNKVEFWdXJXcTNVcWgwdG1qc0hJOC1mWEFhWEE?oc=5",
+ "image": "",
+ "title": "Kimi K3.1 Pro Completes More AISI Network-Attack Runs Than Claude Mythos 5",
+ "summary_en": "Kimi K3.1 Pro Completes More AISI Network-Attack Runs Than Claude Mythos 5 www.tokenpost.com",
+ "lines": [],
+ "title_mn": "Kimi K3.1 Pro нь AISI-ийн сүлжээний халдлагын туршилтаар Claude Mythos 5-аас илүү амжилт үзүүлжээ",
+ "summary_mn": "Tokenpost сайтаас мэдээлснээр Kimi K3.1 Pro загвар нь AISI-ийн сүлжээний халдлагын туршилтанд Claude Mythos 5-аас илүү олон удаагийн амжилттай ажиллагаа гүйцэтгэжээ.",
+ "body_mn": "Moonshot AI компанийн хөгжүүлсэн Kimi K3.1 Pro загвар нь Хиймэл оюун ухааны аюулгүй байдлын институтийн (AISI) сүлжээний халдлагын туршилтанд Claude Mythos 5 загвараас илүү олон амжилттай гүйцэтгэл үзүүлсэн байна.\n\nЭнэхүү үзүүлэлт нь дэвшилтэт хиймэл оюун ухааны загваруудын чадавх болон аюулгүй байдлын туршилтын үр дүнг харьцуулсан чухал мэдээллийн нэг болж байна.",
+ "published": "2026-12-10T04:28:00Z",
+ "added": "2026-12-13T01:30:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

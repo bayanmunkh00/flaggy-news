@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "21baa3a3dd6fd4ff",
-   "section": "ai",
-   "subtopic": "ai-news",
-   "source": "Hugging Face",
-   "source_label": "Hugging Face",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
-   "title": "Post-quantum SSH on the Hub",
-   "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T00:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "006ca70de252d14d",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/38lhFWswSQd6xdOwRCNNKC/9d4006e436aba2c29c165b60f58e816a/image.png",
-   "title": "Gemini Nano Banana 3 now available on AI Gateway",
-   "summary_en": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( 1K , 2K , or 4K ) and aspect ratio in a responseFormat image entry. For a transparent background, add background: 'transparent' to the same entry, and the model returns a PNG with an alpha channel. The model reasons about the prompt before it generates the image. Set…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T00:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d96207c4104ab1e4",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
-   "title": "Muse Ember 1.1 now available on AI Gateway for free",
-   "summary_en": "Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run throughout a session. Muse Ember 1.1 handles repeated coding subtasks and sequential tool calling , including CI triage, reading files, making targeted edits, running tests, and carrying tool results across multi-step automation workflows. It also handles request routing, document summarization…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T00:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7a9e27f64eb3af40",
-   "section": "software",
-   "subtopic": "packages",
-   "source": "JavaScript Weekly",
-   "source_label": "JavaScript Weekly",
-   "url": "https://javascriptweekly.com/issues/814",
-   "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/mgntacsqqjhaqkoegd7v.jpg",
-   "title": "Why ESLint isn't being rewritten in Rust",
-   "summary_en": "#​814 — December 8, 2026 Read on the Web JavaScript Weekly Why Not Rewrite ESLint in Rust? — As far back as 2021, people have written about Rust being used to 'replace' JavaScript tools , and ESLint's creator keeps getting asked why it hasn't followed suit. He explains that ESLint's plugin ecosystem, its volunteer team, and other things matter more. Nicholas C. Zakas 💡 Nicholas also shares ESLint's modernization plan including built-in TypeScript, an async core, and rules that span multiple files. ChatGPT Can Now React to Your MCP Server's Events — MCP Events lets ChatGPT subscribe to events…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T00:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c4a9eb42b1afa60c",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1CMopU7C5JQ7qIo3kkoYYl/79ca6d20bb9cd5693e290200a4d695d7/2-light-large.png",
-   "title": "Workflow SDK adds durable rate limits",
-   "summary_en": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The most common use case is keeping your calls to an API under that API's own rate limit. Call experimental_rateLimit() in a workflow before the step that makes the call. A call whose slot is free resolves at once. With limit: 60 and period: \"1m\" , calls on a key go ahead at most one…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T01:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "94aafa47125ada04",
-   "section": "ai",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "Pandaily",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YTVlFN3RhUmMzYU1HWWNYVTJDS3RSQjM0VGw1Tmt5dUZPeWVwUTZBWHc2RXMyZDFnYmkyZWo5UW5sNURPTXJRWnhEb2Jwc3BremNUbnBaSGt6Zk1ZTkQwcTVzdmlFMS1GMFl2OEZ3?oc=5",
-   "image": "",
-   "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s",
-   "summary_en": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s Pandaily",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T02:52:10Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "9d9823e93f22dcd6",
-   "section": "ai",
-   "subtopic": "openai",
-   "source": "OpenAI News",
-   "source_label": "OpenAI News",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "summary_en": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T05:00:00Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cfb9986f3870a096",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T06:10:57Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2d3c89c6423bc5b4",
-   "section": "ai",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "The Jakarta Post",
-   "url": "https://www.thejakartapost.com/world/2026/12/08/new-york-times-sues-grok-for-copyright-infringement-over-ai-training",
-   "image": "https://img.jakpost.net/c/2026/01/10/2026_01_10_171281_1768027215._large.jpg",
-   "title": "New York Times sues Grok for copyright infringement over AI training",
-   "summary_en": "New York Times sues Grok for copyright infringement over AI training The Jakarta Post",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T07:18:05Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "584d7f41595e84e6",
-   "section": "ai",
-   "subtopic": "xai",
-   "source": "xAI (Google News)",
-   "source_label": "Unite.AI",
-   "url": "https://www.unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok/",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/new-york-times-sues-spacexsi-over-groks-use-of-its-journalism.jpg",
-   "title": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok",
-   "summary_en": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok Unite.AI",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-08T07:19:01Z",
-   "added": "2026-12-10T16:00:58Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "63908ac8f9c0d2af",
    "section": "hacker",
    "subtopic": "security-news",
@@ -1031,6 +811,72 @@
    "added": "2026-12-12T16:00:46Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a2da9bc022c37a6b",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "summary_en": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "lines": [],
+   "title_mn": "Nothing компани хиймэл оюун ухаантай Ear (note) чихэвчээ танилцуулжээ",
+   "summary_mn": "Nothing компани ухаалаг утасны борлуулалт буурсан үед хиймэл оюун ухаантай анхны зүүх төхөөрөмж болох Ear (note) чихэвчийг 199 ам.доллараар худалдаанд гаргахаар болжээ. Энэхүү чихэвч нь уулзалтын тэмдэглэл хөтлөх, AI агент болон бусад үйлчилгээтэй холбогдох боломжтой юм.",
+   "body_mn": "Лондонд төвтэй Nothing стартап компани зах зээлд гарсанаасаа хойш ухаалаг утас болон бусад төхөөрөмжүүдийг үйлдвэрлэж ирсэн билээ. Гэвч ухаалаг утасны зах зээл хүндхэн байгаа энэ үед тус компани хиймэл оюун ухааны боломжтой Ear (note) нэртэй уулзалтын тэмдэглэл хөтөлдөг 199 ам.долларын үнэтэй чихэвчээр шинэ зах зээлд хөл тавьж байна.\n\nГүйцэтгэх захирал Карл Пейн мэдээлснээр, хэрэглэгчид өөр нэгэн тусдаа төхөөрөмж авч явах шаардлагагүй байх үүднээс хэлбэр хүчин зүйлийн хувьд чихэвчийг сонгожээ. Уг бүтээгдэхүүн нь хөгжим сонсох болон дуу чимээ арилгах үндсэн үүргээс гадна уулзалтын яриаг тэмдэглэж, хураангуйлах боломжийг олгодог байна.\n\nNothing компани уг төхөөрөмжийг дэмжих зорилгоор iOS болон Android үйлдлийн системд зориулсан Essential аппликейшнийг гаргажээ. Түүнчлэн хэрэглэгчдэд мэдээллээ хиймэл оюун ухааны агентуудтай хуваалцах боломж олгох Model Context Protocol (MCP) серверийг нэвтрүүлж, Granola зэрэг апп-уудтай түншлэл тогтооод байна.",
+   "published": "2026-12-10T02:00:00Z",
+   "added": "2026-12-13T01:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a22f593dee4a4aa7",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icnNkaDhsZ095T2xhUGRwSDNOTnRZdDJocFQ4RjZtMnBTUzV0dUVxaHlYNHVXSWNyRmltbHhGLUNKVEFWdXJXcTNVcWgwdG1qc0hJOC1mWEFhWEE?oc=5",
+   "image": "",
+   "title": "Kimi K3.1 Pro Completes More AISI Network-Attack Runs Than Claude Mythos 5",
+   "summary_en": "Kimi K3.1 Pro Completes More AISI Network-Attack Runs Than Claude Mythos 5 www.tokenpost.com",
+   "lines": [],
+   "title_mn": "Kimi K3.1 Pro нь AISI-ийн сүлжээний халдлагын туршилтаар Claude Mythos 5-аас илүү амжилт үзүүлжээ",
+   "summary_mn": "Tokenpost сайтаас мэдээлснээр Kimi K3.1 Pro загвар нь AISI-ийн сүлжээний халдлагын туршилтанд Claude Mythos 5-аас илүү олон удаагийн амжилттай ажиллагаа гүйцэтгэжээ.",
+   "body_mn": "Moonshot AI компанийн хөгжүүлсэн Kimi K3.1 Pro загвар нь Хиймэл оюун ухааны аюулгүй байдлын институтийн (AISI) сүлжээний халдлагын туршилтанд Claude Mythos 5 загвараас илүү олон амжилттай гүйцэтгэл үзүүлсэн байна.\n\nЭнэхүү үзүүлэлт нь дэвшилтэт хиймэл оюун ухааны загваруудын чадавх болон аюулгүй байдлын туршилтын үр дүнг харьцуулсан чухал мэдээллийн нэг болж байна.",
+   "published": "2026-12-10T04:28:00Z",
+   "added": "2026-12-13T01:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "74dd5f2dee70f20d",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2YdVQUbwD4jUQ9LCkbZsHk/32d9a0c6221b9c04e91449a15fab8448/github-sha256-repositories-og.png",
+   "title": "GitHub SHA-256 repositories are now supported on Vercel",
+   "summary_en": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the repository is created. Support is available on all plans. Read GitHub’s public preview announcement for details on creating a SHA-256 repository, and our Git deployment documentation to get started on Vercel. Read more",
+   "lines": [],
+   "title_mn": "Vercel платформ GitHub-ийн SHA-256 репозиторуудыг дэмжиж эхэлжээ",
+   "summary_mn": "Vercel нь ямар нэгэн нэмэлт тохиргоо шаардалгүйгээр GitHub-ийн SHA-256 объект форматтай репозиторуудаас код байршуулах (deploy) боломжийг бүх төлөвлөгөөнд нээж өглөө.",
+   "body_mn": "Vercel үүлэн тооцооллын платформ нь GitHub дээр SHA-256 объект форматыг ашигладаг репозиторуудыг шууд байршуулах боломжтой болсноо зарлалаа. Энэхүү үйлчилгээг ашиглахад ямар нэгэн нэмэлт тохиргоо хийх шаардлагагүй юм.\n\nSHA-256 нь коміт болон файлууд зэрэг Git объектуудыг танихад ашиглагддаг SHA-1 форматын илүү аюулгүй хувилбар юм. Хэрэглэгчид GitHub дээр шинэ репозитор үүсгэх явцдаа SHA-256 форматыг сонгох боломжтой бөгөөд уг форматыг үүсгэсний дараа өөрчлөх боломжгүй байдаг.\n\nЭнэхүү шинэ боломж нь Vercel-ийн бүх хэрэглэгчдэд нээлттэй бөгөөд дэлгэрэнгүй мэдээллийг платформын баримт бичгүүдээс авах боломжтой.",
+   "published": "2026-12-10T04:48:00Z",
+   "added": "2026-12-13T01:30:55Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
   }
  }
 ]

@@ -1,0 +1,19 @@
+{
+ "id": "74dd5f2dee70f20d",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2YdVQUbwD4jUQ9LCkbZsHk/32d9a0c6221b9c04e91449a15fab8448/github-sha256-repositories-og.png",
+ "title": "GitHub SHA-256 repositories are now supported on Vercel",
+ "summary_en": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the repository is created. Support is available on all plans. Read GitHub’s public preview announcement for details on creating a SHA-256 repository, and our Git deployment documentation to get started on Vercel. Read more",
+ "lines": [],
+ "title_mn": "Vercel платформ GitHub-ийн SHA-256 репозиторуудыг дэмжиж эхэлжээ",
+ "summary_mn": "Vercel нь ямар нэгэн нэмэлт тохиргоо шаардалгүйгээр GitHub-ийн SHA-256 объект форматтай репозиторуудаас код байршуулах (deploy) боломжийг бүх төлөвлөгөөнд нээж өглөө.",
+ "body_mn": "Vercel үүлэн тооцооллын платформ нь GitHub дээр SHA-256 объект форматыг ашигладаг репозиторуудыг шууд байршуулах боломжтой болсноо зарлалаа. Энэхүү үйлчилгээг ашиглахад ямар нэгэн нэмэлт тохиргоо хийх шаардлагагүй юм.\n\nSHA-256 нь коміт болон файлууд зэрэг Git объектуудыг танихад ашиглагддаг SHA-1 форматын илүү аюулгүй хувилбар юм. Хэрэглэгчид GitHub дээр шинэ репозитор үүсгэх явцдаа SHA-256 форматыг сонгох боломжтой бөгөөд уг форматыг үүсгэсний дараа өөрчлөх боломжгүй байдаг.\n\nЭнэхүү шинэ боломж нь Vercel-ийн бүх хэрэглэгчдэд нээлттэй бөгөөд дэлгэрэнгүй мэдээллийг платформын баримт бичгүүдээс авах боломжтой.",
+ "published": "2026-12-10T04:48:00Z",
+ "added": "2026-12-13T01:30:55Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
