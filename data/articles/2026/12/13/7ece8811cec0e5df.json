@@ -1,0 +1,19 @@
+{
+ "id": "7ece8811cec0e5df",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+ "title": "New updates to SynthID Detector",
+ "summary_en": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+ "lines": [],
+ "title_mn": "Google SynthID Detector-т C2PA баталгаажуулалт нэмж, Verify AI API-г танилцууллаа",
+ "summary_mn": "Google SynthID Detector хэрэгсэлдээ C2PA Content Credentials стандартыг шалгах боломж нэмж, Google Cloud дээр Verify AI API-г албан ёсоор нийтэд нээлттэй болголоо.",
+ "body_mn": "Google компани хиймэл оюуны үүсгэсэн контентыг илрүүлэх зориулалттай SynthID Detector хэрэгслийнхээ шинэчлэлийг танилцууллаа. Шинэчлэлээр уг систем нь зураг, видео болон аудио файлуудаас далд SynthID усан тэмдэглэгээг шалгахаас гадна C2PA Content Credentials мета өгөгдлийг хамтад нь илрүүлдэг болсон байна.\n\nЭнэхүү системд Google-ийн түншүүд болох OpenAI, NVIDIA, Kakao, Apple болон шинээр нэгдсэн HeyGen зэрэг байгууллагуудын дижитал тэмдэглэгээнүүд багтаж байна. Ингэснээр хэрэглэгчид дижитал бүтээлийн гарал үүсэл, түүхтэй холбоотой дэлгэрэнгүй мэдээллийг нэг дороос нягтлах боломжтой болж байна.\n\nҮүний зэрэгцээ Google Cloud платформ дээр Verify AI API-г зургийн ангилалд нийтэд нээлттэй (GA) болгожээ. Энэхүү API нь C2PA бүртгэл болон хиймэл оюуны дүрс илрүүлэлтийн өргөн хүрээний боломжуудыг нэг дор нэгтгэж, хөгжүүлэгчдэд системдээ нэвтрүүлэх боломжийг олгож байна.",
+ "published": "2026-12-10T17:00:00Z",
+ "added": "2026-12-13T16:00:58Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
