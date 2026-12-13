@@ -1,0 +1,19 @@
+{
+ "id": "37d2927d0d823757",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg",
+ "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+ "summary_en": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+ "lines": [],
+ "title_mn": "Ivanti ITSM-ийн CVSS 10.0 үнэлгээтэй цоорхой руу халдлага хийж эхэллээ",
+ "summary_mn": "Ivanti компани ITSM системийнхээ код алсаас ажиллуулах 10.0 үнэлгээтэй цоорхойг зассанаас ганц хоногийн дараа уг эмзэг байдлыг онилсон халдлагууд бүртгэгдэж эхэллээ. Previdian аюулгүй байдлын фирмийн ханыпотод .NET deserialization бүхий халдлагын оролдлогууд илэрсэн байна.",
+ "body_mn": "Ivanti компани IT Service Management (ITSM) систем дэх баталгаажуулалт шаардахгүйгээр код алсаас ажиллуулах боломжтой CVE-2026-126124 (CVSS 10.0) сул талыг нөхсөн шинэчлэлт гаргаснаас ердөө нэг хоногийн дараа бодит халдлагын оролдлогууд бүртгэгдэж эхэллээ. Previdian аюулгүй байдлын компани өөрийн дэлхийн ханыпот сүлжээгээр дамжуулан энэхүү халдлагыг илрүүлжээ.\n\nХалдагчид боловсруулсан HTTP POST хүсэлтээр дамжуулан PowerShell команд ажиллуулах, гаднын сервер рүү холболт үүсгэх туршилтын халдлагуудыг илгээж байжээ. Энэ нь сервер дээр алсаас код ажиллуулах боломжтой эсэхийг туршин шалгах зорилготой байсан аж.\n\nIvanti энэхүү ноцтой алдаа болон өөр гурван SQL injection цоорхойг шинэчилсэн хувилбаруудаараа зассан байна. Мэргэжилтнүүд байгууллагуудыг хамгаалалтын нөхөөсийг нэн даруй суулгаж, сүлжээнээс гарах сэжигтэй холболтууд болон процессын үйл ажиллагааг хянахыг анхааруулж байна.",
+ "published": "2026-12-10T06:41:22Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

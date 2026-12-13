@@ -1,0 +1,19 @@
+{
+ "id": "162952dfcef95f7a",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg",
+ "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+ "summary_en": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+ "lines": [],
+ "title_mn": "Apache сервер дэх код алсаас ажиллуулах HTTP/2 цоорхойг заслаа",
+ "summary_mn": "Apache HTTP Server-ийн mod_http2 модульд санах ой гэмтээж код алсаас ажиллуулах эрсдэлтэй CVE-2026-137827 цоорхой илэрч, хувилбар 2.4.72-оор засагдлаа. Энэхүү алдаа нь HTTP/2 ашигладаг бөгөөд reverse DNS хайлт хийдэг серверүүдэд нөлөөлдөг байна.",
+ "body_mn": "Apache Software Foundation байгууллага Apache HTTP Server-ийн HTTP/2 модульд илэрсэн CVE-2026-137827 дугаартай ноцтой цоорхойг арилгасан 2.4.72 хувилбарыг гаргалаа. Уг сул тал нь 2.4.17-оос 2.4.71 хүртэлх сүүлийн арван жилийн турш гарсан хувилбаруудад хамаарч байсан бөгөөд халдагчид санах ойг гэмтээж, алсаас код дур мэдэн ажиллуулах боломж олгодог аж.\n\nЭнэ алдаа зөвхөн HTTP/2 идэвхжсэн бөгөөд үйлчлүүлэгчийн IP хаягаар hostname тодорхойлох reverse DNS хайлт (жишээ нь 'Require host' тохиргоо) хийдэг системүүдэд нөлөөлдөг. Зэрэгцээ олон хүсэлт ирэх үед санах ойн координаци алдагдаж, heap санах ойг эвдэх аюултай нөхцөл үүсдэг байна.\n\nШинэ хувилбарт үүнээс гадна нийт 14 сул талыг нөхсөн тул зөвхөн HTTP/2-ыг унтраах нь бүрэн хамгаалалт болж чадахгүй юм. Системийн администраторуудад серверийнхээ хувилбарыг нэн даруй 2.4.72 болгон шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-10T07:27:01Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

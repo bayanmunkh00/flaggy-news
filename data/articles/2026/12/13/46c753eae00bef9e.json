@@ -1,0 +1,19 @@
+{
+ "id": "46c753eae00bef9e",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Project Zero",
+ "source_label": "Project Zero",
+ "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+ "image": "https://projectzero.google/images/preview_image.png",
+ "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+ "summary_en": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have trouble verifying vulnerability hypotheses. These codebases are often dense, and constructing an…",
+ "lines": [],
+ "title_mn": "Project Zero: LLM ашиглан zlib сангаас эмзэг байдал илрүүлэх ZForge хэрэгслийг танилцуулав",
+ "summary_mn": "Google Project Zero-ийн судлаачид LLM агент ашиглан бинар формат тестлэх ZForge хэрэгслийг бүтээж, apple-zlib-ээс санах ойн эмзэг байдал (CVE-2026-28920) илрүүлжээ.",
+ "body_mn": "Google Project Zero судалгааны баг шахалтын сан, медиа декодер зэрэг өргөн тархсан доод түвшний бинар парсеруудыг шалгах зориулалттай ZForge хэрэгслийг танилцууллаа. Энэхүү хэрэгслийг хөгжүүлэхдээ LLM swarms буюу хиймэл оюуны олон агент бүхий системийг ашиглан DEFLATE бит-урсгал үүсгэгч синтезатор болон завсрын хэл (IL) ашиглан өгөгдлийг мутацид оруулдаг фаззерыг бүтээсэн байна.\n\nСудлаачид ZForge-ийг турших анхны бай болгон zlib санг сонгожээ. Учир нь түүний декомпресс хийх inflate() функц нь вэб хөтөч, мессенжер, зургийн сангуудаас эхлээд үйлдлийн системийн цөм хүртэл бараг бүх системд ашиглагддаг өндөр эрсдэлтэй хэсэг юм. Стандарт кодлогчоос ялгаатай нь ZForge нь синтаксийн хувьд зөв боловч семантикийн хувьд хүчингүй DEFLATE урсгалуудыг зориуд үүсгэж, алдааг илрүүлэх чадвартай.\n\nЭнэхүү аргын үр дүнд судлаачид Apple-ийн төхөөрөмжүүдэд ашиглагддаг apple-zlib сангаас uninitialized memory disclosure төрлийн CVE-2026-28920 эмзэг байдлыг илрүүлсэн байна. Уг цоорхой нь Memory Integrity Enforcement (MIE) хамгаалалт бүхий Apple төхөөрөмжүүд дээр хүртэл ажилладаг болох нь батлагджээ.",
+ "published": "2026-12-10T08:00:00Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

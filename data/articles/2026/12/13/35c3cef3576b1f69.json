@@ -1,0 +1,19 @@
+{
+ "id": "35c3cef3576b1f69",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg",
+ "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+ "summary_en": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+ "lines": [],
+ "title_mn": "Cisco Secure Email Gateway-ийн ноцтой цоорхой халдлагад өртөж эхэллээ",
+ "summary_mn": "Cisco компани Secure Email Gateway төхөөрөмжид root эрх олгох эрсдэлтэй CVE-2026-131530 цоорхой бодит халдлагад ашиглагдаж буйг анхааруулан яаралтай засвар гаргалаа. Уг сул тал нь спамаас хамгаалах хөдөлгүүртэй холбоотой бөгөөд CISA үүнийг нэн даруй засах жагсаалтдаа бүртгэжээ.",
+ "body_mn": "Cisco компани Cisco AsyncOS программ хангамж дээр суурилсан Secure Email Gateway төхөөрөмжүүдэд нөлөөлөх CVE-2026-131530 дугаартай ноцтой цоорхой бодит орчинд халдлагад өртөж байгааг зарлалаа. Уг сул тал нь тус төхөөрөмжийн Anti-Spam хөдөлгүүрийн имэйл толгой хэсгийг (email headers) боловсруулах логикийн алдаанаас үүдэлтэй бөгөөд баталгаажуулалт хийгээгүй алсын халдагчид систем дээр root эрхтэй дурын код ажиллуулах боломж олгодог байна.\n\nХэдийгээр CVSS үнэлгээ нь 6.5 гэж гарсан ч хэд хэдэн дунд түвшний сул талыг гинжин хэлбэрээр холбож бүтэн root эрх авах боломжтой тул Cisco уг алдааг Критикал зэрэглэлээр үнэлжээ. Уг асуудал физик болон виртуал аль ч Secure Email Gateway төхөөрөмжид хамаарах бөгөөд Anti-Spam хөдөлгүүрийн 3.13.3-118 болон түүнээс хойших хувилбаруудад засагдсан байна.\n\nЭнэхүү цоорхой аль хэдийн халдлагад ашиглагдаж эхэлсэн тул АНУ-ын CISA агентлаг уг сул талыг идэвхтэй ашиглагдаж буй эмзэг байдлын (KEV) каталогидоо нэмж, холбооны байгууллагуудад яаралтай засахыг үүрэг болголоо. Cisco хэрэглэгчдэдээ системийн лог файлаа шалгаж, халдлагын шинж тэмдэг илэрсэн эсэхийг тодруулахыг зөвлөж байна.",
+ "published": "2026-12-10T06:20:08Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

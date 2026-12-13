@@ -1,0 +1,19 @@
+{
+ "id": "3dd1ebe9b88c040e",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+ "image": "https://blog.github.com/media/changelog/create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/copilot-app-excel-canvas-header.png",
+ "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+ "summary_en": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…",
+ "lines": [],
+ "title_mn": "GitHub Copilot апп дээр Word, Excel, PowerPoint файлуудтай ажиллах боломжтой боллоо",
+ "summary_mn": "GitHub Copilot аппликэйшнд Word, Excel болон PowerPoint файлуудыг шууд засварлах, үүсгэх боломж нийтийн туршилтын хувилбарт нэвтэрлээ. Хөгжүүлэгчид кодын орчноосоо гаралгүйгээр төслийн төлөвлөгөө, танилцуулга дээр багийнхантайгаа зэрэг ажиллах боломжтой болж байна.",
+ "body_mn": "GitHub өөрийн албан ёсны Copilot аппликэйшнд Word, Excel, PowerPoint зэрэг Microsoft Office-ийн баримт бичгүүдтэй шууд ажиллах боломжийг туршилтын горимоор (public preview) танилцууллаа. Ингэснээр хөгжүүлэгчид кодын хөгжүүлэлтийн орчноо орхихгүйгээр төслийн төлөвлөгөө боловсруулах, танилцуулга бэлтгэх, өгөгдөл шинжлэх ажлыг нэг дор хийх боломжтой болж байна.\n\nХэрэглэгч шинэ файл үүсгэх хүсэлтийг Copilot-д өгөх эсвэл OneDrive, SharePoint дахь файлын холбоосоо хуваалцахад чат цонхны хажууд тусгай канвас нээгдэх юм. Энэ хэсэгт баримтыг өөрөө засварлахаас гадна хиймэл оюунаар өөрчлөлт хийлгэх, бусад багийн гишүүдтэй бодит цагийн горимд зэрэг ажиллах бүрэн дэмжлэг оржээ.\n\nЭнэхүү боломж нь Copilot for Individuals хэрэглэгчдэд автоматаар идэвхжсэн бөгөөд байгууллагын багцуудад администраторын тохиргоогоор удирдах боломжтой. Файлын удирдлага болон эрхийн тохиргоог хэрэглэгчийн Microsoft 365 эрхээр зохицуулж, шинэ баримтуудыг OneDrive дээр автоматаар хадгалах юм.",
+ "published": "2026-12-10T06:51:01Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

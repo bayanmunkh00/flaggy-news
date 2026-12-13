@@ -1,0 +1,19 @@
+{
+ "id": "dfc768aefd1c4745",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
+ "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+ "summary_en": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+ "lines": [],
+ "title_mn": "F5 BIG-IP болон AI Guardrails дахь хоёр цоорхой халдлагад өртөж байгааг анхааруулав",
+ "summary_mn": "F5 компани BIG-IP APM болон AI Guardrails, AI Red Team системүүдэд илэрсэн хоёр сул талыг хакерууд бодитоор ашиглаж байгааг зарлалаа. Үүний нэг нь CVSS 9.8 үнэлгээтэй код алсаас ажиллуулах өндөр эрсдэлтэй цоорхой бөгөөд CISA үүнийг KEV жагсаалтад оруулжээ.",
+ "body_mn": "F5 компани BIG-IP Access Policy Manager (APM) болон хиймэл оюуны хамгаалалтын шийдлүүдэд илэрсэн хоёр цоорхой бодит халдлагад ашиглагдаж байгааг албан ёсоор мэдэгдлээ. Хамгийн ноцтой нь BIG-IP APM-ийн CVE-2026-145717 цоорхой (CVSS v3: 9.8) бөгөөд энэ нь төхөөрөмж дээр Virtual Desktop Infrastructure (VDI) тохиргоотой үед баталгаажаагүй халдагчид дурын код ажиллуулах боломж олгодог байна.\n\nХоёр дахь сул тал буюу CVE-2026-144435 нь F5 AI Guardrails болон F5 AI Red Team-ийн веб интерфэйстэй холбоотой юм. Хэрэв тодорхой тохиргоог зөвшөөрсөн байвал өндөр эрхтэй халдагч дотоод сүлжээний HTTP үйлчилгээнүүд рүү хүсэлт илгээж, сүлжээний хамгаалалтыг сэтлэх боломж бүрддэг ажээ.\n\nАНУ-ын CISA агентлаг уг хоёр эмзэг байдлыг KEV жагсаалтдаа бүртгэж, засварыг яаралтай хийхийг сануулсан байна. F5 компани эдгээр алдааг зассан шинэчлэлтийг гаргасан тул бүх администраторуудад системүүдээ нэн даруй шинэчлэхийг уриалж байна.",
+ "published": "2026-12-10T06:25:53Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

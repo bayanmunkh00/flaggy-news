@@ -1,0 +1,19 @@
+{
+ "id": "4009cd96dd729370",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+ "title": "Reconstructing molecular structures with AI",
+ "summary_en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+ "lines": [],
+ "title_mn": "OpenAI-ийн GPT-6.2 Astra молекулын бүтцийг шинжээчдийн түвшинд тодорхойлж чадаж байна",
+ "summary_mn": "OpenAI компани крио-электрон микроскопын өгөгдлөөс молекулын бүтцийг сэргээн босгох чадвартай CryoAnalysisBench бенчмарк болон GPT-6.2 Astra загварын амжилтыг танилцууллаа. Тус загвар нь тусгай программ ашиглалгүй бие даан код бичиж, хэдхэн цагийн дотор нарийн шинжилгээ хийжээ.",
+ "body_mn": "OpenAI компани амьдралын шинжлэх ухааны салбарт хиймэл оюуныг ашиглах шинэ судалгаагаа танилцууллаа. Шинээр зарласан CryoAnalysisBench бенчмаркийн үр дүнгээс харахад тус компанийн GPT-6.2 Astra загвар нь крио-электрон микроскопын (cryo-EM) түүхий өгөгдлөөс молекулын бүтцийг мэргэжлийн түвшинд сэргээн босгож чаддаг болох нь батлагджээ.\n\nУламжлалт аргаар эрдэмтэд RELION эсвэл Coot зэрэг тусгай программ ашиглан молекулын нарийн бүтцийг гаргахад олон долоо хоногийн тооцоолол болон хүний нарийн оролцоо шаардагддаг байв. Харин GPT-6.2 Astra нь ямар нэгэн тусгай программ хангамж ашиглалгүйгээр өөрөө тооцооллын кодоо бичин, түүхий зургуудыг боловсруулж ердөө хэдхэн цагийн дотор 2.2 Å нарийвчлалтай атомын бүтцийн загварыг босгож чадсан байна.\n\nLigo Biosciences-тэй хамтран бүтээсэн CryoAnalysisBench нь молекулын бүтцийг тодорхойлох 100 төрлийн нарийн даалгаврыг агуулж байгаа юм. Энэхүү ахиц дэвшил нь шинэ эм, бэлдмэлийг нээх, биологийн нарийн үйл явцыг судлах ажлыг үлэмж хурдасгах боломж олгоно гэж хөгжүүлэгчид үзэж байна.",
+ "published": "2026-12-10T08:00:00Z",
+ "added": "2026-12-13T04:00:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
