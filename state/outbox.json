@@ -878,5 +878,225 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1177fa098f987caf",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "PortSwigger Research",
+   "source_label": "PortSwigger Research",
+   "url": "https://portswigger.net/research/dom-invader-v3",
+   "image": "https://portswigger.net/cms/images/aa/d8/264f-twittercard-dom-invader-v3-twitter.png",
+   "title": "DOM Invader v3",
+   "summary_en": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T11:02:56Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "754bfc6f5c2b0bb9",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Schneier on Security",
+   "source_label": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+   "image": "",
+   "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+   "summary_en": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you’ve given money to. If I can slip an account that looks almost identical to an account you’re used to paying, then you might accidentally pay that account instead of the account you intend to pay. The way this works in practice is that scammers find accounts that repeatedly send payments to…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T12:04:04Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4930ed220f3b8aa7",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "summary_en": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T16:05:06Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fa4d8ee6f0810cfc",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "summary_en": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T16:10:27Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "05135b739b79bc5b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "summary_en": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T16:41:37Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c347721061489416",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TechRadar",
+   "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+   "image": "https://cdn.mos.cms.futurecdn.net/TXJmY4YvJJX4uB9PQVtZPg-1920-80.jpg",
+   "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app",
+   "summary_en": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app TechRadar",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T17:24:29Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "282c0ebb668d8916",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+   "image": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1797019545.173&w=1200",
+   "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+   "summary_en": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term Scientific American",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T17:30:00Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d0778446be3fc5b8",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "summary_en": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T17:30:58Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "99798ab495df9fbe",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "The Decoder",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "summary_en": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code The Decoder",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T17:47:29Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4e4babceed0bc230",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "summary_en": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-11T17:48:35Z",
+   "added": "2026-12-14T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

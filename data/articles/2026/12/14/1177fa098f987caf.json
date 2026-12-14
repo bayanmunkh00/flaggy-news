@@ -1,0 +1,19 @@
+{
+ "id": "1177fa098f987caf",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/dom-invader-v3",
+ "image": "https://portswigger.net/cms/images/aa/d8/264f-twittercard-dom-invader-v3-twitter.png",
+ "title": "DOM Invader v3",
+ "summary_en": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-11T11:02:56Z",
+ "added": "2026-12-14T16:00:52Z",
+ "ai": "",
+ "score": null
+}

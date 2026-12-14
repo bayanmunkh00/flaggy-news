@@ -1,0 +1,19 @@
+{
+ "id": "4e4babceed0bc230",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg",
+ "title": "Unpatched critical orjson Python library flaws allow code execution",
+ "summary_en": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-11T17:48:35Z",
+ "added": "2026-12-14T16:00:52Z",
+ "ai": "",
+ "score": null
+}

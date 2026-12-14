@@ -1,0 +1,19 @@
+{
+ "id": "754bfc6f5c2b0bb9",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+ "image": "",
+ "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+ "summary_en": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you’ve given money to. If I can slip an account that looks almost identical to an account you’re used to paying, then you might accidentally pay that account instead of the account you intend to pay. The way this works in practice is that scammers find accounts that repeatedly send payments to…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-11T12:04:04Z",
+ "added": "2026-12-14T16:00:52Z",
+ "ai": "",
+ "score": null
+}
