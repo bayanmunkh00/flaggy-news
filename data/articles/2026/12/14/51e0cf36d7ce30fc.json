@@ -1,0 +1,19 @@
+{
+ "id": "51e0cf36d7ce30fc",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg",
+ "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+ "summary_en": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+ "lines": [],
+ "title_mn": "Chrome өргөтгөл ашиглан банкны гүйлгээг замаас нь хулгайлж буй халдлага илэрлээ",
+ "summary_mn": "WalletLink нэртэй хортой Chrome өргөтгөл нь онлайн банкны гүйлгээний данс, дүнг нууцаар сольж байна.",
+ "body_mn": "Хакерууд онлайн банкны гүйлгээний мэдээллийг дундаас нь засаж, хэрэглэгчийн мөнгийг өөр данс руу шилжүүлдэг хортой Chrome өргөтгөл ашиглаж эхэлснийг Cleafy кибер аюулгүй байдлын компани илрүүлжээ. WalletLink гэж нэрлэгдсэн уг хортой хэрэгсэл нь хохирогчийн Windows үйлдлийн систем дээр сууж, хөтөч дотор бодит цагийн горимд ажилладаг байна.\n\nХалдагчид хохирогчийн өөрөө хийж буй гүйлгээний хүлээн авагчийн данс, зарим тохиолдолд мөнгөн дүнг сольдог аж. Гүйлгээний дараа хэрэглэгчийн дэлгэц дээр анхны зөв мэдээллийг харуулж, гүйлгээний баримт болон PDF таталтыг хааснаар хэрэглэгч залилангийн талаар мэдэх боломжгүй болдог байна. Мөн олон шатлалт баталгаажуулалт (MFA) болон хэрэглэгчийн хамгаалалтын системүүдийг давж гарах хуурамч цонхнуудыг үзүүлдэг болох нь тогтоогджээ.\n\nУг өргөтгөл нь Chrome Web Store-оор дамжаагүй бөгөөд Chrome-ийн байгууллагын бодлогын тохиргоог (enterprise policy) урвуулан ашиглан автоматаар суурилдаг байна. Cleafy-гийн мэдээлснээр уг халдлага нь одоогоор Итали, Германы 14 банкны веб болон хэрэглэгчдийг онилсон бөгөөд хөтчийн нэмэлтийг устгахаас гадна системд суусан туслах програмыг бүрэн цэвэрлэх шаардлагатайг анхааруулж байна.",
+ "published": "2026-12-11T06:35:13Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

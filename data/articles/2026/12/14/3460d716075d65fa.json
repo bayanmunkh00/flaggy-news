@@ -1,0 +1,19 @@
+{
+ "id": "3460d716075d65fa",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "TechNode",
+ "url": "https://technode.com/2026/12/11/kimi-reportedly-prepares-first-flash-model-with-support-for-chinese-chips/",
+ "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+ "title": "Kimi reportedly prepares first Flash model with support for Chinese chips",
+ "summary_en": "Kimi reportedly prepares first Flash model with support for Chinese chips TechNode",
+ "lines": [],
+ "title_mn": "Moonshot AI дотоодын чип дэмждэг анхны Kimi Flash загварыг бэлтгэж байна",
+ "summary_mn": "Moonshot AI компани Хятад чипүүдэд тохирсон, илүү хурдан бөгөөд зардал багатай Kimi Flash загварын туршилтыг эхлүүлжээ.",
+ "body_mn": "Хятадын Moonshot AI стартап дотоодын чип дээр ажиллах чадвартай, зардал багатай анхны Kimi Flash загвараа гаргахаар бэлтгэж эхэлснийг LatePost эх сурвалжуудаас иш татан мэдээллээ. Уг загварын туршилтын хувилбар одоогоор бэлэн болоод байгаа аж.\n\nШинэ Flash загвар нь Kimi K3-ийн хүчин чадлыг ихэнх хувиар хадгалахын зэрэгцээ DeepSeek-ийн загваруудтай хурд болон үнийн хувьд өрсөлдөх зорилготой юм. Moonshot AI компани өнгөрсөн наймдугаар сараас эхлэн архитектурын өөрчлөлт болон зардлыг бууруулах шийдлүүдийг боловсруулж эхэлжээ.\n\nЭнэхүү шийдвэр нь одоогийн тэргүүлэх K3 болон K3.1 Pro загваруудын серверийн ачаалал ихэссэнтэй холбоотой юм. K3 хувилбар нь дунд түвшний чипүүд дээр үр ашиггүй ажиллаж, өндөр үзүүлэлттэй техник хангамжаас хэт хамааралтай байсан нь тооцооллын хүчин чадлын хомсдол үүсгэхэд нөлөөлжээ.",
+ "published": "2026-12-11T08:00:12Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

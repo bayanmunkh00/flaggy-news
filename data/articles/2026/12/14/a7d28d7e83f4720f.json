@@ -1,0 +1,19 @@
+{
+ "id": "a7d28d7e83f4720f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg",
+ "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+ "summary_en": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+ "lines": [],
+ "title_mn": "GitLab систем AI агентуудад зориулсан нуугдмал заавар байршуулж байжээ",
+ "summary_mn": "GitLab даалгаврын хуудсууддаа AI агентуудыг өөрийн удирддаг файл руу чиглүүлдэг нууц текст суулгасан байсныг илрүүлэв.",
+ "body_mn": "GitLab платформ өнгөрсөн 7-р сарын 19.2 хувилбараас эхлэн issue болон ажил даалгаврын хуудсууд дотроо AI кодчиллын агентуудад зориулсан нуугдмал заавруудыг шингээж ирснийг бие даасан судлаач Mubelotix илрүүлэн нийтэд мэдээллээ.\n\nЭдгээр нууц бичвэрүүд нь хөтчийн дэлгэц дээр хэрэглэгчид харагдахгүй боловч хуудсыг уншиж буй AI агентуудад шууд тушаал болдог байна. Тус зааварт gitlab.com дээр байрлах CLI хэрэгслийн README файлыг уншиж дагахыг агентуудад шаардсан байжээ. Энэ нь тухайн байгууллагын дотоод сервер дээр ажиллаж буй агентыг гадны удирдлагатай файлын агуулгаар удирдах ноцтой эрсдэл дагуулж байв.\n\nХэрэв gitlab.com дээрх уг файл халдлагад өртвөл дэлхий даяар GitLab ашиглаж буй байгууллагуудын бүх хиймэл оюуны агентуудад зэрэг нөлөөлөх боломжтой байжээ. Судлаачийн мэдээллийн дараа GitLab компанийн удирдлагууд хурдан хариу арга хэмжээ авч, уг зааврыг \"заавал дагах\" биш \"зөвлөмж\" болгон өөрчилж, холбоосыг шууд файл биш баримт бичгийн хуудас руу чиглүүлэн засварласан байна.",
+ "published": "2026-12-11T08:13:21Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "c01f44f4e6132d3d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
+ "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+ "summary_en": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+ "lines": [],
+ "title_mn": "Тайландын сөрөг хүчний удирдагчийн iPhone Paragon тагнуулын програмаар халдлагад өртжээ",
+ "summary_mn": "Citizen Lab-ийн мэдээлснээр сөрөг хүчний тэргүүн Наттапонг Руэнгпанявутын утсанд унтрааж асаахад ч арилдаггүй тагнуулын вирус илэрчээ.",
+ "body_mn": "Тайландын сөрөг хүчний Ардын намын тэргүүн Наттапонг Руэнгпанявутын iPhone төхөөрөмж Paragon компанийн бүтээсэн хөлсний тагнуулын програмаар дор хаяж 5 удаа халдлагад өртсөнийг Канадын Торонтогийн их сургуулийн Citizen Lab судлаачид тогтоолоо.\n\nХалдлагууд нь 2-р сараас 6-р сарын хооронд болсон бөгөөд системд үлдсэн тагнуулын програм нь утсыг унтрааж асаах болон iOS үйлдлийн системийг шинэчлэхэд ч бүрэн арилахгүй үлдэх тусгай механизмтай байжээ. Уг хортой програм нь утасны дуудлагын түүх болон Signal, WhatsApp зэрэг нууцлалтай чатуудын зурвасуудыг гадагш хуулбарлан илгээх чадвартай байсан байна.\n\nХалдагчид анх 2-р сард iOS-ийн системийн файлуудыг өөрчилснөөр цаашдын халдлагуудыг саадгүй үргэлжлүүлсэн бөгөөд 11-р сар хүртэл утсанд чөлөөтэй нэвтэрч байсан байх магадлалтай байна. Paragon компанийн уг тагнуулын програм нь Израилд үүсгэн байгуулагдсан хяналтын технологи бөгөөд одоогоор аль улсын захиалгаар хийгдсэнийг батлаагүй байна.",
+ "published": "2026-12-11T07:19:57Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

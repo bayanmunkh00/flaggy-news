@@ -1,0 +1,19 @@
+{
+ "id": "a828ae62b0d872e9",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg",
+ "title": "Microsoft confirms Windows Hello issues after December updates",
+ "summary_en": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+ "lines": [],
+ "title_mn": "Microsoft: 12-р сарын шинэчлэлтийн дараа Windows Hello нэвтрэлтэд алдаа гарч байна",
+ "summary_mn": "Microsoft компани 12-р сарын KB5135566 аюулгүй байдлын шинэчлэлтийг суулгасны дараа зарим төхөөрөмж дээр Windows Hello нэвтрэх систем ажиллахгүй байгааг хүлээн зөвшөөрч, түр шийдэл боловсруулж байна.",
+ "body_mn": "Microsoft компани Windows 11 үйлдлийн систем дээр 12-р сарын KB5135566 шинэчлэлтийг суулгасны дараа зарим хэрэглэгчид Windows Hello ашиглан нэвтэрч чадахгүй байгаа асуудлыг шалгаж байна. Тус асуудал нь Intune системээр удирдуулдаг, биометрийн хамгаалалтын өргөтгөсөн бодлого (EnableESSwithSupportedPeripherals) идэвхжсэн төхөөрөмжүүдэд нөлөөлжээ.\n\nКомпанийн тайлбарласнаар Windows Enhanced Sign-in Security (ESS) шаардлагыг шинэчилснээс үүдэн өмнө нь хэвийн ажиллаж байсан зарим биометрийн төхөөрөмж царай таних, хурууны хээ унших болон PIN кодоор нэвтрэх боломжгүй болсон байна. Инженерүүд албан ёсны засвар гаргахаас өмнө хэрэглэгчдэд зориулсан түр ажлын тойрох арга замыг туршиж байгаа аж.\n\nҮүнээс гадна тухайн сарын шинэчлэлт нь зарим төхөөрөмжид Bluetooth холболтын саатал үүсгэж, гар чөлөөлөх горимоор дуудлага хийх боломжгүй болгосон болохыг тус компани баталсан байна.",
+ "published": "2026-12-11T08:23:15Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

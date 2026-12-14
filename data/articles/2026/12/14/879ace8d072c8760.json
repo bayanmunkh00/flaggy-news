@@ -1,0 +1,19 @@
+{
+ "id": "879ace8d072c8760",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+ "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+ "summary_en": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+ "lines": [],
+ "title_mn": "Instinct агент WhatsApp-аас хасагдахаас өмнө бие даасан апп гаргалаа",
+ "summary_mn": "Meta гуравдагч талын AI агентуудыг WhatsApp дээр хориглох болсонтой холбогдуулан Instinct өөрийн аппыг зах зээлд нэвтрүүлэв.",
+ "body_mn": "Meta компани WhatsApp платформ дээрээ гуравдагч талын хиймэл оюуны хувийн агентуудыг хориглох шийдвэр гаргасантай холбогдуулан Instinct стартап өөрийн бие даасан гар утасны аппликейшнийг гаргаж байгаагаа зарлалаа. Instinct-ийг 12-р сарын 14 гэхэд WhatsApp-аас хасахаар болсон бөгөөд зөвхөн зохицуулагчдын шаардлагаар Европ, Бразил, Турк зэрэг улсуудад үлдээхээр болжээ.\n\nInstinct-ийн гүйцэтгэх захирал Ноа Шинний мэдээлснээр хэрэглэгчдийг алдахгүйн тулд тэд АНУ-д RCS мессежийн үйлчилгээ дээр гарсан бөгөөд Android хувилбараа бүрэн гаргаж, iOS дээр урьдчилсан туршилтыг эхлүүлсэн байна. Мөн тэдний агент Telegram болон Signal платформ дээр үргэлжлүүлэн ажиллаж байгаа аж.\n\nMeta компанийн энэхүү алхам нь өөрийн Muse агентын байр суурийг бэхжүүлэх зорилготой гэж зах зээлийн шинжээчид үзэж байна. Muse нь одоогоор 35 сая гаруй таталттай, өдөр тутам 6.9 сая идэвхтэй хэрэглэгчтэй болжээ. Их Британийн шударга өрсөлдөөний агентлаг (CMA) үүнийг монополын эсрэг зөрчил байж болзошгүй хэмээн шалгаж эхлээд байна.",
+ "published": "2026-12-11T07:41:20Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

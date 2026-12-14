@@ -1,0 +1,19 @@
+{
+ "id": "70e95a10eac110f1",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/USCYBERCOM-headpic.jpg",
+ "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+ "summary_en": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+ "lines": [],
+ "title_mn": "АНУ-ын Кибер командлалын дотоод сүлжээнд хакерууд нэвтэрчээ",
+ "summary_mn": "АНУ-ын Зэвсэгт хүчний кибер үйл ажиллагааг зохицуулдаг Кибер командлалын хоёр дотоод сүлжээ халдлагад өртөв.",
+ "body_mn": "АНУ-ын батлан хамгаалах сүлжээг хамгаалж, кибер үйл ажиллагааг зохицуулдаг Кибер командлалын (USCYBERCOM) хоёр дотоод сүлжээнд үл мэдэгдэх хакерууд нэвтэрсэн талаар NBC News мэдээллээ. Халдлагын улмаас ямар нэгэн ноцтой хохирол учирсан эсэх нь одоогоор тодорхойгүй байна.\n\nҮүнтэй зэрэгцэн АНУ-ын Батлан хамгаалах яам (Пентагон) өөрийн хангамжийн сүлжээг онилсон тусдаа халдлагаас сэргийлж, програм хангамжийн хөгжүүлэлтийн зарим ажлаа түр зогсоожээ. Пентагоны төлөөлөгчийн мэдэгдсэнээр нууцлалтай сүлжээ болон стратегийн чухал платформууд өртөөгүй бөгөөд нууцлалгүй хөгжүүлэлтийн орчныг нөхөн сэргээж, аюулгүй байдлыг чангатгасан байна.\n\nСүүлийн саруудад АНУ-ын цэрэг, тагнуулын байгууллагууд руу чиглэсэн кибер халдлагуудын давтамж эрс нэмэгдээд байна. Тухайлбал, 11-р сарын сүүлээр Тагнуулын төв газар (CIA), Сангийн яамны FinCEN, Холбооны мөрдөх товчоо (FBI) болон Агаарын цэргийн хүчний Cloud One платформ халдлагад өртөж байсан юм.",
+ "published": "2026-12-11T07:04:46Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "9d911de185eff749",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/codex",
+ "source_label": "openai/codex",
+ "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+ "image": "https://opengraph.githubassets.com/cad204bd980e0f0c6f3f16df6b550000b6adfed86f9f116ca4286867507922b3/openai/codex/releases/tag/rust-v0.177.1",
+ "title": "codex 0.177.1",
+ "summary_en": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+ "lines": [],
+ "title_mn": "OpenAI Codex 0.177.1 хувилбар гарлаа",
+ "summary_mn": "OpenAI хөгжүүлэгчдийн ашигладаг Codex хэрэгслийн 0.177.1 шинэчлэлт нийтлэгдэв.",
+ "body_mn": "OpenAI компани кодын туслах Codex хэрэгслийнхээ 0.177.1 дугаартай шинэ хувилбарыг нийтэллээ. Энэхүү хувилбар нь өмнөх 0.177.0 хувилбарын алдаа засалт болон жижиг сайжруулалтуудыг агуулсан байна.\n\nХөгжүүлэгчийн зүгээс уг хувилбарын талаар дэлгэрэнгүй тайлбар өгөөгүй бөгөөд зөвхөн өмнөх хувилбартай харьцуулсан код өөрчлөлтийн бүртгэлийг хавсаргажээ.",
+ "published": "2026-12-11T05:55:21Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 2
+}

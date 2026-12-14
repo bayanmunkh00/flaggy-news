@@ -1,0 +1,19 @@
+{
+ "id": "78a5104c9a35517d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNnVZJAGcN8TOA2z18vNhSUL7IhvsGffXomrIfnVV-ZzgKhwK0vJcnr3KLMTqeaACorBdslPuzgivCImWgl0a2BJHpUOFr4hb9EaXPFDcAkP5i9wnAgfPYIb3yIN4AbuO4qRQi2uaVupLhlS5MMAUjIOkaj27ABfgyouQhFQ9pDH5GxbcfqVBciRcU23y/s1600/sharepoint-citrix.jpg",
+ "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+ "summary_en": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+ "lines": [],
+ "title_mn": "Хакерууд SharePoint цоорхойг засвар гарахаас 2 сарын өмнө ашиглажээ",
+ "summary_mn": "Plume Castle нэртэй хакерын бүлэглэл Microsoft SharePoint болон Citrix NetScaler системүүдийн цоорхойг ашиглан Хойд Америк, Европын харилцаа холбоо, сансар судлалын байгууллагуудад кибер тагнуул хийжээ.",
+ "body_mn": "Google Threat Intelligence Group болон Mandiant-ийн мэдээлснээр Хятадтай холбоотой байж болзошгүй Plume Castle бүлэглэл Microsoft SharePoint Server-ийн CVE-2026-56164 цоорхойг Microsoft компани албан ёсоор засахаас 2 сарын өмнө zero-day хэлбэрээр ашиглан халдлага үйлджээ. Тус бүлэглэл Хойд Америк, Европын харилцаа холбоо болон агаарын тээвэр, сансар судлалын байгууллагуудад чиглэсэн урт хугацааны тагнуулын ажиллагаа явуулсан байна.\n\nХалдагчид гадаад сүлжээнд нээлттэй SharePoint серверүүд болон Citrix NetScaler гарцуудыг нэвтрэн дотоод сүлжээ рүү шилжихдээ FLASHHILL нэртэй firmware шинэчлэлтийг тэсвэрлэдэг буткит, санах ойд ажилладаг COLDSTART хэмээх хортой кодыг ашиглажээ. Халдлагын гол зорилго нь санхүүгийн ашиг бус, харин оюуны өмч болон нууц мэдээлэл цуглуулах байсан нь тогтоогдсон байна.\n\nMicrosoft уг SharePoint цоорхойг 7-р сарын шинэчлэлтээр зассан бөгөөд харин Citrix компани FLASHHILL аюулыг илрүүлэх тусгай сканнерын шалгуурыг шинэчлэн гаргаж, хэрэглэгчдэдээ яаралтай шалгахыг зөвлөжээ.",
+ "published": "2026-12-11T09:19:37Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

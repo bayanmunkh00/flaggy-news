@@ -1,0 +1,19 @@
+{
+ "id": "92816ec7acd8d848",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+ "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+ "summary_en": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+ "lines": [],
+ "title_mn": "Citrix компани NetScaler-ийн зургаан ноцтой цоорхойг заслаа",
+ "summary_mn": "Citrix NetScaler ADC, Gateway болон Console-д код зайнаас ажиллуулах, нэвтрэлт тойрох ноцтой алдаанууд засагджээ.",
+ "body_mn": "Cloud Software Group өөрийн Citrix NetScaler ADC, NetScaler Gateway болон NetScaler Console зэрэг бүтээгдэхүүнүүдэд илэрсэн зургаан ноцтой эмзэг байдлыг арилгах аюулгүй байдлын яаралтай шинэчлэлтийг гаргалаа.\n\nКомпанийн мэдэгдсэнээр тэд аюулгүй хөгжүүлэлтийн циклдээ хиймэл оюунд суурилсан кодын гүнзгий шинжилгээг нэвтрүүлснээр эдгээр алдааг олж тогтоожээ. Засагдсан цоорхойнууд нь халдагчдад системд зайнаас код дур мэдэн ажиллуулах (RCE) болон нэвтрэлтийн хамгаалалтыг бүрэн тойрч гарах (authentication bypass) эрсдэл үүсгэж байсан юм.\n\nОдоогоор уг цоорхойнуудыг халдагчид бодит орчинд ашигласан тохиолдол бүртгэгдээгүй байна. Гэсэн хэдий ч Citrix төхөөрөмжүүд нь кибер бүлэглэлүүдийн гол бай болдог тул хэрэглэгч байгууллагуудыг NetScaler болон NetScaler Console-ийн хамгийн сүүлийн хувилбарууд руу нэн даруй шинэчлэхийг хатуу зөвлөж байна.",
+ "published": "2026-12-11T07:06:30Z",
+ "added": "2026-12-14T05:36:24Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
