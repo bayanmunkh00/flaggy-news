@@ -1,0 +1,19 @@
+{
+ "id": "90892a644b71cb3f",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/pwned-as-intended",
+ "image": "https://portswigger.net/cms/images/98/15/dd78-twittercard-pwned_as_intended_x.png",
+ "title": "Pwned as intended: weaponizing documentation at scale",
+ "summary_en": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-12T17:00:00Z",
+ "added": "2026-12-15T16:00:53Z",
+ "ai": "",
+ "score": null
+}

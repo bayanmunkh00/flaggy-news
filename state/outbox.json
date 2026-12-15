@@ -878,5 +878,225 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "90892a644b71cb3f",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "PortSwigger Research",
+   "source_label": "PortSwigger Research",
+   "url": "https://portswigger.net/research/pwned-as-intended",
+   "image": "https://portswigger.net/cms/images/98/15/dd78-twittercard-pwned_as_intended_x.png",
+   "title": "Pwned as intended: weaponizing documentation at scale",
+   "summary_en": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T17:00:00Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7d18041f40b01f49",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "summary_en": "OpenAI reportedly missed most of its revenue targets in November.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T17:27:55Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "82042046b044285c",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "summary_en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T18:00:00Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3ab7db6404dd18b5",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDRRTlNxNEpfTDAxUm5jeEFWeTVObnN1MU9jWGVEMk5NRzhyWkMwV1BDbk5EVFJhUzdONUQ4YU9pOV9ZaUVnTlVQMFAxcGNINW13dkhSem11b2lSWFVib0NtblBBbFNjaExROUJZbWVyX3BLY3EyZjV5Sm93OVNXVGUzTnV3NW92QjgxMm13N1RmYzBfcTBYeHVvaE5DR3NRb2c2bW4zZlBDakdneHpTc3pB?oc=5",
+   "image": "",
+   "title": "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX",
+   "summary_en": "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX TIKR.com",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T20:06:44Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7e272fb142f64165",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
+   "summary_en": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T20:50:56Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a27141ee385637e7",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "TestingCatalog AI News",
+   "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-13-at-00.04.15.png",
+   "title": "Anthropic prepares to merge Chat and Code in Claude",
+   "summary_en": "Anthropic prepares to merge Chat and Code in Claude TestingCatalog AI News",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-12T23:44:37Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "89cf6d2c96d54940",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "TeslaNorth.com",
+   "url": "https://teslanorth.com/2026/12/12/skyhorse-publishing-sues-spacex-grok-training/",
+   "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/10/grok-official-og-1.jpg",
+   "title": "Skyhorse Sues SpaceX’s AI Unit Over Grok Training",
+   "summary_en": "Skyhorse Sues SpaceX’s AI Unit Over Grok Training TeslaNorth.com",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-13T04:40:12Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bb8a397b3e89689d",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Tech",
+   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-explore-page-turns-claude-052410905.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/317a51567e719f1d6b11da1adcf47fbc22c1a3962ddbb0204c0e9cb0dd1d92a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2F3e74ee7c9cd930c20b23429f91f75628.jpg",
+   "title": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps",
+   "summary_en": "Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps Yahoo Tech",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-13T05:24:00Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "69e168621df9b11b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "summary_en": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-13T06:14:43Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "30d798a4186106fb",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1319/1*sgcHsw22w2StAiOzNes9hw@2x.jpeg",
+   "title": "How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations",
+   "summary_en": "How weak authorization controls in a third-party messaging integration allowed unauthorized access to private user conversations. Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-13T06:17:04Z",
+   "added": "2026-12-15T16:00:53Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

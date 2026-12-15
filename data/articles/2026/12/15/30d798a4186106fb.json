@@ -1,0 +1,19 @@
+{
+ "id": "30d798a4186106fb",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1319/1*sgcHsw22w2StAiOzNes9hw@2x.jpeg",
+ "title": "How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations",
+ "summary_en": "How weak authorization controls in a third-party messaging integration allowed unauthorized access to private user conversations. Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T06:17:04Z",
+ "added": "2026-12-15T16:00:53Z",
+ "ai": "",
+ "score": null
+}
