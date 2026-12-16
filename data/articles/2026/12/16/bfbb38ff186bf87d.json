@@ -1,0 +1,19 @@
+{
+ "id": "bfbb38ff186bf87d",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/cve-2025-29927-authentication-bypass-on-komdigi-subdomain-3a640a3fedfc?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/800/1*MX9AvD5OGNxEydaFbgQfEw.png",
+ "title": "CVE-2025–29927: Authentication Bypass on KOMDIGI Subdomain",
+ "summary_en": "Hello everyone! My name is Aditya Nail Emery . In this write-up, I would like to share how I discovered an authentication bypass vulnerability (CVE-2025-29927) on a subdomain belonging to the Ministry of Communication and Digital (KOMDIGI). Reconnaissance As usual, I started with basic reconnaissance to identify subdomains and potentially interesting targets. The tools I used include: subfinder assetfinder dnsx httpx Through this process, I successfully discovered several subdomains, including a target asset: redacted.komdigi.go.id Fuzzing To find hidden directories or administrative…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T17:37:29Z",
+ "added": "2026-12-16T07:59:22Z",
+ "ai": "",
+ "score": null
+}

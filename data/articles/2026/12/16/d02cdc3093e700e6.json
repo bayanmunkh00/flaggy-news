@@ -1,0 +1,19 @@
+{
+ "id": "d02cdc3093e700e6",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/arasaka-active-directory-enumeration-privilege-escalation-hacksmarter-5e186a14a47d?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*Jzl4kEPRolG8s6X6HFCM3Q.png",
+ "title": "Arasaka: Active Directory Enumeration & Privilege Escalation (HackSmarter)",
+ "summary_en": "A hands-on Active Directory assessment covering SMB enumeration, Kerberoasting, BloodHound analysis and ACL abuse to identify privilege escalation paths. Objective This penetration test follows an assumed breach scenario. The assessment begins with valid credentials for a standard domain user, faraday, and focuses on identifying privilege escalation paths within the Active Directory environment. The primary objective is to identify and exploit weaknesses in Active Directory permissions, Kerberos authentication and account configurations to progress towards Domain Administrator privileges…",
+ "lines": [],
+ "title_mn": "Active Directory систем дэх Kerberoasting болон эрх өсгөх аргачлал",
+ "summary_mn": "Active Directory орчинд SMB хуваалт илрүүлэх, Kerberoasting халдлага болон BloodHound шинжилгээгээр дамжуулан эрхээ хэрхэн өсгөх тухай пентестийн тайлан.",
+ "body_mn": "Энэхүү практик үнэлгээ нь стандарт домэйн хэрэглэгчийн эрхээр эхэлж, Active Directory орчин дахь зөвшөөрлийн сул талуудыг илрүүлэх зорилготой юм. NetExec болон LDAP ашиглан хийсэн шалгалтаар олон тооны үйлчилгээний данс илрүүлжээ.\n\nТуршилтын явцад alt.svc үйлчилгээний дансанд Kerberoasting халдлага үйлдэж, TGS хэшийг гаргаж авсны дараа Hashcat ашиглан нууц үгийг амжилттай тайлсан байна. Энэ нь байгууллагын сүлжээний аюулгүй байдлыг шалгахад чухал алхам болдог.",
+ "published": "2026-12-13T17:35:18Z",
+ "added": "2026-12-16T07:59:22Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

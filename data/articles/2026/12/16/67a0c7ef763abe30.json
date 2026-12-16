@@ -1,0 +1,19 @@
+{
+ "id": "67a0c7ef763abe30",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Wccftech",
+ "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process/",
+ "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Claude-Brand-Savings-Concept.jpg",
+ "title": "Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process",
+ "summary_en": "Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process Wccftech",
+ "lines": [],
+ "title_mn": "Нэгэн хэрэглэгч Claude AI ашиглан үл хөдлөх хөрөнгийн татвараа 1,400 ам.доллараар бууруулжээ",
+ "summary_mn": "Нэгэн байшингийн эзэн Anthropic компанийн Claude чатботыг ашиглан өөрийн хөрөнгийн үнэлгээг амжилттай хянаж, татвараа 1,400 ам.доллараар хэмнэжээ. Тэрээр зах зээлийн бодит өгөгдлийг ашиглан орон нутгийн засаг захиргаатай амжилттай маргасан байна.",
+ "body_mn": "Reddit сүлжээний хэрэглэгч Anthropic компанийн Claude AI чатботыг ашиглан өөрийн байшингийн үнэлгээг бууруулж, 1,400 ам.долларын татварын хэмнэлт гаргажээ. Түүний тойргийнхон орон сууцны үнэлгээг жил бүр нэмэгдүүлж байсан бөгөөд хувийн компаниуд энэ үйлчилгээнийхээ төлөө 35 хувийн шимтгэл авах санал тавьсан байна.\n\nҮүний оронд хэрэглэгч Claude-д өөрийн гэрийн болон бусад ойролцоох байруудын борлуулалтын мэдээллийг өгч, зах зээлийн бодит үнэлгээг тооцоолуулжээ. Мөн уг чатбот түүнд орон нутгийн үнэлгээний журамтай танилцаж, холбогдох бичиг баримтыг бүрдүүлэхэд тусалсан байна.\n\nХоёр сарын дараа тус дүүрэг уг саналыг хүлээн зөвшөөрч, байшингийн үнэлгээг бараг 100,000 ам.доллараар бууруулжээ. Энэ нь хиймэл оюун ухаан зөвхөн программчлал төдийгүй өдөр тутмын амьдралын асуудлыг шийдвэрлэхэд хэрхэн тус болж буйн тод жишээ юм.",
+ "published": "2026-12-13T15:58:35Z",
+ "added": "2026-12-16T07:59:22Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

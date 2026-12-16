@@ -1,0 +1,19 @@
+{
+ "id": "64374242a14a1c74",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/cve-2026-111497-how-an-8-byte-buffer-put-net-applications-at-risk-5176acb69312?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1600/0*Mc8XRtacaz8e85Sm",
+ "title": "CVE-2026–111497: How an 8-Byte Buffer Put .NET Applications at Risk",
+ "summary_en": "An overlooked decoder error, a vulnerable native dependency, and the attack surface hiding inside .NET applications. Continue reading on InfoSec Write-ups »",
+ "lines": [],
+ "title_mn": "CVE-2026-111497: .NET програмуудад илэрсэн 8 байтын буферын алдаа",
+ "summary_mn": ".NET программ хангамжид нөлөөлсөн эмзэгдлийн талаарх техникийн судалгаа. Декодорын алдаа болон уугуул сангийн асуудлыг хөнджээ.",
+ "body_mn": ".NET хэл дээр бүтээгдсэн аппликейшнүүдэд нуугдаж буй эмзэг гадаргуу болон декодорын алдааны талаар энэхүү нийтлэлд өгүүлсэн байна. Уугуул сангуудын ажиллагаанаас үүдэлтэй энэхүү алдаа нь програмын аюулгүй байдалд эрсдэл учруулдаг.\n\nСудалгаагаар уг эмзэгдэл нь хэрхэн илэрч болох болон хөгжүүлэгчид үүнээс хэрхэн сэргийлэх талаар техникийн нарийн ширийн зүйлсийг тайлбарласан байна.",
+ "published": "2026-12-13T17:34:42Z",
+ "added": "2026-12-16T07:59:22Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

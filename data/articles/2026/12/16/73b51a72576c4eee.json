@@ -1,0 +1,19 @@
+{
+ "id": "73b51a72576c4eee",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/pivotsmarter-windows-network-pivoting-with-chisel-hacksmarter-d9290b74c9c8?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*EYuaBFW-gDggyjaH9ZgeWg.png",
+ "title": "PivotSmarter: Windows Network Pivoting with Chisel (HackSmarter)",
+ "summary_en": "Hands-on practice in Windows network enumeration, SMB RID cycling, Evil-WinRM access, network pivoting with Chisel, reverse port forwarding and internal web application authentication. Objective You’re a penetration tester on the Hack Smarter Red Team. During the engagement, you have discovered credentials for a web server but your attack machine does NOT have direct access to port 80 on the web server. Your goal: Connect to the Windows Server. Use the Windows Server as a pivot point to access the web server. Discover the login for the web server. Log in to demonstrate impact (and retrieve…",
+ "lines": [],
+ "title_mn": "Windows сүлжээний пентест: Chisel ашиглан сүлжээгээр нэвтрэх нь",
+ "summary_mn": "Windows серверийг холбоос (pivot point) болгон ашиглаж, дотоод сүлжээний вэб серверт хэрхэн хандах талаарх практик тайлан. NetExec болон Chisel хэрэгслүүдийг ашиглажээ.",
+ "body_mn": "Энэхүү халдлага болон пентестийн тайланд Windows серверийн SMB үйлчилгээгээр дамжуулан эрх олж авах, мөн Evil-WinRM ашиглан PowerShell сесс нээх аргуудыг нарийвчлан харуулжээ. Хэрэглэгчийн итгэмжлэлийг баталгаажуулсны дараа дотоод сүлжээ рүү нэвтрэх боломж бүрдсэн байна.\n\nХалдагч шууд хандах боломжгүй вэб сервер рүү хүрэхийн тулд Windows сервер дээр Chisel болон сүлжээний эргүүлэгч портын холболтыг ашигласан байна. Энэ нь дотоод сүлжээний аюулгүй байдлыг үнэлэхэд ямар аргууд хэрэглэгддэг болохыг харуулсан техникийн чухал жишээ юм.",
+ "published": "2026-12-13T16:26:30Z",
+ "added": "2026-12-16T07:59:22Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
