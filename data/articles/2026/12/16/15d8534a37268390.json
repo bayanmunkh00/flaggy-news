@@ -1,0 +1,19 @@
+{
+ "id": "15d8534a37268390",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/XjRrN5hZhlEhKtaKK82HX/21cb9a2fc8061a972c50e795f492248a/Vercel_x_DeepSeek.png",
+ "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+ "summary_en": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows. The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter end-to-end task times with similar output lengths. Computer use requires an agent harness, computer-control tools, and the appropriate permissions. Zero Data Retention is available through some providers. See the provider list for current support. Use deepseek/deepseek-v4.1-flash-1214 as the model…",
+ "lines": [],
+ "title_mn": "Vercel AI Gateway дээр DeepSeek V4.1 Flash 1214 загвар гарлаа",
+ "summary_mn": "Vercel тавцан AI Gateway үйлчилгээндээ DeepSeek V4.1 Flash 1214 загварыг нэмлээ. Шинэ шинэчлэлтээр код бичих чадвар сайжирч, зэрэгцээ хэрэгсэл дуудах болон компьютерын удирдлагын дэмжлэг нэмэгджээ.",
+ "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээнд DeepSeek V4.1 Flash 1214 шинэчлэгдсэн загварыг албан ёсоор орууллаа. Энэхүү 12-р сарын 14-ний хувилбар нь код бичих, олон шатлалт агентын ажлын урсгал болон компьютер ашиглах үйлдлүүдэд онцгой сайжруулалт хийсэн байна.\n\nУг загвар нь parallel tool calls буюу нэг ээлжинд хэд хэдэн үйлдлийг зэрэг гүйцэтгэх хүсэлт илгээх боломжийг дэмждэг. DeepSeek-ийн мэдээлснээр Flash 1017 загвартай харьцуулахад гаралтын хэмжээ ижил боловч даалгаврыг бүхэлд нь гүйцэтгэх нийт хугацаа мэдэгдэхүйц богиноссон байна.\n\nХөгжүүлэгчид deepseek/deepseek-v4.1-flash-1214 нэрээр загварыг шууд дуудаж Claude Code, Codex, Cursor зэрэг агент хэрэгслүүддээ холбон ашиглах боломжтой. Зарим провайдеруудаар дамжуулан хэрэглэгчийн өгөгдлийг хадгалахгүй байх Zero Data Retention горим давхар ажиллаж байна.",
+ "published": "2026-12-14T00:00:00Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

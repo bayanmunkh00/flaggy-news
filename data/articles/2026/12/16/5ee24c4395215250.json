@@ -1,0 +1,19 @@
+{
+ "id": "5ee24c4395215250",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*tpK8sqkIJgixeRIfVJV1dA.png",
+ "title": "OAuth Redirect URI Manipulation via X-Forwarded-Host Injection",
+ "summary_en": "How an Untrusted HTTP Header Influenced an Azure AD OAuth Callback During an authorized black-box web application penetration test, I identified an issue in the Azure Active Directory (Azure AD) authentication flow of target.com. The application appeared to construct its OAuth redirect_uri using the client-supplied X-Forwarded-Host HTTP header. By modifying this single header, I was able to change the callback hostname embedded in the OAuth authorization request. In this article, I’ll walk through how I identified the behavior, validated it through controlled comparisons, captured the proof…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T17:53:59Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "",
+ "score": null
+}

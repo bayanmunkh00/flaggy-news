@@ -1,0 +1,19 @@
+{
+ "id": "6abeceea122eb160",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*mxCXRFZzuafUzOa57gMuuA.png",
+ "title": "1.5 Million Government-Issued IDs, Exposed in Public Files",
+ "summary_en": "Under Indian corporate law, companies publish a public notice for unclaimed dividends before transferring those funds to the government’s Investor Education and Protection Fund (IEPF) . To meet that requirement, companies post it under “Investor Relations” on their website. Those PDFs often include more than a name and an unpaid balance. Many list the shareholder’s father’s or spouse’s name, full residential address, folio number, and share count. Across thousands of listed-company filings, they also expose unmasked 10-character Permanent Account Numbers (PANs). Sample dividend filing…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T17:54:33Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "",
+ "score": null
+}

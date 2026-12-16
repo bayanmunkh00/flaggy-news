@@ -1,0 +1,19 @@
+{
+ "id": "cf43bdf1328935a6",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+ "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+ "summary_en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+ "lines": [],
+ "title_mn": "Ollive AI компани Decisions API болон Codex ашиглан хиймэл оюуны хариуцлагыг хянаж байна",
+ "summary_mn": "Ollive AI нь хиймэл оюуны агентуудын алдаа, зохицуулалтын зөрчлийг бодит хугацаанд хянах зорилгоор OpenAI-ийн Decisions API болон Codex хэрэгслийг ашиглан ажиллаж байна. Энэ нь эрүүл мэнд, хуулийн салбарт өгөгдөл хамгаалахад чухал ач холбогдолтой юм.",
+ "body_mn": "Хиймэл оюуны агентууд бодит амьдрал дээр алдаа гаргавал хэн хариуцлага хүлээх вэ гэдэг асуудал хөндөгдөж байна. Үүнийг шийдвэрлэхийн тулд Ollive AI компани агентуудын хариуцлагыг хянах, зохицуулалтын зөрчлийг илрүүлэх CARE системийг OpenAI-ийн Decisions API-тай холбон ажиллуулж эхэлжээ.\n\nТухайлбал, эрүүл мэндийн байгууллагын дуудлагын үеэр агент нь дуудлага хийж буй хүний хэн болохыг бүрэн баталгаажуулалгүйгээр хувийн ID дугаарыг уншиж өгсөн алдааг уг систем бодит хугацаанд илрүүлж бүртгэжээ. Decisions API нь хууль тогтоомж болон гэрээний дүрмийг ярианд ягштал мөрдүүлж буй эсэхийг тогтвортой шалгадаг байна.\n\nХөгжүүлэгчид илэрсэн алдааг засахын тулд Codex хэрэгслийг ашиглаж, өөрчлөлтийг нэвтрүүлэхээсээ өмнө хиймэл дуудлагаар туршиж шалгасан байна. Туршилтын үр дүнд уг арга барил нь захиалагч байгууллагын өөрийн үнэлгээнээс 8 хувиар илүү нарийвчлалтай гарч, гарч болзошгүй зөрчлийг урьдчилан илрүүлжээ.",
+ "published": "2026-12-14T00:00:00Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

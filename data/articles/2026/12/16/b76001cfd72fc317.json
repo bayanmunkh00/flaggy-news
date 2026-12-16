@@ -1,0 +1,19 @@
+{
+ "id": "b76001cfd72fc317",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SUMBJ6nwC78yxpT16sNZw/593e51ac4236ec761d31e0ac9daf1e6a/builds_faster_og2.png",
+ "title": "Builds now finish 8s faster at P99",
+ "summary_en": "Builds on Vercel now finish 600ms faster on average, 900ms faster at P90, and 8s faster at P99. We optimized the filesystem layout inside build containers to avoid unnecessary file copying. Projects with larger build outputs see the biggest time savings. For Vercel’s documentation site, for example, this reduced production build times by 1 minute 25 seconds. The improvement applies automatically across all plans. If your custom build scripts hardcode /vercel/path0 or /vercel/path1 , replace those references with paths relative to your project root. Learn more in the builds documentation…",
+ "lines": [],
+ "title_mn": "Vercel дээр төсөл бүтээх (build) хурд P99 түвшинд 8 секундээр түргэсэв",
+ "summary_mn": "Vercel платформ контейнер доторх файлын бүтцийг оновчилсноор төсөл бий болгох хугацааг дунджаар 600 миллисекундээр, P99 түвшинд 8 секундээр хурдасгалаа. Томоохон хэмжээний гаралтын файлтай төслүүдэд энэ нь өндөр үр дүнгээ өгч байна.",
+ "body_mn": "Vercel платформ дээр төсөл угсарч бүтээх (build) ажиллагааны хурд мэдэгдэхүйц нэмэгджээ. Одоогийн байдлаар бэлтгэгдэх хугацаа дунджаар 600 миллисекундээр, P90 хувьд 900 миллисекундээр, харин P99 түвшинд 8 секундээр тус тус түргэссэн байна.\n\nИнженерүүд контейнерийн файлын бүтцийг шинэчлэн зохион байгуулснаар шаардлагагүй файлуудыг дахин хуулах ажиллагааг халжээ. Үүний үр дүнд томоохон кодтой, их хэмжээний гаралтын файл үүсгэдэг төслүүдийн хугацаа эрс багассан бөгөөд жишээлбэл Vercel-ийн өөрийнх нь баримт бичгийн сайтын build хийх хугацаа 1 минут 25 секундээр богиноссон байна.\n\nЭнэхүү сайжруулалт нь бүх багцын хэрэглэгчдэд автоматаар үйлчилж эхэлсэн бөгөөд хэрэглэгчид өөрсдийн бүтээх скриптэд хатуу зааж өгсөн тусгай замыг төслийн үндсэн замаар солих шаардлагатайг сануулжээ.",
+ "published": "2026-12-14T07:00:00Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

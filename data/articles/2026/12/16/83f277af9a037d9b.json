@@ -1,0 +1,19 @@
+{
+ "id": "83f277af9a037d9b",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "CBS News",
+ "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+ "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg",
+ "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+ "summary_en": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong CBS News",
+ "lines": [],
+ "title_mn": "Dario Amodei: Хиймэл оюун нь гүүр барих биш, ургамал тарихтай адил ойлгомжгүй",
+ "summary_mn": "Anthropic-ийн гүйцэтгэх захирал Dario Amodei 60 Minutes нэвтрүүлэгт оролцож хиймэл оюуны эрсдэл, аюулгүй байдлын талаар байр сууриа хуваалцлаа. Тэрээр хиймэл оюуныг энгийн программ хангамжаас тэс өөр, урьдчилан тааварлашгүй систем гэдгийг онцолжээ.",
+ "body_mn": "Anthropic компанийн гүйцэтгэх захирал Dario Amodei 60 Minutes нэвтрүүлэгт өгсөн ярилцлагадаа хиймэл оюуны аюулгүй байдлын талаар салбарынхаа хандлагыг шүүмжилжээ. Түүний хэлснээр загварууд асар их өгөгдөл дээр өөрийгөө зохион байгуулах замаар суралцдаг бөгөөд дотор нь яг юу өрнөж байгааг хэн ч нарийн тайлбарлаж чаддаггүй байна.\n\nAmodei энэхүү технологийг инженерчлэлээр гүүр барихтай биш, харин ургамал ургуулахтай илүү төстэй гэж тодорхойлжээ. Тиймээс технологийн бусад удирдагчдын адил хиймэл оюуны эрсдэлийг энгийн программ хангамжийн засвар гэж харах нь буруу бөгөөд биотехнологи, эм зүйн салбарынхан шиг аюулгүй байдалд маш өндөр хариуцлагатай хандах ёстойг анхааруулсан байна.\n\nТүүнчлэн АНУ-ын засаг захиргаатай үүссэн санал зөрөлдөөн болон Пентагоны цэрэг дайны зориулалтаар ашиглах асуудал дээр зарчмын байр сууриа хамгаалж буйгаа дурджээ. Тэрээр ерөнхийлөгч Трамп хиймэл оюун зарим талаараа дэндүү хэтэрхий чадвартай болж байж магадгүй гэдгийг зарим зөвлөхүүдээсээ илүү мэдэрч буйг тэмдэглэсэн байна.",
+ "published": "2026-12-14T00:27:16Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

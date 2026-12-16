@@ -1,0 +1,19 @@
+{
+ "id": "8e454c58b5ace595",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*pdSCJDU-23PmebPNFO6yJw.png",
+ "title": "I Found a Full ChromeOS VM Escape In Google and Got $5,000.",
+ "summary_en": "I Found a Full ChromeOS VM Escape In Google and Got $5,000. The Other Half Was Worth $500,000 I Missed! Let me tell you exactly what happened here.​ I found a full guest-to-host VM escape on ChromeOS. Android guest to host side code execution. Persistent access across VM reboots. Host filesystem read/write. Chrome context interaction via the ARC intent bridge. Five-stage exploitation chain, two proof-of-concept files, everything demonstrated.​ Google paid me $5,000.​ A Google engineer told me directly: if I had delivered the same chain starting from the web initial access through a renderer…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T17:55:22Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "",
+ "score": null
+}

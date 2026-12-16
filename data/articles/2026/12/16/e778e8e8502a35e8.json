@@ -1,0 +1,19 @@
+{
+ "id": "e778e8e8502a35e8",
+ "section": "vibe",
+ "subtopic": "vibe-coding",
+ "source": "Simon Willison",
+ "source_label": "Simon Willison",
+ "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+ "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+ "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+ "summary_en": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-13T22:16:51Z",
+ "added": "2026-12-16T16:00:53Z",
+ "ai": "",
+ "score": null
+}
