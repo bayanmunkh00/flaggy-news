@@ -1,0 +1,19 @@
+{
+ "id": "61c2d53483995818",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
+ "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+ "summary_en": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+ "lines": [],
+ "title_mn": "Mitel MiCollab систем дэх идэвхтэй ашиглагдаж буй эмзэг байдлын талаар сэрэмжлүүллээ",
+ "summary_mn": "Mitel компани MiCollab болон MiVoice Business Solution Virtual Instance системүүдэд илэрсэн, хакеруудын идэвхтэй ашиглаж буй критикал түвшний эмзэг байдлуудыг хамгаалах шинэчилсэн скрипт гаргав. Уг сул талууд нь файл байршуулах, дур мэдэн команд гүйцэтгэх болон нэвтрэлт амжилтгүй болгох эрсдэлтэй байна.",
+ "body_mn": "Mitel компани өөрийн MiCollab болон MiVoice Business Solution Virtual Instance (MiVB SVI) системүүдэд илэрсэн, идэвхтэй ашиглагдаж буй аюулгүй байдлын сул талуудын эсрэг шинэчилсэн хамгаалалтын скрипт гаргаснаа мэдэгдлээ. Компани халдлагын дэлгэрэнгүй мэдээлэл болон цаад этгээдүүдийн талаар тодорхой мэдээлэл өгөөгүй ч хэрэглэгчдийг яаралтай урьдчилан сэргийлэх арга хэмжээ авахыг анхааруулжээ.\n\nЭдгээр эмзэг байдал нь системд зөвшөөрөлгүйгээр дур мэдэн файл байршуулах, команд гүйцэтгэх, нууц мэдээлэл олж авах болон хандалтын эрх тойрч гарах зэрэг ноцтой эрсдэл дагуулж байна. АНУ-ын CISA байгууллага өмнө нь Mitel MiCollab-ын таван эмзэг байдлыг ашиглагдаж буй сул талуудын каталогт оруулж байсан бөгөөд хиймэл оюун ухаан ашигласан мэдээлэл хулгайлах кампанит ажилд холбоотой байж болзошгүй гэж үзсэн юм.\n\nКибер аюулгүй байдлын Lupovis компани уг систем рүү халдаж буй хоёр болон гуравдагч этгээдүүдийг илрүүлжээ. Хакерууд интернэтэд нээлттэй байгаа Mitel серверүүдийг олж, файлын нэрэнд код нуух замаар команд гүйцэтгэн дотоод сүлжээний эрх болон нөөц хуулбаруудыг хулгайлах оролдлого хийж байгаа аж.\n\nАлбан ёсны програм хангамжийн шинэчлэлт гартал хэрэглэгчдэд Mitel-ийн гаргасан тохиргооны хатууруулах зааварчилгаа болон скриптүүдийг ашиглан эрсдэлийг бууруулахыг зөвлөж байна.",
+ "published": "2026-12-14T07:48:35Z",
+ "added": "2026-12-16T18:52:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
