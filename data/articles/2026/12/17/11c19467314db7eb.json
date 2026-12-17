@@ -1,0 +1,19 @@
+{
+ "id": "11c19467314db7eb",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SuKbf2O7nqfZHTALxEW2H/a4f6a1585be7f64a51b04eae2be001c4/vercel_flags_cleanup_6.png",
+ "title": "Vercel Agent can now clean up Vercel Flags",
+ "summary_en": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge. You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-14T17:18:00Z",
+ "added": "2026-12-17T14:35:08Z",
+ "ai": "",
+ "score": null
+}

@@ -856,5 +856,247 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "58b2e49d92905719",
+   "section": "uiux",
+   "subtopic": "css-web",
+   "source": "CSS-Tricks",
+   "source_label": "CSS-Tricks",
+   "url": "https://css-tricks.com/css-random-cache/",
+   "image": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp",
+   "title": "Clarifying random() Cache",
+   "summary_en": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T14:48:55Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "11c19467314db7eb",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SuKbf2O7nqfZHTALxEW2H/a4f6a1585be7f64a51b04eae2be001c4/vercel_flags_cleanup_6.png",
+   "title": "Vercel Agent can now clean up Vercel Flags",
+   "summary_en": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code. Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge. You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days. Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T17:18:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "db0dc8bb8f489155",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/meet-skydive",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "title": "Meet Skydive",
+   "summary_en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T18:00:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "07658956d3a44794",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "title": "Is insurance the answer?",
+   "summary_en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T18:00:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2d88bf7316fbe232",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Scientific American",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbTZiQ3lIYVczMVBNQl9PUGJhUFVoSS1kN0Zycmx6M0s5Y1g5bUthbzRiS0pXRjZNSUhXQlRKWldUd2ZGOGhHMzUzUHdqU0NMRHZNaGQ3M0NGR1loZmNNU0Y4VEk4dnZfMk1EaVBVVTlNSEpvckdoM3ZOU0ZleWZuUlNMNXFQek5HMERnazBSRTZEVTV1WThUWDNPZHJXckRObVJ2dGI1Zy1tSGwtYzl6dzUwRlp0TG12VEZZ?oc=5",
+   "image": "",
+   "title": "Anthropic’s game-changing math results verified by independent mathematician",
+   "summary_en": "Anthropic’s game-changing math results verified by independent mathematician Scientific American",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T19:20:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d877f91c4b53ded3",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Yicai Global",
+   "url": "https://www.yicaiglobal.com/news/alibabas-qwen-deepens-personal-agent-push-with-new-ai-glasses-earbuds",
+   "image": "http://img.yicaiglobal.com/src/image/2026/10/133073135209157.jpg",
+   "title": "Alibaba's Qwen Deepens Personal Agent Push With New AI Glasses, Earbuds",
+   "summary_en": "Alibaba's Qwen Deepens Personal Agent Push With New AI Glasses, Earbuds Yicai Global",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T19:32:13Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e57900d04a94ddd0",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "image": "https://opengraph.githubassets.com/9fcf1eae22e5655b0a76a2b3d33ef75223d214e50bbccd7b5285d58667407203/anthropics/claude-code/releases/tag/v2.1.347",
+   "title": "claude-code v2.1.347",
+   "summary_en": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T19:55:28Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cd792a609927a8e0",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "MLQ.ai",
+   "url": "https://mlq.ai/news/federal-judicial-panel-centralizes-grok-ai-sexual-exploitation-lawsuits-in-arkansas-under-mdl-no-3205/",
+   "image": "",
+   "title": "Judicial panel sends Grok AI sexual exploitation suits to Arkansas",
+   "summary_en": "Judicial panel sends Grok AI sexual exploitation suits to Arkansas MLQ.ai",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T19:57:38Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "974ad9b2839a5e5f",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "summary_en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T20:00:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d9835248cfcb5100",
+   "section": "uiux",
+   "subtopic": "design-systems",
+   "source": "Figma Blog",
+   "source_label": "Figma Blog",
+   "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+   "image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+   "title": "Workflow lab: From existing code to editable designs with MCP",
+   "summary_en": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T20:21:00Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "52274ca5f6b3508d",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Courier-Journal",
+   "url": "https://www.courier-journal.com/press-release/story/266411/prolim-achieves-anthropic-select-status-demonstrating-enterprise-scale-claude-adoption/",
+   "image": "",
+   "title": "PROLIM Achieves Anthropic Select Status, Demonstrating Enterprise-Scale Claude Adoption",
+   "summary_en": "PROLIM Achieves Anthropic Select Status, Demonstrating Enterprise-Scale Claude Adoption The Courier-Journal",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-14T21:52:07Z",
+   "added": "2026-12-17T14:35:08Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

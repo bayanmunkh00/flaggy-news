@@ -1,0 +1,19 @@
+{
+ "id": "58b2e49d92905719",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/css-random-cache/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp",
+ "title": "Clarifying random() Cache",
+ "summary_en": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-14T14:48:55Z",
+ "added": "2026-12-17T14:35:08Z",
+ "ai": "",
+ "score": null
+}
