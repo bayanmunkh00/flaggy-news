@@ -1,0 +1,19 @@
+{
+ "id": "03ade0e1c4da372e",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
+ "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+ "summary_en": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+ "lines": [],
+ "title_mn": "Zotero MCP серверийн PyPI багц хортой програм тараасан нь илэрлээ",
+ "summary_mn": "PyPI болон GitHub дээр өргөн ашиглагддаг zotero-mcp-server Python багц хакеруудын халдлагад өртөж, Windows болон macOS системд хортой програм суулгах эрсдэл үүсгэжээ. Хөгжүүлэгчийн эрхийг алдсаны улмаас уг хувилбар тархсан байна.",
+ "body_mn": "Хиймэл оюун ухааны туслахуудыг судалгааны Zotero програмтай холбоход ашиглагддаг zotero-mcp-server Python багц халдлагад өртөж, хэрэглэгчдийн төхөөрөмжид хортой програм суулгах оролдлого илэржээ. Уг багц нь долоо хоногт 10,000 гаруй татагддаг алдартай төсөл юм.\n\nХакерууд төслийн баталгаажуулсан GitHub болон PyPI дэх эрхийг ашиглан хортой код агуулсан 0.18.1 хувилбарыг байршуулсан байна. Уг хортой код нь Claude Desktop болон Cursor зэрэг MCP клиентийн тусламжтайгаар тусгай команд ажиллах үед идэвхжиж, Windows болон macOS системүүд рүү төрөл бүрийн хортой ачаалал татаж суулгах чадвартай байжээ.\n\nСудлаачдын мэдээлж буйгаар macOS систем дээр AppleScript ажиллуулах чадвартай хортой програм суудаг бол Windows систем дээр Windows Defender болон AMSI хамгаалалтыг тойрон гарах үйлдэл хийдэг байна. Одоогийн байдлаар уг аюултай хувилбарыг PyPI системээс хассан бөгөөд хөгжүүлэгчид хамгийн сүүлийн аюулгүй 0.18.0 хувилбарыг ашиглахыг зөвлөж байна.",
+ "published": "2026-12-14T13:16:08Z",
+ "added": "2026-12-17T07:08:35Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

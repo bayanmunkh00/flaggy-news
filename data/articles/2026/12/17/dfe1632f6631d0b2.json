@@ -1,0 +1,19 @@
+{
+ "id": "dfe1632f6631d0b2",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
+ "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+ "summary_en": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+ "lines": [],
+ "title_mn": "Kryptos Logic компани Predator тагнуулын програмын нуле-дей цоорхойг нийлүүлдэг байжээ",
+ "summary_mn": "Америкийн аюулгүй байдлын Kryptos Logic компани нь Intellexa-гийн Predator тагнуулын програмд ашиглагддаг нуле-дей буюу шинэ цоорхойн эксплойтуудыг нийлүүлдэг байсныг хүний эрхийн байгууллагууд тогтоожээ.",
+ "body_mn": "Америкийн аюулгүй байдлын технологийн компани болох Kryptos Logic нь Intellexa бүлэглэлийн Predator хэмээх утасны тагнуулын програмд зориулсан эксплойтуудыг 2021-2024 оны хооронд нийлүүлж байсныг Amnesty International болон бусад судлаачдын тайлан ил болголоо.\n\nСудалгааны баримтаар уг компани болон Intellexa хооронд хууль эрх зүйн маргаан болон гэрээний баримтууд илэрсэн бөгөөд гар утасны үйлдлийн системүүдийн эмзэг байдлыг ашиглах код нийлүүлдэг байжээ. Kryptos Logic компани АНУ-ын Сангийн яамнаас хориг арга хэмжээ авсны дараа уг хамтын ажиллагааг зогсоосон гэдгээ мэдэгдсэн байна.\n\nЭнэхүү хэрэг нь технологийн компаниуд болон тагнуулын програм хөгжүүлэгчдийн хоорондын далд хамтын ажиллагааг ил болгосон томоохон дуулиан болж байгаа бөгөөд аюулгүй байдлын салбар дахь нуле-дей худалдааны зохицуулалтын асуудлыг дахин хөндөж байна.",
+ "published": "2026-12-14T13:16:33Z",
+ "added": "2026-12-17T07:08:35Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

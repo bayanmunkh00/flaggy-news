@@ -1,0 +1,19 @@
+{
+ "id": "7ab87a52a7a713c3",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+ "image": "https://opengraph.githubassets.com/cca268c5e80454ad1a099a36f00eea8232cec7ed4c7b3861d75653cbfe8aef64/openai/openai-python/releases/tag/v3.69.0",
+ "title": "openai-python v3.69.0",
+ "summary_en": "3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )",
+ "lines": [],
+ "title_mn": "openai-python v3.69.0 хувилбар шинэчлэгдлээ",
+ "summary_mn": "OpenAI Python сангийн v3.69.0 шинэ хувилбар гарч, дахин оролдох хүлээлгийн хугацаа болон дуудлагын хураангуйг хөгжүүлэгчдэд ил болгох боломжтой болжээ.",
+ "body_mn": "OpenAI-ийн Python хэлэнд зориулсан албан ёсны openai-python сангийн v3.69.0 хувилбар шинээр гарлаа. Энэхүү шинэчлэлтээр API хүсэлт амжилтгүй болсон үед дахин оролдох хүлээлгийн хугацааг тохируулах болон дуудлагын хураангуй мэдээллийг хөгжүүлэгчдэд харуулах шинэ боломжууд нэмэгдсэн байна.",
+ "published": "2026-12-14T15:30:50Z",
+ "added": "2026-12-17T07:08:35Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "cf4b364d5ab16ab1",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/FpT7ifFOp834gmd4In8FH/87f9acd169adfebdd08667bb913609b8/secure-compute-connection-testing-og.png",
+ "title": "Test connections from Secure Compute networks",
+ "summary_en": "You can now run DNS resolution and TCP connection tests on your Secure Compute network directly from the Vercel dashboard. Previously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs it from each of the selected network's two private subnets. The subnets are in different Availability Zones, and you get a result from each. You can test a public host or a private service. For example, after peering your network with the VPC that hosts your database: DNS lookup: See which IPv4 and…",
+ "lines": [],
+ "title_mn": "Vercel Secure Compute сүлжээн дэх холболтыг шалгах боломжтой боллоо",
+ "summary_mn": "Vercel платформын Secure Compute сүлжээн дэх DNS болон TCP холболтыг шууд хяналтын самбараас шалгах шинэ боломж нэмэгдлээ. Хөгжүүлэгчид одоо хувийн дэд сүлжээнүүдээс холболтын үр дүнг шууд авах боломжтой.",
+ "body_mn": "Vercel хөгжүүлэгчид Secure Compute сүлжээн дэх DNS нягтрал болон TCP холболтын туршилтыг шууд хяналтын самбараас гүйцэтгэх боломжтой болсноо зарлалаа. Өмнө нь эдгээр холболтыг шалгахын тулд сүлжээ дотор тусгай ажлын ачаалал байрлуулах шаардлагатай байжээ.\n\nШинэ функцийн тусламжтайгаар сонгосон сүлжээний хувийн дэд сүлжээнүүдээс шууд тест ажиллуулах бөгөөд дата сан болон бусад үйлчилгээ рүү хандах боломжтой эсэхийг хялбархан шалгах боломжтой болсон байна. Энэ нь хөгжүүлэгчдэд дэд бүтцийн алдааг олж засварлах, сүлжээний тохиргоог шалгахад ихээхэн цаг хэмнэх юм.",
+ "published": "2026-12-14T13:00:00Z",
+ "added": "2026-12-17T07:08:35Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

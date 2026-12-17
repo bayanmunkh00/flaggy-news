@@ -1,0 +1,19 @@
+{
+ "id": "66aa1a1d95e12325",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1F8xrqn6r1riuGfql8QMpk/58beec39cb0c473e97702400a47869bf/vercel_terraform_oidc.png",
+ "title": "Vercel Terraform provider supports OIDC token exchange",
+ "summary_en": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token. To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_token_file_path . See the provider’s OIDC documentation for setup details. Read more",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-14T16:49:00Z",
+ "added": "2026-12-17T07:08:35Z",
+ "ai": "",
+ "score": null
+}
