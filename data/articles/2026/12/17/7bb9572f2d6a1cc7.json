@@ -1,0 +1,19 @@
+{
+ "id": "7bb9572f2d6a1cc7",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+ "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+ "summary_en": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+ "lines": [],
+ "title_mn": "Халдагчид Vite-ийн эмзэг байдлыг ашиглан AI код бичигчдийн токенуудыг хулгайлж байна",
+ "summary_mn": "Халдагчид саяхан засагдсан Vite-ийн чухал алдааг (CVE-2026-140097) ашиглан Claude Code болон Codex зэрэг хиймэл оюунт хэрэгслүүдийн нууц мэдээллийг хулгайлах хортой код суулгаж эхэлжээ.",
+ "body_mn": "Кибер халдагчид саяхан нөхөөс гарсан Vite системийн эмзэг байдлыг (CVE-2026-140097, CVSS 9.1) ашиглан хөгжүүлэгчдийн орчинд бэкдор суулгаж байгааг Lupovis мэдээллээ. Уг халдлага нь хөгжүүлэгчдийн өргөн ашигладаг Anthropic Claude Code, OpenAI Codex, Google Antigravity болон Gemini CLI зэрэг хиймэл оюунт хэрэгслүүдийн нэвтрэх эрх, токенуудыг онилж байна.\n\nХортой код нь хөгжүүлэгчийн дотоод dev сервер дотор нууц \"/_sw_rpc\" замыг чагнаж, Node.js-ийн хүсэлт боловсруулах аргуудыг өөрчлөн хортой JavaScript ажиллуулдаг байна. Энэ нь хэрэглэгчийн home директори болон macOS Keychain-д хадгалагдсан хиймэл оюуны токенууд, Google OAuth эрхүүдийг хуулж авдаг ажээ.\n\nҮүнээс гадна хортой програм нь хөгжүүлэгчийн Docker сокет (/var/run/docker.sock) руу хандаж, давуу эрхтэй контейнер үүсгэн /etc/sudoers файлыг өөрчлөх замаар төхөөрөмж дээр бүрэн root эрх олж авдаг байна. Халдагчид C2 сервер ашиглахгүйгээр өөрсдийн илгээсэн хүсэлтийн хариуд мэдээллийг шууд буцаан авч байгаа бөгөөд 20 гаруй орны сүлжээнд халдлагын шинж тэмдэг илэрчээ.",
+ "published": "2026-12-14T07:57:25Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

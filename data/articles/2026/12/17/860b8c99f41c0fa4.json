@@ -1,0 +1,19 @@
+{
+ "id": "860b8c99f41c0fa4",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
+ "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+ "summary_en": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+ "lines": [],
+ "title_mn": "CI/CD шугам хоолой болон production орчны аюулгүй байдлыг хэрхэн хангах вэ?",
+ "summary_mn": "CI/CD шугам хоолой болон production систем рүү хандах эрхийг чанд хянах хэрэгтэйг мэргэжилтнүүд анхааруулж байна. Гуравдагч талын компонент эсвэл runner комманд алдагдвал томоохон эрсдэл үүснэ.",
+ "body_mn": "CI/CD шугам хоолойн аюулгүй байдал нь ажлын урсгалыг хэн өөрчилж болох, production системд ямар жобоуд хандах боломжтойг хянах дээр суурилдаг. Production эрхтэй CI/CD workflow нь бусад давуу эрхтэйidentity-уудтай адил хамгаалагдсан байх ёстой.\n\nЖишээлбэл, deployment жобо нь үүлэн орчны credential татаж авах, контейнер image байршуулах үйлдэл хийдэг. Хэрэв гуравдагч талын компонент компромисд орвол халдагч уг эрхийг ашиглах эсвэл код хувиргах боломжтой. Github-ийн зөвлөмжид дурдсанаар халдагч runner дээр ажиллаж буй коммандуудаар дамжуулан нууц үг, token-уудыг хулгайлах эрсдэлтэй.\n\nНууц мэдээллийг кодоос хол байлгах нь эхний алхам боловч хангалтгүй юм. Жобо ажиллах явцдаа credential-ийг татаж ашиглах шаардлагатай тул тухайн процессор ажиллаж буй хортой код үүнийг унших боломжтой. Лог маск хийх нь дэлгэцэнд нууц үг гарахаас сэргийлэх ч халдагч үүнийг өөрчлөх эсвэл гадаад сервер рүү шууд дамжуулах боломжтой хэвээр үлддэг.\n\nТиймээс байгууллагууд pull request хийх эрх, workflow файл болон гуравдагч талын акшнуудыг commit hash-аар нь түгжиж, хатуу хяналт тавих шаардлагатай. Production болон staging орчны эрхийг сайтар тусгаарлах нь аюулгүй байдлыг хангах чухал алхам юм.",
+ "published": "2026-12-14T11:40:03Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

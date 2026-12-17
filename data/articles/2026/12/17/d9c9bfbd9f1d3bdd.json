@@ -1,0 +1,19 @@
+{
+ "id": "d9c9bfbd9f1d3bdd",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
+ "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+ "summary_en": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+ "lines": [],
+ "title_mn": "Mailbird имэйл клиентийн албан ёсны Windows суулгагчаас хортой код илэрлээ",
+ "summary_mn": "Mailbird Next програмын Windows-т зориулсан 4.38.2 хувилбарын албан ёсны багцад халдагчид хортой код суулгасан байсныг компани мэдэгдэж, шинэ хувилбарыг яаралтай гаргажээ.",
+ "body_mn": "Mailbird цахим шуудангийн програмын Windows-т зориулсан Mailbird Next хувилбарын албан ёсны суулгагч болон апп доторх шинэчлэлтийн багцаас хортой код илэрсэн талаар компанийн гүйцэтгэх захирал Майкл Бодекаер албан ёсоор мэдэгдлээ. Халдлагад өртсөн нь 11-р сарын 19-нд гарсан 4.38.2 хувилбарын 64-бит багцууд байсан байна.\n\nХортой код нь халдагчид хохирогчийн компьютерт нэвтрэх боломжийг олгож байсан бөгөөд имэйлийн өгөгдөл рүү шууд хандахаас илүүтэй системийн ерөнхий хандалтыг онилсон шинжтэй байжээ. Хэчнээн хэрэглэгч халдлагад өртсөнийг тодорхой дурдаагүй боловч цөөн тооны хэрэглэгчдэд нөлөөлсөн гэж үзэж байна. Mac болон гар утасны хувилбарууд өртөөгүй аж.\n\nMailbird компани амралтын өдрүүдэд 4.39.1 хамгаалалтын шинэчлэлтийг гаргасан бөгөөд уг хувилбарыг суулгаснаар хортой код байгаа эсэхийг илрүүлж, автоматаар устгах юм. Хэрэглэгчдэд 4.38.2 хувилбарын суулгагчийг дахин ашиглахгүй байхыг, харин програмаа нэн даруй сүүлийн хувилбар руу шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-14T10:59:08Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

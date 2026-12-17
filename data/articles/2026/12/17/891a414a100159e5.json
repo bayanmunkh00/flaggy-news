@@ -1,0 +1,19 @@
+{
+ "id": "891a414a100159e5",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg",
+ "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+ "summary_en": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+ "lines": [],
+ "title_mn": "ASP.NET болон IIS-ийн эмзэг байдлын улмаас Etherscan-ий зарим сервер халдлагад өртжээ",
+ "summary_mn": "Ethereum блокчэйний Etherscan платформ саяхан илэрсэн NemesIIS болон IIS2Bleed алдааны улмаас зарим сервер нь халдлагад өртсөнийг мэдэгдлээ.",
+ "body_mn": "Ethereum-ийн хамгийн алдартай блокчэйн хайлтын систем болох Etherscan саяхан ил гарсан Microsoft ASP.NET болон IIS-ийн NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) эмзэг байдлуудын улмаас зарим серверүүд нь халдлагад өртсөнийг баталлаа. Тус компани дотоод аудитаар үүнийг илрүүлж, шаардлагатай аюулгүй байдлын засваруудыг хийн, нэвтрэх түлхүүрүүдээ шинэчилсэн байна.\n\nХалдлага ямар цар хүрээг хамарсан болон ямар мэдээлэл алдагдсан байж болзошгүй талаар одоогоор шалгаж байгаа бөгөөд Etherscan хэрэглэгчдэдээ хувийн түлхүүр, үрийн үгээ (seed phrase) бусдад хуваалцахгүй байж, фишинг халдлагаас сэрэмжлэхийг анхааруулав.\n\nШинжээчдийн үзэж буйгаар CVSS 9.8 үнэлгээтэй NemesIIS алдааг ашиглан 75 орны 3500 гаруй халдагчийн IP хаягаас 260 мянга гаруй удаагийн систем нэвтрэх оролдлого бүртгэгджээ. Microsoft эдгээр алдааг засварлах нөхөөсийг 12-р сарын ээлжит шинэчлэлтээрээ гаргасан бөгөөд байгууллагуудад серверүүдээ яаралтай шинэчлэхийг уриалж байна.",
+ "published": "2026-12-14T10:03:00Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

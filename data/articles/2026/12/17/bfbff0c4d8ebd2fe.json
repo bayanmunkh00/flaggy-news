@@ -1,0 +1,19 @@
+{
+ "id": "bfbff0c4d8ebd2fe",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "web.dev",
+ "source_label": "web.dev",
+ "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+ "image": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png",
+ "title": "New to the web platform in November",
+ "summary_en": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+ "lines": [],
+ "title_mn": "Вэб платформын шинэчлэл: CSS Typed Object Model болон random() функц өргөн дэмжигдэж эхэллээ",
+ "summary_mn": "Chrome болон Firefox хөтчүүдийн шинэ хувилбаруудад CSS медиа псевдо-классууд, Typed Object Model API болон random() зэрэг олон шинэ боломжууд нэвтэрчээ.",
+ "body_mn": "Chrome 157, 158 болон Firefox 160, 161 зэрэг шинэ тогтвортой хувилбарууд гарснаар орчин үеийн вэб платформын боломжууд мэдэгдэхүйц нэмэгдлээ. Chrome 158-д <audio>, <video> медиа элементийн төлөвийг JavaScript ашиглахгүйгээр шууд загварчлах боломжтой :playing, :paused, :seeking зэрэг псевдо-классууд нэмэгдэж, бүх үндсэн хөтчүүдэд (Baseline) нийцтэй боллоо.\n\nFirefox 161 нь CSS Typed Object Model API болон CSS.px() зэрэг тоон фабрик функцүүдийг дэмждэг болсноор CSS утгуудыг текст биш, хэвшүүлсэн объект хэлбэрээр удирдах боломжтой болжээ. Мөн уг хувилбарт тодорхой заасан хязгаарт санамсаргүй тоон утга үүсгэх random() CSS функц нэвтэрсэн нь Chrome болон Safari дээр аль хэдийн суусан байсан дэмжлэгийг гүйцээлээ.\n\nТүүнчлэн Chrome 157 дээр текстийн доогуурх зураасын зайг тохируулах text-decoration-inset, текстийн тасралтыг тусгай тэмдэгтээр тэмдэглэх боломжууд нэмэгдсэн байна. Firefox 161 нь серверийн хариултыг хуваалцсан толь бичгээр шахаж сүлжээний урсгалыг хэмнэх Compression Dictionary Transport-ийг албан ёсоор дэмжиж эхэлжээ.",
+ "published": "2026-12-14T08:00:00Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

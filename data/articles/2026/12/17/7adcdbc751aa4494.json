@@ -1,0 +1,19 @@
+{
+ "id": "7adcdbc751aa4494",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg",
+ "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+ "summary_en": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+ "lines": [],
+ "title_mn": "Энэтхэг улс WhatsApp, Telegram-ийг заавал SIM карттай холбох шаардлага тавилаа",
+ "summary_mn": "Энэтхэгийн засгийн газар 2027 оноос эхлэн мессежийн платформуудад хэрэглэгчийн бүртгэлийг тухайн төхөөрөмж дэх идэвхтэй SIM карттай заавал холбох журам мөрдүүлэхээр болжээ.",
+ "body_mn": "Энэтхэгийн Харилцаа холбооны яамнаас гаргасан шийдвэрийн дагуу WhatsApp, Telegram, Signal зэрэг мессеж илгээх үйлчилгээнүүд 2027 оны 1-р сарын 1-нээс эхлэн бүртгэлээ заавал төхөөрөмжид суулгасан идэвхтэй SIM карттай холбох (SIM binding) үүрэг хүлээлээ. 2026 оны сүүл хүртэл үүссэн хуучин бүртгэлүүдийг мөн автомат байдлаар шалгаж баталгаажуулах юм.\n\nЭнэхүү шийдвэр нь хулгайлагдсан SIM карт ашиглан мессеж аппликэйшнээр дамжуулан залилан, фишинг хийх гэмт хэргүүдийг таслан зогсоох зорилготой юм. Хэрэглэгчид бүртгэлтэй дугаар бүхий SIM картгүй эсвэл өөр SIM-тэй төхөөрөмжөөс апп руу хандах үед тусгай анхааруулга харагдах бөгөөд шаардлага биелүүлээгүй тохиолдолд хандалтыг шат дараатайгаар хязгаарлах аж.\n\nХарин суурин компьютер болон зөөврийн компьютер дээр вэб хувилбарыг ашиглах тохиолдолд ухаалаг утастайгаа холбогдсон л бол заавал компьютер дээр SIM карт шаардахгүй байхаар зохицуулсан байна.",
+ "published": "2026-12-14T09:28:23Z",
+ "added": "2026-12-17T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
