@@ -1,0 +1,19 @@
+{
+ "id": "f63cc0228d13d884",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1089/1*nXIWIxhi43gEOlWXQPisvw.png",
+ "title": "How I Found a $500 Android Vulnerability Through Deep-Link Exploitation",
+ "summary_en": "Investigating an Android application’s deep-link functionality led me to discover a privacy vulnerability that earned a $500 bug bounty. Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Android аппликейшний deep-link ашиглан эмзэг байдал илрүүлжээ",
+ "summary_mn": "Судлаач Android аппликейшний deep-link функцэд дүн шинжилгээ хийж, хувийн нууцлалын эмзэг байдал илрүүлэн 500 ам.долларын шагнал хүртжээ.",
+ "body_mn": "Судлаач Android гар утасны аппликейшний deep-link ашиглалт болон түүний аюулгүй байдлыг шалгах явцдаа нууцлалын алдагдал үүсгэх эмзэг байдлыг илрүүлсэн байна. Энэхүү судалгааны үр дүнд компани уг асуудлыг зассан бөгөөд судлаачид 500 ам.долларын урамшуулал олгожээ.\n\nDeep-link буюу шууд холбоос нь гар утасны апп доторх тодорхой хуудас эсвэл функц рүү шууд хандах боломжийг олгодог бөгөөд буруу тохируулсан тохиолдолд халдагчид хэрэглэгчийн мэдээлэлд хүрэх эрсдэлтэй байдаг.\n\nЭнэхүү туршлага нь гар утасны аппликейшн хөгжүүлэлт болон аюулгүй байдлын шалгалтад ямар хэсэгт анхаарах шаардлагатайг харуулсан сонирхолтой кейс болж байна.",
+ "published": "2026-12-15T08:22:02Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

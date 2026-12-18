@@ -1,0 +1,19 @@
+{
+ "id": "4f12bc59fa75e363",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.0",
+ "image": "https://opengraph.githubassets.com/f889990d96948a704de8ac376065d7fda2d02f78b7bb59c8ce9c20d0b695133b/nestjs/nest/releases/tag/v12.7.0",
+ "title": "nest v12.7.0",
+ "summary_en": "v12.7.0 (2026-12-15) Notable changes New options MQTT and Redis: maxMessageSize (16 MiB by default; in characters for Redis) for incoming messages and replies. The server logs and skips a larger message, and a request whose reply is larger fails only when it times out – 0c32774dd2 Custom HTTP adapters can implement hasRouteConstraints(handler) , so that duplicate routes told apart by @RouteConstraints() are both registered under a route conflict policy. FastifyAdapter does – 9b234f7b2f New defaults and behaviour changes Upload field names nest at most 5 levels deep by default ( a[b][c] has…",
+ "lines": [],
+ "title_mn": "NestJS 12.7.0 хувилбар гарлаа: Мессежийн хэмжээний хязгаар ба шинэ тохиргоонууд",
+ "summary_mn": "NestJS фрэймворкийн v12.7.0 хувилбар гарч, MQTT болон Redis мессежийн дээд хязгаарыг заах боломжтой боллоо. Мөн файлын оролтын шалгалтууд чангарч, route constraints дэмжлэг нэмэгджээ.",
+ "body_mn": "NestJS баг Node.js экосистемийн алдартай фрэймворкийн шинэ шинэчлэл болох v12.7.0 хувилбарыг танилцууллаа. Энэхүү хувилбараар microservice дэд бүтэц болон HTTP хүсэлт боловсруулалтад хэд хэдэн чухал өөрчлөлт, шинэ боломжууд багтсан байна.\n\nШинэ боломжуудаас дурдвал MQTT болон Redis модулиудад maxMessageSize тохиргоо нэмэгдэж, ирэх болон буцах мессежийн дээд хэмжээг анхдагчаар 16 MiB-ээр хязгаарлахаар болжээ. Мөн FastifyAdapter зэрэг өөрийн HTTP адаптерууд @RouteConstraints() ашиглан давхардсан замуудыг зөрчилгүйгээр бүртгэх боломжтой болов.\n\nҮүнээс гадна файлын нэрэнд NUL тэмдэгт агуулсан хүсэлтийг Express болон Node interceptor-ууд шууд 400 алдаагаар буцаадаг болж хамгаалалт чангарчээ. Түүнчлэн олон түвшний upload талбаруудын гүнийг анхдагчаар 5 болгон бууруулж, AsyncLocalStorage ашигласан хүсэлтийн хүрээний хуваарилалтыг сайжруулсан байна.",
+ "published": "2026-12-15T09:03:07Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

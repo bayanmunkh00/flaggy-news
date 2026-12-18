@@ -1,0 +1,19 @@
+{
+ "id": "edde3aae747c9537",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "Chrome for Developers",
+ "source_label": "Chrome for Developers",
+ "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+ "image": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png",
+ "title": "What's new in WebGPU (Chrome 157-160)",
+ "summary_en": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+ "lines": [],
+ "title_mn": "Chrome 157-160 хувилбарт WebGPU-ийн шинэ боломжууд нэмэгдлээ",
+ "summary_mn": "Chrome хөтчийн 157-160 хувилбаруудад WebGPU стандартад 64 битийн атомик min/max үйлдлүүд, Android WebView-д зориулсан график тохиргоо зэрэг хэд хэдэн чухал шинэчлэл хийгдлээ.",
+ "body_mn": "Google компани Chrome хөтчийн 157-оос 160 хүртэлх хувилбаруудад нэвтрүүлсэн WebGPU болон WGSL шейдерийн шинэ боломжуудыг танилцууллаа. Хамгийн гол шинэчлэл нь atomic-vec2u-min-max функц бөгөөд энэ нь WGSL хэлэнд 64 битийн бүхэл тооны атомик minimum болон maximum үйлдлүүдийг гүйцэтгэх боломж олгож, програм хангамжийн түвшний дүрслэл (software rasterization) болон visibility buffer зэргийг үр дүнтэй хэрэгжүүлэх гарц болж байна.\n\nТүүнчлэн Android систем дээрх WebView ашигладаг аппликейшнуудад зориулж setWebGraphicsEnabled() шинэ методыг нэмсэн байна. Үүгээр хөгжүүлэгчид шаардлагатай үед WebGPU болон WebGL 1/2 дэмжлэгийг бүрэн хааж, аюулгүй байдал эсвэл системийн нөөцийг хянах боломжтой болжээ.\n\nҮүнээс гадна Dawn график сангийн түвшинд тогтвортой C ABI стандартыг тодорхойлж, dawn_version.json файлын тусламжтайгаар тогтвортой хувилбаруудыг тэмдэглэж эхэлсэн байна. Мөн Vulkan дээр адаптерийн төхөөрөмж болон драйверын UUID-ийг AdapterPropertiesVulkanUUIDs бүтцээр дамжуулан авах боломжтой болжээ.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

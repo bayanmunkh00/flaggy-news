@@ -1,0 +1,19 @@
+{
+ "id": "4e8d7ac29fe69b03",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+ "title": "How Meesho lets AI clear low-risk pull requests",
+ "summary_en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+ "lines": [],
+ "title_mn": "Meesho компани GPT-6.1 Sol болон Codex-оор кодын хяналтаа автоматжууллаа",
+ "summary_mn": "Энэтхэгийн цахим худалдааны Meesho компани GPT-6.1 Sol болон Codex SDK-г ашиглан mReview системийг хөгжүүлж, эрсдэл багатай pull request-үүдийг автоматаар баталгаажуулж эхэлжээ.",
+ "body_mn": "Энэтхэгийн цахим худалдааны томоохон компани болох Meesho нь кодын чанарыг шалгах, эрсдэл багатай өөрчлөлтүүдийг автоматаар зөвшөөрөх зорилгоор mReview хэмээх ухаалаг системийг бүтээжээ. Уг системийг GPT-6.1 Sol загвар болон Codex SDK-д суурилан хөгжүүлсэн бөгөөд зөвхөн өөрчлөгдсөн мөрүүдийг бус, холбогдох бусад сан болон үйлчилгээнүүдийн кодыг хамтад нь шинжилдэг байна.\n\nmReview систем нь хэд хэдэн бие даасан агентуудаас бүрддэг ба нэг агент логик алдааг, нөгөө нь аюулгүй байдлын асуудлыг, гурав дахь нь системийн хурдад нөлөөлөх өөрчлөлтүүдийг шалгадаг аж. Үүний дараа тусдаа шалгагч агент илэрсэн асуудлуудыг нарийвчлан нягталж, зөвхөн бодит ач холбогдолтой анхааруулгуудыг pull request дээр сэтгэгдэл болгон үлдээдэг байна.\n\nСистем нь тухайн кодын өөрчлөлтийн эрсдэлийг үнэлж, бүх сэтгэгдэл шийдэгдсэн бөгөөд эрсдэл багатай гэж дүгнэсэн тохиолдолд pull request-ийг хүний оролцоогүйгээр автоматаар баталгаажуулдаг болжээ. Ингэснээр инженерүүд өдөр тутмын хялбар шалгалтуудад цаг алдахгүй, нарийн төвөгтэй өөрчлөлтүүддээ анхаарах боломж бүрдсэн байна.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d44ac97a868c63db",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "Chrome for Developers",
+ "source_label": "Chrome for Developers",
+ "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+ "image": "https://developer.chrome.com/static/blog/debug-extensions-puppeteer-devtools-agents/images/thumbnail.png",
+ "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+ "summary_en": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
+ "lines": [],
+ "title_mn": "Puppeteer болон Chrome DevTools өргөтгөлийн товчлуурын үйлдлийг дэмждэг боллоо",
+ "summary_mn": "Puppeteer болон CD4A-д хэрэглэгч Chrome өргөтгөлийн дүрсийг дарах үйлдлийг дуурайлган тест хийх боломж нэмэгдлээ. Энэ нь кодын агентуудад өргөтгөлийг бодит орчинд туршиж, алдааг нь засах хэрэгсэл болж байна.",
+ "body_mn": "Google-ийн хөгжүүлэгчдийн баг Chrome DevTools Protocol (CDP) болон Puppeteer сан дээр хэрэглэгчийн Chrome өргөтгөлийн товчлуур дээр дарах үйлдлийг дуурайлган ажиллуулах шинэ боломжийг нэвтрүүллээ. Өмнө нь автомат тестүүд өргөтгөлийн үндсэн цонхыг (popup) бодитоор нээж чаддаггүй байсан тул activeTab эрх шаардсан үйлдлүүдийг шалгахад хүндрэл үүсдэг байсан юм.\n\nЭнэхүү шинэчлэл нь зөвхөн энгийн тестээс гадна Chrome DevTools for agents (CD4A) хэрэгслээр дамжуулан хиймэл оюуны код бичигч агентуудад томоохон давуу тал олгож байна. Агентууд Model Context Protocol (MCP) серверийн тусламжтайгаар өргөтгөлийг суулгах, товчлуурын үйлдлийг дуурайх, алдааг нь консолоор шалгаад дахин ачаалж засах бүрэн циклээр ажиллах чадвартай болжээ.\n\nШинэ боломжийг ашиглахын тулд Chrome 149 болон Puppeteer 26.0.0-аас дээш хувилбарыг суулгасан байх шаардлагатай. Хөгжүүлэгчид өөрсдийн агентууддаа Chrome-ийн сүлжээний урсгал болон консолын бүртгэлийг шалгах эрх олгосноор сүлжээний түвшний алдаануудыг ч хялбархан оношлох боломж нээгдэж байна.",
+ "published": "2026-12-15T08:00:00Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

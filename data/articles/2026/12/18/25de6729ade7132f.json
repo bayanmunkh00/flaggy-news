@@ -1,0 +1,19 @@
+{
+ "id": "25de6729ade7132f",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5U9Fw3qZm5es6DcJiQqTeY/1de6db13649ede7ee96711b150e17195/workflow_sdk_concurrency_og.png",
+ "title": "Workflow SDK adds concurrency controls",
+ "summary_en": "The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with experimental_lock() . Runs using the same key wait their turn instead of all hitting the same account or service at once. On Vercel, the limit is shared across workflows within a project and environment. Waiting runs suspend without using compute. By default, a lock allows one holder at a time: Set concurrency to allow multiple holders: On Vercel, concurrency supports values from 1 to 256. await using releases the slot at the end of its block. Slots also free automatically when their lease…",
+ "lines": [],
+ "title_mn": "Vercel Workflow SDK нэгэн зэрэг ажиллах процессыг хязгаарлах түгжээ нэмлээ",
+ "summary_mn": "Vercel-ийн Workflow SDK-д хуваалцдаг нөөцүүдэд хандах урсгалыг зохицуулах experimental_lock() боломж нэмэгдлээ. Энэ нь нэгэн зэрэг хандалтыг 1-ээс 256 хүртэл тохируулах боломж олгож байна.",
+ "body_mn": "Vercel компани Workflow SDK-ийнхээ 5.11.0 хувилбараас эхлэн experimental_lock() функцийг туршилтын байдлаар нэвтрүүлснээ зарлалаа. Энэхүү шинэ боломж нь хөгжүүлэгчдэд нэгэн зэрэг ажиллах олон процессууд нийтийн нөөц болон гуравдагч үйлчилгээ рүү давхцан хандахаас сэргийлж, дараалалд оруулах түгжээ хийх боломжийг олгож байна.\n\nVercel орчинд уг түгжээ нь тухайн төсөл болон орчны хүрээнд хамтран ашиглагддаг бөгөөд оочерлож хүлээж буй үйлдлүүд тооцооллын нөөц (compute) ашиглахгүйгээр түр зогсдог. Үндсэн тохиргоогоор нэг түлхүүр дээр нэг л процесс ажиллах боломжтой байдаг бол тусгай concurrency тохиргоогоор 1-ээс 256 хүртэлх зэрэг ажиллах тоог зааж өгч болно.\n\nТүүнчлэн, slot.fencingToken-ий тусламжтайгаар хугацаа нь дууссан хуучин түгжээнээс ирэх хүсэлтүүдийг цуцалж, санамсаргүй алдаанаас сэргийлэх механизмыг давхар суулгажээ. Шинэ боломжийг туршихын тулд хөгжүүлэгчид npm install workflow@latest командыг ашиглан сангийнхаа хувилбарыг шинэчлэх шаардлагатай.",
+ "published": "2026-12-15T07:00:00Z",
+ "added": "2026-12-18T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
