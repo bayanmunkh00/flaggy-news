@@ -1,0 +1,19 @@
+{
+ "id": "dd800cac0cab5331",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
+ "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+ "summary_en": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-15T11:00:00Z",
+ "added": "2026-12-18T08:42:44Z",
+ "ai": "",
+ "score": null
+}

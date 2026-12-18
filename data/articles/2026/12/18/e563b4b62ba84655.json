@@ -1,0 +1,19 @@
+{
+ "id": "e563b4b62ba84655",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v11.2.13",
+ "image": "https://opengraph.githubassets.com/1b5292bf89e9d34a9c7fb3ab8027329ddae142084eb1dde853ebdb0a232ad2a0/nestjs/nest/releases/tag/v11.2.13",
+ "title": "nest v11.2.13",
+ "summary_en": "What's changed @nestjs/common fix(common): reject arrays and objects as string items of parsed arrays — ParseArrayPipe with items: String now answers a nested array or object with a 400 @nestjs/core fix(core): return the response when a request-scoped route fails to load fix(core): cover excluded routes below a route that ends in a slash @nestjs/microservices fix(microservices): pass client replies in the subscriber async context fix(microservices): stop holding kafka requests in reply publishers fix(microservices): resume held tcp messages on a later turn — at maxConcurrentMessages…",
+ "lines": [],
+ "title_mn": "NestJS v11.2.13 хувилбар гарч, олон засвар багтаалаа",
+ "summary_mn": "NestJS-ийн v11.2.13 хувилбараар ParseArrayPipe, microservices, fastify болон express платформуудын алдаануудыг заслаа.",
+ "body_mn": "Backend хөгжүүлэлтийн алдартай фрэймворк NestJS-ийн v11.2.13 шинэчлэлт гарлаа. Энэхүү жижиг хувилбарын өөрчлөлтөөр нийтлэг сангууд болон микросервисийн алдаануудыг засварласан байна.\n\nТухайлбал, @nestjs/common сан дахь ParseArrayPipe одоо массив болон объектуудыг стринг элементийн оронд ирэхэд 400 алдаа буцаадаг болсон бол @nestjs/core санд хүсэлтийн түвшний route ачаалагдахгүй үед хариуг зөв буцаах засвар оржээ. Мөн микросервисүүдийн Kafka хүсэлтийг гацаахгүй байх, TCP мессежүүдийг арга хэмжээний ээлжид зөв дараалалд оруулах зэрэг засварууд багтсан байна.\n\nҮүнээс гадна Fastify болон Express платформууд дээрх файлын нэрэнд нуль тэмдэгт агуулагдсан үед татгалзах, стриминг болон HTTP/2 хариуны trailer толгойг хадгалах зэрэг хамгаалалт, гүйцэтгэлийн сайжруулалтууд хийгджээ.",
+ "published": "2026-12-15T10:04:55Z",
+ "added": "2026-12-18T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

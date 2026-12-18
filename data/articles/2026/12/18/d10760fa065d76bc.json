@@ -1,0 +1,19 @@
+{
+ "id": "d10760fa065d76bc",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "The Standard (HK)",
+ "url": "https://www.thestandard.com.hk/innovation/article/351436/Apple-Intelligence-launches-in-Chinese-mainland-with-Alibabas-Qwen-integration-via-Siri",
+ "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/70de0f42a66751414ab8ba91969101aa/2026-12/AFP_D46V9ZT.jpg",
+ "title": "Apple Intelligence launches in Chinese mainland with Alibaba’s Qwen integration via Siri",
+ "summary_en": "Apple Intelligence launches in Chinese mainland with Alibaba’s Qwen integration via Siri The Standard (HK)",
+ "lines": [],
+ "title_mn": "Apple Intelligence БНХАУ-д Alibaba-ийн Qwen загвартай нэгдэн гарлаа",
+ "summary_mn": "Apple эх газрын Хятадад Apple Intelligence үйлчилгээгээ албан ёсоор нэвтрүүлж, Siri болон бусад функцэд Alibaba-ийн Qwen хиймэл оюуны загварыг ашиглаж эхэллээ.",
+ "body_mn": "Apple компани эх газрын Хятадын хэрэглэгчдэд зориулан iPhone, iPad болон Mac төхөөрөмжүүд дээр Apple Intelligence системээ албан ёсоор нэвтрүүллээ. Хэрэглэгчид Alibaba-тай байгуулсан хамтын ажиллагааны хүрээнд Siri-ээр дамжуулан Qwen загварыг бичвэр боловсруулах, зураг болон баримт бичгийн агуулгыг шинжлэхэд шууд ашиглах боломжтой болжээ.\n\nСистем нь Qwen руу асуулт, зураг эсвэл бичиг баримт илгээхийн өмнө хэрэглэгчээс зөвшөөрөл авдаг зохицуулалттай. Хэрэглэгчид Siri-ээр асуулт асууж, дэлгэрэнгүй хариулт авах эсвэл Qwen апп руу шууд шилжин харилцан яриагаа үргэлжлүүлэх боломжтой. Мөн Visual Intelligence функцээр камерын тусламжтай эд зүйлсийг таних боломж бүрдсэн байна.\n\nЭнэхүү шинэчлэлт нь iPhone 15 Pro, iPhone 16 цувралууд болон M1 ба түүнээс дээш чиптэй Mac, iPad төхөөрөмжүүд дээр ажиллана. Төхөөрөмж болон Siri-ийн хэлийг хялбаршуулсан хятад эсвэл англи хэл дээр тохируулсан байх шаардлагатай ажээ.",
+ "published": "2026-12-15T08:57:19Z",
+ "added": "2026-12-18T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

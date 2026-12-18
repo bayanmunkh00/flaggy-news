@@ -1,0 +1,19 @@
+{
+ "id": "5efddc4eda891ef0",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google DeepMind",
+ "source_label": "Google DeepMind",
+ "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+ "title": "Gemini Decision 2: A frontier decision model",
+ "summary_en": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+ "lines": [],
+ "title_mn": "Google DeepMind олон төрлийн өгөгдлийг нэг дор үнэлдэг Gemini Decision 2 загварыг танилцууллаа",
+ "summary_mn": "DeepMind мультимодал өгөгдлийг миллисекундэд шинжлэн шийдвэр гаргадаг Gemini Decision 2 загвараа танилцууллаа. Гаралтын токены төлбөргүй энэ загвар Google AI Studio-д гарчээ.",
+ "body_mn": "Google DeepMind өндөр хурд болон өндөр нарийвчлалтай шинэ шийдвэр гаргагч загвар болох Gemini Decision 2-оо албан ёсоор танилцууллаа. Уг загвар нь Artificial Analysis Decision Index-т 79 оноо авч тэргүүн эгнээнд бичигдсэн бөгөөд API-ийн хоцролтыг 120-170 миллисекунд болгон бууруулжээ. Загвар нь текстийн зэрэгцээ зураг, аудио, видео болон PDF файлуудыг унаган хэлбэрээр нь дэмждэг.\n\nТекстийг үг үгээр нь үүсгэдэг уламжлалт генератив загваруудаас ялгаатай нь decision загвар нь өгөгдсөн контент болон асуултуудад шууд үнэлгээ, магадлалын оноог нэг алхмаар буцаадаг байна. Тухайлбал, 100 PDF гэрээг нэг секундийн дотор уншиж гарын үсэг зурагдаагүй баримтуудыг ялгах, эсвэл харилцагчийн дуудлагыг ярианаас текстэд хөрвүүлэх дамжлагагүйгээр шууд холбогдох хэлтэс рүү чиглүүлэх чадвартай.\n\nGemini Decision 2 нь 1 сая оролтын токен тутамд 0.10 ам.долларын үнэтэй бөгөөд гаралтын токенд ямар ч төлбөр авахгүй байхаар тогтоогджээ. Шинэ загварыг Google AI Studio болон Gemini for business платформоор дамжуулан хөгжүүлэгчид өнөөдрөөс ашиглаж эхлэх боломжтой.",
+ "published": "2026-12-15T09:55:26Z",
+ "added": "2026-12-18T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

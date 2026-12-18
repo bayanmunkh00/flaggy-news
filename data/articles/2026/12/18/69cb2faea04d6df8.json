@@ -1,0 +1,19 @@
+{
+ "id": "69cb2faea04d6df8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOqN_QNpuJV7P9AQ-8X2mRVg0I6BYKE4PKRk8-MsE7F0Fi6Lu01hT3ivBRA5ZJpnn3q986l0qVLImEKAVLxFDVbnb3ym_soBo7tQwj5WkWGhN1kRZKBCVVYZYes1S1G0lVNxggsIqMzyWvS8u22B5zAzjBFI-uD-Kqr3V_GkF9S9svApE3mLA5Xg9gIsJZ/s1600/name.jpg",
+ "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+ "summary_en": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+ "lines": [],
+ "title_mn": "NemesIIS цоорхойг ашиглан автоматаар тархдаг хортой өт илэрчээ",
+ "summary_mn": "ESET болон Microsoft-ийн судлаачид ASP.NET-ийн CVE-2026-142748 цоорхойг ашиглан дэлхий даяар IIS серверүүдийг онилж буй NemesIIS Autohunt өтийг илрүүллээ.",
+ "body_mn": "Кибер аюулгүй байдлын ESET компанийн судлаачид Microsoft ASP.NET-ийн саяхан засагдсан CVE-2026-142748 (NemesIIS, CVSS оноо 9.8) эмзэг байдлыг ашиглан өөрөө автоматаар тархдаг хортой өтийг илрүүлжээ. Энэхүү өт нь интернетэд холбогдсон IIS болон ASP.NET веб серверүүдийг автоматаар хайж, зөвшөөрөлгүйгээр алсаас код ажиллуулан халдварлуулж байна.\n\nNemesIIS Autohunt нэртэй уг хортой программ нь АНУ, Хятад, Орос, Их Британи, Герман зэрэг тэргүүлэх 34 улсын IP хаягууд болон бусад 74 орны серверийг онилдог аж. Уг өт нь ipdeny.com сайтаас сонгосон улсын IP бүсийг татаж аваад /16 сүлжээгээр нь 80 болон 443 портыг 512 зэрэгцээ урсгалаар сканнерддаг байна. Бүх явц болон төлөвийн мэдээлэл нь хялбаршуулсан хятад хэлээр бичигдсэн байжээ.\n\nMicrosoft-ийн мэдээлснээр халдлага амжилттай болмогц IIS-ийн \"w3wp.exe\" процесс лоадер татаж, системийн түвшинд ажиллах төлөвлөгөөт даалгавар (scheduled task) үүсгэдэг байна. Халдагчид уг өтийг ашиглан хоёр дахь шатны хортой код, тухайлбал Monero крипто олборлогч суулгаж байгааг ESET анхаарууллаа.",
+ "published": "2026-12-15T09:27:30Z",
+ "added": "2026-12-18T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
