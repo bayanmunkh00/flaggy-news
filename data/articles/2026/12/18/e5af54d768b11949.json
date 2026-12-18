@@ -1,0 +1,19 @@
+{
+ "id": "e5af54d768b11949",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/j7QbE2xD7nNHVNEB0pdRI/6b5f19bdb8116b092435e6930fac5488/image.png",
+ "title": "Vercel now supports Git repositories hosted on Entire",
+ "summary_en": "You can now connect repositories from Entire to Vercel. Once connected, your project deploys automatically on every push. It also supports Vercel CI, which reports check results directly on commits in Entire. Select Entire as your Git provider when you create a new project . For an existing project, connect your repository in Project Settings → Git . Learn more in the Vercel for Entire documentation . Read more",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "",
+ "score": null
+}

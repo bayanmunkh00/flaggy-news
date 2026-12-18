@@ -1,0 +1,19 @@
+{
+ "id": "b0322f4778df8572",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+ "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+ "summary_en": "A Blog post by Multiverse Computing on Hugging Face",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-15T15:47:52Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "",
+ "score": null
+}

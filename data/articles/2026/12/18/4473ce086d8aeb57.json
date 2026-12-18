@@ -1,0 +1,19 @@
+{
+ "id": "4473ce086d8aeb57",
+ "section": "uiux",
+ "subtopic": "design-systems",
+ "source": "Figma Blog",
+ "source_label": "Figma Blog",
+ "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+ "image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format",
+ "title": "How we brought code to the Figma platform",
+ "summary_en": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and platforms that bring design and code together on the canvas. Here’s what we’ve learned along the way.",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-15T16:02:00Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "",
+ "score": null
+}

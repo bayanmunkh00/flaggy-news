@@ -1,0 +1,19 @@
+{
+ "id": "e86aae62215a24bc",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/dynamic-weird-machine-programming",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+ "title": "Dynamic Weird Machine Programming",
+ "summary_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+ "lines": [],
+ "title_mn": "OpenAI: Хиймэл оюун ухаан ашиглан программын сул талыг илрүүлэх шинэ арга",
+ "summary_mn": "OpenAI-ийн судлаачид хиймэл оюун ухааны тусламжтайгаар системийн сул талыг бодит цаг хугацаанд ашиглах динамик аргыг туршиж амжилтад хүрсэн байна.",
+ "body_mn": "OpenAI-ийн техникийн ажилтан Дэйв Айтель аюулгүй байдлын багуудын хувьд өмнө нь хэтэрхий төвөгтэй гэж үзэж байсан сул талуудыг хиймэл оюун ухааны тусламжтайгаар найдвартай ашиглах боломжтой болсныг мэдээллээ. Энэ нь хамгаалалтын багуудаас эмзэг байдлын үнэлгээгээ шинэчлэн харахыг шаардаж байна.\n\nТуршилтын явцад NGINX HTTP/2-ийн сул талыг ашиглахад GPT-6 Cyber загвар нь зорилтот системийн санах ойн байдалд тохируулан код гүйцэтгэх ажиллагааг амжилттай гүйцэтгэжээ. Уламжлалт аргаар ийм төрлийн найдвартай халдлага хийхэд олон долоо хоног эсвэл саруудын туршлага шаардагддаг байсан юм.\n\nЭнэхүү судалгаа нь халдагчид олон янзын хувилбарт тохируулан ганц халдлага бэлтгэх шаардлагагүй болсныг харуулж байна. OpenAI уг аргыг хамгаалагчдад урьдчилан сэргийлэх мэдээлэл өгөх зорилгоор хуваалцаж байгаа бөгөөд CVSS оноо болон эмзэг байдлын үнэлгээндээ хиймэл оюун ухааныг ашиглахыг зөвлөж байна.",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

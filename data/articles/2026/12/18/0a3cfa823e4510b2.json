@@ -1,0 +1,19 @@
+{
+ "id": "0a3cfa823e4510b2",
+ "section": "software",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/december-2026-security-release",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/december-2026-security-release/twitter-card.png",
+ "title": "December 2026 Security Release",
+ "summary_en": "The December 2026 security release for Next.js is now available",
+ "lines": [],
+ "title_mn": "Next.js 16.5.2 болон 15.5.31 хувилбаруудын аюулгүй байдлын шинэчлэлт",
+ "summary_mn": "Next.js баг хэрэглээний программ хангамжийнхаа аюулгүй байдлыг хангах зорилгоор v16.5.2 болон v15.5.31 чухал шинэчлэлтүүдийг гаргалаа.",
+ "body_mn": "Next.js баг програмынхаа аюулгүй байдлыг сайжруулах зорилгоор v16.5.2 (Active LTS) болон v15.5.31 (Maintenance LTS) хувилбаруудыг албан ёсоор гаргалаа. Хэрэглэгчид болон хөгжүүлэгчид хамааралтай сангуудаа яаралтай шинэчлэхийг зөвлөж байна.\n\nЭнэ удаагийн шинэчлэлтээс эхлэн Proxy буюу middleware тойрч гарсан асуудлуудыг эмзэг байдал гэж үзэхээ болиж, энгийн алдаа (bug) хэлбэрээр засварлахаар болжээ. Мөн Server Action дамжуулалт, тохиргооны алдаа болон зураг боловсруулах явцад үүсч болох үйлчилгээ тасалдах зэрэг хэд хэдэн чухал асуудлыг зассан байна.\n\nТухайлбал, TIFF болон PNG зургийн хэмжээ эсвэл харьцаанаас үүдэлтэй санах ойн хэт ачааллыг хязгаарлах арга хэмжээг авсан бөгөөд Turbopack фонт татах аюулгүй байдлыг сайжруулсан байна. Хөгжүүлэгчид төслүүдээ шинэ хувилбар руу шилжүүлж аюулгүй байдлаа хангахыг сануулж байна.",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

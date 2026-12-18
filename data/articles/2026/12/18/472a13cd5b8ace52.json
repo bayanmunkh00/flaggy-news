@@ -1,0 +1,19 @@
+{
+ "id": "472a13cd5b8ace52",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png",
+ "title": "A more helpful creative agent in Google Flow",
+ "summary_en": "a video showing the flow launch film",
+ "lines": [],
+ "title_mn": "Google Flow: Олон шат дамжлагатай видео бүтээх шинэ боломж нээгдлээ",
+ "summary_mn": "Google Flow систем шинэчлэгдэж, хэрэглэгчдэд нэг ярианы урсгалаар 60 секунд хүртэлх видеог төлөвлөх, зурах, дуу оруулах боломжийг олгож байна.",
+ "body_mn": "Google компани Google Flow үйлчилгээндээ томоохон шинэчлэлт хийж, хэрэглэгчдэд зориулсан илүү ухаалаг агентг танилцууллаа. Энэхүү шинэчлэлт нь Google AI Ultra эрхтэй хэрэглэгчдэд ширээний веб хөтөч дээр эхний ээлжинд хүрч байна.\n\nШинэ агентийн тусламжтайгаар хэрэглэгчид бүтээгдэхүүний сурталчилгаа эсвэл контентын санаагаа энгийн үгээр тайлбарлаж, зураглал гаргах, дүрс бүтээх, дуу оруулалт болон хөгжим сонгох зэрэг ажлыг нэг чатын урсгалд хийх боломжтой болжээ. Шаардлагатай тохиолдолд хэсэг нэг бүрийг эхнээс нь эхлэлгүйгээр тусгайлан засварлах боломжтой аж.\n\nЭрт хандалтын туршилт өнөөдрөөс эхэлж байгаа бөгөөд 2027 оны эхээр илүү өргөн хүрээнд нээлттэй болгох аж. Туршилтын хугацаанд төлөвлөлт болон код гүйцэтгэх үйлчилгээ үнэ төлбөргүй байх гэнэ.",
+ "published": "2026-12-15T18:00:00Z",
+ "added": "2026-12-18T15:43:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
