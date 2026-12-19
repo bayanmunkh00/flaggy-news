@@ -1,0 +1,19 @@
+{
+ "id": "34c249545b18382e",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+ "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+ "title": "How to use evals to make GitHub Copilot more effective",
+ "summary_en": "This step-by-step guide will help you make and improve the skills you use every day.",
+ "lines": [],
+ "title_mn": "GitHub Copilot eval ашиглан чадвараа сайжруулах нь",
+ "summary_mn": "GitHub Copilot-ын eval болон eval canvas хэрэгслийг ашиглан өдөр тутмын давтагддаг даалгавруудыг хэрхэн шалгаж, оновчтой болгох тухай дэлгэрэнгүй заавар.",
+ "body_mn": "Та өдөр тутам хийдэг давтагддаг ажлуудаа GitHub Copilot-оор гүйцэтгүүлэхдээ түүний чанар болон үр дүнг хэрхэн шалгах вэ? Энэхүү гарын авлагад Copilot eval ашиглан даалгаврын үр дүнг хүлээгдэж буй үр дүнтэй харьцуулан шалгах аргыг алхам алхмаар тайлбарлажээ.\n\nCopilot Evals нь чатлах замаар шалгуур үүсгэх, ажиллуулах, үр дүнг нь дүгнэх боломжийг олгодог. Мөн Copilot Evals Canvas нь хувилбаруудыг хадгалах, шалгах ажлыг илүү хялбар болгодог байна. Та долоо хоногийн тайлан бэлтгэх, уулзалтын тэмдэглэгээнээс гол ажлуудыг ялгах зэрэг өдөр тутмын ажлаа сонгон туршиж үзэх боломжтой.\n\nЭнэхүү арга нь хөгжүүлэгчдэд хиймэл оюун туслахынхаа гүйцэтгэлийг сайжруулах, янз бүрийн загваруудын үр дүнг хооронд нь харьцуулж хамгийн сайн тохирохыг нь сонгоход тусалдаг байна.",
+ "published": "2026-12-16T17:31:44Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

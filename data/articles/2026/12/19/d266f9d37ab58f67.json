@@ -1,0 +1,19 @@
+{
+ "id": "d266f9d37ab58f67",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+ "image": "https://opengraph.githubassets.com/25e083fb333b2842e6105f8bab25d93e5261b0b3bedadff59ce5de8a9adb3c91/anthropics/claude-code/releases/tag/v2.1.350",
+ "title": "claude-code v2.1.350",
+ "summary_en": "What's changed Bug fixes and reliability improvements",
+ "lines": [],
+ "title_mn": "Claude Code хөгжүүлэгчийн хэрэгслийн v2.1.350 хувилбар гарлаа",
+ "summary_mn": "Anthropic-ийн хөгжүүлэгчдэд зориулсан Claude Code CLI хэрэгслийн v2.1.350 хувилбар гарч, алдаа засалт болон найдвартай ажиллагааны сайжруулалтууд хийгдлээ.",
+ "body_mn": "Anthropic компани хиймэл оюунд суурилсан код бичих терминал хэрэгсэл болох Claude Code-ийн v2.1.350 шинэчлэлийг танилцууллаа.\n\nЭнэхүү шинэ хувилбарт хэд хэдэн системийн алдааг засварлаж, хэрэгслийн ерөнхий тогтвортой болон найдвартай ажиллагааг сайжруулахад голлон анхаарчээ.\n\nClaude Code нь хөгжүүлэгчдэд терминалаас шууд код бичих, кодын санг шинжлэх болон автоматжуулалт хийхэд тусалдаг өдөр тутмын гол хэрэгсэл юм.",
+ "published": "2026-12-16T19:45:09Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -856,5 +856,203 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "34c249545b18382e",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "summary_en": "This step-by-step guide will help you make and improve the skills you use every day.",
+   "lines": [],
+   "title_mn": "GitHub Copilot eval ашиглан чадвараа сайжруулах нь",
+   "summary_mn": "GitHub Copilot-ын eval болон eval canvas хэрэгслийг ашиглан өдөр тутмын давтагддаг даалгавруудыг хэрхэн шалгаж, оновчтой болгох тухай дэлгэрэнгүй заавар.",
+   "body_mn": "Та өдөр тутам хийдэг давтагддаг ажлуудаа GitHub Copilot-оор гүйцэтгүүлэхдээ түүний чанар болон үр дүнг хэрхэн шалгах вэ? Энэхүү гарын авлагад Copilot eval ашиглан даалгаврын үр дүнг хүлээгдэж буй үр дүнтэй харьцуулан шалгах аргыг алхам алхмаар тайлбарлажээ.\n\nCopilot Evals нь чатлах замаар шалгуур үүсгэх, ажиллуулах, үр дүнг нь дүгнэх боломжийг олгодог. Мөн Copilot Evals Canvas нь хувилбаруудыг хадгалах, шалгах ажлыг илүү хялбар болгодог байна. Та долоо хоногийн тайлан бэлтгэх, уулзалтын тэмдэглэгээнээс гол ажлуудыг ялгах зэрэг өдөр тутмын ажлаа сонгон туршиж үзэх боломжтой.\n\nЭнэхүү арга нь хөгжүүлэгчдэд хиймэл оюун туслахынхаа гүйцэтгэлийг сайжруулах, янз бүрийн загваруудын үр дүнг хооронд нь харьцуулж хамгийн сайн тохирохыг нь сонгоход тусалдаг байна.",
+   "published": "2026-12-16T17:31:44Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "613f29b9bf78cfd5",
+   "section": "software",
+   "subtopic": "nextjs",
+   "source": "Next.js Blog",
+   "source_label": "Next.js Blog",
+   "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+   "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack/twitter-card.png",
+   "title": "Deprecating webpack support as Next.js moves to Turbopack",
+   "summary_en": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
+   "lines": [],
+   "title_mn": "Next.js 17 хувилбараас эхлэн webpack дэмжлэгээ бүрэн зогсоож, Turbopack руу шилжинэ",
+   "summary_mn": "Next.js баг 2027 оны эхэн үед гарах Next.js 17 хувилбараас эхлэн webpack-ийг хасч, Turbopack-ийг цорын ганц bundler болгохоо зарлалаа. Одоогийн байдлаар бүх бүтээгдэхүүний бүтээлтийн 90 гаруй хувь нь Turbopack ашиглаж байна.",
+   "body_mn": "Next.js баг ирээдүйн төлөвлөгөөнийхөө талаар зарлаж, Next.js 17 хувилбараас эхлэн webpack дэмжлэгээ бүрэн зогсоож, Turbopack-ийг үндсэн bundler болгохоор болсноо мэдэгдлээ. Хөгжүүлэгчдэд шилжилт хийх хангалттай хугацаа олгох үүднээс Next.js 16 LTS хувилбарын дэмжлэгийг 2028 оны сүүл хүртэл сунгажээ.\n\nСүүлийн үеийн мэдээллээр Next.js 16 ачааллын 90.4 хувь нь production болон хөгжүүлэлтийн явцад Turbopack ашиглаж байна. Turbopack нь CPU-ийн олон цөмд ажлыг хуваарилж ажилладаг тул олон цөмтэй машин дээр бүтээх хурдыг 70-85 хувиар бууруулах давуу талтай юм. Мөн дискний байнгын кэшлэлт болон санах ойн менежмент сайжирснаар хөгжүүлэлтийн явцыг илүү хурдан бөгөөд тогтвортой болгож байна.\n\nwebpack-ийг орхисноор хөгжүүлэлтийн багуудад олон төрлийн bundler дэмжих ачаалал багасч, Server Components, Server Actions болон Rust React Compiler зэрэг шинэ боломжуудыг илүү гүнзгий нэгтгэх боломж бүрдэж байна. Багууд шилжилт хийхэд зориулсан гарын авлагыг аль хэдийн гаргаад байгаа ажээ.",
+   "published": "2026-12-16T18:00:00Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1161cd67cb4f9074",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+   "image": "https://opengraph.githubassets.com/aa81799c54a57e31be911eb951663baffa12e0ae8b5d98df03d9faa3ca0d1b93/anthropics/claude-code/releases/tag/v2.1.349",
+   "title": "claude-code v2.1.349",
+   "summary_en": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results Fixed…",
+   "lines": [],
+   "title_mn": "Claude Code v2.1.349 хувилбар шинэ боломж, засваруудтайгаар гарлаа",
+   "summary_mn": "Claude Code-ийн шинэ хувилбарт MCP серверүүдийн үйл явдлыг бүртгэх, Claude Platform нэгдсэн плагин болон олон тооны алдаа засрууд оржээ.",
+   "body_mn": "Anthropic компани Claude Code хэрэгслийнхээ v2.1.349 хувилбарыг гаргалаа. Энэхүү шинэчлэлтээр Pro, Max болон Ultra хэрэглэгчдэд зориулсан MCP серверүүдийн үйл явдлыг бүртгэх боломж болон Claude API баримт бичгийг хайх Claude Platform нэмэгдсэн байна.\n\nMөн санамсаргүй байдлаар командын мөрөнд үүсдэг алдаанууд, Bash командын хязгаарлалт, мөн Amazon Bedrock болон Google Cloud Agent Platform дээр гарч байсан зарим нийцтэй байдлын асуудлуудыг амжилттай зассан байна.\n\nҮүнээс гадна фононд ажилладаг агент тогтворгүй болох, сесс дахин эхлэх үед үүсдэг алдаануудыг засч, хөгжүүлэгчдийн ажиллах нөхцөлийг сайжруулжээ.",
+   "published": "2026-12-16T18:15:07Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "18a8f2f67d7b8ddc",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "summary_en": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+   "lines": [],
+   "title_mn": "Cisco ASA болон FTD галт хануудад идэвхтэй ашиглагдаж буй CVSS 10.0 үнэлгээтэй аюул илрэв",
+   "summary_mn": "Cisco Secure Firewall ASA болон FTD программ хангамжийн VPN серверт алсын зайнаас эрх авах боломжтой CVE-2026-131524 эмзэгдэл илэрч, хакерууд халдлагад ашиглаж эхэлжээ.",
+   "body_mn": "Cisco компани өөрийн Secure Firewall ASA болон FTD программ хангамжийн VPN веб серверт ноцтой эмзэгдэл илэрснийг анхааруулав. CVE-2026-131524 гэж тэмдэглэгдсэн уг эмзэгдэл нь CVSS 10.0 буюу хамгийн өндөр үнэлгээтэй бөгөөд алсын этгээд ямар нэгэн нэвтрэх эрхгүйгээр төхөөрөмжийг удирдах эсвэл гацаах эрсдэлтэй ажээ.\n\nКомпанийн мэдээлснээр уг эмзэгдлийг халдлагад ашиглаж эхэлсэн байна. Засварыг өмнө нь буюу 9 дүгээр сард гаргасан шинэчлэлтээр оруулсан байсан хэдий ч тусдаа CVE оноогүй байсан юм. Одоогоор уг эмзэгдэлд ASA болон FTD-ийн олон хувилбар өртсөн болох нь тогтоогджээ.\n\nCISA уг эмзэгдлийг ашиглагдаж буй эмзэгдлүүдийн жагсаалтад оруулж, холбогдох байгууллагуудад яаралтай арга хэмжээ авахыг анхааруулаад байна.",
+   "published": "2026-12-16T18:49:03Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9899deee36c60c27",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "summary_en": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+   "lines": [],
+   "title_mn": "Linux цөмд шинээр илэрсэн 'Dirty Wrap' эмзэгдэл эрхгүй хэрэглэгчдэд root эрх олгож байна",
+   "summary_mn": "Linux цөмийн kTLS хэсэгт илэрсэн CVE-2026-145930 буюу 'Dirty Wrap' эмзэгдэл нь хэрэглэгчдэд root эрх олгох боломжтой бөгөөд Docker контейнероос гарч хувилбар дээр ажиллах эрсдэлтэй байна.",
+   "body_mn": "Linux цөмийн kTLS (Kernel TLS) хэсэгт шинээр илэрсэн CVE-2026-145930 кодтой эмзэгдэл нь систем дэх эрхгүй хэрэглэгчдэд root эрх олж авах боломжийг олгож байна. Судлаач Juan Agustin Niccolini уг эмзэгдлийг ашиглан Ubuntu, Debian, RHEL, Fedora зэрэг томоохон Linux түгээлтүүд дээр root эрх олж авснаа харуулжээ.\n\nУг эмзэгдэл нь програм файлын кэшийг өөрчлөх замаар ажилладаг бөгөөд системийн хамгаалалтыг алдагдуулахгүйгээр санах ойд өөрчлөлт оруулдаг байна. Энэ нь docker контейнер болон хуваалцсан серверүүдэд ноцтой аюул учруулж болзошгүй юм.\n\nLinux хөгжүүлэгчид болон холбогдох түгээлтүүд энэхүү эмзэгдлийг засварласан шинэчлэлтүүдийг гаргаад байгаа бөгөөд серверүүдийг яаралтай шинэчлэхийг зөвлөж байна.",
+   "published": "2026-12-16T19:26:51Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "01ed4856e994bdfd",
+   "section": "software",
+   "subtopic": "electron",
+   "source": "electron/electron",
+   "source_label": "electron/electron",
+   "url": "https://github.com/electron/electron/releases/tag/v45.8.0",
+   "image": "https://opengraph.githubassets.com/4987b9e5dd7d42db220973716596cd9ea67cbdb1b68cf7a90c30ca0c5aa641f4/electron/electron/releases/tag/v45.8.0",
+   "title": "electron v45.8.0",
+   "summary_en": "Release Notes for v45.8.0 Fixes Fixed missing crash reports from child_process.fork() processes on Linux. #56303 (Also in 43 , 44 , 46 ) Other Changes Backported fixes from upstream ANGLE, Chromium, Dawn, PDFium, Skia and V8. #56355 Updated Chromium to 156.0.8078.149. #56334 Updated Node.js to v24.24.0. #56333",
+   "lines": [],
+   "title_mn": "Electron v45.8.0 хувилбар шинэчлэгдэн гарлаа",
+   "summary_mn": "Electron хүрээний v45.8.0 шинэ хувилбар гарч, Linux дээрх child_process.fork алдааг засаж, Chromium болон Node.js хувилбаруудыг шинэчиллээ.",
+   "body_mn": "Electron баг v45.8.0 хувилбарыг албан ёсоор гаргалаа. Энэхүү шинэчлэлтээр Linux үйлдлийн систем дээр child_process.fork процессуудаас ослын тайлан алдагдаж байсан асуудлыг амжилттай зассан байна.\n\nМөн Chromium-ийг 156.0.8078.149 хувилбар руу шинэчилж, Node.js-ийг v24.24.0 болгон сайжруулжээ. Үүнээс гадна ANGLE, Dawn, Skia болон V8 зэрэг суурь бүрэлдэхүүн хэсгүүдийн засваруудыг багтаасан байна.",
+   "published": "2026-12-16T19:44:31Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d266f9d37ab58f67",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+   "image": "https://opengraph.githubassets.com/25e083fb333b2842e6105f8bab25d93e5261b0b3bedadff59ce5de8a9adb3c91/anthropics/claude-code/releases/tag/v2.1.350",
+   "title": "claude-code v2.1.350",
+   "summary_en": "What's changed Bug fixes and reliability improvements",
+   "lines": [],
+   "title_mn": "Claude Code хөгжүүлэгчийн хэрэгслийн v2.1.350 хувилбар гарлаа",
+   "summary_mn": "Anthropic-ийн хөгжүүлэгчдэд зориулсан Claude Code CLI хэрэгслийн v2.1.350 хувилбар гарч, алдаа засалт болон найдвартай ажиллагааны сайжруулалтууд хийгдлээ.",
+   "body_mn": "Anthropic компани хиймэл оюунд суурилсан код бичих терминал хэрэгсэл болох Claude Code-ийн v2.1.350 шинэчлэлийг танилцууллаа.\n\nЭнэхүү шинэ хувилбарт хэд хэдэн системийн алдааг засварлаж, хэрэгслийн ерөнхий тогтвортой болон найдвартай ажиллагааг сайжруулахад голлон анхаарчээ.\n\nClaude Code нь хөгжүүлэгчдэд терминалаас шууд код бичих, кодын санг шинжлэх болон автоматжуулалт хийхэд тусалдаг өдөр тутмын гол хэрэгсэл юм.",
+   "published": "2026-12-16T19:45:09Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f012efafc233f02b",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "InsideEVs",
+   "url": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+   "image": "https://cdn.motor1.com/images/mgl/rK6bYP/s1/tesla-model-y---grok-hero.jpg",
+   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+   "summary_en": "Tesla Made It Even Easier To Talk To Grok In The Car InsideEVs",
+   "lines": [],
+   "title_mn": "Tesla автомашинууддаа Grok хиймэл оюуныг үндсэн дуут туслах болголоо",
+   "summary_mn": "Tesla шинэ шинэчлэлээрээ хуучин дуут удирдлагын системийг халж, xAI-ийн Grok-ийг үндсэн туслах болгов. Мөн үүнийг ашиглахад шаардлагатай байсан төлбөрт болон чипний хязгаарлалтуудыг цуцалжээ.",
+   "body_mn": "Tesla хамгийн сүүлийн баярын шинэчлэлээрээ автомашины дуут туслахын системээ бүрэн нэгтгэж, xAI компанийн Grok загварыг үндсэн удирдлага болгож өөрчиллөө. Жолооч нар одоо жолооны хүрдний товчлуурыг нэг дарах эсвэл \"Hey Grok\" гэж хэлснээр дуут туслахыг идэвхжүүлэх боломжтой болжээ.\n\nӨмнө нь Grok ашиглахын тулд сарын 9.99 ам.долларын Premium Connectivity багц эсвэл Wi-Fi сүлжээ шаардлагатай байсан бол одоо энэ шаардлагыг бүрэн цуцалсан байна. Түүнчлэн 2021 оноос өмнөх хуучин Intel чиптэй Model 3 болон Model Y загварууд дээр ч ажилладаг болжээ. Харин сарын төлбөртэй эрх бүхий хэрэглэгчид клаудад байрлах компьютероос нарийн түвшний даалгавар биелүүлдэг Grok Bots ашиглах давуу талтай.\n\nЦаашид тус систем нь зөвхөн хөгжим, навигаци удирдах төдийгүй Full Self-Driving жолоодлогын системтэй холбогдож, автомашинаа хаана байрлуулах эсвэл зорчигчийг хаана буулгах зэрэг амаар өгсөн зааврыг шууд биелүүлдэг болох төлөвтэй байна.",
+   "published": "2026-12-16T19:58:00Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f2fa605e58ec3ccf",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google DeepMind",
+   "source_label": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary_en": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "lines": [],
+   "title_mn": "Google DeepMind зэрэг сонсож, ярьдаг Gemini Live Duplex 1 загварыг танилцууллаа",
+   "summary_mn": "Google DeepMind бодит цаг хугацаанд нэгэн зэрэг харж, сонсож, харилцан ярилцах чадвартай Gemini Live 1 болон Gemini Live Duplex 1 загваруудыг албан ёсоор зарлалаа.",
+   "body_mn": "Google DeepMind бодит цагийн аудио болон дүрсэн харилцааны шинэ үеийн загварууд болох Gemini Live 1 болон Gemini Live Duplex 1-ийг танилцууллаа. Эдгээрээс Duplex хувилбар нь бүрэн дуплекс технологитой бөгөөд камерын тусламжтай харж, сонсож, зэрэг ярих чадвартай учир хэрэглэгч загварын яриаг таслах эсвэл хүлээлгүйгээр жинхэнэ хүн шиг чөлөөтэй ярилцах боломжтой болжээ.\n\nШинэ загварууд Artificial Analysis Speech-to-Speech индексээр даалгавар биелүүлэлт болон хэрэглэгчийн үнэлгээгээр нэгдүгээр байрыг эзэлсэн бол Hume-ийн Real World VoiceEQ чансааг мөн тэргүүлсэн байна. Үүнээс гадна урт хугацааны ярианы зардал бууруулах зорилгоор 95 хувийн хөнгөлөлттэй санах ойн кеш (context caching) системийг нэвтрүүлжээ.\n\nХөгжүүлэгчид эдгээр загварыг өнөөдрөөс Google AI Studio болон Live Interactions API-аар дамжуулан турших боломжтой бөгөөд гар утасны Gemini аппликейшн дээр Gemini Live 1 шууд ашиглагдаж эхэллээ.",
+   "published": "2026-12-16T20:03:38Z",
+   "added": "2026-12-19T15:49:42Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
  }
 ]

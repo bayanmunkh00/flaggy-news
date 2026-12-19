@@ -1,0 +1,19 @@
+{
+ "id": "613f29b9bf78cfd5",
+ "section": "software",
+ "subtopic": "nextjs",
+ "source": "Next.js Blog",
+ "source_label": "Next.js Blog",
+ "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+ "image": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack/twitter-card.png",
+ "title": "Deprecating webpack support as Next.js moves to Turbopack",
+ "summary_en": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
+ "lines": [],
+ "title_mn": "Next.js 17 хувилбараас эхлэн webpack дэмжлэгээ бүрэн зогсоож, Turbopack руу шилжинэ",
+ "summary_mn": "Next.js баг 2027 оны эхэн үед гарах Next.js 17 хувилбараас эхлэн webpack-ийг хасч, Turbopack-ийг цорын ганц bundler болгохоо зарлалаа. Одоогийн байдлаар бүх бүтээгдэхүүний бүтээлтийн 90 гаруй хувь нь Turbopack ашиглаж байна.",
+ "body_mn": "Next.js баг ирээдүйн төлөвлөгөөнийхөө талаар зарлаж, Next.js 17 хувилбараас эхлэн webpack дэмжлэгээ бүрэн зогсоож, Turbopack-ийг үндсэн bundler болгохоор болсноо мэдэгдлээ. Хөгжүүлэгчдэд шилжилт хийх хангалттай хугацаа олгох үүднээс Next.js 16 LTS хувилбарын дэмжлэгийг 2028 оны сүүл хүртэл сунгажээ.\n\nСүүлийн үеийн мэдээллээр Next.js 16 ачааллын 90.4 хувь нь production болон хөгжүүлэлтийн явцад Turbopack ашиглаж байна. Turbopack нь CPU-ийн олон цөмд ажлыг хуваарилж ажилладаг тул олон цөмтэй машин дээр бүтээх хурдыг 70-85 хувиар бууруулах давуу талтай юм. Мөн дискний байнгын кэшлэлт болон санах ойн менежмент сайжирснаар хөгжүүлэлтийн явцыг илүү хурдан бөгөөд тогтвортой болгож байна.\n\nwebpack-ийг орхисноор хөгжүүлэлтийн багуудад олон төрлийн bundler дэмжих ачаалал багасч, Server Components, Server Actions болон Rust React Compiler зэрэг шинэ боломжуудыг илүү гүнзгий нэгтгэх боломж бүрдэж байна. Багууд шилжилт хийхэд зориулсан гарын авлагыг аль хэдийн гаргаад байгаа ажээ.",
+ "published": "2026-12-16T18:00:00Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

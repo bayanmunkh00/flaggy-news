@@ -1,0 +1,19 @@
+{
+ "id": "01ed4856e994bdfd",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v45.8.0",
+ "image": "https://opengraph.githubassets.com/4987b9e5dd7d42db220973716596cd9ea67cbdb1b68cf7a90c30ca0c5aa641f4/electron/electron/releases/tag/v45.8.0",
+ "title": "electron v45.8.0",
+ "summary_en": "Release Notes for v45.8.0 Fixes Fixed missing crash reports from child_process.fork() processes on Linux. #56303 (Also in 43 , 44 , 46 ) Other Changes Backported fixes from upstream ANGLE, Chromium, Dawn, PDFium, Skia and V8. #56355 Updated Chromium to 156.0.8078.149. #56334 Updated Node.js to v24.24.0. #56333",
+ "lines": [],
+ "title_mn": "Electron v45.8.0 хувилбар шинэчлэгдэн гарлаа",
+ "summary_mn": "Electron хүрээний v45.8.0 шинэ хувилбар гарч, Linux дээрх child_process.fork алдааг засаж, Chromium болон Node.js хувилбаруудыг шинэчиллээ.",
+ "body_mn": "Electron баг v45.8.0 хувилбарыг албан ёсоор гаргалаа. Энэхүү шинэчлэлтээр Linux үйлдлийн систем дээр child_process.fork процессуудаас ослын тайлан алдагдаж байсан асуудлыг амжилттай зассан байна.\n\nМөн Chromium-ийг 156.0.8078.149 хувилбар руу шинэчилж, Node.js-ийг v24.24.0 болгон сайжруулжээ. Үүнээс гадна ANGLE, Dawn, Skia болон V8 зэрэг суурь бүрэлдэхүүн хэсгүүдийн засваруудыг багтаасан байна.",
+ "published": "2026-12-16T19:44:31Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

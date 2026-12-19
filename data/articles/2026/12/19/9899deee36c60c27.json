@@ -1,0 +1,19 @@
+{
+ "id": "9899deee36c60c27",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+ "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+ "summary_en": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+ "lines": [],
+ "title_mn": "Linux цөмд шинээр илэрсэн 'Dirty Wrap' эмзэгдэл эрхгүй хэрэглэгчдэд root эрх олгож байна",
+ "summary_mn": "Linux цөмийн kTLS хэсэгт илэрсэн CVE-2026-145930 буюу 'Dirty Wrap' эмзэгдэл нь хэрэглэгчдэд root эрх олгох боломжтой бөгөөд Docker контейнероос гарч хувилбар дээр ажиллах эрсдэлтэй байна.",
+ "body_mn": "Linux цөмийн kTLS (Kernel TLS) хэсэгт шинээр илэрсэн CVE-2026-145930 кодтой эмзэгдэл нь систем дэх эрхгүй хэрэглэгчдэд root эрх олж авах боломжийг олгож байна. Судлаач Juan Agustin Niccolini уг эмзэгдлийг ашиглан Ubuntu, Debian, RHEL, Fedora зэрэг томоохон Linux түгээлтүүд дээр root эрх олж авснаа харуулжээ.\n\nУг эмзэгдэл нь програм файлын кэшийг өөрчлөх замаар ажилладаг бөгөөд системийн хамгаалалтыг алдагдуулахгүйгээр санах ойд өөрчлөлт оруулдаг байна. Энэ нь docker контейнер болон хуваалцсан серверүүдэд ноцтой аюул учруулж болзошгүй юм.\n\nLinux хөгжүүлэгчид болон холбогдох түгээлтүүд энэхүү эмзэгдлийг засварласан шинэчлэлтүүдийг гаргаад байгаа бөгөөд серверүүдийг яаралтай шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-16T19:26:51Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

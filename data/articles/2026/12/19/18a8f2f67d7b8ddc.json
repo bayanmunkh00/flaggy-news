@@ -1,0 +1,19 @@
+{
+ "id": "18a8f2f67d7b8ddc",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+ "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+ "summary_en": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+ "lines": [],
+ "title_mn": "Cisco ASA болон FTD галт хануудад идэвхтэй ашиглагдаж буй CVSS 10.0 үнэлгээтэй аюул илрэв",
+ "summary_mn": "Cisco Secure Firewall ASA болон FTD программ хангамжийн VPN серверт алсын зайнаас эрх авах боломжтой CVE-2026-131524 эмзэгдэл илэрч, хакерууд халдлагад ашиглаж эхэлжээ.",
+ "body_mn": "Cisco компани өөрийн Secure Firewall ASA болон FTD программ хангамжийн VPN веб серверт ноцтой эмзэгдэл илэрснийг анхааруулав. CVE-2026-131524 гэж тэмдэглэгдсэн уг эмзэгдэл нь CVSS 10.0 буюу хамгийн өндөр үнэлгээтэй бөгөөд алсын этгээд ямар нэгэн нэвтрэх эрхгүйгээр төхөөрөмжийг удирдах эсвэл гацаах эрсдэлтэй ажээ.\n\nКомпанийн мэдээлснээр уг эмзэгдлийг халдлагад ашиглаж эхэлсэн байна. Засварыг өмнө нь буюу 9 дүгээр сард гаргасан шинэчлэлтээр оруулсан байсан хэдий ч тусдаа CVE оноогүй байсан юм. Одоогоор уг эмзэгдэлд ASA болон FTD-ийн олон хувилбар өртсөн болох нь тогтоогджээ.\n\nCISA уг эмзэгдлийг ашиглагдаж буй эмзэгдлүүдийн жагсаалтад оруулж, холбогдох байгууллагуудад яаралтай арга хэмжээ авахыг анхааруулаад байна.",
+ "published": "2026-12-16T18:49:03Z",
+ "added": "2026-12-19T15:49:42Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
