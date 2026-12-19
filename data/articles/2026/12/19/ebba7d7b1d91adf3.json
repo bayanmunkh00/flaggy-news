@@ -1,0 +1,19 @@
+{
+ "id": "ebba7d7b1d91adf3",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+ "title": "Advancing frontier cyber defense with Gemini Titanium",
+ "summary_en": "Gemini Titanium logo on a metallic blue background",
+ "lines": [],
+ "title_mn": "Google DeepMind кибер хамгаалалтын шинэ Gemini Titanium загварыг танилцууллаа",
+ "summary_mn": "Google DeepMind кибер хамгаалалтын салбарт зориулсан шинэ Gemini Titanium загвараа танилцууллаа. Энэхүү загвар нь чухал дэд бүтцийг хамгаалах болон аюулгүй байдлын сорилтуудыг гүйцэтгэх өндөр хүчин чадалтай юм.",
+ "body_mn": "Google DeepMind компани кибер хамгаалалтын салбарт цоо шинэ амжилт үзүүлэх Gemini Titanium загвараа албан ёсоор танилцууллаа. Хиймэл оюун ухаанд суурилсан кибер халдлагууд эрчимжиж буй өнөө үед энэхүү загвар нь чухал системүүдийг хамгаалах зорилготой хамгийн сүүлийн үеийн шийдэл болж байна.\n\nШинэ загварыг нэвтрүүлэхийн зэрэгцээ Google Fairwind хөтөлбөртөө \"Fairwind Beacon\" хэмээх тусгай түвшнийг нэмж байгаагаа зарлав. Энэхүү өндөр хяналттай түвшин нь зөвхөн эрх бүхий чухал дэд бүтцийн операторууд, засгийн газар болон аюулгүй байдлын судлаачдад зориулагдсан байна. Урьдчилсан туршилтын явцад цөөн тооны судлаачид уг загварыг ашиглан интердецийн чухал системүүдээс 100 гаруй zero-day эмзэг байдлыг илрүүлжээ.\n\nGemini Titanium нь байгууллагуудын үйлдвэрлэлийн хэмжээний системүүдийн аюулгүй байдлыг сайжруулах, эмзэг байдлыг илрүүлэх, засварлах, хортой үйлдлийг таних үйл явцыг автоматжуулах өргөн боломжтой юм. Armadin, CrowdSight, Palo Alto Networks зэрэг томоохон компаниуд энэхүү системийг хамгаалалтын болон улаан багийн ажлууддаа туршиж эхлээд байна.",
+ "published": "2026-12-16T16:00:00Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

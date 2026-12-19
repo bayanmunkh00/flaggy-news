@@ -1,0 +1,19 @@
+{
+ "id": "2d18873c0a8c1d40",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+ "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+ "summary_en": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+ "lines": [],
+ "title_mn": "Зөвхөн баталгаажсан компьютер дээр ажилладаг шинэ Pendlock хорлонтой програмыг илрүүлжээ",
+ "summary_mn": "Bitdefender компани Pendlock нэртэй шинэ Rust хорлонтой програмыг илрүүлсэн байна. Энэхүү програм нь зөвхөн халдагчийн баталгаажуулсан төхөөрөмж дээр ажиллаж, хамгаалалтын систем болон сандбокыг тойрон гарах чадвартай.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид Pendlock гэгдэх шинэ Rust хэл дээр бичигдсэн backdoor хорлонтой програмын талаар мэдээллээ. Энэхүү malware нь зөвхөн халдагчийн серверээс зөвшөөрөл авсан, урьдчилан шалгасан төхөөрөмж дээр л үндсэн үйлдлээ гүйцэтгэдэг онцлогтой бөгөөд Их Британи болон Италийн байгууллагуудад халдсан тохиолдлоос илэрчээ.\n\nУг хорлонтой програм нь төхөөрөмжийн нэр, сүлжээний хуваалцсан хавтас зэрэг өвөрмөц мэдээллийг ашиглан серверээс шинэ түлхүүр татаж авах замаар ажилладаг. Хэрэв серверээс татгалзсан хариу ирвэл ямар ч хортой үйлдэл хийлгүй шууд хаагддаг байна. Энэ нь sandbox болон вирус илрүүлэх системүүдээс зайлсхийх зорилготой байгаль орчны шинж чанарт суурилсан шифрэлтийн арга юм.\n\nBitdefender болон Kaspersky-гийн судалгаагаар энэ нь C++ хэл дээр бичигдсэн OpsAgent болон Go хэл дээрх Orion RAT-тай холбоотой болох нь тогтоогджээ. Халдагчид хохирогчдоос мძнгө нэхэхдээ эмзэг байдлын тайлан өгч байгаа нэрийн дор зөвлөх үйлчилгээний хураамж шаарддаг байна. Мөн уг програм нь вирусны эсрэг програмуудыг хаах тусгай модуль ашигладаг аж.",
+ "published": "2026-12-16T15:16:11Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

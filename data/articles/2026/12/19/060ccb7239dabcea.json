@@ -1,0 +1,19 @@
+{
+ "id": "060ccb7239dabcea",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg",
+ "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+ "summary_en": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+ "lines": [],
+ "title_mn": "GitLab зургийн сангаар дамжин код дуудагдах ноцтой цоорхойг заслаа",
+ "summary_mn": "GitLab-ийн ашигладаг Image::ExifTool санд илэрсэн CVE-2026-151084 цоорхойг засах аюулгүй байдлын шинэчлэл гарлаа. Зургийн мета өгөгдлийг хуулах үед дурын Perl код ажиллах эрсдэлтэй уг алдаа GitLab CE/EE хувилбаруудад нөлөөлж байна.",
+ "body_mn": "GitLab компани Community Edition (CE) болон Enterprise Edition (EE) системүүддээ зориулан Image::ExifTool сантай холбоотой ноцтой эмзэг байдлыг зассан шинэчлэл гаргалаа. Уг цоорхой нь тусгайлан бэлтгэсэн зураг байршуулах үед серверийн түвшинд дурын Perl код дуудагдах эрсдэл үүсгэдэг байна.\n\nCVE-2026-151084 дугаараар бүртгэгдсэн энэхүү алдаа нь ExifTool-ийн 13.20-оос 13.68 хүртэлх хувилбаруудад хамааралтай юм. Уг санг ашиглан мета өгөгдлийн тагуудыг хуулах үед бэлтгэсэн JSON объектоос Perl код шууд ажиллах магадлалтай болохыг тогтоожээ. GitLab үүнийг GitLab.com дээр зассан бөгөөд 19.6.4, 19.5.11, 19.4.13 хувилбаруудад багцлан хүргэсэн байна.\n\nХөгжүүлэгчид өөрсдийн сервер дээр суурилуулсан системүүдээ нэн даруй шинэчлэхийг уриалж байна. Ялангуяа системээ өөрсдөө угсарч хэрэглэдэг хэрэглэгчдийг ExifTool-ийн 13.68 буюу түүнээс дээш хувилбар руу шилжих шаардлагатайг сануулжээ.",
+ "published": "2026-12-16T11:24:34Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

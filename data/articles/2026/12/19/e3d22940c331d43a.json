@@ -1,0 +1,19 @@
+{
+ "id": "e3d22940c331d43a",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "CSS-Tricks",
+ "source_label": "CSS-Tricks",
+ "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+ "image": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png",
+ "title": "Remixable Scrollytelling With Animation Timelines",
+ "summary_en": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+ "lines": [],
+ "title_mn": "CSS scroll timelines ашиглан интерактив анимэйшн бүтээх нь",
+ "summary_mn": "Орчин үеийн вэб хөтчүүдэд бүрэн дэмжигдэх болсон CSS scroll болон view timelines боломжийг ашиглан контентыг скролдох үед уян хатан, сонирхолтой анимэйшн бүтээх тухай нийтлэл гарлаа.",
+ "body_mn": "CSS-Tricks дээр скроллын явцад суурилсан анимэйшн (scrollytelling) болон CSS animation timelines боломжуудыг ашиглан вэб хуудсыг хэрхэн интерактив болгох талаар дэлгэрэнгүй нийтлэл нийтлэгдлээ. Одоогийн байдлаар scroll timelines нь бүх гол хөтчүүдэд бүрэн дэмжигддэг (baseline) болсон нь вэб хөгжүүлэгчдэд өргөн боломж нээж байна.\n\nХуудсыг доош гүйлгэх үед текстийн хэлбэр өөрчлөгдөх, элементүүд тал тал тийш тасран нисэх зэрэг нарийн анимэйшнүүдийг зөвхөн цэвэр CSS болон view timelines ашиглан хийж болдог байна. View timelines нь элемент дэлгэцийн аль хэсэгт байгаа талаарх байршлын мэдээллийг CSS-д шууд өгдөг тул дэлгэцийн хэмжээнээс үл хамааран нарийн тохируулга хийх боломж бүрдүүлдэг аж.\n\nГэсэн хэдий ч ийм хүчирхэг визуал эффектүүдийг хэтрүүлэн ашиглах нь хэрэглэгчийн туршлагад сөргөөр нөлөөлөх эрсдэлтэй тул зөв зохистой хэрэглэх шаардлагатайг зохиогч сануулсан байна.",
+ "published": "2026-12-16T15:12:41Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "47aa6b741f1b65fb",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3ndJaqXImTMSGCIUYXyRjY/85febd30e93b6ec99340d70b82f46735/flags_sdk_key_usage.png",
+ "title": "Vercel Flags now shows SDK key usage",
+ "summary_en": "Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it. With Vercel CLI 69.2.0 or later, run this from a linked project directory, replacing <hash-key> with the full hashKey from vercel flags sdk-keys list --json : type: embedded-entry-inline id: ca37b00df2f8bb33a0d30840 vercel flags sdk-keys revoke also checks for evaluations in the last three days and warns if it finds usage. Evaluation reporting requires @vercel/flags-core 1.6.0 or later, including when…",
+ "lines": [],
+ "title_mn": "Vercel Flags нь SDK түлхүүрүүдийн ашиглалтын статистикийг харуулдаг боллоо",
+ "summary_mn": "Vercel Flags хянах самбар болон CLI хэрэгсэлд SDK түлхүүр бүрийн сүүлийн үеийн шалгалтыг харах боломжтой боллоо. Энэ нь ашиглагдаж буй түлхүүрийг андууран цуцлахаас сэргийлнэ.",
+ "body_mn": "Vercel Flags үйлчилгээнд SDK түлхүүрүүдийн хэрэглээг хянах шинэ боломж нэмэгдлээ. Хөгжүүлэгчид одоо хянах самбар болон Vercel CLI ашиглан түлхүүр бүр сүүлийн үед хэр ашиглагдсаныг шалгах боломжтой болсон тул идэвхтэй түлхүүрийг санамсаргүйгээр цуцалж, систем доголдуулахаас сэргийлнэ.\n\nVercel CLI 69.2.0 болон түүнээс дээш хувилбараас тусгай коммандаар дамжуулан сүүлийн 30 хоногийн хэрэглээний тайланг шалгах боломжтой. Мөн түлхүүрийг цуцлах комманд ажиллуулах үед сүүлийн 3 хоногт хэрэглэгдсэн эсэхийг автоматаар шалгаж, ашиглагдаж байвал анхааруулга өгдөг болжээ.\n\nЭнэхүү хэрэглээг хянах боломжийг бүрэн ашиглахын тулд төсөлдөө @vercel/flags-core сангийн 1.6.0 буюу түүнээс дээш хувилбарыг суурилуулах шаардлагатай юм.",
+ "published": "2026-12-16T12:33:00Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

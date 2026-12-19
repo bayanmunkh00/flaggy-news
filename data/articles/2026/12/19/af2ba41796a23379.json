@@ -1,0 +1,19 @@
+{
+ "id": "af2ba41796a23379",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+ "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+ "summary_en": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+ "lines": [],
+ "title_mn": "Халдагчид Julia хэлний CI систем рүү халдаж, AWS болон PyPI түлхүүрүүдийг алджээ",
+ "summary_mn": "Julia програмчлалын хэлний CI систем рүү халдагчид нэвтэрч AWS болон PyPI үйлчилгээний нууц түлхүүрүүдийг хулгайлжээ. Төслийн удирдлагууд аюулгүй байдлын арга хэмжээ авч, түлхүүрүүдийг цуцалсан байна.",
+ "body_mn": "Julia програмчлалын хэлийг бүтээх болон хөгжүүлэхэд ашигладаг тасралтгүй интеграцийн (CI) системүүд халдлагад өртөж, 4 ширхэг AWS хандалтын түлхүүр болон PyPI баталгаажуулах 2 токен алдагдсанаа төслийн удирдлагууд мэдээллээ. Одоогоор ямар нэгэн хортой програм эсвэл өөрчлөгдсөн хувилбар олдсонгүй.\n\nЭнэхүү зөрчил нь тухайн систем дээр өмнө нь гарсан эмзэг байдлын улмаас ил болсон түлхүүрийг шинэчлэлгүй дахин ашигласантай холбоотой гаржээ. Халдагчид AWS болон PyPI эрхүүдийг олж авсан ч албан ёсны бүртгэлүүдэд сэжигтэй үйл ажиллагаа бүртгэгдээгүй байна. Гэсэн хэдий ч багцын серверийн хандалтын бүртгэлүүд алдагдсан байх магадлалыг үгүйсгэхгүй байгаа аж.\n\nТөслийн хөгжүүлэгчид холбогдох бүх нууц түлхүүр, GPG гарын үсэг болон Apple-ийн код гарын үсэг зурах гэрчилгээг цуцалжээ. Энэ нь тус төсөлд гарч буй хоёр дахь томоохон CI нууц мэдээллийн алдагдал болж байна.",
+ "published": "2026-12-16T16:56:17Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

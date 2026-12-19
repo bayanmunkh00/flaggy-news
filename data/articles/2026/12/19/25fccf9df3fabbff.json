@@ -1,0 +1,19 @@
+{
+ "id": "25fccf9df3fabbff",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+ "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+ "summary_en": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
+ "lines": [],
+ "title_mn": "Redis-ийн инженерүүдийн GitHub хаяг халдлагад өртөж, нууц түлхүүрүүд алдагджээ",
+ "summary_mn": "Redis компанийн хоёр инженерийн GitHub хаягийг ашиглан халдагчид Линукс багцын гарын үсэг зурах түлхүүр болон олон тооны нууц мэдээллийг хулгайлсан халдлага гарлаа.",
+ "body_mn": "Redis компанийн хоёр инженерийн GitHub эрхийг ашиглан халдагчид тус компанийн 9 репозиторт хортой workflow скриптүүд байршуулсан ноцтой халдлага гарлаа. Энэхүү скриптүүд нь Redis-ийн бүтээцийг бэлтгэх систем дэх нууц мэдээлэл болон Linux багцуудад гарын үсэг зурдаг нууц түлхүүрийг олж авахад чиглэгдсэн байжээ.\n\nХалдагчид уг системээс нууц мэдээллүүдийг татаж чадсан бөгөөд нэмэлтээр хэрэглэгчийн 26 өгөгдлийн сангийн нөөцийг хулгайлсныг Redis компани албан ёсоор баталсан байна. Одоогоор гаргасан багцууд болон контейнерийн дүрсийг өөрчилсөн, хортой код суулгасан тохиолдол илрээгүй байгаа аж.\n\nШинжээчдийн тогтоосноор 15 минутын дотор халдагчид нийт 27 коммит илгээсэн байна. Скриптүүдийн хандаж чадсан нууцуудад AWS-ийн түлхүүрүүд, GitHub App-ийн түлхүүр болон OpenAI, Claude Code зэрэг үйлчилгээний токенууд багтаж байжээ. Тус компани шалгалтын ажиллагааг үргэлжлүүлж байна.",
+ "published": "2026-12-16T12:54:08Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

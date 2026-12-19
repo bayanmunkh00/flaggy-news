@@ -1,0 +1,19 @@
+{
+ "id": "089f37f42c1d1923",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.2",
+ "image": "https://opengraph.githubassets.com/5c344e339666dcd466e00adf38b7688bf8f9309c1f8d0624e1a8f522b25b9ad3/nestjs/nest/releases/tag/v12.7.2",
+ "title": "nest v12.7.2",
+ "summary_en": "v12.7.2 (2026-12-16) Notable changes Regression fix Behind an interceptor, including one bound with app.useGlobalInterceptors() or APP_INTERCEPTOR , the exception filters of a gateway get the message data again for an error that the handler, a pipe or an interceptor throws. In 12.7.0 they got none: host.switchToWs().getData() was undefined , and the default filter's error reply had a cause without data . The errors of a stream that the handler returned still come without the message data, as since 12.7.0 – #18934 Fastify fastify is updated to 5.12.10 – #18930 Bug fixes websockets #18934…",
+ "lines": [],
+ "title_mn": "NestJS v12.7.2 хувилбар гарлаа",
+ "summary_mn": "NestJS фрэймворк v12.7.2 хувилбараа танилцууллаа. Энэхүү засварын хувилбараар WebSocket-ийн алдаа баригчтай холбоотой регресс алдааг засч, Fastify-ийг v5.12.10 болгон шинэчилжээ.",
+ "body_mn": "Сервер талын алдартай NestJS фрэймворкийн v12.7.2 хувилбар албан ёсоор гарлаа. Энэ хувилбар нь өмнөх хувилбарт үүссэн WebSocket-тэй холбоотой регрессийг зассан багц юм.\n\nӨмнөх 12.7.0 хувилбараас эхлэн интерцептор доторх gateway-ийн алдаа баригчууд (exception filters) алдаа гарсан үед мессежийн өгөгдлийг авч чадахгүй болж, host.switchToWs().getData() нь undefined болж байсан асуудлыг энэ хувилбарт бүрэн зассан байна. Мөн түүнчлэн платформ дахь fastify хамаарлыг v5.12.10 хувилбар руу шинэчилжээ.\n\nЭнэхүү шинэчлэл нь Websocket дээр ажилладаг NestJS аппликейшнуудын алдаа зохицуулалтыг тогтворжуулахад чухал ач холбогдолтой юм.",
+ "published": "2026-12-16T14:30:43Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

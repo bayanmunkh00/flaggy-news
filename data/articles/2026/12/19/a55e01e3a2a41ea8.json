@@ -1,0 +1,19 @@
+{
+ "id": "a55e01e3a2a41ea8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+ "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+ "summary_en": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+ "lines": [],
+ "title_mn": "Германы засгийн газар Keenadu хортой програмтай төхөөрөмжүүдэд анхааруулга илгээжээ",
+ "summary_mn": "Германы Холбооны мэдээллийн аюулгүй байдлын газар (BSI) үйлдвэрээсээ хортой програмтай ирсэн хямд таблетуудад шууд анхааруулга мессеж харуулж эхэлжээ. Тус агентлаг хортой програмын сервер рүү чиглэх урсгалыг өөрийн серверт холбох замаар уг арга хэмжээг хэрэгжүүлж байна.",
+ "body_mn": "Германы Холбооны мэдээллийн аюулгүй байдлын газар (BSI) Keenadu хэмээх үйлдвэрийн суулгагдсан backdoor програмтай Android төхөөрөмжүүдэд дэлгэц дээр нь шууд анхааруулга мессеж гаргаж эхэлжээ. Энэ нь тус агентлагийн түүхэнд хэрэглэгчдийн төхөөрөмж дээр шууд анхааруулга өгсөн анхны тохиолдол болж байна.\n\nBSI интернет үйлчилгээ үзүүлэгч компаниудтай хамтран халдвар авсан төхөөрөмжүүдийн урсгалыг өөрсдийн сервер рүү чиглүүлж (sinkholing), халдагчид цаашид төхөөрөмж рүү хандах боломжгүй болгожээ. Гарч буй анхааруулга нь ямар нэгэн линк дээр дарж, нууц үг оруулахыг шаарддаггүй бөгөөд хэрэглэгчдэд төхөөрөмжөө цэвэрлэх шаардлагатайг сануулж байна.\n\nKeenadu програм нь Android-ын бүх аппликейшнийг ажиллуулдаг Zygote процесс руу халдаж, хэрэглэгчийн төхөөрөмжийг бүрэн хянах боломжийг олгодог байжээ. Kaspersky-гийн мэдээлснээр 2026 оны эхний арван сард энэ хортой програмыг 220,000 гаруй төхөөрөмжөөс илрүүлсэн байна.",
+ "published": "2026-12-16T17:00:55Z",
+ "added": "2026-12-19T10:39:21Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
