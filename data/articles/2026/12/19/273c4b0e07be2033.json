@@ -1,0 +1,19 @@
+{
+ "id": "273c4b0e07be2033",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v44.13.1",
+ "image": "https://opengraph.githubassets.com/c33b01efac4b183d9d22ca24657402dec43852e508f8a72fbadfce1e15b006c9/electron/electron/releases/tag/v44.13.1",
+ "title": "electron v44.13.1",
+ "summary_en": "Release Notes for v44.13.1",
+ "lines": [],
+ "title_mn": "Electron v44.13.1 хувилбар гарлаа",
+ "summary_mn": "Electron фреймворкийн v44.13.1 засварын хувилбар албан ёсоор гарч, хөгжүүлэгчдэд хүрлээ.",
+ "body_mn": "Electron хүрээний шинэ v44.13.1 хувилбар хэрэглээнд гарлаа. Энэхүү хувилбарын талаарх дэлгэрэнгүй мэдээлэл болон засварласан алдаануудыг албан ёсны хуудаснаас үзэх боломжтой.\n\nDesktop апп хөгжүүлэгчид энэхүү шинэчлэлтийг төслүүддээ нэвтрүүлж турших боломжтой бөгөөд бүтээгдэхүүний тогтвортой байдлыг сайжруулахад чиглэжээ.",
+ "published": "2026-12-16T20:52:55Z",
+ "added": "2026-12-19T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

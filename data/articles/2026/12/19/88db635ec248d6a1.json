@@ -1,0 +1,19 @@
+{
+ "id": "88db635ec248d6a1",
+ "section": "software",
+ "subtopic": "react-native",
+ "source": "Expo Changelog",
+ "source_label": "Expo Changelog",
+ "url": "https://expo.dev/changelog/sdk-59-beta",
+ "image": "https://cdn.sanity.io/images/9r24npb8/production/3ef3692101d613bd393569e4bfbc85a111ce6fb8-1800x1012.png?rect=0,34,1800,945&w=1200&h=630&fm=webp&q=80&auto=format",
+ "title": "Expo SDK 59 Beta is now available",
+ "summary_en": "Learn about the changes and how to upgrade",
+ "lines": [],
+ "title_mn": "Expo SDK 59 Beta хувилбар шинэ боломжуудтайгаар гарлаа",
+ "summary_mn": "Expo SDK 59 Beta хувилбарт React Native 0.89 шинэчлэлт орж, Swift Package Manager-ийг анхдагчаар ашиглаж эхэллээ.",
+ "body_mn": "Expo баг SDK 59 Beta хувилбараа албан ёсоор гаргалаа. Туршилтын хувилбар ойролцоогоор гурван долоо хоног үргэлжлэх бөгөөд хөгжүүлэгчид системээ шалгаж, гарч болзошгүй алдаануудыг мэдээлэх боломжтой юм.\n\nШинэ SDK 59 beta хувилбарт React Native 0.89 (0.89.1) багтсан бөгөөд iOS шинэ төслүүдэд Swift Package Manager (SwiftPM)-ийг анхдагч болгосноороо онцлогтой. Мөн Expo Modules 2.0 нийтийн бета хувилбарт шилжиж, Swift болон Kotlin хэлийг илүү өргөнөөр ашиглах боломжийг бүрдүүлжээ.\n\nТогтвортой хувилбар ирэх оны нэгдүгээр сарын эхээр гарах бөгөөд хөгжүүлэгчид одооноос туршиж, санал хүсэлтээ хуваалцах боломжтой байна.",
+ "published": "2026-12-16T21:00:00Z",
+ "added": "2026-12-19T16:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
