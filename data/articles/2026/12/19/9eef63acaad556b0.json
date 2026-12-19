@@ -1,0 +1,19 @@
+{
+ "id": "9eef63acaad556b0",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v11.2.14",
+ "image": "https://opengraph.githubassets.com/5ba25c9b78dad6c51d2bdfe824ac9955014b13ecb4cec2231a8a2bad15d9220a/nestjs/nest/releases/tag/v11.2.14",
+ "title": "nest v11.2.14",
+ "summary_en": "What's changed @nestjs/core fix(core): mount paths starting with an optional group under the version — with URI versioning and a defaultVersion , middleware bound with forRoutes('{:tenant}/profile') now also runs for /v1/acme/profile . To exclude one of these versioned routes, give the exclude() entry a version @nestjs/platform-express fix(express): fail the request when an async cors origin rejects — the request now gets a 500 fix(express): end only the response when static setheaders throws fix(express): handle a rejection of an async stream error handler Full Changelog : v11.2.13...v11.2.14",
+ "lines": [],
+ "title_mn": "NestJS v11.2.14 хувилбар гарч, замчлал болон Express алдаануудыг заслаа",
+ "summary_mn": "NestJS v11-ийн хүрээнд шинэ v11.2.14 шинэчлэл гарч, URI хувилбарчлалын route тооцоолол болон Express орчны CORS алдааны зохицуулалтыг шийдвэрлэв.",
+ "body_mn": "Node.js-ийн түгээмэл серверийн фрэймворк NestJS-ийн v11 хувилбарын v11.2.14 засвар гарлаа. Энэ шинэчлэлтээр голчлон core болон platform-express модулиудын алдаануудыг зассан байна.\n\nТодруулбал, URI хувилбарчлал ашигласан үед нэмэлт бүлэгтэй замууд зөв холбогддог болсон бөгөөд exclude() функцэд хувилбар зааж өгөх боломжтой болжээ. Мөн platform-express дээр async CORS origin амжилтгүй болох үед 500 алдаа буцаах болон толгой мэдээлэл тохируулах явцад алдаа заавал бүхэл хүсэлтийг зогсоохгүй байх засваруудыг тусгасан байна.",
+ "published": "2026-12-16T07:32:07Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

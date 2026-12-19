@@ -1,0 +1,19 @@
+{
+ "id": "acc5d5a1c8244778",
+ "section": "uiux",
+ "subtopic": "css-web",
+ "source": "Chrome for Developers",
+ "source_label": "Chrome for Developers",
+ "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+ "image": "https://developer.chrome.com/static/blog/cws-updates-dec-2026/image/thumbnail.png",
+ "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+ "summary_en": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
+ "lines": [],
+ "title_mn": "Chrome Web Store: API v2 шинэчлэлт, 139 шинэ бүс нутаг болон Editors' choice танилцуулагдлаа",
+ "summary_mn": "Google-ээс Chrome Web Store-ийн томоохон шинэчлэлтүүдийг зарлалаа. Үүнд 139 шинэ улсаас хөгжүүлэгч бүртгэх боломж, API v2 өргөтгөл, хуучин Featured тэмдгийг орлох Editors' choice систем болон бараан горим багтжээ.",
+ "body_mn": "Google компани Chrome өргөтгөл (extension) хөгжүүлэгчдэд зориулсан Chrome Web Store платформдоо олон чухал өөрчлөлтүүд орууллаа. Юун түрүүнд хөгжүүлэгчийн бүртгэлийг шинээр 139 улс, бүс нутагт нээснээр нийт 208 улсын хөгжүүлэгчид өөрсдийн бүтээлийг дэлхий даяар түгээх боломжтой болж байна.\n\nМөн өмнөх \"Featured\" тэмдгийг халж, чанар, аюулгүй байдал, найдвартай байдлын өндөр шалгуур хангасан өргөтгөлүүдийг мэргэжлийн багаар шалгаруулан олгох \"Editors' choice\" тэмдгийг шинээр нэвтрүүллээ. Түүнчлэн хөгжүүлэгчийн хянах самбарт (Dashboard) бараан горим (Dark mode) нэмэгдсэн ба 1-р сараас эхлэн өгөгдөл цуглуулалтын талаарх нууцлалын мэдээллийг илүү нарийвчлан мэдүүлэх шинэ шаардлага хэрэгжиж эхэлнэ.\n\nҮүнээс гадна өргөтгөл нийтлэх болон хянах үйлдлийг автоматжуулах Chrome Web Store API v2-ийн боломжууд өргөжсөн байна. Хуучин API v1 хувилбарыг үе шаттайгаар халах төлөвлөгөөг танилцуулсан тул хөгжүүлэгчдийг API v2 рүү шилжихийг уриалжээ.",
+ "published": "2026-12-16T08:00:00Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

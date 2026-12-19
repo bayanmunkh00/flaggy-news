@@ -1,0 +1,19 @@
+{
+ "id": "e4f3a50b47982720",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+ "image": "https://opengraph.githubassets.com/7155b17b0bc076448e954b0b2e33936cb0785c88dbe1be3a46e11a8d2991d8a6/openai/openai-python/releases/tag/v3.71.0",
+ "title": "openai-python v3.71.0",
+ "summary_en": "3.71.0 (2026-12-16) Features api: manage organization webhook endpoints ( #4431 ) ( 4084de6 ) Bug Fixes api: correct model choices in request documentation ( #4428 ) ( d0aebdd ) Chores api: clarify when a transcription update disables turn detection ( #4430 ) ( aa3cbbc )",
+ "lines": [],
+ "title_mn": "OpenAI Python сангийн v3.71.0 хувилбар гарлаа",
+ "summary_mn": "OpenAI албан ёсны openai-python сангийнхаа v3.71.0 хувилбарыг нийтэлж, байгууллагын webhook удирдах шинэ боломж болон баримт бичгийн засваруудыг багтаав.",
+ "body_mn": "OpenAI албан ёсны openai-python SDK сангийнхаа v3.71.0 шинэчлэлтийг нийтэллээ. Энэ хувилбараар хөгжүүлэгчдэд зориулсан хэд хэдэн шинэ функц болон алдааны засваруудыг хийсэн байна.\n\nШинэ хувилбарт байгууллагын webhook endpoint-уудыг API-аар дамжуулан удирдах боломж шинээр нэмэгджээ. Мөн хүсэлтийн баримт бичиг дэх моделийн сонголтуудыг залруулж, дуу яриа хөрвүүлэх үеийн turn detection тохиргооны тайлбарыг тодотгосон байна.",
+ "published": "2026-12-16T06:52:09Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

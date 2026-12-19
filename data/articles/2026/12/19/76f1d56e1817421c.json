@@ -1,0 +1,19 @@
+{
+ "id": "76f1d56e1817421c",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.1",
+ "image": "https://opengraph.githubassets.com/5fb2581e992b71bd494bc2d09ae7479947f27ed7285a8eda8c0b1ff015ce8436/nestjs/nest/releases/tag/v12.7.1",
+ "title": "nest v12.7.1",
+ "summary_en": "v12.7.1 (2026-12-16) Notable changes Regression fix Behind a middleware that replaces res.end() , such as express-session or compression , a complete response is no longer cut off when its request fails right after it was sent. In 12.7.0 such a response was destroyed: a guard that redirects to a login page and returns false , for example, sent an incomplete 302. The response now gets up to 5 seconds to end before it is destroyed – #18907 Fastify A setHeaders callback of useStaticAssets() that throws fails only its own response, which is destroyed, and the error is logged; a rejection of an…",
+ "lines": [],
+ "title_mn": "NestJS v12.7.1 гарч, хариу тасрах регрессийг заслаа",
+ "summary_mn": "NestJS 12.7.1 гарлаа. Өмнөх хувилбарт үүссэн хариу тасрах алдааг засч, Fastify болон Node платформын алдаа зохицуулалтыг сайжруулав.",
+ "body_mn": "NestJS баг v12 салбарын v12.7.1 шинэчлэлтийг танилцууллаа. Энэхүү хувилбарт өмнөх 12.7.0 дээр үүссэн регрессийг зассан бөгөөд express-session эсвэл compression зэрэг res.end() функцийг дарж тодорхойлдог middleware ашигласан үед хариу гүйцэд илгээгдэхээс өмнө тасардаг байсан алдааг шийджээ.\n\nШинэчлэлтээр хариуг бүрмөсөн хаахаас өмнө 5 секунд хүртэл хугацаа олгодог болгосон тул нэвтрэх хуудас руу чиглүүлдэг Guard бүрэн бус 302 код буцаах асуудал шийдэгдсэн байна.\n\nТүүнчлэн Fastify болон Node платформын хувьд useStaticAssets тохиргоонд алдаа гарах үед бүхэл процессыг унагаахгүй байх, async CORS алдааг зөв барьж 500 код буцаах болон хавсралт файлын нэрэнд NUL тэмдэгт байвал шууд 400 буцаах зэрэг аюулгүй байдлын болон тогтвортой байдлын чухал засваруудыг оруулжээ.",
+ "published": "2026-12-16T07:38:38Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "446681ef8c5efe44",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1WupPNYDKA8bso5mSpK7WD/49bb1518ace3c5f13de162c7655977a5/harness-agent-v2-og.png",
+ "title": "HarnessAgent v2 adds durable execution",
+ "summary_en": "The AI SDK’s HarnessAgent v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes. v2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK harness built on a configurable ToolLoopAgent . To enable durability, give the agent a stable id and pass a durable World to the world constructor option. Without world , runs remain non-durable. HarnessAgent v2 uses the lightweight World specification, not the full Workflow SDK. Available…",
+ "lines": [],
+ "title_mn": "AI SDK: HarnessAgent v2 тасралтгүй ажиллагааны дэмжлэгтэй гарлаа",
+ "summary_mn": "Vercel-ийн AI SDK HarnessAgent v2-ийг танилцууллаа. Систем унах үед автоматаар сэргэх durable execution болон шинэ адаптеруудыг багтаажээ.",
+ "body_mn": "AI SDK-ийн хүрээнд HarnessAgent v2 албан ёсоор гарлаа. Шинэ хувилбарын гол онцлог нь тасралтгүй гүйцэтгэлийг хангадаг durable backend-ийн төрөлх дэмжлэг бөгөөд үүний ачаар систем гэнэт унах болон түр зуурын алдаа гарах үед үйлдлийг автоматаар сэргээж, процессын түвшинд сессийг үргэлжлүүлэх боломжтой болсон байна.\n\nHarnessAgent v2 нь Claude Code, Codex, fx, OpenCode, болон Pi зэрэг хэрэгслүүдэд зориулсан шинэ адаптеруудыг багтаажээ. Мөн тохируулах боломжтой ToolLoopAgent дээр суурилсан шинэ хүрээг санал болгож байна.\n\nЭнэ хувилбараар нэгдсэн олон түрээслэгчийн (multitenancy) тусгаарлалт, MCP серверийн холболт, багаж ашиглах зөвшөөрлийн хяналт болон ажлын орчны аюулгүй байдлыг зохицуулах trust бодлогуудыг удирдах боломжууд нэмэгджээ.",
+ "published": "2026-12-16T07:00:00Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

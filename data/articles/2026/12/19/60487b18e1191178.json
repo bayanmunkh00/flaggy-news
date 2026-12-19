@@ -1,0 +1,19 @@
+{
+ "id": "60487b18e1191178",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg",
+ "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+ "lines": [],
+ "title_mn": "CISA халдлагад өртөж буй VMware vCenter болон ONLYOFFICE-ийн ноцтой цоорхойнуудыг бүртгэлээ",
+ "summary_mn": "АНУ-ын CISA агентлаг VMware vCenter болон ONLYOFFICE Workspace платформ дээрх бодит халдлагад ашиглагдаж буй хоёр эмзэг байдлыг KEV каталогтоо нэмлээ.",
+ "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг (CISA) VMware vCenter болон ONLYOFFICE Workspace-ийн ноцтой хоёр эмзэг байдлыг Known Exploited Vulnerabilities (KEV) каталогтоо бүртгэлээ. Үүнд багтсан CVE-2026-123903 цоорхойг халдагчид олон нийтэд зарлагдсанаас хойш тавхан хоногийн дотор хиймэл оюуны тусламжтайгаар Японд байрлах нөхөөс хийгдээгүй vCenter Server 8.0.0 төхөөрөмж рүү халдахдаа ашигласан байна.\n\nHive Pro компанийн мэдээлснээр халдагч нийтэд ил болсон proof-of-concept кодыг ашиглан нэг хүрэхгүй секундийн дотор SSO директорийн админ эрхийг авчээ. Улмаар ердөө 69 секундийн дотор нууц админ бүртгэл үүсгэн нэвтрэлтийг бататгаж, системийн тохиргоог нөхөөс хийсний дараа ч хянахаар SAML токен үүсгэх түлхүүрийг хулгайлсан байна.\n\nХарин ONLYOFFICE Community Server-ийн 12.9.0-ээс өмнөх хувилбаруудад хамаарах CVE-2026-142119 цоорхой нь Mono орчинд ажиллах үед урьдчилан баталгаажуулалт шаардахгүйгээр алсаас код ажиллуулах (RCE) боломж олгодог аж. Barricade Cyber Solutions уг цоорхойг бодит халдлагын дараах шалгалтын явцад илрүүлжээ.",
+ "published": "2026-12-16T05:46:48Z",
+ "added": "2026-12-19T04:56:53Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
