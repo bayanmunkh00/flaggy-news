@@ -878,5 +878,225 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "44352f6458a6a8cf",
+   "section": "software",
+   "subtopic": "node",
+   "source": "Node.js Blog",
+   "source_label": "Node.js Blog",
+   "url": "https://nodejs.org/en/blog/release/v26.15.1",
+   "image": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)",
+   "title": "Node.js 26.15.1 (LTS)",
+   "summary_en": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T15:18:49Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3d4f8e8ac7007b3b",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "summary_en": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T15:21:16Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "53ccede5130ce8b5",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/11/19/php-logo-cyber.jpg",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "summary_en": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T16:38:25Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "87588e29dd0215bb",
+   "section": "ai",
+   "subtopic": "openai",
+   "source": "OpenAI News",
+   "source_label": "OpenAI News",
+   "url": "https://openai.com/index/global-post-election-report",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "title": "Global post-election report",
+   "summary_en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c55ac896ce09b958",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "summary_en": "EmbeddingGemma for Biomedicine",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e5453592470cc1df",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784x1566_1.max-1440x810.png",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "summary_en": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0f65d64f03c703db",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "WIRED",
+   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/191:100/w_1280,c_limit/science_anthropic_ai_biology.jpg",
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "summary_en": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help WIRED",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "39011a6471519065",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Fortune",
+   "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1057975806-e1797512295741.jpg?resize=1200,600",
+   "title": "Anthropic’s AI agents make tens of thousands of possible breakthroughs in biology",
+   "summary_en": "Anthropic’s AI agents make tens of thousands of possible breakthroughs in biology Fortune",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "36230f05c70b4546",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Endpoints News",
+   "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+   "image": "https://endpoints.news/wp-content/uploads/2026/12/Conjectures-home-16x9-1-1-scaled.png",
+   "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas",
+   "summary_en": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas Endpoints News",
+   "lines": [],
+   "title_mn": "Anthropic компани Claude Conjectures нээлттэй каталогийг гаргалаа",
+   "summary_mn": "Anthropic компани Claude загвараар ажилладаг хиймэл оюун ухааны агентуудын бүтээсэн шинжлэх ухааны хэдэн зуун санааг багтаасан нээлттэй каталогийг танилцууллаа. Эдгээр нь урьдчилсан таамаглал болон батлагдсан судалгааны хооронд орших шинэлэг санаанууд юм.",
+   "body_mn": "Anthropic компани шинжлэх ухааны судалгааг дэмжих зорилгоор Claude Conjectures нэртэй шинэ каталогио олон нийтэд зарлалаа. Энэхүү платформоор дамжуулан хиймэл оюун ухааны агентуудын боловсруулсан олон зуун судалгааны санааг судлаачдад хүргэж байна.\n\nУг каталогид орсон санаанууд нь зүгээр нэг таамаглал төдий бус, шинжлэх ухааны тодорхой дэвшил авчрах боломжтой бөгөөд урьдчилсан гипотез болон батлагдсан үр дүнгийн завсарт орших чухал мэдээллүүдийг агуулж байгаа юм. Энэ нь эрдэмтэн судлаачдад шинэ санаа олж авахад үнэтэй туслалцаа болно.\n\nЭнэхүү санаачилга нь хиймэл оюун ухааныг зөвхөн энгийн яриа эсвэл код бичихэд бус, фундаменталь шинжлэх ухааны нээлт хийхэд ашиглах боломжийг өргөжүүлж байна. Anthropic уг төслөөрөө дамжуулан шинжлэх ухааны салбар дахь хиймэл оюун ухааны хэрэглээг шинэ шатанд гаргах зорилготой юм.",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3f7ea6c3ef850514",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/17/box-tightens-its-integration-with-anthropics-claude-so-ai-agents-can-handle-more-complex-work/",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-11-12-08.png",
+   "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+   "summary_en": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work SiliconANGLE",
+   "lines": [],
+   "title_mn": "Box болон Anthropic компаниуд Claude туслахын корпорацийн интеграцийг өргөжүүллээ",
+   "summary_mn": "Box компани Anthropic-ийн Claude загвартай хийх интеграцчлалаа сайжруулж, хиймэл оюун ухааны агентуудад байгууллагын файлуудтай илүү нарийн түвшхөнд ажиллах боломжийг олголоо. Шинэ Model Context Protocol файлын функц нь ажилтнуудад өгөгдлийг аюулгүйгээр боловсруулах нөхцөлийг бүрдүүлж байна.",
+   "body_mn": "Box компани корпорацийн үйлчлүүлэгчдэдээ зориулан Anthropic-ийн Claude туслахтай хийх интеграцчлалаа өргөжүүлж байгаагаа зарлалаа. Энэхүү шинэчлэл нь хиймэл оюун ухааны агентуудад компанийн дотоод файлуудыг олж илрүүлэх, баримт бичгийг засварлах, илүү төвөгтэй ажлуудыг гүйцэтгэх найдвартай боломжийг олгох юм.\n\nШинэ залгаас нь Anthropic-ийн Model Context Protocol дээр суурилсан Фай илгээх функцийг ашигладаг бөгөөд Box аюулгүй агуулгын давхарга болон ажилладаг. Ингэснээр Claude агентууд зохих зөвшөөрлийн хүрээнд хүссэн файлаа татаж авч, засварлаад Box дээр хадгалах боломжтой болж байна.\n\nМөн Box компани амь шинжлэх ухаан, хууль эрх зүй, санхүүгийн салбарт зориулсан Claude туслахын бэлэн ур чадваруудыг танилцууллаа. Эдгээр хэрэгслүүд нь байгууллагуудад материал эмхлэх, дутуу өгөгдлийг илрүүлэх, тайлан бэлтгэхэд туслах юм.",
+   "published": "2026-12-17T17:00:00Z",
+   "added": "2026-12-20T14:23:00Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
  }
 ]

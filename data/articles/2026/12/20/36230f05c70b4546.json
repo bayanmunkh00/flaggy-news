@@ -1,0 +1,19 @@
+{
+ "id": "36230f05c70b4546",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Endpoints News",
+ "url": "https://endpoints.news/anthropic-launches-claude-conjectures-ai-made-catalog-of-research-ideas/",
+ "image": "https://endpoints.news/wp-content/uploads/2026/12/Conjectures-home-16x9-1-1-scaled.png",
+ "title": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas",
+ "summary_en": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas Endpoints News",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Conjectures нээлттэй каталогийг гаргалаа",
+ "summary_mn": "Anthropic компани Claude загвараар ажилладаг хиймэл оюун ухааны агентуудын бүтээсэн шинжлэх ухааны хэдэн зуун санааг багтаасан нээлттэй каталогийг танилцууллаа. Эдгээр нь урьдчилсан таамаглал болон батлагдсан судалгааны хооронд орших шинэлэг санаанууд юм.",
+ "body_mn": "Anthropic компани шинжлэх ухааны судалгааг дэмжих зорилгоор Claude Conjectures нэртэй шинэ каталогио олон нийтэд зарлалаа. Энэхүү платформоор дамжуулан хиймэл оюун ухааны агентуудын боловсруулсан олон зуун судалгааны санааг судлаачдад хүргэж байна.\n\nУг каталогид орсон санаанууд нь зүгээр нэг таамаглал төдий бус, шинжлэх ухааны тодорхой дэвшил авчрах боломжтой бөгөөд урьдчилсан гипотез болон батлагдсан үр дүнгийн завсарт орших чухал мэдээллүүдийг агуулж байгаа юм. Энэ нь эрдэмтэн судлаачдад шинэ санаа олж авахад үнэтэй туслалцаа болно.\n\nЭнэхүү санаачилга нь хиймэл оюун ухааныг зөвхөн энгийн яриа эсвэл код бичихэд бус, фундаменталь шинжлэх ухааны нээлт хийхэд ашиглах боломжийг өргөжүүлж байна. Anthropic уг төслөөрөө дамжуулан шинжлэх ухааны салбар дахь хиймэл оюун ухааны хэрэглээг шинэ шатанд гаргах зорилготой юм.",
+ "published": "2026-12-17T17:00:00Z",
+ "added": "2026-12-20T14:23:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

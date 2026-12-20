@@ -1,0 +1,19 @@
+{
+ "id": "3f7ea6c3ef850514",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "SiliconANGLE",
+ "url": "https://siliconangle.com/2026/12/17/box-tightens-its-integration-with-anthropics-claude-so-ai-agents-can-handle-more-complex-work/",
+ "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-11-12-08.png",
+ "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+ "summary_en": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work SiliconANGLE",
+ "lines": [],
+ "title_mn": "Box болон Anthropic компаниуд Claude туслахын корпорацийн интеграцийг өргөжүүллээ",
+ "summary_mn": "Box компани Anthropic-ийн Claude загвартай хийх интеграцчлалаа сайжруулж, хиймэл оюун ухааны агентуудад байгууллагын файлуудтай илүү нарийн түвшхөнд ажиллах боломжийг олголоо. Шинэ Model Context Protocol файлын функц нь ажилтнуудад өгөгдлийг аюулгүйгээр боловсруулах нөхцөлийг бүрдүүлж байна.",
+ "body_mn": "Box компани корпорацийн үйлчлүүлэгчдэдээ зориулан Anthropic-ийн Claude туслахтай хийх интеграцчлалаа өргөжүүлж байгаагаа зарлалаа. Энэхүү шинэчлэл нь хиймэл оюун ухааны агентуудад компанийн дотоод файлуудыг олж илрүүлэх, баримт бичгийг засварлах, илүү төвөгтэй ажлуудыг гүйцэтгэх найдвартай боломжийг олгох юм.\n\nШинэ залгаас нь Anthropic-ийн Model Context Protocol дээр суурилсан Фай илгээх функцийг ашигладаг бөгөөд Box аюулгүй агуулгын давхарга болон ажилладаг. Ингэснээр Claude агентууд зохих зөвшөөрлийн хүрээнд хүссэн файлаа татаж авч, засварлаад Box дээр хадгалах боломжтой болж байна.\n\nМөн Box компани амь шинжлэх ухаан, хууль эрх зүй, санхүүгийн салбарт зориулсан Claude туслахын бэлэн ур чадваруудыг танилцууллаа. Эдгээр хэрэгслүүд нь байгууллагуудад материал эмхлэх, дутуу өгөгдлийг илрүүлэх, тайлан бэлтгэхэд туслах юм.",
+ "published": "2026-12-17T17:00:00Z",
+ "added": "2026-12-20T14:23:00Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

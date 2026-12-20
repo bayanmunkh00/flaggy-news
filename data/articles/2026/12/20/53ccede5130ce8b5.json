@@ -1,0 +1,19 @@
+{
+ "id": "53ccede5130ce8b5",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/11/19/php-logo-cyber.jpg",
+ "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+ "summary_en": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-17T16:38:25Z",
+ "added": "2026-12-20T14:23:00Z",
+ "ai": "",
+ "score": null
+}
