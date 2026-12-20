@@ -1,0 +1,19 @@
+{
+ "id": "3f6148b68b3bf0a6",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
+ "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+ "summary_en": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+ "lines": [],
+ "title_mn": "FortiWeb болон Cisco ASA төхөөрөмжүүдийн критикл эмзэг байдлыг хакеруд ашиглаж байна",
+ "summary_mn": "Fortinet FortiWeb болон Cisco Secure Firewall төхөөрөмжүүдэд илэрсэн критикл түвшний эмзэг байдлуудыг хакерууд идэвхтэй ашиглаж, админ эрхтэй арын хаалга (backdoor) үүсгэн системд халдаж эхэлжээ.",
+ "body_mn": "Fortinet FortiWeb вэб хэрэглээний галт хананд илэрсэн CVE-2026-142383 (CVSS оноо: 9.8) болон Cisco Secure Firewall ASA, FTD төхөөрөмжүүдийн CVE-2026-131524 (CVSS оноо: 10.0) эмзэг байдлуудыг кибер халдлагчид бодит орчинд идэвхтэй ашиглаж байна.\n\nFortiWeb-ийн GUI бүрэлдэхүүнд байх зам дамжих (path traversal) алдааг ашиглан хакерууд ямар ч баталгаажуулалтгүйгээр админ эрхтэй хуурамч хэрэглэгчийн эрх үүсгэж, төхөөрөмжийн тохиргоог хулгайлан дотоод сүлжээний серверүүд рүү нэвтрэх оролдлого хийсэн байна. АНУ-ын CISA байгууллага уг эмзэг байдлуудыг идэвхтэй ашиглагдсан эмзэг байдлын каталогт оруулж, холбогдох байгууллагуудад яаралтай засвар хийхийг анхааруулжээ.\n\nCisco-ийн хувьд төхөөрөмжийн дотоод буферын удирдлага алдагдсанаас үүдэн алсын зайнаас дурын код root эрхээр гүйцэтгэх эрсдэлтэй болохыг тогтоожээ. Мэргэжилтнүүдийн зүгээс программ хангамжийн шинэчлэлтийг хийхээс гадна төхөөрөмжийн удирдлагын хэсгийг интернэтээс салгаж, нууц үгээ солихыг зөвлөж байна.",
+ "published": "2026-12-17T05:16:22Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

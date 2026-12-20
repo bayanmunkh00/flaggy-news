@@ -1,0 +1,19 @@
+{
+ "id": "ed76fc4433e88c58",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
+ "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+ "summary_en": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+ "lines": [],
+ "title_mn": "Barracuda Email Security Gateway төхөөрөмжид критикл хэмжээний командын шахмал эмзэг байдал илэрчээ",
+ "summary_mn": "Barracuda Email Security Gateway төхөөрөмж дээр хакерууд root эрх олж авах, лог устгах боломжтой CVE-2026-151754 критикл эмзэг байдлыг илрүүлж ашиглажээ.",
+ "body_mn": "Barracuda Email Security Gateway (ESG) цахим шуудан шүүгч төхөөрөмжүүдэд алсын зайнаас ямар ч нэвтрэлтгүйгээр үйлдлийн системийн тушаал гүйцэтгэх боломжтой критикл эмзэг байдал (CVE-2026-151754, CVSS оноо: 9.2) илэрснийг компани албан ёсоор мэдэгдлээ.\n\nУг команд шахах (command injection) эмзэг байдлыг ашиглан хакерууд төхөөрөмж дээр root түвшний эрх олж авч, хортой файл суулгах болон системийн лог мэдээллийг устгаж ул мөрөө баларсан байна. Google-ийн эзэмшлийн Mandiant компани уг эмзэг байдлыг илрүүлсэн бөгөөд вэб бүрэлдэхүүн хэсэг шуудангийн лог боловсруулах явцдаа оролтыг зөв шалгадаггүйтэй холбоотой ажээ.\n\nBarracuda компани автомат шинэчлэлтийн тусламжаар засварыг түгээсэн бөгөөд автомат шинэчлэлт нь хаагдсан хэрэглэгчдийг гараар яаралтай шинэчлэхийг уриалж байна. Засвар суулгасан ч өмнө нь халдагчийн суулгасан хортой файлуудыг автоматаар устгахгүй тул сайтар шалгах шаардлагатайг сануулжээ.",
+ "published": "2026-12-17T08:36:28Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

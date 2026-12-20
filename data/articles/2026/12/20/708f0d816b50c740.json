@@ -1,0 +1,19 @@
+{
+ "id": "708f0d816b50c740",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+ "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+ "summary_en": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+ "lines": [],
+ "title_mn": "Drupal системд мэдээлэл алдагдуулах эрсдэлтэй JSON:API эмзэг байдал илэрчээ",
+ "summary_mn": "Drupal агуулгын удирдлагын системийн JSON:API модуль дээр нууц мэдээлэл гадагш алдагдах критикл эмзэг байдал илэрсэн бөгөөд хакерууд үүнийг аль хэдийн ашиглаж эхэлжээ.",
+ "body_mn": "Drupal төслийн аюулгүй байдлын баг core JSON:API модульд хандалтын эрхийн шалгалт хангалтгүй байгаагаас үүдэн сайт дахь хязгаарлагдмал өгөгдлийг зөвшөөрөлгүйгээр унших боломжтой критикл эмзэг байдал (CVE-2026-154269) илэрснийг зарлалаа.\n\nУг эмзэг байдал нь хэрэглэгчийн эрх шаардалгүйгээр ашиглагдах боломжтой бөгөөд хакерууд олон нийтэд ил тод байх ёсгүй мэдээллийг олж авахаар идэвхтэй ашиглаж байгаа аж. Тус эмзэг байдал нь код гүйцэтгэх эсвэл сайтын удирдлагыг булаан авах хэмжээнд хүрэхгүй ч мэдээлэл алдагдах эрсдэлтэй байна.\n\nЭнэ сарын сүүлээр дэмжлэг нь дуусгавар болсон хуучин Drupal 10 хувилбарт зориулж онцгой байдлаар засвар гаргасан байна. Сайтуудын админууд холбогдох засварыг яаралтай суулгах эсвэл JSON:API модулийг түр хугацаанд идэвхгүй болгохыг зөвлөж байна.",
+ "published": "2026-12-17T07:14:15Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "5e7d7df14e097978",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg",
+ "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+ "summary_en": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+ "lines": [],
+ "title_mn": "Google хүүхдийн нууцлалын хууль зөрчсөн хргэргээр 1 тэрбум ам.долларын торгууль төлөхөөр болов",
+ "summary_mn": "АНУ-ын Холбооны Худалдааны Комисс (FTC)-аас хүүхдийн хууль ёсны эрх, нууцлалыг зөрчиж Gemini хэрэгслийг зөвшөөрөлгүйгээр ашигласан хэргээр Google компанид түүхэн дэх хамгийн өндөр буюу 1 тэрбум ам.долларын торгууль ногдуулжээ.",
+ "body_mn": "Google компани АНУ-ын Холбооны Худалдааны Комисс (FTC)-той тохиролцоонд хүрч, хүүхдийн онлайн нууцлалыг хамгаалах дүрэм журмыг зөрчсөн хэргээр 1 тэрбум ам.долларын торгууль төлөхөөр боллоо. Энэ нь тус агентлагийн түүхэнд хүүхдийн нууцлалыг зөрчсөн тохиолдлоор ногдуулсан хамгийн өндөр дүн юм.\n\nFTC-ийн мэдээлснээр Google нь 13-аас доош насны хүүхдүүдэд зориулсан Gemini хиймэл оюун ухааны чатбот болон хайлтын үйлчилгээг эцэг эхийн зөвшөөрөлгүйгээр, ямар нэгэн тодорхой мэдэгдэлгүйгээр анхдагч байдлаар идэвхжүүлсэн байна. Мөн хэрэглэгчид хайлтын үйлчилгээг хиймэл оюун ухаангүйгээр ашиглах сонголтыг олгоогүй нь хууль зөрчсөн үйлдэл болжээ.\n\nЭнэхүү шийдвэрийн дагуу Google нь 13-аас доош насны хэрэглэгчдэд хиймэл оюун ухааны горимгүй хайлтын үйлчилгээг заавал санал болгох ёстой бөгөөд Gemini-гээр дамжуулан цуглуулсан хувийн мэдээллүүдийг устгах үүрэг хүлээжээ. Мөн ирээдүйд хүүхдийн мэдээллийг ашиглахдаа заавал эцэг эхийн зөвшөөрлийг авах шаардлагатай юм.",
+ "published": "2026-12-17T11:30:39Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

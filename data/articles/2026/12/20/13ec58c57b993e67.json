@@ -1,0 +1,19 @@
+{
+ "id": "13ec58c57b993e67",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
+ "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+ "summary_en": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
+ "lines": [],
+ "title_mn": "PHP програмчлалын хэлэнд критикл түвшний 5 алдааг багтаасан аюулгүй байдлын шинэчлэлт гарлаа",
+ "summary_mn": "PHP сан нь дэмжигддэг бүх хувилбаруудад хамаарах, алсын зайнаас код гүйцэтгэх боломжтой 5 критикл эмзэг байдал зэрэг нийт 15 аюулгүй байдлын сул талыг засварлалаа.",
+ "body_mn": "PHP програмчлалын хэлийг хөгжүүлэгч сан болон засварлагчид бүх дэмжигддэг PHP хувилбаруудыг хамарсан аюулгүй байдлын чухал шинэчлэлтийг албан ёсоор гаргажээ. Уг шинэчлэлтээр алсын зайнаас код гүйцэтгэх (RCE) боломжтой 5 критикл эмзэг байдал உட்பட нийт 15 аюулгүй байдлын сул талыг зассан байна.\n\nЗасварлагдсан гол эмзэг байдлуудын нэг нь CVE-2026-115560 бөгөөд PHP-ийн session upload progress хэсгээр дамжуулан баталгаажуулалтгүй хэрэглэгч сессийн сан руу хортой өгөгдөл бичих боломжийг олгодог байжээ. Мөн өөр нэгэн арван жилийн түүхтэй CVE-2026-129289 буюу PHP хүсэлт хулгайлах (request smuggling) эмзэг байдал нь үлдэгдэл баруудыг шинэ FastCGI хүсэлт болгон хувиргаж, серверийн эрхээр код ажиллуулах эрсдэлтэй байсныг зассан байна.\n\nХэдийгээр эдгээр критикл эмзэг байдлууд нь ихэвчлэн стандарт бус тохиргоо эсвэл тусгай орчинд илэрдэг боловч PHP хөгжүүлэгчид болон сервер админуудад системээ яаралтай шинэчлэхийг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-17T08:47:35Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

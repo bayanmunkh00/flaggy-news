@@ -1,0 +1,19 @@
+{
+ "id": "a6e45c30f2901420",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+ "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+ "summary_en": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+ "lines": [],
+ "title_mn": "Персийн булангийн орнуудын стратегийн салбарт чиглэсэн кибер тагнуулын кампанит ажил илэржээ",
+ "summary_mn": "Proofpoint компанийн судлаачид Арабын Нэгдсэн Эмират болон Саудын Арабын засгийн газар, эрчим хүчний салбарынханд чиглэсэн TA393 нэртэй захиалгат фишинг халдлагыг илрүүлжээ.",
+ "body_mn": "Кибер аюулгүй байдлын Proofpoint компани Персийн булангийн орнуудын засгийн газар, хөрөнгө оруулалт, эрчим хүчний байгууллагууд болон тэдэнтэй хамтран ажилладаг хуулийн фирмүүдэд чиглэсэн TA393 нэртэй тагнуулын шинж чанартай бүлэглэлийн үйл ажиллагааг илчиллээ.\n\n2025 оны арваннэгдүгээр сараас 2026 оны есдүгээр сарын хооронд ажиглагдсан уг халдлага нь маш нарийн зохион байгуулалттай, цөөн тооны байг оносон фишинг хэлбэрээр явагдсан байна. Хакерууд бүс нутгийн гадаад бодлого, эрчим хүчний экспортын стратеги болон томоохон хөрөнгө оруулалтын шийдвэр гаргадаг өндөр албан тушаалтнуудын хувийн мэдээлэлд хүрэх зорилготой байжээ.\n\nХалдагчид алдартай үйлчилгээ, хэвлэл мэдээллийн хэрэгсэл, төрийн цахим үйлчилгээний домэйн нэрийг дуурайлган зохиож, гео-байршлаар хязгаарласан EvilGinx фишинг хэрэгсэл ашиглан Microsoft-ын хэрэглэгчийн нэвтрэх нэр, нууц үгийг бодит цаг хугацаанд хулгайлж байсан нь тогтоогджээ.",
+ "published": "2026-12-17T08:30:11Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

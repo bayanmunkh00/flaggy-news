@@ -1,0 +1,19 @@
+{
+ "id": "d661ec79373efb13",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+ "image": "https://opengraph.githubassets.com/67265ab0d426fe694382d6e383e6ea04544e0046f9d17357648bd9e0b84fc1fd/ollama/ollama/releases/tag/v0.40.23",
+ "title": "ollama v0.40.23",
+ "summary_en": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…",
+ "lines": [],
+ "title_mn": "Ollama v0.40.23 хувилбар нь орон нутгийн шинэ шийдвэр гаргах загваруудыг дэмждэг боллоо",
+ "summary_mn": "Ollama хэрэгслийн шинэ шинэчлэлтээр NVIDIA-ийн nemotron-3.5-decision, Cloudflare-ийн clef-2 болон Semantic Router Labs-ийн d3.1-nano зэрэг хиймэл оюун ухааны шийдвэр гаргах загваруудыг төхөөрөмж дээрээ шууд ажиллуулах боломжтой болжээ.",
+ "body_mn": "Ollama платформын шинэ v0.40.23 хувилбар гарч, хөгжүүлэгчдэд орон нутгийн төхөөрөмж дээрээ хиймэл оюун ухааны шийдвэр гаргах загваруудыг ашиглах өргөн боломжийг олгож байна. Тус шинэчлэлтээр NVIDIA-ийн анхны нээлттэй шийдвэр гаргах загвар болох nemotron-3.5-decision (7.2 ГБ), Cloudflare-ийн олон талт clef-2 (35 ГБ), мөн Semantic Router Labs-ийн хөнгөн жинтэй d3.1-nano (2.6 ГБ) загваруудыг албан ёсоор дэмждэг болжээ.\n\nШинэ хувилбар нь зөвхөн загварын дэмжлэг нэмээд зогсохгүй Apple Silicon дээр Qwen загваруудын ажиллах хурдыг сайжруулж, GGUF загварууд хариу тасрах үед алдааны мэдэгдэл өгдөг болгожээ. Мөн Nemotron Bolt загваруудын хувьд функц дуудах (tool calling) чадамж сайжирсан байна.\n\nХөгжүүлэгчид OpenAPI тодорхойлолтоос үүсгэгдсэн SDK ашиглан чат урсгалын хугацаа болон токенуудын тоог хянах боломжтой болсон нь API интеграцийн ажлыг илүү хялбар болгож байна. Энэхүү шинэчлэлт нь хиймэл оюун ухааны агентууд болон шийдвэр гаргах систем бүтээж буй хөгжүүлэгчдэд чухал алхам болж байна.",
+ "published": "2026-12-17T04:25:36Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

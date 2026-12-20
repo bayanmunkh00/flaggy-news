@@ -1,0 +1,19 @@
+{
+ "id": "02cc7869213cb1c6",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+ "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+ "summary_en": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+ "lines": [],
+ "title_mn": "АНУ-ын Хууль зүйн яамны яаралтай мэдээллийн систем хиймэл оюун ухааны тусламжтайгаар халдлагад өртжээ",
+ "summary_mn": "Хакерууд хиймэл оюун ухааны халдлагын хэрэгсэл ашиглан АНУ-ын Хууль зүйн яамны ажилтнуудад яаралтай мэдэгдэл илгээдэг хуучин системийг амжилттай хакерджээ.",
+ "body_mn": "Хакерууд хиймэл оюун ухааны олон загварт суурилсан ARTEX хэмээх халдлагын хэрэгслийг ашиглан АНУ-ын Хууль зүйн яамны яаралтай мэдээллийн системд амжилттай нэвтэрсэн байна. Уг системээс хуулбарласан файлуудад ажилчдын утасны дугаар, мессеж болон холбогдох мэдээллүүд багтсан байж болзошгүй ажээ.\n\nКибер аюулгүй байдлын Gambit Security компанийн судлаачдын илрүүлснээр, хакерууд Amazon GovCloud дээр байрших серверийг арванхоёрдугаар сарын 10-нд хакердаж, хиймэл оюун ухаан ашиглан системийн сул талыг шинжилж байжээ. Яамны зүгээс уг систем нь аль хэдийн ашиглалтаас гарахаар төлөвлөгдсөн хуучин систем байсан бөгөөд одоогийн байдлаар бүрэн салгаад байгаа гэдгээ мэдэгдсэн байна.\n\nЭнэхүү халдлага нь Microsoft IIS вэб сервер болон ASP.NET технологиудад илэрсэн NemesIIS нэртэй шинэ критикл эмзэг байдалтай холбоотойгоор өргөн хүрээнд явагдсан кибер халдлагуудын нэг хэсэг байсныг шинжээчид тогтоожээ.",
+ "published": "2026-12-17T08:01:26Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

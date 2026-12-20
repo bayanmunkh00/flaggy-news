@@ -1,0 +1,19 @@
+{
+ "id": "726d5ad5ee4d76f3",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://infosecwriteups.com/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/600/1*HQanS8VKimKtNeAFhpSRXA.png",
+ "title": "Abusing AWS S3 Pre-Signed URLs",
+ "summary_en": "Arbitrary JS execution via Content-Type desync on a private bug bounty program on HackerOne Continue reading on InfoSec Write-ups »",
+ "lines": [],
+ "title_mn": "AWS S3 Pre-Signed URL-ийг ашиглан дур мэдэн JavaScript ажиллуулах нь",
+ "summary_mn": "HackerOne платформ дээрх хувийн програмын үеэр Content-Type desync ашиглан AWS S3 Pre-Signed URL-ээр дамжуулан дур мэдэн JavaScript код гүйцэтгэсэн эмзэгдлийн судалгаа.",
+ "body_mn": "Энэхүү бичвэрт HackerOne платформын хувийн bug bounty хөтөлбөрийн үеэр илрүүлсэн сонирхолтой эмзэгдлийн талаар өгүүлдэг. Судлаач AWS S3-ийн Pre-Signed URL болон Content-Type desync аргыг хослуулан ашиглаж, ямар нэгэн хязгаарлалтыг даван туулан дур мэдэн JavaScript код гүйцэтгэх боломжтой болсноо дэлгэрэнгүй тайлбарлажээ.\n\nЭмзэгдлийг илрүүлэх явцад сервер болон хэрэглэгчийн талын хариу үйлдлийг судлах, мөн Content-Type толгой хэсгийн зөрүүг хэрхэн ашигласан нь гол түлхүүр болсон байна. Энэ нь үүлэн тооцооллын орчин болон файл хадгалах сангуудын тохиргоонд гарч болох аюулгүй байдлын сул талуудыг харуулсан чухал жишээ болжээ.",
+ "published": "2026-12-17T09:39:42Z",
+ "added": "2026-12-20T04:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
