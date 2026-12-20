@@ -1,0 +1,19 @@
+{
+ "id": "a2224c0adc42621f",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "PortSwigger Research",
+ "source_label": "PortSwigger Research",
+ "url": "https://portswigger.net/research/response-header-injection",
+ "image": "https://portswigger.net/cms/images/90/af/0ba2-twittercard-response-header-injection-twitter.png",
+ "title": "What damage can you do with response header injection?",
+ "summary_en": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant",
+ "lines": [],
+ "title_mn": "Хариу толгойн тарилга буюу response header injection ашиглан ямар хохирол учруулж болох вэ?",
+ "summary_mn": "Response header injection буюу хариу толгойн тарилгын эмзэг байдал нь анх харахад бага хор хөнөөлтэй мэт боловч нууц мэдээлэл хулгайлах, кэш хордуулах зэрэг олон ноцтой үр дагаварт хүргэж болно.",
+ "body_mn": "Response header injection буюу хариу толгойн тарилгын эмзэг байдлыг ихэнхдээ бага нөлөөтэй алдаа гэж үзэн орхигдуулдаг. Гэвч зөвхөн нэг толгойн хэсэгт тарилга хийх замаар хэрэглэгчийн нууц мэдээллийг нууцаар гадагшлуулах, хөтөчийн кэшийг хордуулах, сесс засах болон клиентад суурилсан логч суулгах зэрэг олон зүйлийг хийх боломжтой байдаг.\n\nОлон аппликэйшн \\r\\n тэмдэгтийг шүүх замаар энэ төрлийн халдлагаас хамгаалахыг оролддог. Гэвч Firefox зэрэг хөтөчүүд зөвхөн \\n тэмдэгтээр мөр хуваах чадвартай байдаг тул эдгээр шүүлтүүрийг тойрч гарах боломжийг олгодог. Үүний үр дүнд халдагч шинэ Content-Type нэмэх эсвэл Link толгойг ашиглан хуудас руу дур мэдэн CSS код шахах боломжтой болдог.\n\nМөн Clear-Site-Data болон Set-Cookie толгойнуудыг хамтад нь ашигласнаар хэрэглэгчийн сессийг цэвэрлэж, өөрийн хяналтад авах сессээр солих боломж бүрддэг. Энэ нь хэрэглэгчдийг системээс гаргаж, халдагчийн бэлдсэн хаяг руу чиглүүлэх эсвэл логин CSRF халдлага үйлдэхэд хүргэдэг тул аюулгүй байдлын үүднээс маш чухал анхаарах ёстой эмзэг байдал юм.",
+ "published": "2026-12-17T13:56:31Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

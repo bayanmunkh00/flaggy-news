@@ -1,0 +1,19 @@
+{
+ "id": "c6ef0177921e3761",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+ "image": "",
+ "title": "New Cryptanalytic Results Against ECC",
+ "summary_en": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently…",
+ "lines": [],
+ "title_mn": "ECC криптографийн эсрэг шинэ шинжилгээний үр дүн гарлаа",
+ "summary_mn": "Эрдэмтэн Эйке Килтц эллиптик муруйн криптографийн (ECC) эсрэг шинэ шинжилгээний үр дүнг нийтэлжээ. Энэхүү судалгаа нь криптографийн алгоритмын аюулгүй байдалд шинэ дэвшил авчирч байна.",
+ "body_mn": "Хүний криптографч Эйке Килтц эллиптик муруйн криптографийн (ECC) эсрэг чиглэсэн шинэ шинжилгээний үр дүнг олон нийтэд зарлав. Тэрээр өмнөх өдөр нь өөр нэг судлаач Кайя Жангийн нийтэлсэн үр дүнг улам сайжруулсан байна.\n\nСудалгааны үр дүн гарсан даруйдаа мэргэжилтнүүдийн анхаарлыг татаж эхэлжээ. Хэрэв энэ тооцоолол батлагдвал P-256 болон secp256k1 зэрэг өргөн хэрэглэгддэг криптографийн муруйнуудын аюулгүй байдалд ноцтой нөлөөлж болзошгүй юм. Гэсэн хэдий ч өнөөдрийн байдлаар тооцооллын тогтмол хүчин зүйл нь уг халдлагыг шууд бодит болгох хэмжээнд хүргэхгүй байгаа аж.\n\nЭнэхүү судалгааны ажилд хиймэл оюун ухаан ашиглагдсан эсэх нь тодорхойгүй байгаа хэдий ч криптографийн салбарт ийм богино хугацаанд гарч буй эрс өөрчлөлтүүд нь салбарын мэргэжилтнүүдийн анхаарлыг зүй ёсоор татаж байна. Аюулгүй байдлын шинжээчид технологийн хөгжил хурдацтай явагдаж буй энэ үед шинэ протокол руу шилжих ажлыг эрчимжүүлэх шаардлагатайг сануулсаар байна.",
+ "published": "2026-12-17T12:06:30Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

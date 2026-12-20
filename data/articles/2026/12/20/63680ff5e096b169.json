@@ -1,0 +1,19 @@
+{
+ "id": "63680ff5e096b169",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+ "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+ "summary_en": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+ "lines": [],
+ "title_mn": "AI агентууд хуучирсан багцуудыг татаж аюулгүй байдлын эрсдэл үүсгэж байна",
+ "summary_mn": "Судлаачид AI агентууд устгагдсан эсвэл хаягдсан багцын нэрсийг автоматаар татаж аюултай код ажиллуулах эрсдэлтэйг илрүүлжээ. Fortune 500 компаниуд үүнд өртөж, эхний 2 хоногт 200,000 гаруй татаж авалт бүртгэгдсэн байна.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид хиймэл оюун ухааны агентуудын туслах багц, нөөц хувилбаруудыг ашиглан байгууллагын системд хортой код оруулах шинэ халдлагын арга замыг илрүүллээ. AI агентууд кодын сан эсвэл репозитороос алдаа гарсан үед автоматаар хувилбар хайж эсвэл хаягдсан нэрсийг өөрсдөө таамаглан татаж авдаг нь халдагчдад боломж олгож байна.\n\nСудалгаагаар хөгжүүлэгчид болон AI агентуудын ашигладаг нийтийн зах зээл дээрх мянга мянган хэрэглэгдэхгүй болсон холбоосууд болон сул орон зайг халдагчид ашиглах боломжтой байгаа аж. Bloom Security компанийн мэдээлснээр Fortune 500 зэрэг томоохон компаниудын AI агентууд санамсаргүйгээр эдгээр хортой байж болзошгүй нэрсийг шалгаж, эхний 48 цагийн дотор 200,000 гаруй татагдсан байна.\n\nЭнэ төрлийн халдлага нь хүн оролцохгүйгээр агентын өөрийнх нь эрхээр код ажиллуулдаг тул мэдээлэл алдах болон системийн бүрэн бүтэн байдал алдагдах ноцтой аюултай юм. Судлаачид олон нийтийн платформ дээрх хэд хэдэн зах зээлийг шалгахад олон тооны сул холбоосууд олдсон бөгөөд тэдгээрийг хэн ч бүртгүүлж ашиглах боломжтой хэвээр байна.",
+ "published": "2026-12-17T14:49:19Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

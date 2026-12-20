@@ -1,0 +1,19 @@
+{
+ "id": "e23978a4067d1265",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
+ "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+ "summary_en": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+ "lines": [],
+ "title_mn": "Хакерууд jsDelivr болон Lowe's CDN ашиглан төлбөрийн карт хулгайлах хортой код тараажээ",
+ "summary_mn": "Хакерууд алдартай CDN үйлчилгээ болон GitHub дээрх файлуудыг өөрчилж, хэрэглэгчдийн төлбөрийн картын мэдээллийг хулгайлах skimmer хортой программ суулгажээ.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид jsDelivr контент хүргэх сүлжээг (CDN) ашиглан хэд хэдэн вэбсайтад WebRTC технологи дээр суурилсан төлбөрийн картын skimmer хортой программ байршуулсныг илрүүллээ. Хакерууд Vue, jQuery болон Bootstrap зэрэг алдартай сангуудын нэрээр халхавчлан хортой JavaScript кодыг жинхэнэ CDN-ээр дамжуулан түгээсэн байна.\n\nЭнэхүү халдлага нь өмнө нь АНУ-ын олон арван сонин болон хэвлэл мэдээллийн хэрэгслүүдийг хамруулж байсан PaperCut компанит ажилтай маш төстэй аж. Хакерууд хуудасны кодыг өөрчилж, алсын серверээс код татан авдаг скрипт суулгаснаар хэрэглэгчдийн картны дугаар, хүчинтэй хугацаа, CVV кодыг хулгайлах боломжийг бүрдүүлжээ. Уг хортой код нь илрүүлэлтээс зайлсхийхийн тулд өөрийгөө чатын SDK хэлбэрээр харуулдаг байжээ.\n\nТүүнчлэн Lowe's компани өөрийн CDN дээр байрлах файлыг зөвшөөрөлгүйгээр өөрчилсний улмаас хэрэглэгчдийн мэдээлэл алдагдах эрсдэл үүссэн байна. Хакерууд encrypted WebRTC өгөгдлийн сувгийг ашиглан хулгайлсан мэдээллээ дамжуулж байсан нь аюулгүй байдлын шалгалтаар тогтоогджээ. Одоогоор хичнээн хэрэглэгч хохирсон нь тодорхойгүй байгаа бөгөөд холбогдох GitHub болон гадаад домэйнүүдийг хаах арга хэмжээ авч байна.",
+ "published": "2026-12-17T12:57:41Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

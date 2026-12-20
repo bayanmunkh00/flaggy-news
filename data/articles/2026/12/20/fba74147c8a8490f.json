@@ -1,0 +1,19 @@
+{
+ "id": "fba74147c8a8490f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png",
+ "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+ "summary_en": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+ "lines": [],
+ "title_mn": "Кибер аюулгүй байдал: Хиймэл оюун ухааны эрин үе дэх 7 таамаглал",
+ "summary_mn": "Хиймэл оюун ухаан хөгжихийн хэрээр хакерууд болон хамгаалалтын багууд өндөр хурдаар ажиллах боллоо. 2027 онд кибер аюулгүй байдлын салбарт ямар өөрчлөлт гарахыг шинжээчид дүгнэв.",
+ "body_mn": "Хиймэл оюун ухааны системүүд программ хангамжийн сул талыг илрүүлэх, ашиглах тал дээр улам боловсронгуй болж, кибер аюулгүй байдлын салбарыг эрс өөрчилж байна. Өнгөрсөн арванхоёрдугаар сард гэхэд л CISA байгууллага шинээр илэрсэн сул талуудыг каталогидоо шуурхай нэмж, хакерууд патч гарснаас хойш ердөө нэг хоногийн дараа халдлага үйлдэж эхэлсэн тохиолдлууд гарсан юм.\n\nУламжлалт арга барил болох үе шаттай засвар хийх, сул талын оноог нэг бүрчлэн шалгах процессууд нь удаан бөгөөд хиймэл оюун ухааны хурдтай гүйцэж чадахгүй байна. 2027 он руу чиглэхэд нэвтрэлт хийх тестүүд (penetration testing) тасралтгүй үйл явц буюу VulnOps хэлбэрт шилжих төлөвтэй байна. AI агентууд довтолгооны талбайг үргэлжлүүлэн судлаж, кодыг шинжлэн, сул талуудыг хооронд нь холбож чадах ажээ.\n\nМөн эмзэг байдлын үнэлгээг дангаар нь бус, бодит орчин дахь эрсдэлийн зарим зангилаатай нь хамт үнэлэх шаардлагатай болж байна. Байгууллагууд администраторын эрх олж авах боломжтой олон жижиг сул талуудын холбоосыг олж илрүүлэхийн тулд хиймэл оюун ухааныг ашиглаж, хамгаалалтаа бодит цагийн горимд шинэчлэх хэрэгтэйг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-17T12:40:00Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

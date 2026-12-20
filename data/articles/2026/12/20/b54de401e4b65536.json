@@ -1,0 +1,19 @@
+{
+ "id": "b54de401e4b65536",
+ "section": "software",
+ "subtopic": "nextjs",
+ "source": "vercel/next.js",
+ "source_label": "vercel/next.js",
+ "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+ "image": "https://opengraph.githubassets.com/6832f13ed4f16b600666a5f07bd19b4323ed4587215df76166d3404ed3c41252/vercel/next.js/releases/tag/v16.5.3",
+ "title": "next.js v16.5.3",
+ "summary_en": "Note This release is backporting bug fixes. It does not include all pending features/changes on canary. Core Changes [lts-active] Make @next/mcp public again and re-enable its deploy tests ( #103456 ) Documentation Changes [lts-active] Docs: Turbopack migration guide for webpack config ( #103422 ) Misc Changes [lts-active] Run repeated-query-matchers duplicate-value cases in deploy mode ( #103415 ) Credits Huge thanks to @sokra , @andrewimm , and @jamiboym for helping!",
+ "lines": [],
+ "title_mn": "Next.js v16.5.3 хувилбар гарлаа",
+ "summary_mn": "Next.js фреймворкийн v16.5.3 засварын хувилбар гарч, алдаануудыг засан, @next/mcp санг дахин нээлттэй болголоо.",
+ "body_mn": "Next.js баг v16.5.3 хувилбараа гаргалаа. Энэхүү шинэ хувилбар нь үндсэн код суурь дээрх алдаануудыг засах зорилготой бөгөөд canary салбар дээрх бүх шинэ боломжуудыг хараахан агуулаагүй болно.\n\nҮндсэн өөрчлөлтүүдийн хүрээнд @next/mcp санг дахин олон нийтэд нээлттэй болгож, түүний байршуулалтын тестийг идэвхжүүлжээ. Мөн баримтжуулалтын хэсэгт Turbopack руу шилжих гарын авлагыг шинэчилсэн байна.\n\nЭнэхүү хувилбарыг гаргахад хувь нэмэр оруулсан @sokra, @andrewimm болон @jamiboym нарт хөгжүүлэгчийн баг талархал илэрхийлжээ.",
+ "published": "2026-12-17T14:03:24Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

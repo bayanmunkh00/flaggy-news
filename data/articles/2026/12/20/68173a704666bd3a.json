@@ -1,0 +1,19 @@
+{
+ "id": "68173a704666bd3a",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+ "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+ "summary_en": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+ "lines": [],
+ "title_mn": "WeChat-ийн сул тал: Найзын хүсэлт илгээхэд л утас руу код дур мэдэн ажиллуулах эрсдэлтэй байжээ",
+ "summary_mn": "Сонар болон шпион программ үйлдвэрлэгч Candiru компанитай холбоотой этгээдүүд WeChat-ийн Андройд хувилбар дээр найзын хүсэлт ашиглан код дур мэдэн ажиллуулах эмзэг байдлыг илрүүлжээ.",
+ "body_mn": "Торонтогийн их сургуулийн Citizen Lab-ын судлаачдын олж тогтоосноор, хэрэглэгчийн хүлээн авч зөвшөөрөөгүй байсан ч найзын хүсэлт дамжуулан Андройд төхөөрөмж дэх WeChat аппликэйшн дотор код ажиллуулах боломжтой байжээ. Уг халдлагын ард Засгийн газруудад тагнуулын хэрэгсэл нийлүүлдэг Израилийн Candiru компани зогсож байх магадлалтай аж.\n\nСудлаачид уг халдлагын консолыг интернетэд ил задгай байсан сервэрээс олж илрүүлсэн байна. Уг сервэрийн лог файлыг шалгахад Израиль, Финланд, Хятад болон Йемен дэх утасны дугаарууд руу халдлага чиглэж байсныг тогтоожээ. Халдлагын гинжин хэлхээ нь серверийн болон SQL тарилгын (SQL injection) хэд хэдэн алдаанаас бүрдэж байсан ба WeChat-ийн өгөгдлийн санд хортой өгөгдөл бичих замаар апп-ын вэб бүрэлдэхүүн хэсгийг өөрчилдөг байжээ.\n\nХэрэглэгч WeChat аппликэйшнийг нээх эсвэл дахин ашиглах үед уг хортой үйлдэл автоматаар ажиллах нөхцөл бүрддэг байсан аж. Tencent компани энэхүү эмзэг байдлыг аль хэдийн зассан бөгөөд ашиглагдсан SQLCipher номын сангийн сул тал ч мөн патчлагдсан байна. Судлаачид уг халдлага нь хиймэл оюун ухааны тусламжтайгаар бүтээгдсэн байж болзошгүй гэж үзэж байна.",
+ "published": "2026-12-17T13:51:19Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

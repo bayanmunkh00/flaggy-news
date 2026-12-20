@@ -1,0 +1,19 @@
+{
+ "id": "c833047ec9875b47",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+ "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+ "summary_en": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+ "lines": [],
+ "title_mn": "PHP 5 ноцтой сул талыг засварлалаа: Олон жилийн түүхтэй Apache модулийн алдаанууд",
+ "summary_mn": "PHP баг хөгжүүлэлтийн хувилбаруудад 15 аюулгүй байдлын алдааг зассан бөгөөд үүний 5 нь критик буюу маш өндөр эрсдэлтэй байна. Эдгээрийн дотор 2003 болон 2005 оноос хойш оршин байсан Apache модулийн тушаал гүйцэтгэх сул талууд багтаж байна.",
+ "body_mn": "PHP хөгжүүлэлтийн баг бүх дэмжигдэх хувилбаруудад зориулсан 15 аюулгүй байдлын шинэчлэлтийг гаргасны дотор 5 критик сул тал багтжээ. PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 хувилбаруудад засвар хийгдсэн бөгөөд эдгээр аюултай сул талууд нь тусгай тохиргоо шаарддаг ч сервер дээр алсын зайнаас код ажиллуулах эрсдэлтэй аж.\n\nХамгийн анхаарал татаж буй асуудал нь Apache mod_php орчинд ажилладаг серверийн тохиргоог хамарсан хоёр алдаа юм. Тухайлбал, CVE-2026-151113 болон CVE-2026-150630 код нь тус тус 2005 болон 2003 оноос хойш PHP-д байршиж байсан бөгөөд серверийн санах ойн бүтцийг алдагдуулан хүсэлт боловсруулах явцад тушаал гүйцэтгэх боломж олгодог байна. Мөн эдгээрээс гадна эвдэрхий тэмдэгтүүд болон SQL шахалт (SQL injection) үүсгэх боломжтой хэсэгчилсэн сул талууд засагджээ.\n\nЖишээлбэл, GBK эсвэл Big5 зэрэг олон байт бүхий тэмдэгтүүдийн үед escapeshellcmd() зэрэг функцууд тушаал дамжуулах шүүлтүүрийг тойрч гарч болзошгүй байсныг шийдвэрлэсэн байна. PDO_MySQL болон mysqli ашигладаг системүүдэд мөн зарим нэг анхаарах зүйлс байгаа бөгөөд хөгжүүлэгчдийг системээ яаралтай шинэчлэхийг зөвлөж байна.",
+ "published": "2026-12-17T14:55:00Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

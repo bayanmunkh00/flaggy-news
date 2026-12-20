@@ -1,0 +1,19 @@
+{
+ "id": "4c187f11e1840e05",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+ "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+ "summary_en": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+ "lines": [],
+ "title_mn": "Хиймэл оюун ухаанаар бүтээгдсэн криптографийн халдлагын алгоритм олон нийтэд тархав",
+ "summary_mn": "Хиймэл оюун ухааны тусламжтайгаар бүтээгдсэн эллиптик муруйн криптографийг эвдэх шинэ алгоритм гарсан ч одоогоор бодит амьдрал дээр ашиглагдах боломжгүй байна.",
+ "body_mn": "Bitcoin, Ethereum болон бусад олон онлайн системийг хамгаалдаг эллиптик муруй математикийг эвдэх зорилготой шинэ алгоритм энэ долоо хоногт олон нийтэд цацагдлаа. Уг алгоритмыг зохиогчийн мэдээлснээр энэ нь голдуу хиймэл оюун ухааны тусламжтайгаар бүтээгдсэн бөгөөд хүний гараар бүрэн шалгагдаагүй байгаа аж. Гэсэн хэдий ч одоогийн байдлаар энэ нь ямар нэгэн бодит түлхүүрийг одоо байгаа бусад халдлагуудаас хурдан тайлж чадахгүй юм.\n\nEthereum сангийнхан уг асуудалд хандан квантын дараах аюулгүй байдлыг хангах ажлаа нэн тэргүүнд тавьж, туршилтын сүлжээнүүдийг ажиллуулж эхэлжээ. Цинхуа их сургуулийн постдоктор судлаач Кайя Жан уг судалгааг нийтэлсэн бөгөөд OpenAI Codex уг алгоритмын дизайн, математик болон албан ёсны баталгаажуулалтад гол үүрэг гүйцэтгэснийг дурджээ.\n\nСудлаач уг алгоритмыг ердийн компьютерт ажиллах боломжтой бөгөөд тооцооллын өсөлт нь уламжлалт аргаас удаан байхаар тооцоолсон байна. Гэсэн хэдий ч энэхүү судалгаа нь бүрэн баталгаажиж амжаагүй байгаа бөгөөд мэргэжилтнүүд болон бусад сайн дурынхан үүнийг шалгах ажлыг үргэлжлүүлж байна.",
+ "published": "2026-12-17T14:24:20Z",
+ "added": "2026-12-20T07:56:10Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
