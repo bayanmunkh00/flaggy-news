@@ -1,0 +1,19 @@
+{
+ "id": "9499d1b925d2f2f6",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Fortune",
+ "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWt3WmpSWk16Q2RMU282V3Z6d1dMRVcxMU9tSF92Q0hNT0lUdWsyaWg3eUNid04xdGdiRE1wUmlYZHZFZ0x2VzRaczVORXdGeEtmb3lPSHdGX01sLVNuTVhpQVpsakIyMHZJZDRxMmx1LW9jRHBrVU5zb0RSQmV3MnB1UQ?oc=5",
+ "image": "",
+ "title": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. He claims safety warnings got him fired",
+ "summary_en": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. He claims safety warnings got him fired Fortune",
+ "lines": [],
+ "title_mn": "xAI-ийн ажилтан аюулгүй байдлын сануулга өгснийхөө төлөө халагджээ",
+ "summary_mn": "Elon Musk-ийн xAI оффист 4 сар амьдарч Grok загварыг бүтээлцсэн инженер аюулгүй байдлын талаар анхааруулсны улмаас ажилаасаа халагдсанаа мэдэгджээ.",
+ "body_mn": "Fortune сэтгүүлийн мэдээлснээр, xAI компанид Grok загварыг хөгжүүлэхэд 4 сарын турш гар бие оролцсон нэгэн инженер компанийн удирдлагуудад аюулгүй байдлын талаар анхааруулга өгснийхөө төлөө ажлаасаа халагдсан байна.\n\nЭнэхүү явдал нь хиймэл оюун ухааны салбарт ажиллаж буй инженерүүдийн хувьд ёс зүйн болон аюулгүй байдлын шаардлагыг тавих явцад үүсч буй дотоод зөрчилдөөн болон компанийн бодлогын талаарх анхаарал татсан мэдээ болжээ.",
+ "published": "2026-12-18T05:11:00Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

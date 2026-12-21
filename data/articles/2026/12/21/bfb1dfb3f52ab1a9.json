@@ -1,0 +1,19 @@
+{
+ "id": "bfb1dfb3f52ab1a9",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+ "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+ "summary_en": "A Blog post by NVIDIA on Hugging Face",
+ "lines": [],
+ "title_mn": "Араб хэлний дуу хоолой таних системд сануулгын хэл яагаад чухал вэ?",
+ "summary_mn": "NVIDIA Nemotron 3.5 Transcribe загвараар Араб хэл яриаг текст рүү хөрвүүлэхэд англи хэлээр эсвэл араб хэлээр сануулга өгөх нь алдааны түвшинд хэрхэн нөлөөлдөг талаар туршив.",
+ "body_mn": "Hugging Face дээр нийтлэгдсэн судалгаагаар NVIDIA Nemotron 3.5 Transcribe дуу хоолой таних загварт өгөх сануулгын (prompt) хэл ямар үр дүн авчирдаг болохыг туршиж үзжээ. SADA туршилтын олонлог дээр хийсэн судалгаагаар араб хэл дээр бичсэн сануулга ашиглахад үг алдааны түвшин (WER) 19.9 хувиар буурсан байна.\n\nТуршилтаар англи сануулга өгөхөдрим тохиолдолд систем алдаа гаргаж өөр үсгийн системээр (жишээ нь Тамил үсгээр) гаргаж байсан бол араб хэлээр заавар өгөхөд яг тохирсон текст гаргаж байжээ. Энэ нь хэл яриа таних загваруудад зааварчилгаа болон хэлний сонголт хчэчнээ чухал болохыг харуулж байна.",
+ "published": "2026-12-18T05:00:13Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

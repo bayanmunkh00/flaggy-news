@@ -1,0 +1,19 @@
+{
+ "id": "17d8335529987e3c",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v45.8.2",
+ "image": "https://opengraph.githubassets.com/2f5afca496814c5c4fc79e2c083a1e3536c475da489e42fa7323b2c89666a2bf/electron/electron/releases/tag/v45.8.2",
+ "title": "electron v45.8.2",
+ "summary_en": "Release Notes for v45.8.2 Other Changes Updated Chromium to 156.0.8078.159. #56390",
+ "lines": [],
+ "title_mn": "Electron v45.8.2 хувилбар гарлаа",
+ "summary_mn": "Electron фреймворкийн v45.8.2 хувилбар шинэчлэгдэн гарсан бөгөөд уг хувилбараар Chromium хөдөлгүүрийг 156.0.8078.159 болгож шинэчилжээ.",
+ "body_mn": "Electron баг шинэ хувилбар болох v45.8.2-ийг албан ёсоор гаргалаа. Энэхүү хувилбарт програмын хурд болон аюулгүй байдлыг сайжруулах зорилгоор суурь Chromium браузерын хөдөлгүүрийг 156.0.8078.159 хувилбар хүртэл шинэчилсэн байна.\n\nХөгжүүлэгчид уг шинэчлэлтийг өөрсдийн төслүүддээ нэвтрүүлж, алдаа зассан болон сайжруулагдсан боломжуудыг ашиглах боломжтой боллоо.",
+ "published": "2026-12-18T04:10:59Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

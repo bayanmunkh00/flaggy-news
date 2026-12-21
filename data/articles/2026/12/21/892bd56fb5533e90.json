@@ -1,0 +1,19 @@
+{
+ "id": "892bd56fb5533e90",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+ "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+ "summary_en": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
+ "lines": [],
+ "title_mn": "VMware-ийн критикал эмзэг байдлууд виртуаль машин болон хост руу хандах эрсдэлтэй",
+ "summary_mn": "Broadcom компани VMware бүтээгдэхүүнүүдийн 13 аюулгүй байдлын сул талыг заслаа. Үүнд системээс зугтах болон дурын код ажиллуулах эрсдэлтэй критикал эмзэг байдлууд багтаж байна.",
+ "body_mn": "Broadcom компани VMware ESX, vCenter, Workstation, Fusion болон Remote Console зэрэг бүтээгдэхүүнүүдэд илэрсэн 13 аюулгүй байдлын сул талыг засварлахаар шинэчлэлт гаргалаа. Эдгээрээс гурван эмзэг байдал нь хамгийн өндөр буюу критикал зэрэглэлтэй байна.\n\nТухайлбал, CVE-2026-149556 дугаартай эмзэг байдал нь хакеруудад виртуаль машин (VM) болон хост систем рүү нэвтрэх буюу VM escape хийх боломжийг олгож болзошгүй аж. Үүнээс урьдчилан сэргийлэхийн тулд 3D графикийн тохиргоог идэвхгүй болгохыг зөвлөж байна.\n\nМөн vCenter-ийн нөөц хуулбарын систем дэх тушаал шахах (command injection) CVE-2026-149555 сул тал нь хакеруудад дурын код ажиллуулах боломж олгохоор байжээ. Хэрэглэгчдэд яаралтай хамгийн сүүлийн үеийн патч суулгахыг сануулж байна.",
+ "published": "2026-12-18T05:18:19Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

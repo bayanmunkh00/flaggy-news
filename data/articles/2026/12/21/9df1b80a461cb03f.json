@@ -1,0 +1,19 @@
+{
+ "id": "9df1b80a461cb03f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "GitHub Security",
+ "source_label": "GitHub Security",
+ "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+ "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
+ "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+ "summary_en": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+ "lines": [],
+ "title_mn": "GitHub Copilot Fusion загвар сонголт болон шинэ боломжуудын талаар тайлбарлав",
+ "summary_mn": "GitHub Copilot Day үеэр GitHub Copilot Fusion хэрхэн модель сонгодог, орон нутгийн загварууд болон код хяналтын автоматжуулалтын талаар гол асуултуудад хариуллаа.",
+ "body_mn": "GitHub Copilot Day шууд дамжуулалтаар хөгжүүлэгчдийн хамгийн их сонирхсон 12 асуултад хариулж, GitHub Copilot Fusion-ийн ажиллах зарчмыг танилцууллаа. Энэхүү систем нь тухайн даалгаврын утга санааг боловсруулах, код үүсгэх, алдаа засах зэрэг хэрэгцээнд үндэслэн хамгийн оновчтой загварыг сонгож ажилладаг байна.\n\nCopilot Fusion нь хэрэглэгчийн багцын хүрээнд олон төрлийн үйлчилгээ үзүүлэгчдийн загваруудаас сонголт хийдэг бөгөөд нэмэлт төлбөргүйгээр ажилладаг аж. Мөн хөгжүүлэгчид MAI Code 1.1 Flash эсвэл Qwen3.8 Flash Next зэрэг орон нутгийн (local) загваруудыг туршилтын горимд холбож ашиглах боломжтой болжээ.\n\nҮүнээс гадна Adaptive review effort буюу кодыг автоматаар шалгах функцийг бүрэн нэвтрүүлсэн бөгөөд кодыг шалгах явцад түүний төвөгтэй байдал, эрсдэлийг тооцож шалгадаг байна. Энэ сарыг дуустал Copilot Fusion болон автомат хяналтын хэрэглээнд хөнгөлөлт үзүүлж байгаа аж.",
+ "published": "2026-12-17T23:34:10Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

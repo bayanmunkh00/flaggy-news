@@ -1,0 +1,19 @@
+{
+ "id": "c2b894121577beff",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+ "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+ "summary_en": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+ "lines": [],
+ "title_mn": "ServiceNow AI платформын эмзэг байдлыг ашиглан халдлага үйлдэж эхэлжээ",
+ "summary_mn": "ServiceNow компани AI платформдоо илэрсэн гурван алдааг засварласан бөгөөд үүний дунд зөвшөөрөлгүй хэрэглэгч дурын код ажиллуулах боломжтой CVSS 9.3 үнэлгээтэй ноцтой цоорхой багтжээ.",
+ "body_mn": "ServiceNow компани өөрийн хиймэл оюуны ServiceNow AI Platform шийдэлд илэрсэн гурван аюулгүй байдлын цоорхойг хаах засваруудыг гаргалаа. Эдгээрийн дотор системд нэвтрэх зөвшөөрөлгүй халдагч дурын код ажиллуулах боломж олгодог критикал түвшний алдаа багтсан байна.\n\nCVE-2026-138442 кодоор бүртгэгдсэн, CVSS үнэлгээ нь 9.3 гарсан энэхүү эмзэг байдал нь скриптийн хамгаалалтын орчин буюу sandbox-оос мултрах боломжийг олгодог аж. Хамгийн ноцтой нь ServiceNow энэхүү цоорхойг засварлахаас өмнө халдагчид бодит орчинд хязгаарлагдмал хүрээнд ашиглаж байсныг илрүүлжээ.\n\nКомпаниас өөрсдийн үүлэн дэд бүтцэд байрлах системүүдэд засварыг хэдийн оруулсан бөгөөд хувийн сервер дээрээ системээ ажиллуулдаг хэрэглэгчдэд яаралтай шинэчлэлт хийхийг анхааруулж байна. Хэдэн байгууллага халдлагад өртсөн нь одоогоор тодорхойгүй байна.",
+ "published": "2026-12-18T05:21:43Z",
+ "added": "2026-12-21T04:00:50Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
