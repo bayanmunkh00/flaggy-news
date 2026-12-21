@@ -1,0 +1,19 @@
+{
+ "id": "e164c92de51000c3",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+ "title": "1Password links November security breach to fake job interview",
+ "summary_en": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+ "lines": [],
+ "title_mn": "1Password компанийн өгөгдлийн зөрчил хуурамч ажлын ярилцлагаас үүдэлтэй болохыг тогтоожээ",
+ "summary_mn": "1Password компани арван нэгдүгээр сард гарсан мэдээллийн алдагдлыг хөгжүүлэгч рүү нь хуурамч ажлын ярилцлагаар дамжуулан хортой програм халдварлуулснаас үүдэлтэй гэж мэдэгдлээ.",
+ "body_mn": "1Password компани арван нэгдүгээр сард хэрэглэгчийн мэдээлэл алдагдсан хэргийн шалтгааныг албан ёсоор тайлбарлалаа. Халдагчид тус компанийн хөгжүүлэгчийг хуурамч ажлын ярилцлагаар хуурч, хувийн компьютер дээр нь хортой код суулгасан байна.\n\nШалгалтын үр дүнгээр халдагчид хөгжүүлэгчийн хувийн төхөөрөмж дээрх SSH холболтыг ашиглан Linux төхөөрөмж рүү нь нэвтэрч, дотоод GitHub бүртгэл болон CI/CD нууц мэдээллийг хулгайлсан нь тогтоогджээ. Үүний улмаас тэд дотоод системд хортой код байршуулж, зарим хэрэглэгчийн мэдээллийг татаж авсан байна.\n\nГэсэн хэдий ч энэхүү халдлагын үеэр хэрэглэгчдийн шифрлэгдсэн нууц үгийн сан буюу vault мэдээлэл алдагдaагүй бөгөөд 1Password компанийн тэглэгдсэн архитектурын ачаар хэрэглэгчид бүрэн хамгаалагдсан хэвээр байгаа аж. Компани холбогдох бүх дотоод эрх болон нууц үгсийг шинэчилсэн байна.",
+ "published": "2026-12-18T08:13:51Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

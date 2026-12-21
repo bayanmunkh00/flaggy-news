@@ -1,0 +1,19 @@
+{
+ "id": "326cd04efab4a85d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+ "image": "https://image.theregister.com/249585.jpg?imageId=249585&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+ "summary_en": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+ "lines": [],
+ "title_mn": "APCOA зогсоолын үйлчилгээ үзүүлэгч компани кибер халдлагад өртөж, хэрэглэгчдийн мэдээлэл алдагджээ",
+ "summary_mn": "Бритиш Паркинг компани болох APCOA UK технологийн нийлүүлэгч Mobile Worker Plus-т халдлага гарсантай холбоотойгоор зарим хэрэглэгчийн хувийн мэдээлэл алдагдсаныг анхааруулав. Алдагдсан мэдээлэлд нэр, хаяг, тээврийн хэрэгслийн дугаар болон гүйлгээний түүх багтсан байна.",
+ "body_mn": "Европын томоохон зогсоолын оператор APCOA UK компани Mobile Worker Plus Limited технологи нийлүүлэгчид гарсан кибер халдлагын улмаас хөгжлийн бэрхшээлтэй иргэдийн хөнгөлөлттэй зогсоолын (Blue Badge) портал дахь зарим мэдээлэл алдагдсаныг мэдэгдлээ. Тус халдлагад өртсөн хэрэглэгчдийн нэр, цахим шуудан, гэр болон албан газрын хаяг, утасны дугаар, тээврийн хэрэгслийн бүртгэлийн дугаар, гүйлгээний түүх зэрэг мэдээлэл алдагдсан байна.\n\nКомпанийн зүгээс хэрэглэгчдийн банкны карт, төлбөр тооцоо болон нууц үгийн мэдээлэл ямар нэгэн байдлаар алдагдаагүй болохыг онцлон баталжээ. Мөн системд нэвтэрсэн даруйдаа эрсдэлээс урьдчилан сэргийлэх арга хэмжээ авч, аюулгүй байдлын мэргэжилтнүүдтэй хамтран ажиллаж эхэлсэн бөгөөд холбогдох Мэдээллийн комиссарын газарт хандсан байна.",
+ "published": "2026-12-18T09:30:00Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

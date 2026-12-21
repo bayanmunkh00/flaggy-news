@@ -1,0 +1,19 @@
+{
+ "id": "6de28be43527e043",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.3",
+ "image": "https://opengraph.githubassets.com/daf16844ea2b0a5b2fda1f8f6fe5d883e4811379dd7d0d49601d797218dc0f16/nestjs/nest/releases/tag/v12.7.3",
+ "title": "nest v12.7.3",
+ "summary_en": "v12.7.3 (2026-12-18) Notable changes Regression fixes @nestjs/platform-fastify : a setHeaders callback of useStaticAssets() that returns the reply, such as (reply) => reply.header('Cache-Control', 'no-cache') , no longer ends the process on the first static file it serves. Since 12.7.1, the reply was taken for the promise of an async callback – #18957 gRPC: an interceptor's complete callback runs again for a unary call whose handler returns a value, a promise, or a stream that completes right after its value, so a metrics interceptor counts successful calls again. In 12.7.0 the call was…",
+ "lines": [],
+ "title_mn": "NestJS фреймворкийн v12.7.3 хувилбар гарлаа",
+ "summary_mn": "NestJS фреймворкийн v12.7.3 шинэ хувилбар гарч, platform-fastify болон gRPC микросервистэй холбоотой зарим алдаануудыг засварлажээ.",
+ "body_mn": "NestJS баг Backend хөгжүүлэгчдэд зориулсан v12.7.3 хувилбарыг албан ёсоор гаргалаа. Энэхүү шинэ хувилбарт голчлон regression буюу өмнөх хувилбаруудад гарсан алдаануудыг засварлаж, шинэ боломжуудыг нэмсэн байна.\n\nТухайлбал, @nestjs/platform-fastify дахь useStaticAssets() функцийн setHeaders callback-тай холбоотой алдааг засч, урсгалыг гацаахгүй байхаар өөрчилжээ. Мөн gRPC unary дуудлагын амжилттай байдлыг хэмжих метрик интерцепторын ажиллагааг сайжруулсан байна.\n\nҮүнээс гадна TestingModule доторх createNestApplication() функц нь адаптераас үндэслэн аппликейшний төрлийг автоматаар тодорхойлох боломжтой болсон нь хөгжүүлэгчдэд илүү хялбар болжээ. Дэлгэрэнгүй өөрчлөлтийг албан ёсны эх сурвалжаас харах боломжтой.",
+ "published": "2026-12-18T08:17:05Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

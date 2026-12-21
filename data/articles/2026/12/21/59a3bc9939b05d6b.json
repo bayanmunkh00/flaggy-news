@@ -1,0 +1,19 @@
+{
+ "id": "59a3bc9939b05d6b",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/introducing-gpt-live-1-2",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+ "title": "Introducing GPT-Live-1.2 with full-duplex video",
+ "summary_en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+ "lines": [],
+ "title_mn": "OpenAI компани бүтэн дуплекс видео дэмждэг GPT-Live-1.2 загварыг танилцууллаа",
+ "summary_mn": "OpenAI компани сонсох, ярих, харах үйлдлийг нэгэн зэрэг хийх чадвартай GPT-Live-1.2 дуу хоолой болон видео загвараа албан ёсоор танилцууллаа.",
+ "body_mn": "OpenAI компани хэрэглэгчидтэй нэгэн зэрэг сонсож, ярьж, харилцан харж харилцах чадвартай шинэ үеийн GPT-Live-1.2 загвараа танилцууллаа. Энэхүү загвар нь бүтэн дуплекс видео болон дуу хоолойн технологийн дэвшилтэт архитектороор бүтээгджээ.\n\nШинэ загвар нь гар утасны камер болон дэлгэц хуваалцах функцээр дамжуулан орчин тойрныг бодит цаг хугацаанд харж, зөвлөгөө өгөх, гадаад хэл рүү орчуулах зэрэг өргөн боломжтой юм. Тухайлбал, тавилга угсрах эсвэл баримт бөглөх явцад шууд туслах чадвартай бөгөөд Plus, Pro, Enterprise зэрэг хэрэглэгчдэд үндсэн горим болж орж байна.\n\nМөн хөгжүүлэгчид API ашиглан уг шинэ загварыг өөрийн бүтээгдэхүүнд нэгтгэх боломжтой бөгөөд дэлхийн олон хэл дээр шинээр нэмэгдсэн хоолойн сонголтуудыг санал болгож байна. Энэ нь хиймэл оюун ухаантай харилцах харилцааг илүү байгалийн бөгөөд амьд болгож байгаа юм.",
+ "published": "2026-12-18T08:00:00Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

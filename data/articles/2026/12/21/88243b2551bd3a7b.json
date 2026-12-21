@@ -1,0 +1,19 @@
+{
+ "id": "88243b2551bd3a7b",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/how-we-built-intelligent-ui",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+ "title": "How we built Intelligent UI in ChatGPT",
+ "summary_en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+ "lines": [],
+ "title_mn": "ChatGPT-д интерактив хэрэглэгчийн интерфейс бүхий Intelligent UI системийг нэвтрүүлжээ",
+ "summary_mn": "OpenAI компани ChatGPT системд хэрэглэгчдийн асуултад шууд тохирсон хэрэглэгчийн интерфейсээр хариулах боломжийг олгох Intelligent UI функцийг танилцууллаа.",
+ "body_mn": "OpenAI компани ChatGPT-д хэрэглэгчдийн асуулт, даалгаварт тохирсон хэрэглэгчийн интерфейсээр шууд хариулах боломжтой Intelligent UI системийг бүтээжээ. Анхдагч байдлаар текст болон Markdown ашигладаг байсан нь зарим нарийн төвөгтэй мэдээллийг ойлгоход хязгаарлагдмал байсан юм.\n\nЭнэхүү шинэ систем нь ChatGPT-д диаграмм зурах, интерактив хэрэгсэл бүтээх зэргээр илүү уян хатан, дүрслэл сайтай хариу өгөх боломжийг олгож байна. Үүнийг дэмжихийн тулд компани сервер талын хөрвүүлэгч, үйлчлүүлэгчийн талын рантайм болон платформын уугуул дүрслэгчдийг шинээр хөгжүүлжээ.\n\nӨмнө нь Markdown болон шууд HTML ашиглах оролдлого хийж байсан ч тэдгээр нь мобил төхөөрөмж дээр удаан ажиллах болон санах ойн асуудал үүсгэдэг байв. Шинэ Intelligent UI нь эдгээр хязгаарлалтыг даван туулж, ChatGPT-ийн хариу өгөх системийн хамгийн том шинэчлэлтүүдийн нэг болж байна.",
+ "published": "2026-12-18T08:00:00Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

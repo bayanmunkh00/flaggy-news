@@ -1,0 +1,19 @@
+{
+ "id": "a7f4d78e53b2dc5d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+ "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+ "lines": [],
+ "title_mn": "CISA байгууллага PingAM, Barracuda, Drupal зэрэг 21 эмзэг байдлыг анхааруулгад нэмжээ",
+ "summary_mn": "АНУ-ын CISA байгууллага бодит халдлагад өртөж буй Ping Identity, Barracuda ESG болон Drupal системийн критик эмзэг байдлуудыг KEV жагсаалтад орууллаа.",
+ "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг буюу CISA нь Ping Identity PingAM, Barracuda Email Security Gateway (ESG), Drupal Core зэрэг программ хангамжуудад илэрсэн гурван шинэ эмзэг байдлыг Идэвхтэй ашиглагдсан эмзэг байдлуудын (KEV) каталогт нэмж орууллаа.\n\nҮүнд PingAM систем дэх эрх зөрчих боломжтой CVE-2026-133146, Barracuda ESG төхөөрөмж дэх команд оруулах CVE-2026-151754 болон Drupal JSON:API модулийн мэдээлэл илрэх аюултай CVE-2026-154269 зэрэг критик эмзэг байдлууд багтаж байна. Э одоогоор зарим халдагчид эдгээр цоорхойг ашиглан систем рүү нэвтэрч, рут эрх олж авсан тохиолдлууд бүртгэгджээ.\n\nХолбогдох байгууллага болон төрийн албан хаагчид эдгээр аюул заналаас сэргийлж холбогдох засваруудыг яаралтай хийхийг сануулж байна. Эдгээр эмзэг байдлууд нь кибер аюулгүй байдлын өндөр эрсдэлийг дагуулж байна.",
+ "published": "2026-12-18T08:56:08Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

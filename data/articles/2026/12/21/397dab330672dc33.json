@@ -1,0 +1,19 @@
+{
+ "id": "397dab330672dc33",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
+ "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+ "summary_en": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+ "lines": [],
+ "title_mn": "SonicWall компани SMA1000 төхөөрөмжүүдийн критик эмзэг байдлын талаар анхаарууллаа",
+ "summary_mn": "SonicWall компани SMA 1000 цуврал төхөөрөмжүүдийн удирдлагын хэсэгт илэрсэн нэвтрэлт тойрох критик эмзэг байдлыг идэвхтэй ашиглаж болзошгүйг анхаарууллаа.",
+ "body_mn": "SonicWall компани өөрийн SMA 1000 цувралын төхөөрөмжүүдэд (6210, 7210, 8200v) илэрсэн шинэ критик эмзэг байдлыг халдагчид зорилтот байдлаар шалгаж эхэлснийг мэдэгдлээ. CVE-2026-152654 гэж тэмдэглэгдсэн уг алдаа нь менежментийн REST API дээр байрладаг бөгөөд эрхгүй этгээд алсаас хандах боломжийг олгож болзошгүй юм.\n\nКомпани хэрэглэгчдийг шаардлагатай программ хангамжийн шинэчлэлтийг яаралтай хийхийг зөвлөж байгаа ба хэрэв шууд шинэчлэх боломжгүй бол удирдлагын интерфейс болон SSH хандалтыг хязгаарлах арга хэмжээ авахыг анхааруулжээ. Халдагчид VPN болон дотоод сүлжээнд нэвтрэх энэ төрлийн шлюз төхөөрөмжүүдийг байнга сонирхдог байна.\n\nАНУ-ын CISA болон бусад кибер аюулгүй байдлын байгууллагууд SonicWall төхөөрөмжүүдэд гарч буй эмзэг байдлуудыг ransomware буюу барьцаалагч програмын бүлэглэлүүд түгээмэл ашигладаг болохыг өмнө нь олон удаа сануулж байсан юм.",
+ "published": "2026-12-18T09:16:32Z",
+ "added": "2026-12-21T07:49:03Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
