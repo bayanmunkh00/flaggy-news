@@ -1,0 +1,19 @@
+{
+ "id": "49328d6245d77d84",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "openai/openai-python",
+ "source_label": "openai/openai-python",
+ "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+ "image": "https://opengraph.githubassets.com/467572c43f96f0ea0fa62ca35a803301a8c9f30e22f6f644500e7eb51a72f99f/openai/openai-python/releases/tag/v3.74.0",
+ "title": "openai-python v3.74.0",
+ "summary_en": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) ( a271f60 )",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-18T17:09:18Z",
+ "added": "2026-12-21T16:00:55Z",
+ "ai": "",
+ "score": null
+}

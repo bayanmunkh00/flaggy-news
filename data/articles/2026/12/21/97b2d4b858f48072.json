@@ -1,0 +1,19 @@
+{
+ "id": "97b2d4b858f48072",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+ "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png",
+ "title": "Gemini Helium in GitHub Copilot",
+ "summary_en": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-18T18:58:43Z",
+ "added": "2026-12-21T16:00:55Z",
+ "ai": "",
+ "score": null
+}

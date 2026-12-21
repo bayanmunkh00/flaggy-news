@@ -1,0 +1,19 @@
+{
+ "id": "534a0c47b29588de",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg",
+ "title": "Side-channel attack could leak 1Password vault data to any site",
+ "summary_en": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-18T19:54:51Z",
+ "added": "2026-12-21T16:00:55Z",
+ "ai": "",
+ "score": null
+}
