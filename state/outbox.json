@@ -1115,5 +1115,40 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b1ea30c891da6dff",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879204",
+   "image": "",
+   "title": "Arsenal 3–2 Manchester United",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Christos Tzolis 7' [Arsenal], Piero Hincapié 32' [Arsenal], Bruno Fernandes 45'+4' (pen) [Manchester United], Kai Havertz 49' [Arsenal], Bruno Fernandes 52' [Manchester United]",
+    "",
+    "Stats (home – away)",
+    "Possession: 49% – 51%",
+    "Shots (on target): 11 (6) – 16 (6)",
+    "Corners: 4 – 6",
+    "Passes: 401/481 – 423/503",
+    "Fouls: 11 – 12",
+    "Yellow cards: 2 – 4 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-20T16:30:00Z",
+   "added": "2026-12-22T20:47:44Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/22/b1ea30c891da6dff.png"
+  }
  }
 ]
