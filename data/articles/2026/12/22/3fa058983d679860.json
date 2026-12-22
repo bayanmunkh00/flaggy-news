@@ -1,0 +1,19 @@
+{
+ "id": "3fa058983d679860",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "NDTV",
+ "url": "https://www.ndtv.com/feature/elon-musks-xai-fired-engineer-after-he-raised-concerns-about-grok-lawsuit-claims-12490703",
+ "image": "",
+ "title": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims",
+ "summary_en": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims NDTV",
+ "lines": [],
+ "title_mn": "Elon Musk-ийн xAI инженер Grok-ийн талаар санаа зовнилоо илэрхийлсний улмаас халагджээ",
+ "summary_mn": "Elon Musk-ийн xAI компани Grok загвартай холбоотой аюулгүй байдлын асуудлыг хөндсөн инженерийг ажлаас нь халсан гэх шүүхэд мэдүүлэг гаргажээ.",
+ "body_mn": "Elon Musk-ийн үүсгэн байгуулсан xAI компани Grok хиймэл оюун ухааны загвартай холбоотойгоор аюулгүй байдлын болон эрсдэлийн талаар санаа зовнилоо илэрхийлсэн инженерийг ажлаас нь халсан гэж шүүхэд гаргасан нэхэмжлэлд дурджээ.\n\nЭнэхүү хэрэг нь хиймэл оюун ухааны салбарт ажиллагсдын аюулгүй байдлын сануулга болон компаниудын дотоод бодлогын зөрчилдөөнийг харуулсан томоохон дуулиан болоод байна.",
+ "published": "2026-12-20T12:52:34Z",
+ "added": "2026-12-22T14:55:29Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0169fdad54362301",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Euronews.com",
+ "url": "https://www.euronews.com/2026/12/20/local-ai-based-on-alibabas-qwen-simulates-2026-christmas-lottery-draw",
+ "image": "",
+ "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
+ "summary_en": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw Euronews.com",
+ "lines": [],
+ "title_mn": "Alibaba-гийн Qwen загварт суурилсан хиймэл оюун сугалааны сугалааг дуурайв",
+ "summary_mn": "Alibaba-гийн Qwen хиймэл оюун ухаанд суурилсан орон нутгийн загвар 2026 оны Зул сарын сугалааны сугалааны үйл явцыг дуурайлган гүйцэтгэжээ.",
+ "body_mn": "Alibaba компани боловсруулсан Qwen загварт суурилсан хиймэл оюун ухаан нь 2026 оны Зул сарын сугалааны сугалааны үйл явцыг амжилттай дуурайлган туршсан байна. Энэхүү туршилт нь хиймэл оюун ухааны бодит амьдрал дээрх үйл явц болон тооцооллыг хэрхэн гүйцэтгэх чадвартайг харуулсан сонирхолтой жишээ болжээ.\n\nЭнэхүү технологийн хэрэглээ нь хиймэл оюун ухааныг олон төрлийн үйл ажиллагаанд ашиглах боломжийг нэмэгдүүлж байна.",
+ "published": "2026-12-20T11:11:32Z",
+ "added": "2026-12-22T14:55:29Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

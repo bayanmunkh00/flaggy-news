@@ -1,0 +1,32 @@
+{
+ "id": "66a60d0477036678",
+ "section": "football",
+ "subtopic": "premier-league",
+ "source": "ESPN Premier League",
+ "source_label": "ESPN",
+ "url": "https://www.espn.com/soccer/match/_/gameId/401879198",
+ "image": "",
+ "title": "Nottingham Forest 2–1 Everton",
+ "summary_en": "Premier League · FT",
+ "lines": [
+  "Premier League · FT",
+  "",
+  "Goals: Dan Ndoye 42' [Nottingham Forest], Liam Delap 60' [Nottingham Forest], Harrison Armstrong 75' [Everton]",
+  "",
+  "Stats (home – away)",
+  "Possession: 47% – 53%",
+  "Shots (on target): 18 (5) – 8 (3)",
+  "Corners: 4 – 3",
+  "Passes: 335/412 – 391/465",
+  "Fouls: 15 – 12",
+  "Yellow cards: 2 – 3 · Red: 0 – 0"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-20T14:00:00Z",
+ "added": "2026-12-22T14:55:29Z",
+ "ai": "",
+ "score": null,
+ "card": "articles/2026/12/22/66a60d0477036678.png"
+}

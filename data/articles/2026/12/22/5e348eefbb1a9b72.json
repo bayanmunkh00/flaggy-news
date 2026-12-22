@@ -1,0 +1,19 @@
+{
+ "id": "5e348eefbb1a9b72",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1540/1*rP8LqFLkJCf_xw8GurjEig.png",
+ "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
+ "summary_en": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human. Continue reading on InfoSec Write-ups »",
+ "lines": [],
+ "title_mn": "Xalgorix: Алдааг тайлагнахаасаа өмнө батлах ёстой хиймэл оюун ухааны пентестер",
+ "summary_mn": "Нээлттэй эх сурвалж бүхий Xalgorix хөдөлгүүр нь аюулгүй байдлын сул талыг тайлагнахаасаа өмнө бодитоор туршиж баталгаажуулдаг онцлогтой.",
+ "body_mn": "Xalgorix бол сул тал буюу алдааг олж илрүүлснийхээ дараа түүнийгээ шууд тайлагнахаас өмнө бодитоор туршиж баталгаажуулдаг хиймэл оюун ухаанд суурилсан пентестийн хэрэгсэл юм. Энэхүү нээлттэй эх сурвалжтай хөдөлгүүрийн ажиллах зарчим болон тайлан гаргах хэлбэр нь мэдээллийн аюулгүй байдлын шинжээчдийн анхаарлыг татаж байна.\n\nХэрэгсэл нь хөгжүүлэгчид болон аюулгүй байдлын мэргэжилтнүүдэд системийн сул талыг илүү нарийвчлалтай шалгахад туслах зорилготой боловч хүн-операторын оролцоо шаардлагатай хэвээр байгаа аж.",
+ "published": "2026-12-20T14:40:42Z",
+ "added": "2026-12-22T14:55:29Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

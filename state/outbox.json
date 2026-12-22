@@ -856,5 +856,198 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0169fdad54362301",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Euronews.com",
+   "url": "https://www.euronews.com/2026/12/20/local-ai-based-on-alibabas-qwen-simulates-2026-christmas-lottery-draw",
+   "image": "",
+   "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
+   "summary_en": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw Euronews.com",
+   "lines": [],
+   "title_mn": "Alibaba-гийн Qwen загварт суурилсан хиймэл оюун сугалааны сугалааг дуурайв",
+   "summary_mn": "Alibaba-гийн Qwen хиймэл оюун ухаанд суурилсан орон нутгийн загвар 2026 оны Зул сарын сугалааны сугалааны үйл явцыг дуурайлган гүйцэтгэжээ.",
+   "body_mn": "Alibaba компани боловсруулсан Qwen загварт суурилсан хиймэл оюун ухаан нь 2026 оны Зул сарын сугалааны сугалааны үйл явцыг амжилттай дуурайлган туршсан байна. Энэхүү туршилт нь хиймэл оюун ухааны бодит амьдрал дээрх үйл явц болон тооцооллыг хэрхэн гүйцэтгэх чадвартайг харуулсан сонирхолтой жишээ болжээ.\n\nЭнэхүү технологийн хэрэглээ нь хиймэл оюун ухааныг олон төрлийн үйл ажиллагаанд ашиглах боломжийг нэмэгдүүлж байна.",
+   "published": "2026-12-20T11:11:32Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "77272d8c2ef7508c",
+   "section": "cs2",
+   "subtopic": "cs2",
+   "source": "CS2 BC.Game",
+   "source_label": "Skin.Club Community",
+   "url": "https://community.skin.club/en/news/bc-game-win-zowie-extremesland-asia-open-2026",
+   "image": "https://community.skin.club/wp-content/uploads/2026/12/86DgrzgC5IxnhOiQebNFJR.jpg",
+   "title": "BC.Game Win ZOWIE eXTREMESLAND Asia Open 2026",
+   "summary_en": "BC.Game Win ZOWIE eXTREMESLAND Asia Open 2026 Skin.Club Community",
+   "lines": [],
+   "title_mn": "BC.Game баг ZOWIE eXTREMESLAND Asia Open 2026 тэмцээнд түрүүлэв",
+   "summary_mn": "BC.Game баг финалын шатанд TYLOO багийг 2-0 харьцаагаар хожиж, ZOWIE eXTREMESLAND Asia Open 2026 тэмцээний аварга боллоо.",
+   "body_mn": "BC.Game баг ZOWIE eXTREMESLAND Asia Open 2026 тэмцээний аваргын төлөөх тоглолтод TYLOO багийг 2-0 харьцаагаар итгэл төгс хожиж, 70,000 ам.долларын шагналын эзэд болжээ. Энэхүү ялалт нь тэдэнд Singapore Major тэмцээний бүтэлгүйтлийн дараа улирлыг өндөр амжилттай дуусгах боломжийг олгосон байна.\n\nТоглолтын турш Oleksandr “s1mple” Kostyliev болон Ayush “mzinho” Batbold нарын тоглогчид онцгой сайн тоглолт үзүүлж, багийнхаа ялалтад гол хувь нэмэр оруулсан байна. Ялангуяа s1mple 1.53 үнэлгээтэйгээр тэмцээнийг өндөрлүүлсэн нь багийн амжилтад шууд нөлөөлжээ.\n\nЭнэхүү түрүү нь BC.Game багийн 2027 оны улирлын хуваарьт эерэгээр нөлөөлж, IEM Krakow болон IEM USA зэрэг томоохон тэмцээнүүдэд оролцох магадлалыг нь мэдэгдэхүйц өсгөсөн байна. Мөн баг дэлхийн чансаанд 36 дугаар байр руу дэвшиж чаджээ.",
+   "published": "2026-12-20T12:40:26Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3fa058983d679860",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "NDTV",
+   "url": "https://www.ndtv.com/feature/elon-musks-xai-fired-engineer-after-he-raised-concerns-about-grok-lawsuit-claims-12490703",
+   "image": "",
+   "title": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims",
+   "summary_en": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims NDTV",
+   "lines": [],
+   "title_mn": "Elon Musk-ийн xAI инженер Grok-ийн талаар санаа зовнилоо илэрхийлсний улмаас халагджээ",
+   "summary_mn": "Elon Musk-ийн xAI компани Grok загвартай холбоотой аюулгүй байдлын асуудлыг хөндсөн инженерийг ажлаас нь халсан гэх шүүхэд мэдүүлэг гаргажээ.",
+   "body_mn": "Elon Musk-ийн үүсгэн байгуулсан xAI компани Grok хиймэл оюун ухааны загвартай холбоотойгоор аюулгүй байдлын болон эрсдэлийн талаар санаа зовнилоо илэрхийлсэн инженерийг ажлаас нь халсан гэж шүүхэд гаргасан нэхэмжлэлд дурджээ.\n\nЭнэхүү хэрэг нь хиймэл оюун ухааны салбарт ажиллагсдын аюулгүй байдлын сануулга болон компаниудын дотоод бодлогын зөрчилдөөнийг харуулсан томоохон дуулиан болоод байна.",
+   "published": "2026-12-20T12:52:34Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6f61b0ba030d0b71",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878739",
+   "image": "",
+   "title": "Brighton & Hove Albion 4–0 Ipswich Town",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Diego Gómez 36' [Brighton & Hove Albion], Diego Gómez 59' [Brighton & Hove Albion], Pascal Gross 68' [Brighton & Hove Albion], Yankuba Minteh 82' [Brighton & Hove Albion]",
+    "",
+    "Stats (home – away)",
+    "Possession: 66% – 34%",
+    "Shots (on target): 26 (9) – 6 (4)",
+    "Corners: 12 – 1",
+    "Passes: 517/612 – 239/326",
+    "Fouls: 4 – 6",
+    "Yellow cards: 1 – 2 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-20T14:00:00Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/22/6f61b0ba030d0b71.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "66a60d0477036678",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879198",
+   "image": "",
+   "title": "Nottingham Forest 2–1 Everton",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Dan Ndoye 42' [Nottingham Forest], Liam Delap 60' [Nottingham Forest], Harrison Armstrong 75' [Everton]",
+    "",
+    "Stats (home – away)",
+    "Possession: 47% – 53%",
+    "Shots (on target): 18 (5) – 8 (3)",
+    "Corners: 4 – 3",
+    "Passes: 335/412 – 391/465",
+    "Fouls: 15 – 12",
+    "Yellow cards: 2 – 3 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-20T14:00:00Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/22/66a60d0477036678.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "31860762763852c4",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878738",
+   "image": "",
+   "title": "Sunderland 2–2 Crystal Palace",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Darío Osorio 18' [Crystal Palace], Darío Osorio 45'+3' [Crystal Palace], Nordi Mukiele 54' [Sunderland], Kevin Danso 90'+5' [Sunderland]",
+    "",
+    "Stats (home – away)",
+    "Possession: 53% – 47%",
+    "Shots (on target): 16 (5) – 7 (4)",
+    "Corners: 7 – 2",
+    "Passes: 315/407 – 303/375",
+    "Fouls: 14 – 14",
+    "Yellow cards: 2 – 2 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-20T14:00:00Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/22/31860762763852c4.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5e348eefbb1a9b72",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1540/1*rP8LqFLkJCf_xw8GurjEig.png",
+   "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
+   "summary_en": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human. Continue reading on InfoSec Write-ups »",
+   "lines": [],
+   "title_mn": "Xalgorix: Алдааг тайлагнахаасаа өмнө батлах ёстой хиймэл оюун ухааны пентестер",
+   "summary_mn": "Нээлттэй эх сурвалж бүхий Xalgorix хөдөлгүүр нь аюулгүй байдлын сул талыг тайлагнахаасаа өмнө бодитоор туршиж баталгаажуулдаг онцлогтой.",
+   "body_mn": "Xalgorix бол сул тал буюу алдааг олж илрүүлснийхээ дараа түүнийгээ шууд тайлагнахаас өмнө бодитоор туршиж баталгаажуулдаг хиймэл оюун ухаанд суурилсан пентестийн хэрэгсэл юм. Энэхүү нээлттэй эх сурвалжтай хөдөлгүүрийн ажиллах зарчим болон тайлан гаргах хэлбэр нь мэдээллийн аюулгүй байдлын шинжээчдийн анхаарлыг татаж байна.\n\nХэрэгсэл нь хөгжүүлэгчид болон аюулгүй байдлын мэргэжилтнүүдэд системийн сул талыг илүү нарийвчлалтай шалгахад туслах зорилготой боловч хүн-операторын оролцоо шаардлагатай хэвээр байгаа аж.",
+   "published": "2026-12-20T14:40:42Z",
+   "added": "2026-12-22T14:55:29Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]
