@@ -1,0 +1,19 @@
+{
+ "id": "2c4a2efff81f7fc9",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Axios",
+ "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+ "image": "",
+ "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+ "summary_en": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself Axios",
+ "lines": [],
+ "title_mn": "Антропикийн шүүмжлэгчид дараагийн хиймэл оюун ухааны ололтоо нуухыг оролдож байна гэлээ",
+ "summary_mn": "Шүүмжлэгчид Anthropic компани хиймэл оюун ухааны сал дараагийн дэвшлийг өөрсөддөө үлдээхийг хичээж байна хэмээн үзэж байна.",
+ "body_mn": "Anthropic компани хиймэл оюун ухааны зах зээлд өөрийн байр сууриа чангатгахын зэрэгцээ дараагийн томоохон технологийн ололт амжилтаа бусдаас нуухыг оролдож байна гэсэн шүүмжлэлүүд гарах болжээ.\n\nЭнэхүү нөхцөл байдал нь AI салбарын өрсөлдөөн улам ширүүсч байгааг харуулж байгаа бөгөөд том компаниуд судалгааны үр дүнгээ хэрхэн хуваалцах талаар маргаан дагуулж байна.",
+ "published": "2026-12-20T15:42:39Z",
+ "added": "2026-12-22T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

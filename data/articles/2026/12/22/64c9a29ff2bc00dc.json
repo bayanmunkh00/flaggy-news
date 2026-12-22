@@ -1,0 +1,19 @@
+{
+ "id": "64c9a29ff2bc00dc",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
+ "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+ "summary_en": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+ "lines": [],
+ "title_mn": "АНУ-ын эрчим хүчний дэд бүтцэд халдсан хקרт 100 сарын ял авлаа",
+ "summary_mn": "Америкийн эрчим хүчний дэд бүтцэд кибер халдлага үйлдэхэд оролцсон Оросын хакерт холбогдох шүүхээс 100 сарын хорих ял оноолоо. Тэрээр үйлдвэрлэлийн системүүдийг гэмтээхэд оролцсон байна.",
+ "body_mn": "Америкийн эрчим хүчний дэд бүтэц, тэр дундаа нефть, хийн байгууламжуудын системд кибер халдлага үйлдэхээр ажиллаж байсан Артем Владимирович Ревенскийд холбогдох шүүх хурал болж, түүнийг 100 сараар хорих ялаар шийтгэжээ.\n\nМөрдөн байцаалтын явцад тэрээр Оросын засгийн газрын дэмжлэгтэй Sector16 гэх хакерын бүлэглэлтэй хамтран АНУ болон Европын орнуудын үйлдвэрлэлийн хяналт удирдлага, мэдээлэл цуглуулах (SCADA) систем рүү халдахаар төлөвлөж байсныг тогтоосон байна. Тэд зорилтот байгууламжуудад гал гарах, дэлбэрэлт болох зэрэг ноцтой хохирол учруулахыг завджээ.\n\nМөн тэрээр хулгайлагдсан эрх ашиглан зочид буудлын захиалгын системд хандаж, залилан хийх үйл ажиллагаанд оролцсон болох нь тогтоогдсон юм. Ревенский 2025 оны 11 дүгээр сараас хойш саатуулагдсан бөгөөд утсаар залилах болон компьютер гэмтээх хэргүүдээр ял сонслоо.",
+ "published": "2026-12-20T15:26:44Z",
+ "added": "2026-12-22T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

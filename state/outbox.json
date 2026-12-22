@@ -1049,5 +1049,71 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "64c9a29ff2bc00dc",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "summary_en": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "lines": [],
+   "title_mn": "АНУ-ын эрчим хүчний дэд бүтцэд халдсан хקרт 100 сарын ял авлаа",
+   "summary_mn": "Америкийн эрчим хүчний дэд бүтцэд кибер халдлага үйлдэхэд оролцсон Оросын хакерт холбогдох шүүхээс 100 сарын хорих ял оноолоо. Тэрээр үйлдвэрлэлийн системүүдийг гэмтээхэд оролцсон байна.",
+   "body_mn": "Америкийн эрчим хүчний дэд бүтэц, тэр дундаа нефть, хийн байгууламжуудын системд кибер халдлага үйлдэхээр ажиллаж байсан Артем Владимирович Ревенскийд холбогдох шүүх хурал болж, түүнийг 100 сараар хорих ялаар шийтгэжээ.\n\nМөрдөн байцаалтын явцад тэрээр Оросын засгийн газрын дэмжлэгтэй Sector16 гэх хакерын бүлэглэлтэй хамтран АНУ болон Европын орнуудын үйлдвэрлэлийн хяналт удирдлага, мэдээлэл цуглуулах (SCADA) систем рүү халдахаар төлөвлөж байсныг тогтоосон байна. Тэд зорилтот байгууламжуудад гал гарах, дэлбэрэлт болох зэрэг ноцтой хохирол учруулахыг завджээ.\n\nМөн тэрээр хулгайлагдсан эрх ашиглан зочид буудлын захиалгын системд хандаж, залилан хийх үйл ажиллагаанд оролцсон болох нь тогтоогдсон юм. Ревенский 2025 оны 11 дүгээр сараас хойш саатуулагдсан бөгөөд утсаар залилах болон компьютер гэмтээх хэргүүдээр ял сонслоо.",
+   "published": "2026-12-20T15:26:44Z",
+   "added": "2026-12-22T16:00:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2c4a2efff81f7fc9",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+   "image": "",
+   "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+   "summary_en": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself Axios",
+   "lines": [],
+   "title_mn": "Антропикийн шүүмжлэгчид дараагийн хиймэл оюун ухааны ололтоо нуухыг оролдож байна гэлээ",
+   "summary_mn": "Шүүмжлэгчид Anthropic компани хиймэл оюун ухааны сал дараагийн дэвшлийг өөрсөддөө үлдээхийг хичээж байна хэмээн үзэж байна.",
+   "body_mn": "Anthropic компани хиймэл оюун ухааны зах зээлд өөрийн байр сууриа чангатгахын зэрэгцээ дараагийн томоохон технологийн ололт амжилтаа бусдаас нуухыг оролдож байна гэсэн шүүмжлэлүүд гарах болжээ.\n\nЭнэхүү нөхцөл байдал нь AI салбарын өрсөлдөөн улам ширүүсч байгааг харуулж байгаа бөгөөд том компаниуд судалгааны үр дүнгээ хэрхэн хуваалцах талаар маргаан дагуулж байна.",
+   "published": "2026-12-20T15:42:39Z",
+   "added": "2026-12-22T16:00:51Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "be89a0a13bc5aca2",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "summary_en": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-20T16:10:00Z",
+   "added": "2026-12-22T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
