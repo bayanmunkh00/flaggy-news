@@ -1,0 +1,19 @@
+{
+ "id": "237f9ceaedca1265",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+ "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+ "summary_en": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+ "lines": [],
+ "title_mn": "Google Linux цөмийн критикал эмзэг байдлыг шалгах шинэ арга илрүүлэв",
+ "summary_mn": "Google Project Zero судлаач Jann Horn Linux цөмийн TCP кодыг дан холболтоор ашиглах боломжтойг лабораторийн туршилтаар харууллаа.",
+ "body_mn": "Linux цөмийн TCP код дахь чухал эмзэг байдлыг Multipath TCP ашиглахгүйгээр дан энгийн TCP холболтоор өдөөх боломжтойг Google Project Zero-ийн судлаач Jann Horn баталлаа. Энэ нь уг эмзэг байдлын эсрэг Multipath TCP-г унтраах төдийхнөөр хамгаалагдахгүй гэдгийг харуулж байна.\n\nCVE-2026-98432 кодоор бүртгэгдсэн энэхүү эмзэг байдал нь 4.4 хувилзраас эхлэн оршиж байсан бөгөөд CVSS үнэлгээгээр 9.8 оноо авсан ноцтой алдаа юм. Цөмийн засвар аравдугаар сараас хойш бэлэн байгаа хэдий ч олон системүүд хараахан шинэчлэгдээгүй байна.\n\nСудлаач туршилтын явцад цөмийн хугацааны цонхыг өргөжүүлж, IP сонголтуудыг буруу боловсруулах үед үүсдэг use-after-free алдааг илрүүлжээ. Мэргэжилтнүүд системээ хамгаалахын тулд албан ёсны засваруудыг цаг алдалгүй суулгахыг анхааруулсаар байна.",
+ "published": "2026-12-19T07:23:54Z",
+ "added": "2026-12-22T04:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

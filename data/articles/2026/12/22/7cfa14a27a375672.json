@@ -1,0 +1,19 @@
+{
+ "id": "7cfa14a27a375672",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Tesla North",
+ "url": "https://teslanorth.com/2026/12/19/grok-build-gemini-helium-pricing/",
+ "image": "https://cdn.teslanorth.com/wp-content/uploads/2026/12/grok-build-official-launch-1200x675.jpg",
+ "title": "Grok Build Adds Google’s Gemini Helium Coding Model",
+ "summary_en": "Grok Build Adds Google’s Gemini Helium Coding Model Tesla North",
+ "lines": [],
+ "title_mn": "Grok Build хөгжүүлэлтийн платформд Google-ийн Gemini Helium загвар нэмэгдэв",
+ "summary_mn": "xAI-ийн Grok Build код бичих хэрэгсэлд Google-ийн Gemini Helium загвар нэмэгдлээ. Хөгжүүлэгчид тус загварыг сая оролтын токен тутамд 1.50 ам.доллар, сая гаралтын токен тутамд 7.50 ам.долларын үнээр ашиглах боломжтой болов.",
+ "body_mn": "xAI-ийн код бичих платформ болох Grok Build-д Google-ийн Gemini Helium загварыг албан ёсоор нэмж орууллаа. Энэ нь олон давтамжтай хүсэлт шаарддаг програмчлалын даалгавруудыг гүйцэтгэхэд зориулагдсан хямд өртөгтэй сонголт болж байна.\n\nТус загварын үнэ Google-ийн үндсэн API-тай ижил буюу сая input токен тутамд 1.50 ам.доллар, сая output токен тутамд 7.50 ам.долларын үнэлгээтэй байна. Google Helium-ийг код засах, тест ажиллуулах зэрэг их хэмжээний код боловсруулах даалгавруудад зориулан бүтээсэн бөгөөд нэг сая хүртэлх токены контекст цонхыг дэмждэг аж.\n\nGoogle-ийн мэдээлснээр Helium нь Gemini Hydrogen-тэй ижил чанарын үр дүнг 40 хувь бага гаралтын токен зарцуулан гаргадаг тул нийт зардлыг хэмнэх давуу талтай юм. Энэхүү шинэчлэл нь Grok Build хэрэглэгчдэд бусад хэрэгсэл рүү шилжих шаардлагагүйгээр олон төрлийн хүчирхэг загваруудыг нэг доороос ашиглах боломжийг олгож байна.",
+ "published": "2026-12-19T14:34:00Z",
+ "added": "2026-12-22T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

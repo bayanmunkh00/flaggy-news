@@ -1,0 +1,19 @@
+{
+ "id": "ca7960f99b769934",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Wccftech",
+ "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+ "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Glimmer-Feature.jpg",
+ "title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+ "summary_en": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU Wccftech",
+ "lines": [],
+ "title_mn": "Meta шинэ Muse Glimmer 1.5 загвараа танилцуулж, Qwen 4-ийг гүйцэв",
+ "summary_mn": "Meta компани 30 тэрбум параметртэй Muse Glimmer 1.5 нээлттэй загвараа Apache 2.0 лицензтэй гаргалаа. Энэхүү загвар нь Alibaba-гийн Qwen4-35B-A3B-аас өндөр үнэлгээ авсан бөгөөд 24GB санах ойтой ганц GPU дээр ажиллах боломжтой юм.",
+ "body_mn": "Meta компани хэрэглэгчийн түвшний техник хангамж дээр шууд ажиллах зориулалттай, 30 тэрбум параметртэй Muse Glimmer 1.5 нээлттэй загвараа Apache 2.0 лицензтэйгээр нийтэд танилцууллаа. Энэхүү загвар нь Alibaba-гийн Qwen4-35B-A3B загварыг олон бенчмаркт илүүрхсэн байна.\n\nArtificial Analysis-ийн Intelligence Index v5.1 үнэлгээгээр уг загвар 31 оноо авч, Qwen 4-ийн 24 оноог давжээ. Түүнчлэн даалгавар гүйцэтгэхдээ Qwen 4-өөс 68 орчим хувиар цөөн токен зарцуулж буй нь тооцооллын үр ашгийг эрс сайжруулсныг харуулж байна. Мөн код бичих FrontierCode-AA 2.0 тестээр 2.8 их наяд параметртэй Kimi K3.1 Pro загвартай эн тэнцүү үр дүн үзүүлжээ.\n\nMuse Glimmer 1.5 нь Mixture-of-Experts бус dense архитектуртай бөгөөд INT4 болон NVFP4 квантчилсан хувилбарууд нь 24 GB санах ойтой GeForce RTX 5090 зэрэг график карт дээр бүрэн багтаж ажиллах боломжтой юм. Загварыг Hugging Face болон Meta-гийн шинэ muse-inference хөдөлгүүртэй хамт үнэ төлбөргүй татаж авах боломжтой.",
+ "published": "2026-12-19T13:59:16Z",
+ "added": "2026-12-22T04:00:54Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

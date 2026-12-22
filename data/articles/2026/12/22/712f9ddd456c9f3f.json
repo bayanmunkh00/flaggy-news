@@ -1,0 +1,19 @@
+{
+ "id": "712f9ddd456c9f3f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+ "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+ "lines": [],
+ "title_mn": "Acronis Backup плагины ноцтой эмзэг байдлыг хакерууд ашиглаж байна",
+ "summary_mn": "CISA байгууллага Linux серверүүдэд заналхийлж буй Acronis Backup плагины хоёр өндөр эрсдэлтэй эмзэг байдлыг мэдээллийн сандаа оруулжээ.",
+ "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн аюулгүй байдлын агентлаг (CISA) cPanel болон WHM систем дэх Acronis Backup плагиныг хамарсан аюултай хоёр эмзэг байдлыг идэвхтэй ашиглагдаж буй эмзэг байдлын каталогид нэмлээ. Эдгээр нь Linux орчин дахь 1.9.3.1039-өөс өмнөх хувилбаруудад нөлөөлдөг.\n\nCVE-2026-152070 болон CVE-2026-152079 кодоор тэмдэглэгдсэн Эдгээр эмзэг байдал нь CVSS үнэлгээгээр 8.8 оноо авсан бөгөөд системийн эрхээ ахиулах, үйлдлийн системийн команд шахах эрсдэлтэй юм. Канадын Кибер аюулгүй байдлын төв Эдгээр алдаанууд бодит орчинд ашиглагдаж байгааг анхааруулсан байна.\n\nХолбогдох байгууллагууд болон хэрэглэгчдэд энэ долоо хоногт гаргасан шинэчлэгдсэн хувилбар руу яаралтай шилжихийг зөвлөж байна. Энэ нь уг бүтээгдэхүүний хувьд 2026 оны 9-р сараас хойш KEV жагсаалтад орж буй дөрөв дэх эмзэг байдал болж байна.",
+ "published": "2026-12-19T06:49:06Z",
+ "added": "2026-12-22T04:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

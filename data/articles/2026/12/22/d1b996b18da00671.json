@@ -1,0 +1,19 @@
+{
+ "id": "d1b996b18da00671",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+ "image": "",
+ "title": "Friday Squid Blogging: Two Hours of Squid",
+ "summary_en": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+ "lines": [],
+ "title_mn": "Шинэ кибер аюул болон эмзэг байдлын тойм",
+ "summary_mn": "Австрали болон Энэтхэгт гарсан кибер халдлагууд, мөн Google-ийн хүүхдийн нууцлалын хууль зөрчсөн тэрбум долларын торгуулийн мэдээлэл гарлаа.",
+ "body_mn": "Сүүлийн өдрүүдэд дэлхий даяар кибер аюулгүй байдлын салбарт томоохон дуулианууд үргэлжилж байна. Австралийн Дотоод хэргийн яам зарим онлайн порталуудаа кибер халдлагын улмаас түр хугацаагаар салгасан нь Kmart, Aldi зэрэг томоохон компаниудын өртсөн хэргүүдийн араас гарлаа. Энэтхэгт гарсан нүүрсний уурхай дэлбэрэлтээр олон хүн амь үрэгдсэн харамсалтай явдал болжээ.\n\nҮүний зэрэгцээ Google компани Gemini чатбот болон хайлтын үйлчилгээгээрээ дамжуулан хүүхдийн нууцлалын хуулийг зөрчсөн хэргээр Холбооны худалдааны комисс (FTC)-д рекорд буюу 1 тэрбум долларын торгууль төлөхөөр болсныг албан ёсоор зарлалаа. Энэ нь технологийн аварга компаниудад хүүхдийн мэдээллийн аюулгүй байдлыг чангатгах хатуу сануулга болж байна.\n\nТехнологийн салбарт хиймэл оюун ухаан болон оффисын системүүдийг хамарсан шинэ эрсдэлүүд анхаарал татаж байна. Мэргэжилтнүүд техник хангамжийн түвшний аюулгүй байдал болон хиймэл оюун ухааны хэрэгслүүдийн хувийн нууцлалд анхаарал хандуулахыг зөвлөж байна.",
+ "published": "2026-12-18T22:03:46Z",
+ "added": "2026-12-22T04:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
