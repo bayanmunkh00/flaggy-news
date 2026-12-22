@@ -1,0 +1,19 @@
+{
+ "id": "69409391dcca332b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+ "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+ "summary_en": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-19T15:26:32Z",
+ "added": "2026-12-22T06:59:27Z",
+ "ai": "",
+ "score": null
+}

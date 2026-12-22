@@ -1,0 +1,19 @@
+{
+ "id": "7162c333311002a8",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+ "image": "https://opengraph.githubassets.com/315943eb786158700b895249cf4bf38116c724a5c93cee63fa9f3c96811ed456/ollama/ollama/releases/tag/v0.40.25",
+ "title": "ollama v0.40.25",
+ "summary_en": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog : v0.40.24...v0.40.25-rc0",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-19T21:04:12Z",
+ "added": "2026-12-22T06:59:27Z",
+ "ai": "",
+ "score": null
+}
