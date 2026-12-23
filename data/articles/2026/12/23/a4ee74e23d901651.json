@@ -1,0 +1,19 @@
+{
+ "id": "a4ee74e23d901651",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/21zzh51zMOtwKrM6IigWZX/615196669f5538408064bece7300f92b/schedules-container-runtime-og.png",
+ "title": "Vercel Schedules now supports the Container Runtime",
+ "summary_en": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to run, and a cron expression. Each time the schedule fires, the command runs inside the container and receives the schedule details through environment variables. Scheduled commands on the Container Runtime are in public beta on all plans. Read the Schedules documentation to get started. Read more",
+ "lines": [],
+ "title_mn": "Vercel Schedules нь Container Runtime-ийг дэмждэг боллоо",
+ "summary_mn": "Vercel Schedules нь контейнер дотор командуудыг шууд ажиллуулах боломжтой боллоо. Хөгжүүлэгчид ямар ч хэл дээр бичсэн скрипт, бинар файлуудыг HTTP сервер тохируулахгүйгээр хуваарийн дагуу ажиллуулах боломжтой.",
+ "body_mn": "Vercel платформын Schedules функц нь шинэчлэгдэж, Container Runtime-ийг дэмждэг болсноо зарлалаа. Үүний тусламжтайгаар хөгжүүлэгчид ямар нэгэн HTTP сервер байгуулах шаардлагагүйгээр дурын хэлээр бичсэн скрипт болон бинар файлуудыг хуваарийн дагуу ажиллуулах боломжтой болж байна.\n\n`vercel.json` файл дотор Dockerfile-ын зам, ажиллах команд болон cron илэрхийллийг зааж өгөх замаар статик хуваарийг тодорхойлно. Тухайн цаг болоход команд контейнер дотор ажиллаж, хуваарийн дэлгэрэнгүй мэдээллийг орчны хувьсагчдаар дамжуулан хүлээн авдаг байна. Ажил эхлэх хугацаа хэдэн минутаар хойшлогдсон ч хуваарийн үндсэн цаг өөрчлөгдөхгүй.\n\nЭнэхүү шинэ боломж нь одоогоор бүх багц дээр public beta хэлбэрээр нээлттэй байгаа бөгөөд хөгжүүлэгчид баримт бичгийг ашиглан туршиж эхлэх боломжтой.",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

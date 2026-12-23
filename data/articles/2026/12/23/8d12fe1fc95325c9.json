@@ -1,0 +1,19 @@
+{
+ "id": "8d12fe1fc95325c9",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+ "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+ "summary_en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+ "lines": [],
+ "title_mn": "Hebbia компани GPT-6.3 Astra загвараар ажлынхаа үр дүнг 40 хувиар сайжруулжээ",
+ "summary_mn": "Санхүүгийн хиймэл оюун ухааны агент бүтээгч Hebbia компани GPT-6.3 Astra загварыг ашигласнаар шинжилгээ хийх алхмуудаа 40%-иар цөөрүүлж чаджээ.",
+ "body_mn": "Санхүүгийн салбарт зориулсан хиймэл оюун ухааны агент бүтээдэг Hebbia компани OpenAI-ийн шинэ GPT-6.3 Astra загварыг нэвтрүүлснээр ажлын бүтээмж эрс сайжирснаа хуваалцжээ. Банкир, хөрөнгө оруулагчид тус загварыг ашиглан санхүүгийн тайлан шинжлэх, гэрээ хэлэлцээр шалгахад зарцуулах цагаа багасгаж байна.\n\nӨмнөх загварууд санхүүгийн нарийн төвөгтэй шинжилгээ хийхэд дунджаар есөн алхам зарцуулдаг байсан бол шинэ GPT-6.3 Astra ердөө таван алхмаар баталгаатай хариу гаргаж чаддаг болжээ. Энэ нь зээлийн гэрээний нөхцөл, өөрчлөлтүүдийг хооронд нь харьцуулж, эрсдэлийн түвшинг нарийвчлан тооцоолоход онцгой үр дүнтэй байгаа аж.\n\nШинэ загварын тусламжтайгаар хөрөнгө оруулагчид санхүүгийн баримт бичгүүдийг илүү хурдан бөгөөд алдаагүй боловсруулж, чухал шийдвэрүүдийг богино хугацаанд гаргах боломж бүрдэж байна.",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

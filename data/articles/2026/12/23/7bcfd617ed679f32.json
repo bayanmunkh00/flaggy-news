@@ -1,0 +1,19 @@
+{
+ "id": "7bcfd617ed679f32",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+ "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+ "summary_en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+ "lines": [],
+ "title_mn": "OpenAI компани кибер аюулгүй байдлын GPT-6.2 Cyber загварыг танилцууллаа",
+ "summary_mn": "OpenAI кибер аюулгүй байдлын судалгаа, эмзэг байдал илрүүлэх, засварлах чадвартай шинэ GPT-6.2 Cyber загвараа албан ёсоор танилцуулла.",
+ "body_mn": "OpenAI компани бие даасан кибер аюулгүй байдлын судалгаа хийхэд зориулагдсан хамгийн хүчирхэг GPT-6.2 Cyber загвараа танилцууллаа. Энэхүү загвар нь програм хангамжийн эмзэг байдлыг илрүүлэх, кодын алдааг засах болон түүнийгээ шалгах өндөр чадвартай юм.\n\nМөн Daybreak Red болон Blue хэрэглэгчдэд зориулан GPT-6.3 Astra зэрэг бусад дэвшилтэт загваруудыг кибер аюулгүй байдлын чиглэлээр ашиглах эрхийг өргөжүүлж байна. ExploitBench Plus үнэлгээгээр GPT-6.2 Cyber нь бусад өрсөлдөгч загваруудыг хол орхиж, гайхалтай үр дүн үзүүлжээ.\n\nТуршилтын явцад уг загвар нь үйлдлийн систем, чиглүүлэгч болон гар утасны төхөөрөмжүүд дэх нуугдмал эмзэг байдлуудыг бие даан илрүүлж, зохих засваруудыг хийж чадсан байна. Энэ нь кибер хамгаалалтад чухал дэвшил авчирна гэж үзэж байна.",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

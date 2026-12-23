@@ -1,0 +1,19 @@
+{
+ "id": "b003f44cd02a296d",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+ "title": "‘Dune’ director says ‘there’s no AI in the film’",
+ "summary_en": "\"If it replaces human creativity, then there's a problem.\"",
+ "lines": [],
+ "title_mn": "Найруулагч Дени Вильнёв: 'Дун' кинонд хиймэл оюун ухаан ашиглаагүй",
+ "summary_mn": "Алдарт найруулагч Дени Вильнёв шинэ бүтээгдсэн 'Dune Part Three' кинонд ямар нэгэн хиймэл оюун ухаан ашиглаагүй гэдгээ албан ёсоор мэдэгджээ.",
+ "body_mn": "Найруулагч Дени Вильнёв Los Angeles Times сонинд өгсөн ярилцлагадаа шинээр нээлтээ хийсэн 'Dune Part Three' кинонд хиймэл оюун ухаан огт хэрэглээгүй болохыг онцолжээ. Тэрээр компьютер график олон байдаг ч хиймэл оюун ухааны оролцоо байхгүй гэдгийг тодотгосон байна.\n\nТэрээр хиймэл оюун ухааныг хүний бүтээлч байдлыг орлох бус, харин туслах хэрэгсэл болгон ашиглах нь зүйтэй гэж үзэж байгаагаа илэрхийлжээ. Хэрэв технологи хүнийг бүрэн орвол мэдлэг, амьдралын туршлага байхгүй болж, зүгээр л өмнөх зүйлсийг давтсан хуулбар болно гэж тэрээр анхааруулсан байна.",
+ "published": "2026-12-20T21:48:42Z",
+ "added": "2026-12-23T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

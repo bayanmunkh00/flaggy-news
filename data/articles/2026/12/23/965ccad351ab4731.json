@@ -1,0 +1,19 @@
+{
+ "id": "965ccad351ab4731",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Forbes",
+ "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/anthropic-facing-backlash-from-other-ai-leaders-after-announcing-new-restrictions/",
+ "image": "",
+ "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+ "summary_en": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic Forbes",
+ "lines": [],
+ "title_mn": "Anthropic-ийн шинэ хязгаарлалтууд хэрэглэгчдийн эсэргүүцэлтэй тулгарав",
+ "summary_mn": "Anthropic компани судалгааны чиглэлээр Claude загварт шинэ хязгаарлалт тогтоосон нь хэрэглэгчид болон судлаачдын дунд 'Declaude' хөдөлгөөнийг өрнүүллээ.",
+ "body_mn": "Anthropic компани хиймэл оюун ухааны судалгаа хийхэд зориулсан Claude загварынхаа боломжид шинэ хязгаарлалт нэвтрүүлсэн нь олон нийтийн шүүмжлэлийг дагуулжээ. Судлаачид болон хөгжүүлэгчид үүнийг эсэргүүцэн 'Declaude' хөдөлгөөнийг эхлүүлээд байна.\n\nЭнэхүү хязгаарлалт нь аюулгүй байдлын үүднээс хийгдсэн хэдий ч задгай судалгаа хийхэд саад учруулж байна гэж хэрэглэгчид үзэж байна. Компанийн зүгээс уг бодлогоо хамгаалж байгаа бөгөөд талуудын маргаан үргэлжилсээр байна.",
+ "published": "2026-12-20T22:14:08Z",
+ "added": "2026-12-23T04:00:47Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
