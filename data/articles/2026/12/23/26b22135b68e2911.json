@@ -1,0 +1,19 @@
+{
+ "id": "26b22135b68e2911",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2SwiRCJ2yQI6jiStpqx4n4/f327115564457532b4d646d8b597a55f/Vercel_x_OpenAI.png",
+ "title": "GPT-Live 1.2 now available on AI Gateway",
+ "summary_en": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared with GPT-Live 1.1, it improves reasoning and instruction following (including reply detail and when to chime in), produces more natural speech with consistent accents across languages, and improves speaker separation in noisy environments so it tracks who said what and recognizes when it is addressed. It uses the same Live endpoint, client delegation, and per-second pricing as GPT-Live 1.1 , so…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

@@ -1,0 +1,19 @@
+{
+ "id": "dbf8b6781db87822",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7BmjLhGbI0tvhKS7rGFJXU/ece4d5688e9246163d6c563fe7ef8408/image.png",
+ "title": "SubQ Savant 1.5 now available on AI Gateway",
+ "summary_en": "SubQ Savant 1.5 from Subquadratic is now available on AI Gateway . It is a long-context reasoning model for agentic coding and large-scale reasoning work, with a 4M-token context window. Savant 1.5 keeps the context window and list price of Savant 1.4, but it is better at writing code and answering questions across whole codebases, with more reliable tool calling, lower latency, and stronger long-horizon task completion. Use subquadratic/subq-savant-1.5 as the model name: To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup: Then select…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

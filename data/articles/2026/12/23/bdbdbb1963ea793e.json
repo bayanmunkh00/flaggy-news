@@ -1,0 +1,19 @@
+{
+ "id": "bdbdbb1963ea793e",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6RG27wBbk6f6KOkLnroRMx/3669855608c6255f291cfd550a8e4bfd/vercel_httpsat.png",
+ "title": "Debug request latency with vercel httpstat",
+ "summary_en": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup, connection, TLS setup, first byte, and completion. These timings are measured from the start of the request. Subtract TLS ready from First byte to see how long you waited for the first byte after establishing the secure connection. Request options passed after -- still require…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T07:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

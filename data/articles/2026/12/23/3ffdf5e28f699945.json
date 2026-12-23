@@ -1,0 +1,19 @@
+{
+ "id": "3ffdf5e28f699945",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1XoXIZOIkKfQTZftMQnHoX/c726bcef0301fdee42a0a994ff5b06aa/chatsdk_opentelemetry.png",
+ "title": "Chat SDK now supports OpenTelemetry",
+ "summary_en": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and errors, lock contention, and queue depth independently of trace sampling. Enable telemetry Upgrade to chat@4.49.0 or later and install @opentelemetry/api . Add telemetry to your existing Chat configuration. This example uses Slack and Vercel Connect: Chat SDK uses your app’s registered OpenTelemetry providers. Your app…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

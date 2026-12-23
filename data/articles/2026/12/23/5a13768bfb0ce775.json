@@ -1,0 +1,19 @@
+{
+ "id": "5a13768bfb0ce775",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@psaibtech/the-delete-button-was-gone-the-api-still-deleted-the-resource-d92433421331?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1733/1*zdiY41BdfFZpFfTW4ipDaQ.png",
+ "title": "The Delete Button Was Gone. The API Still Deleted the Resource.",
+ "summary_en": "One small permission mismatch can turn an ordinary account into an unauthorized operator. Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T06:40:11Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

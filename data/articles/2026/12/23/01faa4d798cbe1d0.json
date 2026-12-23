@@ -1,0 +1,19 @@
+{
+ "id": "01faa4d798cbe1d0",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/182sXYlSRf0W8bXrvlKVSW/58e2600041c1717473979cebb0cd9f86/bot_id_checks_og.png",
+ "title": "BotID checks now include reason categories",
+ "summary_en": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You can access reason categories in: SDK: Read classificationCategory from the checkBotId() response. Logs: Open a CDN request in Logs to see its BotID checks, results, and reason categories. Firewall dashboard: Expand a BotID result in Bot Management or Traffic to see its reason categories. Observability query builder: Group and filter…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T07:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

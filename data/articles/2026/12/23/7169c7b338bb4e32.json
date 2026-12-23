@@ -1,0 +1,19 @@
+{
+ "id": "7169c7b338bb4e32",
+ "section": "software",
+ "subtopic": "packages",
+ "source": "React Status",
+ "source_label": "React Status",
+ "url": "https://react.statuscode.com/issues/502",
+ "image": "https://res.cloudinary.com/cpress/image/upload/w_1280,e_sharpen:60,q_auto/v1797589838/q948ttxycxarnqpkurnr.jpg",
+ "title": "The most popular React links of 2026",
+ "summary_en": "#​502 — December 21, 2026 Read on the Web React Status This is the final issue of the year before our holiday season break. We have a few quick news items, but will then look back at the most popular links of the year. Not every reader reads every issue, so there are sure to be a few things you missed that are worth catching up on! First, some noteworthy updates: ⚠️ If you're running Node 26, update to Node.js 26.15.1 . There's a critical JSON.parse memory corruption bug that has DoS and remote code execution potential. Node 24 and 22 aren't affected. Next.js had a (scheduled) security…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

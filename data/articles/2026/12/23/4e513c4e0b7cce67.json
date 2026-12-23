@@ -1,0 +1,19 @@
+{
+ "id": "4e513c4e0b7cce67",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/79pKStUNMJp8eZdcZeaZab/6252bd1bb1b711ed5f591dc107bd7df7/image.png",
+ "title": "Deepgram now available on AI Gateway",
+ "summary_en": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. Building voice agents and audio workflows typically means wiring up separate providers, credentials, and billing dashboards for transcription, turn detection, LLM reasoning, and speech synthesis. With Deepgram on AI Gateway, the full listen, think, and speak loop runs through one API key and one observability view: Listen and detect turns…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}

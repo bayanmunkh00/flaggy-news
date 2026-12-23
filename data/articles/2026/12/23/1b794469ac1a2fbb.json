@@ -1,0 +1,19 @@
+{
+ "id": "1b794469ac1a2fbb",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6vnjboaW96Y5HmLYJzWrSd/ff950adb22494cd17b882cdcb34f9e5b/schedules-python-sdk-og.png",
+ "title": "Vercel Schedules SDK is now available in Python",
+ "summary_en": "Vercel Schedules SDK is now available in Python in public beta, allowing you to define static and dynamic schedules. How you define a schedule determines what it can target: Static schedules deploy with your code and can run Python functions directly. Dynamic schedules are created at runtime and always target a Vercel Queues topic. Static schedules Use the @schedule decorator to run Python functions at regular intervals without setting up an HTTP endpoint. This example calls two functions from your app. Set the Python entrypoint in vercel.json to the module name, schedules . When you deploy…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T00:00:00Z",
+ "added": "2026-12-23T07:47:21Z",
+ "ai": "",
+ "score": null
+}
