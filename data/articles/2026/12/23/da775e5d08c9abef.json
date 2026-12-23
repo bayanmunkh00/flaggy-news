@@ -1,0 +1,19 @@
+{
+ "id": "da775e5d08c9abef",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.7.4",
+ "image": "https://opengraph.githubassets.com/ec4b2338029bbd183d10129c285b4af6fa6ae23e13a48b77240fd25e43173c67/nestjs/nest/releases/tag/v12.7.4",
+ "title": "nest v12.7.4",
+ "summary_en": "v12.7.4 (2026-12-21) Notable changes Performance fix HTTP routes are back to about the CPU cost per request they had in 12.6.3. Since 12.7.0, every response added an entry to a WeakMap , which kept the garbage collector busy: a plain JSON route used about 25–30% more CPU per request, on every adapter – #18965 Shutdown app.close() no longer waits for the keep-alive timeout of a connection whose response was still being sent when the shutdown started, such as a file download. After such a response ends, the app now closes in about 2 seconds; it used to take about 70 seconds on Fastify, and 3…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-21T08:01:00Z",
+ "added": "2026-12-23T15:42:31Z",
+ "ai": "",
+ "score": null
+}

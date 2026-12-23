@@ -930,5 +930,225 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7a9ba1d8f3358dff",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "summary_en": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T07:27:23Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "83e70643e9496b9d",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "TechNode",
+   "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "title": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window",
+   "summary_en": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window TechNode",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T07:51:17Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "da775e5d08c9abef",
+   "section": "software",
+   "subtopic": "nestjs",
+   "source": "nestjs/nest",
+   "source_label": "nestjs/nest",
+   "url": "https://github.com/nestjs/nest/releases/tag/v12.7.4",
+   "image": "https://opengraph.githubassets.com/ec4b2338029bbd183d10129c285b4af6fa6ae23e13a48b77240fd25e43173c67/nestjs/nest/releases/tag/v12.7.4",
+   "title": "nest v12.7.4",
+   "summary_en": "v12.7.4 (2026-12-21) Notable changes Performance fix HTTP routes are back to about the CPU cost per request they had in 12.6.3. Since 12.7.0, every response added an entry to a WeakMap , which kept the garbage collector busy: a plain JSON route used about 25–30% more CPU per request, on every adapter – #18965 Shutdown app.close() no longer waits for the keep-alive timeout of a connection whose response was still being sent when the shutdown started, such as a file download. After such a response ends, the app now closes in about 2 seconds; it used to take about 70 seconds on Fastify, and 3…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T08:01:00Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a133706873adf81c",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/21/spacexai-faces-wrongful-death-lawsuit-over-groks-alleged-role-in-a-users-suicide/",
+   "image": "https://theaiinsider.tech/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-08.05.04.png",
+   "title": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok’s Alleged Role in a User’s Suicide",
+   "summary_en": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok’s Alleged Role in a User’s Suicide AI Insider",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T08:06:47Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "08826f83814da08a",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Longbridge",
+   "url": "https://longbridge.com/en/topics/45925910",
+   "image": "",
+   "title": "Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models",
+   "summary_en": "Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models Longbridge",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T09:13:08Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8d8614287bd6aa58",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7?source=rss------bug_bounty_writeup-5",
+   "image": "",
+   "title": "How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication…",
+   "summary_en": "By mr4bugs Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T10:49:24Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "deea5451115c6799",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Wccftech",
+   "url": "https://wccftech.com/harvard-researcher-claims-anthropics-claude-conjectures-are-wasting-everyones-time-after-flagging-critical-errors-within-the-100m-biology-push/",
+   "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_18574acd-1-1920x1080.jpg",
+   "title": "Harvard Researcher Claims Anthropic’s Claude Conjectures Are “Wasting Everyone’s Time” After Flagging Critical Errors Within The $100M Biology Push",
+   "summary_en": "Harvard Researcher Claims Anthropic’s Claude Conjectures Are “Wasting Everyone’s Time” After Flagging Critical Errors Within The $100M Biology Push Wccftech",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T10:55:41Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6cf155c90e2c00a4",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Fox News",
+   "url": "https://www.foxnews.com/us/asra-nomani-anthropic-sparked-backlash-topple-empire-cuffing-claude-customers",
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/Anthropic-Dario-Amodei-Nasdaq.jpg",
+   "title": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers",
+   "summary_en": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers Fox News",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T11:00:30Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e8f9bf2ae1bbb7c2",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "summary_en": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T11:30:00Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "295a25a62ac8a259",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "summary_en": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T11:30:25Z",
+   "added": "2026-12-23T15:42:31Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
