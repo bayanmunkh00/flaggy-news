@@ -1,0 +1,19 @@
+{
+ "id": "7bc89b3673151243",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
+ "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+ "summary_en": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+ "lines": [],
+ "title_mn": "Ivanti үүлэн үйлчилгээгээ түр зогсоожээ: Хакерууд Microsoft 365 руу нэвтэрсэн байна",
+ "summary_mn": "Ivanti компани үйлчлүүлэгчдийнхээ итгэмжлэлийг хулгайд алдсантай холбоотойгоор үүлэн дээр суурилсан IT үйлчилгээний удирдлагын (ITSM) системээ түр хугацаагаар зогсоолоо. Хакерууд эдгээр мэдээллийг ашиглан Microsoft 365 орчин руу нэвтрэх оролдлого хийсэн байна.",
+ "body_mn": "Ivanti компани үүлэн дээр суурилсан IT Service Management үйлчилгээгээ аюулгүй байдлын ослын улмаас сайн дураар түр зогсоосноо мэдэгдлээ. Хакерууд платформын хэрэглэгчдийн хуваалцсан итгэмжлэлийн мэдээллийн санд хандаж, зарим хэрэглэгчдийн Microsoft 365 орчин руу нэвтрэхэд ашигласан нь тогтоогджээ.\n\nNomios аюулгүй байдлын компанийн мэдээлснээр халдлага үйлдэгчид Ivanti ITSM интеграцчилалтай холбоотой Microsoft Entra аппликейшнүүд рүү амжилттай болон амжилтгүй нэвтрэх оролдлогуудыг хийсэн байна. Нэвтэрсэн этгээдүүд Microsoft Graph хүсэлт ашиглан лавлах болон бусад нөөц рүү хандсан боловч зөвшөөрөгдсөн хязгаараас хэтрээгүй ажээ.\n\nТус компани системийн аюулгүй байдлыг бүрэн хангах хүртэл үйлчилгээг сэргээх хугацааг тодорхой хэлэх боломжгүй гэдгээ мэдэгдсэн байна. Одоогоор сэжигтэй IP хаягуудыг блок хийх болон холбогдох шалгалтын ажлуудыг үргэлжлүүлэн явуулж байна.",
+ "published": "2026-12-21T18:53:31Z",
+ "added": "2026-12-24T16:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

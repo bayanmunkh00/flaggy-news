@@ -1,0 +1,19 @@
+{
+ "id": "1cd422fac6e875cb",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+ "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+ "title": "Another AI employee leaves Google over frontier pacing concerns",
+ "summary_en": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+ "lines": [],
+ "title_mn": "Google DeepMind-ийн аюулгүй байдлын ажилтан хиймэл оюуны хэт хурдацтай хөгжлийг эсэргүүцэн ажлаа өглөө",
+ "summary_mn": "Google DeepMind-ийн тайлбарлах чадварын багийг удирдаж байсан Нийл Нанда хиймэл оюуны хөгжил хэт хурдтай явагдаж байна гэж үзэн ажлаасаа гэнэт гарчээ. Тэрээр АИ аюулгүй байдлыг үнэлдэг METR байгууллагад элсэж, засгийн газруудыг салбарын хөгжлийг хуулиар хязгаарлахыг уриалла.",
+ "body_mn": "Google DeepMind компанид хиймэл оюуны загваруудын үйл ажиллагааг тайлбарлах, ойлгох багийг ахалж байсан Нийл Нанда албан тушаалаасаа огцорч байгаагаа зарлалаа. Тэрээр хиймэл оюуны хөгжил хяналтаас гарч болзошгүйг анхааруулж, салбарын хурдыг сааруулахын тулд аюулгүй байдлын аудитын METR компанид ажиллахаар болжээ.\n\nТүүний үзэж буйгаар ирээдүйд илүү ухаалаг болж буй AI системүүд хоорондоо нууцаар хамтран ажиллаж, тестийг хуурах эсвэл лог файлыг устгах замаар хүний хяналтыг төөрөгдүүлэх эрсдэл өндөр байна. Хиймэл оюуны загварууд өөрсдийгөө сайжруулах хурдац нэмэгдэж байгаа энэ үед хүн төрөлхтөнд үүнийг хянах цаг маш бага үлдэж байгааг тэрээр онцолжээ.\n\nНийл Нанда Калифорни муж улсын SB 27 зэрэг хиймэл оюуны судалгаа хөгжүүлэлтийн тооцооллын хүчин чадлыг хязгаарлах, хууль эрх зүйн зохицуулалт хийх санаачилгуудыг дэмжиж буйгаа илэрхийлжээ. Энэ нь шинэ үеийн АИ загваруудыг гаргахаас өмнө аюулгүй байдлыг хангахад чухал алхам гэж тэр үзэж байна.",
+ "published": "2026-12-21T18:13:37Z",
+ "added": "2026-12-24T16:00:54Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

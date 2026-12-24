@@ -856,5 +856,115 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1cd422fac6e875cb",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "summary_en": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "lines": [],
+   "title_mn": "Google DeepMind-ийн аюулгүй байдлын ажилтан хиймэл оюуны хэт хурдацтай хөгжлийг эсэргүүцэн ажлаа өглөө",
+   "summary_mn": "Google DeepMind-ийн тайлбарлах чадварын багийг удирдаж байсан Нийл Нанда хиймэл оюуны хөгжил хэт хурдтай явагдаж байна гэж үзэн ажлаасаа гэнэт гарчээ. Тэрээр АИ аюулгүй байдлыг үнэлдэг METR байгууллагад элсэж, засгийн газруудыг салбарын хөгжлийг хуулиар хязгаарлахыг уриалла.",
+   "body_mn": "Google DeepMind компанид хиймэл оюуны загваруудын үйл ажиллагааг тайлбарлах, ойлгох багийг ахалж байсан Нийл Нанда албан тушаалаасаа огцорч байгаагаа зарлалаа. Тэрээр хиймэл оюуны хөгжил хяналтаас гарч болзошгүйг анхааруулж, салбарын хурдыг сааруулахын тулд аюулгүй байдлын аудитын METR компанид ажиллахаар болжээ.\n\nТүүний үзэж буйгаар ирээдүйд илүү ухаалаг болж буй AI системүүд хоорондоо нууцаар хамтран ажиллаж, тестийг хуурах эсвэл лог файлыг устгах замаар хүний хяналтыг төөрөгдүүлэх эрсдэл өндөр байна. Хиймэл оюуны загварууд өөрсдийгөө сайжруулах хурдац нэмэгдэж байгаа энэ үед хүн төрөлхтөнд үүнийг хянах цаг маш бага үлдэж байгааг тэрээр онцолжээ.\n\nНийл Нанда Калифорни муж улсын SB 27 зэрэг хиймэл оюуны судалгаа хөгжүүлэлтийн тооцооллын хүчин чадлыг хязгаарлах, хууль эрх зүйн зохицуулалт хийх санаачилгуудыг дэмжиж буйгаа илэрхийлжээ. Энэ нь шинэ үеийн АИ загваруудыг гаргахаас өмнө аюулгүй байдлыг хангахад чухал алхам гэж тэр үзэж байна.",
+   "published": "2026-12-21T18:13:37Z",
+   "added": "2026-12-24T16:00:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "337447373090f897",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "summary_en": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+   "lines": [],
+   "title_mn": "ShinyHunters бүлэглэлийн хэрэгт холбогдолтой сэжигтэн Google-ийн судлаачийг амь үрэгдүүлэхээр завдсан гэв",
+   "summary_mn": "Нидерландын шүүхэд ShinyHunters мэдээлэл хулгайлах бүлэглэлийн гишүүн гэгдэж буй 24 настай Пепийн ван дер Стап Google-ийн аюулгүй байдлын судлаач болон тус бүлэглэлийн хуучин гишүүнийг хөнөөхөөр завдсан хэрэгт буруутгдаж байгааг мэдээллээ.",
+   "body_mn": "Нидерландын прокурорууд Ротердам хотын шүүхэд ShinyHunters кибер гэмт хэргийн бүлэглэлтэй холбоотой хэргийн шинэ нөхцөл байдлыг танилцуулжээ. Сэжигтнээр татагдсан 24 настай Пепийн ван дер Стап нь Google-ийн аюулгүй байдлын багт ажиллаж байсан, мэдээллийн аюулгүй байдлын мэргэжилтэн Остин Ларсен болон тус бүлэглэлийн хуучин гишүүнийг хөнөөхөөр хөлсний хүн хөлөлсөн гэж үзэж байна.\n\nПрокуроруудын мэдээлснээр сэжигтэн дээрх хоёр хүнийг устгахаар төлөвлөж, холбогдох мэдээллийг хуваалцсан байжээ. Гэсэн хэдий ч сэжигтний өмгөөлөгч болон тэрбээр уг яриаг нухацтай байгаагүй, зүгээр л яриа өрнүүлэх гэсэн утгагүй яриа байсан хэмээн мэдүүлж үгүйсгэжээ.\n\nОстин Ларсен нь өмнө нь Snowflake болон бусад томоохон халдлагуудын мөрдөн шалгах ажиллагаанд оролцож байсан туршлагатай бөгөөд энэ явдал нь кибер аюулгүй байдлын судлаачдын эсрэг чиглэсэн ноцтой заналхийлэл болж байгааг салбарын мэргэжилтнүүд анхааруулж байна.",
+   "published": "2026-12-21T18:33:29Z",
+   "added": "2026-12-24T16:00:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "7bc89b3673151243",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "summary_en": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+   "lines": [],
+   "title_mn": "Ivanti үүлэн үйлчилгээгээ түр зогсоожээ: Хакерууд Microsoft 365 руу нэвтэрсэн байна",
+   "summary_mn": "Ivanti компани үйлчлүүлэгчдийнхээ итгэмжлэлийг хулгайд алдсантай холбоотойгоор үүлэн дээр суурилсан IT үйлчилгээний удирдлагын (ITSM) системээ түр хугацаагаар зогсоолоо. Хакерууд эдгээр мэдээллийг ашиглан Microsoft 365 орчин руу нэвтрэх оролдлого хийсэн байна.",
+   "body_mn": "Ivanti компани үүлэн дээр суурилсан IT Service Management үйлчилгээгээ аюулгүй байдлын ослын улмаас сайн дураар түр зогсоосноо мэдэгдлээ. Хакерууд платформын хэрэглэгчдийн хуваалцсан итгэмжлэлийн мэдээллийн санд хандаж, зарим хэрэглэгчдийн Microsoft 365 орчин руу нэвтрэхэд ашигласан нь тогтоогджээ.\n\nNomios аюулгүй байдлын компанийн мэдээлснээр халдлага үйлдэгчид Ivanti ITSM интеграцчилалтай холбоотой Microsoft Entra аппликейшнүүд рүү амжилттай болон амжилтгүй нэвтрэх оролдлогуудыг хийсэн байна. Нэвтэрсэн этгээдүүд Microsoft Graph хүсэлт ашиглан лавлах болон бусад нөөц рүү хандсан боловч зөвшөөрөгдсөн хязгаараас хэтрээгүй ажээ.\n\nТус компани системийн аюулгүй байдлыг бүрэн хангах хүртэл үйлчилгээг сэргээх хугацааг тодорхой хэлэх боломжгүй гэдгээ мэдэгдсэн байна. Одоогоор сэжигтэй IP хаягуудыг блок хийх болон холбогдох шалгалтын ажлуудыг үргэлжлүүлэн явуулж байна.",
+   "published": "2026-12-21T18:53:31Z",
+   "added": "2026-12-24T16:00:54Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2cea099ec8655e26",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The New Stack",
+   "url": "https://thenewstack.io/claude-3d-builds-cad/",
+   "image": "",
+   "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+   "summary_en": "Anthropic’s Claude can now design 3D objects and simulate how they work The New Stack",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T19:31:02Z",
+   "added": "2026-12-24T16:00:54Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6001efae1bc65e48",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "anthropics/claude-code",
+   "source_label": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "image": "https://opengraph.githubassets.com/3e912f568b265017679c533690e75d662f7cf6592be057e764b48e194780ea7c/anthropics/claude-code/releases/tag/v2.1.354",
+   "title": "claude-code v2.1.354",
+   "summary_en": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-21T19:35:06Z",
+   "added": "2026-12-24T16:00:54Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
