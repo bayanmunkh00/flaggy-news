@@ -1,0 +1,19 @@
+{
+ "id": "6bb05a02ab70ee60",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+ "image": "https://blog.github.com/media/changelog/gpt-ada-is-now-in-private-preview-for-github-copilot/social.png",
+ "title": "GPT-Ada is now in private preview for GitHub Copilot",
+ "summary_en": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.",
+ "lines": [],
+ "title_mn": "OpenAI-ийн GPT-Ada загвар GitHub Copilot-ын хувийн туршилтад орлоо",
+ "summary_mn": "OpenAI-ийн шинэ GPT-Ada загвар GitHub Copilot-ын Business болон Enterprise хэрэглэгчдэд зориулсан хувийн туршилтын шатанд нэмэгдлээ.",
+ "body_mn": "GitHub болон OpenAI хамтран ажиллаж, кодын нарийн төвөгтэй бөгөөд урт хугацааны ажлуудад зориулагдсан GPT-Ada загварыг GitHub Copilot платформд нэвтрүүлж эхэллээ. Одоогоор энэхүү загвар нь сонгогдсон цөөн тооны Business болон Enterprise хэрэглэгчдэд хувийн туршилтын (private preview) хэлбэрээр боломжтой болж байна.\n\nGPT-Ada нь том хэмжээний кодын сангууд дахь алдааг олж тогтоох, олон агентуудыг хооронд нь уялдаатайгаар ажиллуулах, мөн оновчтой шийдлүүдийг харьцуулах өндөр чадвартай юм. Энэ нь хөгжүүлэгчдэд илүү төвөгтэй програмчлалын асуудлуудыг бие даан шийдвэрлэхэд туслах зорилготой аж.\n\nАдминууд Copilot тохиргооноос дамжуулан хэрэглэгчдийн хандалтыг удирдах боломжтой бөгөөд OpenAI болон GitHub энэхүү туршилтын үр дүнд үндэслэн аюулгүй байдал болон хүчин чадлаа өргөжүүлэхээр төлөвлөж байна.",
+ "published": "2026-12-21T14:43:59Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

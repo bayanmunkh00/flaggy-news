@@ -1,0 +1,19 @@
+{
+ "id": "9935b53850acd722",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/voyager",
+ "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+ "title": "Introducing OpenAI Voyager",
+ "summary_en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+ "lines": [],
+ "title_mn": "OpenAI шинэ GPT-Ada загвар болон Voyager хөтөлбөрийг танилцууллаа",
+ "summary_mn": "OpenAI компани инженерчлэл болон програм хангамжийн хөгжүүлэлтэд зориулсан цоо шинэ GPT-Ada загвар болон Voyager түншлэлийн хөтөлбөрөө зарлалаа.",
+ "body_mn": "OpenAI компани хиймэл оюуны хөгжлийн шинэ үе шат болох GPT-Ada загвар болон түүнийг хэрэглэгчдэд хүргэх Voyager хөтөлбөрөө албан ёсоор танилцууллаа. Энэхүү хөтөлбөр нь томоохон байгууллага, судлаачдад дэвшилтэт хиймэл оюуны чадавхыг ашиглах боломжийг олгох юм.\n\nGPT-Ada загвар нь нарийн төвөгтэй инженерчлэл, програм хангамжийг оновчтой болгох болон хагас дамжуулагч (chip) дизайн хийх зэрэг хүндрэлтэй ажлуудад онцгой үр дүн үзүүлж байна. OpenAI-ийн дотоод туршилтаар тус загвар нь уламжлалт аргаар өдрүүд шаардагдах инженерчлэлийн ажлыг маш богино хугацаанд гүйцэтгэж чаджээ.\n\nЭнэхүү дэвшил нь програм хангамж болон тоног төхөөрөмжийн хөгжүүлэлтийн хурдыг эрс нэмэгдүүлж, хөгжүүлэгчдэд урьд өмнө байгаагүй том хэмжээний төслүүдийг бие даан бүтээх боломжийг нээж өгч байна.",
+ "published": "2026-12-21T14:00:00Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

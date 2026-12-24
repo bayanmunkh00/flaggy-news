@@ -1,0 +1,19 @@
+{
+ "id": "36d94ca843a8750f",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+ "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+ "summary_en": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+ "lines": [],
+ "title_mn": "Instinct хиймэл оюуны агент Amazon-ийн бараа бүтээгдэхүүнийг хайх боломжтой боллоо",
+ "summary_mn": "Instinct хиймэл оюуны агент Amazon-ийн бараа бүтээгдэхүүний санг үзэж сонирхох боломжтой болсон хэдий ч худалдан авалт хийх үед Alexa руу шилжих юм.",
+ "body_mn": "Amazon компани агентлаг худалдааны (agentic commerce) чиглэлд анхны алхмаа хийж, Instinct хиймэл оюуны туслахад өөрийн бараа бүтээгдэхүүний санг үзэх эрх олгох гэрээ байгууллаа. Энэхүү үйлчилгээ нь одоогоор АНУ-ын Instinct хэрэглэгчдэд iMessage болон RCS мессежийн үйлчилгээгээр дамжин хүрч байна.\n\nГэсэн хэдий ч хэрэглэгчид худалдан авалт хийх эсвэл барааны захиалга баталгаажуулах үед Amazon-ийн Alexa руу шилжих шаардлагатай ажээ. Энэ нь Amazon компани Instinct-ийг хэрэглэгч татах хэрэгсэл буюу lead generation байдлаар ашиглаж байгааг харуулж байна.\n\nЭнэхүү хамтын ажиллагаа нь Amazon компани гуравдагч талын хиймэл оюуны агентуудад тодорхой хэмжээний нээлттэй хандалт олгож эхэлснийг илтгэж байгаа бөгөөд цаашид цахим худалдааны зах зээлд агентуудын гүйцэтгэх үүрэг улам бүр нэмэгдэх хандлагатай байна.",
+ "published": "2026-12-21T14:52:36Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

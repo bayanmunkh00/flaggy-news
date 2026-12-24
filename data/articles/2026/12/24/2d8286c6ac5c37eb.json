@@ -1,0 +1,19 @@
+{
+ "id": "2d8286c6ac5c37eb",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
+ "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+ "summary_en": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+ "lines": [],
+ "title_mn": "Хортой Windows вирус түгээх зорилготой 9,000 гаруй хуурамч AI агентын ур чадвар илрэв",
+ "summary_mn": "Хакерууд skills.sh платформ дээр Windows системд мэдээлэл хулгайлах хортой программ суулгах зорилготой 9,000 гаруй хуурамч хиймэл оюуны ур чадваруудыг байршуулжээ.",
+ "body_mn": "Software supply chain security чиглэлээр үйл ажиллагаа явуулдаг JFrog компани skills.sh платформ дээрх хиймэл оюуны кодын агентуудад зориулсан мянга мянган хуурамч чадваруудыг (skills) илрүүллээ. Энэхүү кампанит ажил нь Windows хэрэглэгчдийн мэдээллийг хулгайлах зорилготой хортой программыг нууц байдлаар суулгахад чиглэгджээ.\n\nСудалгаагаар хөгжүүлэгчдийн ашигладаг Claude Code, Cursor, Windsurf зэрэг агентуудын санг ашиглан тусгай шаардлагатай скриптүүдийг автоматаар ажиллуулах аргаар хортой файлыг системд нэвтрүүлж байжээ. Эдгээр хуурамч модулиуд нь хэрэглэгчийн браузер дахь нууц үг, күүки, крипто хэтэвчний өгөгдөл болон солионы санах ойн мэдээллийг хулгайлах чадвартай байна.\n\nХөгжүүлэгчид гуравдагч талын эх сурвалжаас хиймэл оюуны ур чадвар эсвэл нэмэлт өргөтгөл суулгахдаа маш болгоомжтой байхыг мэргэжилтнүүд анхааруулж байна. Ийм төрлийн халдлагууд нь хөгжүүлэгчийн хэрэгсэл болон агентуудын автоматжуулалтын сул талыг ашиглан өргөн хүрээнд тархах аюултай ажээ.",
+ "published": "2026-12-21T12:29:54Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "a9854fca037869a6",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+ "image": "https://vercel.com/api/dynamic-og?title=Vercel%20CI%20tasks%20can%20now%20access%20AWS%2C%20Google%20Cloud%2C%20and%20Azure%20with%20OIDC&format=changelog",
+ "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+ "summary_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an AWS profile, Google Application Default Credentials, or an Azure federated token file. Each token lasts one hour and identifies your team, repository, branch, and task, so your cloud's trust settings decide which runs get access. For other…",
+ "lines": [],
+ "title_mn": "Vercel CI нь OIDC ашиглан AWS, Google Cloud болон Azure руу хандах боломжтой боллоо",
+ "summary_mn": "Vercel CI даалгаврууд богино хугацааны OIDC токен ашиглан үүлэн тооцооллын платформ руу хандах боломжтой болсноор нууц түлхүүр хадгалах шаардлагагүй боллоо.",
+ "body_mn": "Vercel компани өөрийн CI үйлчилгээнд OIDC (OpenID Connect) токен солилцох боломжийг нэвтрүүлснээр хөгжүүлэгчид үүлэн тооцооллын үйлчилгээ рүү илүү аюулгүйгээр холбогдох боломжтой боллоо. Ингэснээр хөгжүүлэгчид AWS, Google Cloud эсвэл Azure үйлчилгээний хандалтын түлхүүрүүдийг CI орчинд нууц хэлбэрээр хадгалах шаардлагагүй болж байна.\n\nДаалгаврын тохиргоонд `ci:oidc:aws`, `ci:oidc:gcp` эсвэл `ci:oidc:azure` шошгыг нэмснээр Vercel CI уг үйлчилгээний токенийг автоматаар сольж, холбогдох SDK болон CLI хэрэгслүүдэд зориулсан эрхийг түр хугацаагаар олгодог. Токен бүр нэг цагийн хугацаатай бөгөөд баг, репозитори болон салбарын мэдээллийг агуулдаг.\n\nЭнэхүү шинэчлэл нь үүлэн дэд бүтцийн аюулгүй байдлыг сайжруулахад чухал ач холбогдолтой бөгөөд HashiCorp Vault зэрэг OIDC дэмждэг бусад үйлчилгээнд ч мөн ашиглах боломжтой юм.",
+ "published": "2026-12-21T13:00:00Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

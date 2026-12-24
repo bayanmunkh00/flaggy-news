@@ -1,0 +1,19 @@
+{
+ "id": "c43ddd3991408cef",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "South China Morning Post",
+ "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+ "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/eb4fb526-74a3-4d0b-b126-9c38ca002569_a0a11892.jpg?itok=xnE-M0vA&v=1797855768",
+ "title": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert",
+ "summary_en": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert South China Morning Post",
+ "lines": [],
+ "title_mn": "Anthropic компанийн Claude судалгааны хориг технологийн хөгжлийг боомилж байна",
+ "summary_mn": "Anthropic компани өөрийн Claude Opus загварыг ашиглан хиймэл оюуны урьдчилсан сургалтын судалгаа хийхийг хориглосон шийдвэр гаргасны төлөө дэлхийн судлаачид болон технологийн салбарынхан шүүмжилж байна.",
+ "body_mn": "Америкийн хиймэл оюуны судалгааны Anthropic компани гадны судлаачдад Claude загваруудыг ашиглан хиймэл оюуны шинэ загвар бүтээх, судалгаа хийхийг хязгаарласан нь олон улсын шүүмжлэлтэй тулгараад байна. Энэхүү алхам нь технологийн хөгжлийг боомилж байна гэж Хятадын технологийн шинжээч болон салбарын бусад төлөөллүүд үзэж байна.\n\nЦахилгаан холбооны салбарын мэргэжилтэн Шиан Лиганг хэлэхдээ, технологийн бүх дэвшил харилцан суралцах замаар бий болдог бөгөөд хориг тавих нь шинжлэх ухааны зарчимд харшилж байна гэжээ. Хүний төрөлхтний дэвшил ганцхан компани эсвэл улс орноос хамаарах боломжгүй гэдгийг тэрбээр онцолсон байна.\n\nЭнэхүү маргаан нь хиймэл оюуны хөгжүүлэгчид өөрсдийн технологийн давуу талыг хадгалахын тулд нээлттэй байдлыг хязгаарлаж байгаа болон хиймэл оюуны аюулгүй байдлын хоорондын тэнцвэрийг хэрхэн олох талаарх хэлэлцүүлгийг дахин сэргээлээ.",
+ "published": "2026-12-21T12:22:56Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

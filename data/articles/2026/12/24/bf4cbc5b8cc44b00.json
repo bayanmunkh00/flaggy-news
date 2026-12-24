@@ -1,0 +1,19 @@
+{
+ "id": "bf4cbc5b8cc44b00",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg",
+ "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+ "summary_en": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+ "lines": [],
+ "title_mn": "Хакерууд нэгтгээгүй таталтын хүсэлтээр дамжуулан нээлттэй эх сурвалжийн төслүүдийг хортой код ажиллуулжээ",
+ "summary_mn": "Хакерууд Gemini CLI болон бусад нээлттэй эх сурвалжийн төслүүдийн GitHub Actions автоматжуулалтад нэгтгээгүй таталтын хүсэлтээр (PR) дамжуулан хортой код амжилттай ажиллуулжээ.",
+ "body_mn": "Хакерын бүлэглэл GitHub дээрх нээлттэй эх сурвалжийн төслүүдийн CI/CD автоматжуулалтын цоорхойг ашиглан хортой код гүйцэтгэсэн хэрэг гарлаа. SafeDep болон StepSecurity компаниудын судалгаагаар хакерууд Gemini CLI, Genesis болон tRPC зэрэг төслүүд рүү тусгайлан өөрчилсөн суулгах болон бүтээх команд бүхий таталтын хүсэлтүүдийг илгээжээ.\n\nСудалгаагаар уг халдлага нь хოდөлмөрлөж буй төслүүдийн автомат шалгалт хөгжүүлэгчийн код нэгтгэгдэхээс өмнө автоматаар ажилладаг сул талыг ашигласан байна. Тухайлбал, Gemini CLI төслийн тест ажиллах явцад чухал API түлхүүрүүд алдагдсан байж болзошгүй бөгөөд скриптүүд мэдээллийг шифрлэн халдагчийн сервер рүү илгээх оролдлого хийсэн нь тогтоогджээ.\n\nМэргэжилтнүүд нээлттэй эх сурвалжийн төслүүдийг хамгаалахын тулд CI/CD орчны нууц түлхүүрүүдийг зохих хамгаалалттайгаар ашиглах, мөн гадны хүсэлтээр ажиллах автоматжуулалтын тохиргоогоо нягт шалгахыг зөвлөж байна. Энэхүү аюулгүй байдлын зөрчил нь ханган нийлүүлэлтийн сүлжээний аюул занал хэр ноцтой түвшинд хүрснийг харуулж байна.",
+ "published": "2026-12-21T12:21:36Z",
+ "added": "2026-12-24T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
