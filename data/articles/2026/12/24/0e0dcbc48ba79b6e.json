@@ -1,0 +1,19 @@
+{
+ "id": "0e0dcbc48ba79b6e",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/2400/1*xiOT6bZsPWegOvhhgK_BLA.png",
+ "title": "The Page IIS compiles for you",
+ "summary_en": "An unauthenticated request made IIS compile source I controlled. Three hosts answered. Continue reading on OSINT Team »",
+ "lines": [],
+ "title_mn": "IIS серверийн кодыг алсаас эмхэтгэсэн нь",
+ "summary_mn": "Баталгаажуулалтгүй хүсэлт ашиглан Microsoft IIS сервер дээр код шууд хөрвүүлж ажиллуулсан эмзэгдлийн тухай судалгаа.",
+ "body_mn": "Судлаач Microsoft IIS серверийн тохиргооны сул талыг ашиглан алсаас баталгаажуулалтгүйгээр код шахаж, серверээр хөрвүүлүүлж чадсан тухайгаа бичжээ. Туршилтын явцад холбогдсон гурван серверийн хүсэлт амжилттай хариу өгсөн байна.\n\nЭнэ төрлийн эмзэгдэл нь халдагчдад сервер дээр дур мэдэн код гүйцэтгэх боломж олгодог тул вэб администраторууд IIS тохиргоондоо анхаарах шаардлагатайг сануулж байна.",
+ "published": "2026-12-21T21:35:22Z",
+ "added": "2026-12-24T21:27:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

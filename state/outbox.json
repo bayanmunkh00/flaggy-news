@@ -1010,5 +1010,93 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0e0dcbc48ba79b6e",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/2400/1*xiOT6bZsPWegOvhhgK_BLA.png",
+   "title": "The Page IIS compiles for you",
+   "summary_en": "An unauthenticated request made IIS compile source I controlled. Three hosts answered. Continue reading on OSINT Team »",
+   "lines": [],
+   "title_mn": "IIS серверийн кодыг алсаас эмхэтгэсэн нь",
+   "summary_mn": "Баталгаажуулалтгүй хүсэлт ашиглан Microsoft IIS сервер дээр код шууд хөрвүүлж ажиллуулсан эмзэгдлийн тухай судалгаа.",
+   "body_mn": "Судлаач Microsoft IIS серверийн тохиргооны сул талыг ашиглан алсаас баталгаажуулалтгүйгээр код шахаж, серверээр хөрвүүлүүлж чадсан тухайгаа бичжээ. Туршилтын явцад холбогдсон гурван серверийн хүсэлт амжилттай хариу өгсөн байна.\n\nЭнэ төрлийн эмзэгдэл нь халдагчдад сервер дээр дур мэдэн код гүйцэтгэх боломж олгодог тул вэб администраторууд IIS тохиргоондоо анхаарах шаардлагатайг сануулж байна.",
+   "published": "2026-12-21T21:35:22Z",
+   "added": "2026-12-24T21:27:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2e2501fd7158622d",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "lines": [],
+   "title_mn": "OpenAI кибер аюулгүй байдлын чиглэсэн GPT-6.2 Cyber загвараа танилцууллаа",
+   "summary_mn": "OpenAI компани мэдээллийн аюулгүй байдлын мэргэжилтнүүдэд зориулсан шинэ GPT-6.2 Cyber загвараа гаргаж, хамгаалалтын хязгаарлалтуудыг зөөлрүүллээ.",
+   "body_mn": "OpenAI компани кибер хамгаалагчдад зориулсан шинэ GPT-6.2 Cyber загвараа Daybreak Red хөтөлбөрийн хүрээнд танилцууллаа. Энэхүү загвар нь ExploitBench Plus үнэлгээгээр өрсөлдөгч загваруудыг ардаа орхиж, браузер болон үйлдлийн системийн цөмийн эмзэгдлүүдийг амжилттай илрүүлсэн байна.\n\nКомпани мөн аюулгүй байдлын мэргэжилтнүүд загваруудыг хамгаалалтын зорилгоор ашиглахад тавьдаг байсан зарим хязгаарлалтыг зөөлрүүлж байгаагаа мэдэгджээ. Гэсэн хэдий ч өндөр хүчин чадалтай хиймэл оюун ухааныг хамгаалалтын зорилгоор ашиглахад гарч буй өндөр өртөг болон зардлын талаар салбарын удирдлагууд шүүмжлэлтэй хандаж байна.",
+   "published": "2026-12-21T21:35:40Z",
+   "added": "2026-12-24T21:27:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6fce2d6588aefb22",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://osintteam.blog/the-tenant-list-behind-the-demo-login-42960f67a5d8?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1200/1*3MpuJ7QsfdOIdRgIjp5o3g.png",
+   "title": "The tenant list behind the demo login",
+   "summary_en": "A public demo account was enough to read a vendor’s client mappings Continue reading on OSINT Team »",
+   "lines": [],
+   "title_mn": "Демо эрхээр үйлчлүүлэгчдийн жагсаалтад хандсан нь",
+   "summary_mn": "Нийтид нээлттэй демо бүртгэл ашиглан үйлчлүүлэгчдийн дата болон холболтын мэдээллийг олж авсан эмзэгдэл.",
+   "body_mn": "Судалгаагаар вэб үйлчилгээний нийтийн демо эрх хангалттай хамгаалалтгүй байснаас үүдэн системийн бусад үйлчлүүлэгчдийн мэдээллийн санд нэвтрэх боломжтой байсныг илрүүлжээ.\n\nЭнэ төрлийн алдаа нь бизнесийн нууцлалтай мэдээллийг алдах эрсдэлтэй бөгөөд хөгжүүлэгчид туршилтын болон демо орчны хандалтыг чанд хянах ёстойг харуулж байна.",
+   "published": "2026-12-21T21:35:51Z",
+   "added": "2026-12-24T21:27:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f3158aa4a622123a",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://osintteam.blog/the-key-was-public-the-rows-were-not-f4001fb63935?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1200/1*x3VqKbLWdhJzD1RHCroMNg.png",
+   "title": "The key was public. The rows were not.",
+   "summary_en": "How a Supabase anon key read a partner onboarding database. Continue reading on OSINT Team »",
+   "lines": [],
+   "title_mn": "Supabase anon түлхүүрээр датабааз руу хандсан нь",
+   "summary_mn": "Supabase систем дэх нийтийн anon түлхүүрийн буруу тохиргооноос болж түншүүдийн мэдээлэл ил болжээ.",
+   "body_mn": "Хөгжүүлэгчид Supabase үйлчилгээний anon түлхүүрийг буруу тохируулсны улмаас түншүүдийг бүртгэх мэдээллийн сан руу ямар нэгэн баталгаажуулалтгүйгээр хандах боломжтой байсныг илрүүлсэн байна.\n\nЭнэ нь үүлэн технологид суурилсан аппликейшн хөгжүүлэхэд хандалтын хяналт /Access Control/ болон API түлхүүрийн аюулгүй байдлыг сайтар шалгах шаардлагатайг сануулсан тохиолдол болжээ.",
+   "published": "2026-12-21T21:36:37Z",
+   "added": "2026-12-24T21:27:08Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
  }
 ]

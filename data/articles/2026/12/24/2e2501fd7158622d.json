@@ -1,0 +1,19 @@
+{
+ "id": "2e2501fd7158622d",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+ "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+ "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+ "lines": [],
+ "title_mn": "OpenAI кибер аюулгүй байдлын чиглэсэн GPT-6.2 Cyber загвараа танилцууллаа",
+ "summary_mn": "OpenAI компани мэдээллийн аюулгүй байдлын мэргэжилтнүүдэд зориулсан шинэ GPT-6.2 Cyber загвараа гаргаж, хамгаалалтын хязгаарлалтуудыг зөөлрүүллээ.",
+ "body_mn": "OpenAI компани кибер хамгаалагчдад зориулсан шинэ GPT-6.2 Cyber загвараа Daybreak Red хөтөлбөрийн хүрээнд танилцууллаа. Энэхүү загвар нь ExploitBench Plus үнэлгээгээр өрсөлдөгч загваруудыг ардаа орхиж, браузер болон үйлдлийн системийн цөмийн эмзэгдлүүдийг амжилттай илрүүлсэн байна.\n\nКомпани мөн аюулгүй байдлын мэргэжилтнүүд загваруудыг хамгаалалтын зорилгоор ашиглахад тавьдаг байсан зарим хязгаарлалтыг зөөлрүүлж байгаагаа мэдэгджээ. Гэсэн хэдий ч өндөр хүчин чадалтай хиймэл оюун ухааныг хамгаалалтын зорилгоор ашиглахад гарч буй өндөр өртөг болон зардлын талаар салбарын удирдлагууд шүүмжлэлтэй хандаж байна.",
+ "published": "2026-12-21T21:35:40Z",
+ "added": "2026-12-24T21:27:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
