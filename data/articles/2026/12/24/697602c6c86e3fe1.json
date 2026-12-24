@@ -1,0 +1,19 @@
+{
+ "id": "697602c6c86e3fe1",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+ "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+ "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+ "summary_en": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+ "lines": [],
+ "title_mn": "Google: Хиймэл оюун ухаант хайлтын улмаас хандалт буурсан тухай блог нийтлэл нь алдаа байв",
+ "summary_mn": "Google компани хиймэл оюун ухаант хайлт вэб сайтуудын хандалтыг бууруулж байгааг хүлээн зөвшөөрсөн Cloud блог нийтлэлээ устгаж, үүнийгээ редакцын алдаа хэмээн тайлбарлалаа.",
+ "body_mn": "Google компани Google Cloud блог дээрээ нийтлэгдсэн, AI хайлтын улмаас анхдагч эх сурвалж руу хандах хүмүүсийн тоо эрс цөөрснийг хүлээн зөвшөөрсөн нийтлэлийг устгажээ. Тус нийтлэл нь вэб сайт эзэмшигчдэд Google-ийн үүлэн үйлчилгээг худалдах зорилготой байсан бөгөөд SEO болон хэвлэл мэдээллийн салбарынхан дунд ихээхэн шүүмжлэл дагуулсан юм.\n\nGoogle-ийн төлөөлөгчийн мэдээлснээр уг нийтлэл нь Search багийн албан ёсны бодлоготой нийцэхгүйгээр хэт өргөн хүрээнд бичигдсэн тул төөрөгдөл үүсгэхгүйн тулд татаж авсан байна. Компани өмнө нь AI тойм болон хайлтын шинэ боломжууд вэб сайтуудын урсгалд сөргөөр нөлөөлөхгүй гэж мэдэгдэж байсан ч энэхүү явдал нь дотоод бодлого болон үүлэн үйлчилгээний маркетингийн хооронд зөрүүтэй мэдээллүүд байгааг харууллаа.",
+ "published": "2026-12-21T20:14:47Z",
+ "added": "2026-12-24T16:22:40Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "a4a405b67fc657bb",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-opus-5-6-sonnet-5-6.jpg?quality=82&strip=all&resize=1200,628",
+ "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+ "summary_en": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here 9to5Mac",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Opus 5.6 болон Sonnet 5.6 загваруудаа танилцууллаа",
+ "summary_mn": "Anthropic компани програмчлал, дизайн болон 3D хөгжүүлэлтийн өндөр гүйцэтгэлтэй Claude Opus 5.6 болон Claude Sonnet 5.6 загваруудаа албан ёсоор гаргалаа. Шинэ Sonnet загвар үнэгүй хэрэглэгчдэд үндсэн загвар болон нэвтэрч байна.",
+ "body_mn": "Anthropic компани Claude Opus 5.6 болон Claude Sonnet 5.6 хэмээх хоёр шинэ загвараа олон нийтэд зарлалаа. Код бичих, дүн шинжилгээ хийх, дизайн боловсруулах чадвараараа ялгарах энэхүү шинэчлэл нь хөгжүүлэгчдэд илүү өргөн боломж олгож байна. Тухайлбал, Sonnet 5.6 загвар нь FrontierCode 2.0 тестэд өмнөх үеийнхээсээ өндөр оноо авч, үнэгүй хэрэглэгчдийн үндсэн сонголт болжээ.\n\nШинэ Opus 5.6 загвар нь визуал болон орон зайн баримжаа сайтай бөгөөд 3D загвар бүтээх, хөдөлгөөнт дүрс үүсгэх, физик симуляци ажиллуулах чадвараараа онцгой юм. Хөгжүүлэгчид Claude 3D Builds ашиглан хүссэн биетээ тодорхойлж, 3D хэлбэрээр хэвлэх зорилгоор экспортод гаргах боломжтой болсон байна.\n\nAPI үнийн хувьд өмнөх түвшиндээ хадгалагдаж байгаа бөгөөд Opus сая оролтын тэмдэгт тутамд 4 доллар, гаралтын тэмдэгт тутамд 20 доллар, Sonnet харгалзан 2 болон 10 доллар байхаар тогтжээ. Түүнчлэн Anthropic баярын өдрүүдийг тохируулан төлбөртэй хэрэглэгчдийнхээ ашиглалтын хязгаарыг хоёр дахин нэмэгдүүлж буйгаа зарлалаа.",
+ "published": "2026-12-21T19:43:00Z",
+ "added": "2026-12-24T16:22:40Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
