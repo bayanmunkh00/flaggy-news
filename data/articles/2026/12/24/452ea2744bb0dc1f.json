@@ -1,0 +1,19 @@
+{
+ "id": "452ea2744bb0dc1f",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+ "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
+ "title": "These are the Copilot skills GitHub employees use every day",
+ "summary_en": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+ "lines": [],
+ "title_mn": "GitHub-ийн ажилтнууд өдөр тутамдаа Copilot skills хэрхэн ашигладаг вэ?",
+ "summary_mn": "GitHub-ийн ажилтнууд баримт бичгийн холбоосыг шалгах, видеоны хадмал байрлуулах зэрэг даалгаврыг хялбарчлахад Copilot skills-ийг хэрхэн ашиглаж, өөрсдийн скилл бүтээдэг туршлагаасаа хуваалцлаа.",
+ "body_mn": "GitHub-ийн инженерүүд болон ажилтнууд өдөр тутмын ажилдаа GitHub Copilot-ийн агент скиллүүдийг хэрхэн бүтээж, автоматжуулалт хийдэг туршлагаа танилцууллаа. Агент скилл нь угтаа тухайн даалгаврыг хэзээ, яаж гүйцэтгэхийг заасан SKILL.md файл бүхий хавтас бөгөөд үүнийг багийн гишүүд хоорондоо хуваалцаж, сайжруулах боломжтой юм.\n\nТухайлбал, тус компанийн техникийн зохиолч баримт бичгийн олон хуудсанд давтагдсан хэсгийг засах үед холбогдох хуудсуудыг автоматаар шүүн гаргах скилл ашигладаг байна. Хуулийн багийн Dan Velton хуулийн заалтыг шалгах зорилгоор Word баримт бичиг дээр эх сурвалжийн зургийг харьцуулан байрлуулах тусгай залгаас бүтээжээ.\n\nМөн сошиал медиа баг босоо бичлэгүүдэд зориулж Instagram Reels болон TikTok-ийн товчлууруудтай давхцахгүйгээр хадмал орчуулга байрлуулах тусгай агент скилл хөгжүүлсэн нь ажлын бүтээмжийг үлэмж нэмэгдүүлсэн байна.",
+ "published": "2026-12-21T16:00:00Z",
+ "added": "2026-12-24T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

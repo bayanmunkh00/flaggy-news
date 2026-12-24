@@ -1,0 +1,19 @@
+{
+ "id": "938fe911d40b4fb2",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+ "title": "Earendil releases Pi Roam, an open source agentic operating system",
+ "summary_en": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+ "lines": [],
+ "title_mn": "Earendil компани Pi Roam нээлттэй эхийн үйлдлийн системийг танилцууллаа",
+ "summary_mn": "Хиймэл оюуны загварын алдартай бүтээц Pi-ийг хөгжүүлэгч Earendil компани $25 саяын хөрөнгө оруулалт татаж, олон хэрэглэгч хамтран агент ажиллуулах Pi Roam системийг гаргалаа.",
+ "body_mn": "Вена хотод төвтэй Earendil стартап нээлттэй эхийн Pi хэрэгсэлдээ түшиглэн багууд олон AI агентыг хамтран бүтээх, хуваалцах, алсаас удирдах зориулалттай Pi Roam системийг албан ёсоор танилцууллаа. Үүнтэй зэрэгцэн компани USV, Accel, Balderton зэрэг венчур сангуудаас 25 сая ам.долларын үрийн санхүүжилт татсанаа зарласан байна.\n\nАнх Марио Зехнер хамгийн энгийн бөгөөд өөрчлөх боломжтой загварын бүтэц болгон хөгжүүлсэн Pi нь өдгөө DeepSeek, Cloudflare, Vercel, Salesforce зэрэг олон технологийн аваргуудын түгээмэл ашигладаг суурь болжээ. Саяхны судалгаагаар Claude Code-той харьцуулахад Pi нь ижил түвшний гүйцэтгэлийг хоёр дахин хямд зардлаар үзүүлдэг болох нь тогтоогдсон юм.\n\nШинээр гарсан Pi Roam нь урт хугацаанд ажилладаг агентуудыг олон хэрэглэгч хамтран нэг орон зайд удирдаж, шууд түр зуурын программ хангамж бүтээгээд буцаан хаах боломжийг олгож буйгаараа онцлогтой.",
+ "published": "2026-12-21T17:00:00Z",
+ "added": "2026-12-24T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "170547d83ed493a7",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+ "title": "Proton takes on Google Translate with a privacy-focused translation service",
+ "summary_en": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+ "lines": [],
+ "title_mn": "Proton нууцлалд төвлөрсөн Proton Translate орчуулгын үйлчилгээгээ нээлээ",
+ "summary_mn": "Швейцарын Proton компани хэрэглэгчийн мэдээллийг шифрлэдэг, бүртгэл хөтөлдөггүй, 75 хэлээр орчуулах чадвартай Proton Translate шинэ үйлчилгээг зах зээлд гаргалаа.",
+ "body_mn": "Нууцлалд төвлөрсөн онлайн үйлчилгээгээрээ танигдсан Швейцарын Proton компани Google Translate-ийн гол өрсөлдөгч болох Proton Translate үйлчилгээг танилцууллаа. Энэхүү платформ нь 75 хэл хооронд текст, зураг, Word болон PDF зэрэг баримт бичгийг бүрэн нууцлалтайгаар орчуулах боломжтой.\n\nСистемийн онцлог нь хэрэглэгчийн вэб хөтөч дээр өгөгдлийг сүлжээгээр илгээхээс өмнө шифрлэдэг бөгөөд Proton-ийн сервер зөвхөн орчуулга хийх мөчид задалж, үр дүнг буцаан шифрлэж илгээдэг байна. Мөн Proton нь хэрэглэгчийн түүх, бүртгэлийг сервер дээрээ хадгалдаггүй бөгөөд өгөгдлийг AI загвар сургахад ашиглахгүй гэдгээ мэдэгдлээ.\n\nЭнгийн хэрэглэгчид бүртгэлгүйгээр 2,000 хүртэл тэмдэгт орчуулах боломжтой бол төлбөртэй эрхтэй хүмүүс нэг дор 10,000 хүртэл тэмдэгт оруулах эрхтэй юм. Түүнчлэн хөгжүүлэгчдэд зориулсан Proton Translate API-г давхар гаргажээ.",
+ "published": "2026-12-21T17:42:29Z",
+ "added": "2026-12-24T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

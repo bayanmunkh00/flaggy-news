@@ -1,0 +1,19 @@
+{
+ "id": "52890464b930b8e6",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+ "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+ "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+ "summary_en": "A Blog post by NVIDIA on Hugging Face",
+ "lines": [],
+ "title_mn": "NVIDIA Isaac Sim дээр Microduck роботыг удирдах агент танилцуулагдлаа",
+ "summary_mn": "NVIDIA Isaac Sim-ийн шинэ шинэчлэлтээр Microduck роботын симуляц болон Jetson Orin Nano дээр ажиллах Nemotron загварт суурилсан агентын удирдлагыг нэгтгэжээ.",
+ "body_mn": "NVIDIA Isaac Sim симуляцын платформ нь Microduck роботын үндсэн API-уудыг албан ёсоор дэмждэг боллоо. Үүний үр дүнд хөгжүүлэгчид бодит роботтой харьцахтай яг ижил интерфэйсийг ашиглан симуляцын орчинд хөдөлгөөний комманд өгөх, камерын дүрс болон мэдрэгчийн өгөгдлийг хүлээн авах боломж бүрдлээ.\n\nЭнэхүү шийдэл нь Jetson Orin Nano төхөөрөмж болон Isaac Sim ажиллаж буй Linux GPU станцыг нэгтгэсэн Hardware-in-the-Loop бүтцийг ашигладаг. Jetson микрокомпьютер дээр NVIDIA Nemotron 3.5 Bolt E2B 2GB болон Cosmos 3 Edge загварууд локал байдлаар ажиллаж, роботын үзэж буй орчныг ойлгон хөдөлгөөний шийдвэр гаргадаг байна.\n\nИйм арга барил нь бодит техник хангамжийг эвдэх эрсдэлгүйгээр хяналттай орчинд хиймэл оюуны роботын нарийн даалгавруудыг турших боломжийг олгодог.",
+ "published": "2026-12-21T17:08:49Z",
+ "added": "2026-12-24T08:42:44Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
