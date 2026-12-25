@@ -1,0 +1,19 @@
+{
+ "id": "b2eba25e611c4a7a",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/0*YmmuKKNTy4DENu30.png",
+ "title": "HAR-CTF-01 | The HARvested Secret",
+ "summary_en": "Beginner-friendly web security experiment demonstrating how HTTP Archive (HAR) files can be captured, inspected and analysed to reconstruct browser activity and identify potentially exposed information. HTTP Archive Analysis • Reflected XSS • Network Forensics • Data Exposure A beginner-friendly web security experiment demonstrating how HTTP Archive (HAR) files can be captured, inspected and analysed to reconstruct browser activity and identify potentially exposed information. 🔗 Repository: HAR-CTF-01 Overview A HAR (HTTP Archive) file is a JSON-based record of network activity between a web…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-22T17:50:18Z",
+ "added": "2026-12-25T16:28:19Z",
+ "ai": "",
+ "score": null
+}
