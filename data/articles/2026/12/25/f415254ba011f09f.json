@@ -1,0 +1,19 @@
+{
+ "id": "f415254ba011f09f",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png",
+ "title": "Batch processing now available in beta on AI Gateway",
+ "summary_en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing baseURL , or run one AI SDK pipeline across all batch-capable models with webhooks . Unified spend and…",
+ "lines": [],
+ "title_mn": "Vercel AI Gateway системд багц боловсруулалт бета хэлбэрээр нээгдлה",
+ "summary_mn": "Vercel компани AI Gateway үйлчилгээндээ асинхрон текст үүсгэх ажлуудад зориулсан багц боловсруулалтын (batch processing) бета хувилбарыг гаргалаа.",
+ "body_mn": "Vercel компани AI Gateway үйлчилгээндээ үнэлгээ, ангилал, өгөгдөл задлах зэрэг асинхрон текст үүсгэх ажлуудыг гүйцэтгэх багц боловсруулалтын (batch processing) бета хувилбарыг нэвтрүүлснээ зарлалаа. Энэхүү боломж нь үйлчлүүлэгчдэд үйлбэрлэгчдийн хямдруулсан багц үнээр ажиллах боломжийг олгож байна.\n\nШинэ үйлчилгээ нь Vercel дээр ямар нэгэн payload хадгалахгүйгээр шууд үйлчлүүлэгчдийн үндсэн багц API рүү дамжуулдаг байна. Хөгжүүлэгчид одоо байгаа OpenAI Batch эсвэл Anthropic Message Batches кодыг baseURL-ийг өөрчлөх замаар шууд ашиглах боломжтой.\n\nMөн Vercel Workflows-той хослуулан ямар ч polling гогцоогүйгээр олон алхамтай дамжлагуудыг ажиллуулах боломжтой аж. Багц боловсруулалт нь 24 цагийн дотор дуусдаг бөгөөд үр дүн нь дарааллын дагуу ирэхгүй байж болох тул id эсвэл custom_id ашиглан тааруулах шаардлагатай юм.",
+ "published": "2026-12-22T17:00:00Z",
+ "added": "2026-12-25T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

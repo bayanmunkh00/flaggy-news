@@ -1,0 +1,19 @@
+{
+ "id": "4ec7d1bac5d1045a",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+ "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+ "summary_en": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+ "lines": [],
+ "title_mn": "Demon Cookies фишинг хэрэгсэл Microsoft 365 хаягийг хуурч байна",
+ "summary_mn": "Cybersecurity судлаачид олон хүчин зүйлийн баталгаажуулалтыг (MFA) тойрч Microsoft 365 хаягийг булаадаг Demon Cookies нэртэй шинэ фишинг хэрэгслийг илрүүлжээ.",
+ "body_mn": "ZeroBEC компани Adobe Sign хүсэлт болон төлбөрийн сануулгаар халхавчилсан аюултай фишинг кампанит ажлыг илрүүлжээ. Demon Cookies гэх уг хэрэгсэл нь хохирогчийн хаяг руу нэвтрэх эрхийг олон хүчин зүйлийн баталгаажуулалтыг (MFA) үл харгалзан хулгайлах чадвартай байна.\n\nХалдлага үйлдэгчид хуурамч баримт бичиг шалгах хуудсаар дамжуулан хэрэглэгчийг хуурч, Microsoft 365 харагдац бүхий хуурамч нэвтрэх хуудас руу чиглүүлдэг аж. Энэхүү систем нь хэрэглэгчийн итгэмжлэл болон сессийн мэдээллийг дундаас нь шүүрч авах зорилготойгоор ажилладаг.\n\nСудлаачдын мэдээлснээр уг хэрэгслийн админ самбарууд Турк, Герман, Нидерланд зэрэг хэд хэдэн оронд байршиж байгаа бөгөөд зарим кодын бүтцээс нь хиймэл оюун ухаан ашиглан хөгжүүлсэн шинж тэмдэг илэрсэн байна.",
+ "published": "2026-12-22T17:31:20Z",
+ "added": "2026-12-25T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

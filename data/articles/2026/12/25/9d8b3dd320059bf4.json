@@ -1,0 +1,19 @@
+{
+ "id": "9d8b3dd320059bf4",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/xBZ2tgKW9KnDgoWz9O4l3/6aba1c33d167f54efa8dc2b96b49f111/web-analytics-custom-events-64-properties.jpg",
+ "title": "Web Analytics custom events now support up to 64 properties",
+ "summary_en": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096…",
+ "lines": [],
+ "title_mn": "Vercel Web Analytics тусгай үйл явдлуудад илүү олон шинж чанар дэмждэг боллоо",
+ "summary_mn": "Vercel Web Analytics үйлчилгээний тусгай үйл явдлуудын дэмжих шинж чанарын хязгаарыг Pro болон Enterprise багуудад зориулан мэдэгдэхүйц нэмэгдүүллээ.",
+ "body_mn": "Vercel компани Web Analytics үйлчилгээнийхээ тусгай үйл явдлуудад (custom events) бүртгэх боломжтой шинж чанарын (properties) хязгаарыг шинэчиллээ. Тодруулбал, Pro багуудад зориулсан хязгаар 32 болж өссөн бол Web Analytics Plus болон Enterprise багуудын хувьд энэ тоо 64 хүрч нэмэгдсэн байна.\n\nШинж чанарууд нь тухайн үйл явдлын хүрээнд гарсан контекстийг тэмдэглэхэд ашиглагддаг бөгөөд хэрэглэгчийн дарсан хэсэг, сагсанд байгаа барааны тоо зэрэг мэдээллийг агуулдаг. Шинэ хязгаарлалтын ачаар хөгжүүлэгчид нэг үйл явдлын хүрээнд илүү баялаг мэдээлэл цуглуулах боломжтой болжээ.\n\nШинэчлэгдсэн хязгаараас хэтэрсэн тухай үйл явдлууд тайрагдахгүйгээр шууд хасагдах бөгөөд нэг үйл явдлын өгөгдлийн хэмжээ дээд тал нь 4,096 байт байхаар хязгаарлагдсан байна. Энэхүү боломжийг ашиглахын тулд Pro эсвэл Enterprise багц болон Web Analytics идэвхжүүлсэн байх шаардлагатай.",
+ "published": "2026-12-22T16:26:00Z",
+ "added": "2026-12-25T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

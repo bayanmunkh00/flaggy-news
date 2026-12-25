@@ -856,5 +856,203 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d11af106d2d3bceb",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "PortSwigger Research",
+   "source_label": "PortSwigger Research",
+   "url": "https://portswigger.net/research/xss-golfing-with-ai",
+   "image": "https://portswigger.net/cms/images/16/d4/68ab-twittercard-xss-golf-twitter.png",
+   "title": "XSS golfing with AI",
+   "summary_en": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector",
+   "lines": [],
+   "title_mn": "AI ашиглан JavaScript хэл дээр богино хэмжээний XSS вектор бүтээх нь",
+   "summary_mn": "Судлаач ChatGPT-ийн тусламжтайгаар хаалт болон бусад түгээмэл тэмдэгт ашиглахгүйгээр JavaScript функц дуудах шинэ аргуудыг олжээ. Энэ нь хөгжүүлэгчдэд кодын аюулгүй байдлыг шинэ өнцгөөс харж туршихад тусална.",
+   "body_mn": "ПортСвиггер (PortSwigger) судлаач хиймэл оюун ухаан ашиглан JavaScript хэл дээр хаалт, хашилт, зай ашиглахгүйгээр функц дуудах боломжтой богино хэмжээний XSS (Cross-Site Scripting) векторуудыг хэрхэн бүтээснээ хуваалцжээ. Энэхүү судалгаа нь код бичих болон аюулгүй байдлын туршилт хийхэд AI хэрхэн шинэлэг санаа өгч болохыг харуулсан сонирхолтой жишээ юм.\n\nСудалгааны явцад JavaScript-ийн шинэ \"using\" зарлал болон хүрээний менежментийн онцлогуудыг ашиглан кодын хэмжээг эрс багасгасан байна. Анхандаа 127 тэмдэгттэй байсан вектор амжилттай шахагдсаар ямар ч зай, хашилт, хаалт, дөрвөлжин хаалт эсвэл сумтай функцгүйгээр ердөө 66 тэмдэгт бүхий код болж цөөрсөн байна.\n\nЭнэхүү арга нь хөтчийн үйл явдлын боловсруулалт болон прототипийн гинжин урвалыг ашиглан хүссэн кодыг ажиллуулах боломжийг олгодог. Тухайлбал, массиваар прототипийг сольж string рүү хөрвүүлэх явцад функц дуудах зэрэг нарийн төвөгтэй аргуудыг ChatGPT-ийн дэмжлэгтэйгээр амжилттай туршиж үзжээ.\n\nЭнэ төрлийн судалгаа нь кибер аюулгүй байдлын мэргэжилтнүүдэд веб програмын эмзэг байдлыг илрүүлэх, хамгаалалтыг сайжруулахад чухал ач холбогдолтой юм. Кодын бичилтийг оновчлох болон AI-г аюулгүй байдлын чиглэлээр ашиглах боломжийг энэ нь тод харуулж байна.",
+   "published": "2026-12-22T13:55:03Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f9c770def2578704",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "GitHub Security",
+   "source_label": "GitHub Security",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "summary_en": "This is a first step toward a self-improving analytics agent.",
+   "lines": [],
+   "title_mn": "GitHub өгөгдлийн аналитик агентдаа хүсэлт хооронд суралцах систем нэмжээ",
+   "summary_mn": "GitHub компани Qubot нэртэй аналитик агентдаа хүсэлтүүдийн завсар автоматаар суралцах хоёр шинэ гогцоо нэмлээ. Шинэ систем нь хүнд асуултад хариулах нарийвчлалыг 20 гаруй хувиар сайжруулсан байна.",
+   "body_mn": "GitHub компани өөрийн бүтээсэн Copilot-д суурилсан өгөгдлийн аналитик агент болох Qubot-ын чадварыг сайжруулах зорилгоор хүсэлт хооронд автоматаар суралцах шинэ систем нэвтрүүлснээ зарлалаа. Энэ нь өөрийгөө сайжруулах чиглэлд хийж буй томоохон алхам юм.\n\nУг агент нь GitHub-ийн өгөгдлийн сангийн асуулгад илүү нарийвчлалтай хариулахад тусалдаг өмнөх контекст давхарга дээр суурилдаг. Гэсэн хэдий ч хөгжүүлэгчдийн өдөр бүр бичдэг асуулга болон Qubot-ын сессийн бүртгэлд алдаанууд давтагдсаар байсан тул тэдгээрийг шийдвэрлэх шаардлага гаржээ.\n\nШинэ систем нь шөнийн цагаар ажиллах автоматжуулалт болон долоо хоног тутмын сессийн бүртгэлийг шалгах гэсэн хоёр үндсэн сургалтын гогцооноос бүрдэнэ. Шөнийн автоматжуулалт нь хайлт хийх боломжтой сан бүрдүүлдэг бол долоо хо тутмын процесс нь алдааг засварлах хүсэлтүүдийг боловсруулдаг байна.\n\nЭнэхүү шинэчлэлийг офлайн туршилтын хүрээнд шалгахад хүнд асуултуудад хариулах нарийвчлал ямар нэгэн хурдны сааталгүйгээр ойролцоогоор 20 хувиар өссөн байна. Ингэснээр агент өмнөх туршлагаасаа суралцаж, хүснэгтүүдийг хэрхэн холбох болон үр дүнг нэгтгэх аргачлалыг илүү сайн ойлгох боломжтой болжээ.",
+   "published": "2026-12-22T16:00:00Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9d8b3dd320059bf4",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/xBZ2tgKW9KnDgoWz9O4l3/6aba1c33d167f54efa8dc2b96b49f111/web-analytics-custom-events-64-properties.jpg",
+   "title": "Web Analytics custom events now support up to 64 properties",
+   "summary_en": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let a single event describe a richer interaction, instead of splitting that detail across several events or leaving it out. A custom event that exceeds its property limit is discarded rather than truncated. Each event's data is capped at 4,096…",
+   "lines": [],
+   "title_mn": "Vercel Web Analytics тусгай үйл явдлуудад илүү олон шинж чанар дэмждэг боллоо",
+   "summary_mn": "Vercel Web Analytics үйлчилгээний тусгай үйл явдлуудын дэмжих шинж чанарын хязгаарыг Pro болон Enterprise багуудад зориулан мэдэгдэхүйц нэмэгдүүллээ.",
+   "body_mn": "Vercel компани Web Analytics үйлчилгээнийхээ тусгай үйл явдлуудад (custom events) бүртгэх боломжтой шинж чанарын (properties) хязгаарыг шинэчиллээ. Тодруулбал, Pro багуудад зориулсан хязгаар 32 болж өссөн бол Web Analytics Plus болон Enterprise багуудын хувьд энэ тоо 64 хүрч нэмэгдсэн байна.\n\nШинж чанарууд нь тухайн үйл явдлын хүрээнд гарсан контекстийг тэмдэглэхэд ашиглагддаг бөгөөд хэрэглэгчийн дарсан хэсэг, сагсанд байгаа барааны тоо зэрэг мэдээллийг агуулдаг. Шинэ хязгаарлалтын ачаар хөгжүүлэгчид нэг үйл явдлын хүрээнд илүү баялаг мэдээлэл цуглуулах боломжтой болжээ.\n\nШинэчлэгдсэн хязгаараас хэтэрсэн тухай үйл явдлууд тайрагдахгүйгээр шууд хасагдах бөгөөд нэг үйл явдлын өгөгдлийн хэмжээ дээд тал нь 4,096 байт байхаар хязгаарлагдсан байна. Энэхүү боломжийг ашиглахын тулд Pro эсвэл Enterprise багц болон Web Analytics идэвхжүүлсэн байх шаардлагатай.",
+   "published": "2026-12-22T16:26:00Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "487e0ada5e45abe1",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "summary_en": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "lines": [],
+   "title_mn": "Cognition компани Devin хиймэл оюун ухаант код бичих агентаа iPhone, iPad төхөөрөмжүүдэд гаргалаа",
+   "summary_mn": "Cognition компани өөрийн алдартай Devin хиймэл оюун ухаант код бичих агентаа App Store-д албан ёсоор гаргалаа. Хөгжүүлэгчид одоо утсаараа дамжуулан код бичих сессийг эхлүүлж, pull request шалгаж, нэгтгэх боломжтой боллоо.",
+   "body_mn": "Зах зээлийн үнэлгээ нь 78 тэрбум ам.долларт хүрсэн Cognition компани өөрийн Devin хиймэл оюун ухаант код бичих туслахаа iPhone болон iPad төхөөрөмжүүдэд зориулан гаргалаа. Ингэснээр хөгжүүлэгчид компьютерийн ард суух шаардлагагүйгээр гар утсаараа дамжуулан код бичих үйл явцыг удирдах боломжтой болж байна.\n\nУг апп нь үнэгүй татагдах бөгөөд Devin Pro болон Max багц руу шилжих апп доторх худалдан авалтуудыг дэмжинэ. Апп-ын тусламжтайгаар хөгжүүлэгчид Devin-ийн явуулсан мэдэгдлийг хүлээн авч, code review хийх болон PR нэгтгэх ажлыг явц дундаа амжуулах боломжтой юм. Мөн амьд дуут сессийг дэмждэг тул замд явж байхдаа ч хиймэл оюун ухаантай ярилцах боломжтой.\n\nCognition компанийн мэдээлснээр тэдний жилийн орлогын хэмжээ есдүгээр сард 900 сая ам.доллар байснаа өсөж, одоо 1.4 тэрбум ам.доллараас давжээ. Энэхүү гар утасны апп гарсан нь программ хангамж бүтээх салбарт AI агентуудын гүйцэтгэх үүрэг улам бүр нэмэгдэж буйн тод илрэл юм.",
+   "published": "2026-12-22T16:41:50Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "65b95a6a5269822e",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Business Insider",
+   "url": "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12",
+   "image": "https://i.insider.com/6b2a96c53a1d80f3ecacf8ae?width=1200&format=jpeg",
+   "title": "Claude Code creator says we’re entering 'the software singularity'",
+   "summary_en": "Claude Code creator says we’re entering 'the software singularity' Business Insider",
+   "lines": [],
+   "title_mn": "Anthropic компанийн төлөөлөгч программ хангамжийн сингуляр улс төрд ороод буйг мэдэгджээ",
+   "summary_mn": "Anthropic компанийн Claude Code-ийг бүтээгчдийн нэг Борис Черний программ хангамж бүтээх хугацаа эрс багасч, бид 'программ хангамжийн сингуляр' үе рүү ороод байна гэж үзжээ.",
+   "body_mn": "Anthropic компанийн Claude Code төслийг санаачлагчдын нэг Борис Черний шинэ нийтлэлдээ хүн төрөлхтөн программ хангамж бүтээх салбарт шинэ эрин буюу сингуляр үе шатанд шилжиж байгааг онцолжээ. Түүний үзэж буйгаар программ хангамж хийхэд төлөвлөхөөс илүү хурдан бүтдэг цаг үе ирээд байна.\n\nCherny өөрийн багийн жишээн дээр тайлбарлахдаа, анхны зургаан сарын хугацаатай төлөвлөгөөгөө хэрэгжүүлэхэд 4-6 сар зарцуулж байсан бол сүүлийн үед энэ хугацаа ердөө нэг сар болж багассаныг дурджээ. Ихэнх техникийн хэрэгжилт болон кодын ажлыг Claude хийж гүйцэтгэж байгаа тул хүмүүс үндсэн бүтээгдэхүүний дизайн болон бодлого руу анхаарлаа хандуулах болжээ.\n\nTэрээр программ хангамж бүтээхэд шаардагдах хүчин чармайлт эрс багасаж, санаагаа ажил хэрэг болгох хурд хэд дахин нэмэгдсэнийг онцолжээ. Өмнө нь олон сар, жилээр хийгддэг байсан томоохон дэд бүтцийн шилжилгүүд болон шинэ бүтээгдэхүүнүүд одоо маш богино хугацаанд хийгдэх болсон байна.\n\nЭнэхүү өөрчлөлт нь хөгжүүлэгчдийн гол саад бэрхшээл нь код бичих хурд бус, харин дараагийн санаагаа төсөөлөх чадвар болж хувирч байгааг тэрбээр онцолжээ. AI хэрэгслүүдийн тусламжтайгаар технологийн хөгжлийн хурд урьд өмнө байгаагүй өндөр түвшинд хүрч байна.",
+   "published": "2026-12-22T16:46:00Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f415254ba011f09f",
+   "section": "software",
+   "subtopic": "vercel-cloud",
+   "source": "Vercel",
+   "source_label": "Vercel",
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png",
+   "title": "Batch processing now available in beta on AI Gateway",
+   "summary_en": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses. Drop-in SDKs and AI SDK: Point existing OpenAI Batch (for OpenAI models) or Anthropic Message Batches code at AI Gateway by changing baseURL , or run one AI SDK pipeline across all batch-capable models with webhooks . Unified spend and…",
+   "lines": [],
+   "title_mn": "Vercel AI Gateway системд багц боловсруулалт бета хэлбэрээр нээгдлה",
+   "summary_mn": "Vercel компани AI Gateway үйлчилгээндээ асинхрон текст үүсгэх ажлуудад зориулсан багц боловсруулалтын (batch processing) бета хувилбарыг гаргалаа.",
+   "body_mn": "Vercel компани AI Gateway үйлчилгээндээ үнэлгээ, ангилал, өгөгдөл задлах зэрэг асинхрон текст үүсгэх ажлуудыг гүйцэтгэх багц боловсруулалтын (batch processing) бета хувилбарыг нэвтрүүлснээ зарлалаа. Энэхүү боломж нь үйлчлүүлэгчдэд үйлбэрлэгчдийн хямдруулсан багц үнээр ажиллах боломжийг олгож байна.\n\nШинэ үйлчилгээ нь Vercel дээр ямар нэгэн payload хадгалахгүйгээр шууд үйлчлүүлэгчдийн үндсэн багц API рүү дамжуулдаг байна. Хөгжүүлэгчид одоо байгаа OpenAI Batch эсвэл Anthropic Message Batches кодыг baseURL-ийг өөрчлөх замаар шууд ашиглах боломжтой.\n\nMөн Vercel Workflows-той хослуулан ямар ч polling гогцоогүйгээр олон алхамтай дамжлагуудыг ажиллуулах боломжтой аж. Багц боловсруулалт нь 24 цагийн дотор дуусдаг бөгөөд үр дүн нь дарааллын дагуу ирэхгүй байж болох тул id эсвэл custom_id ашиглан тааруулах шаардлагатай юм.",
+   "published": "2026-12-22T17:00:00Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fdfbb99678fdeacc",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Anthropic",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "summary_en": "Will Claude discover dark matter? No, but it can help (a lot) Anthropic",
+   "lines": [],
+   "title_mn": "Физикчид харанхуй материйн судалгаанд Claude хэрхэн тусалж буйг хуваалцжээ",
+   "summary_mn": "Эрдэмтэд харанхуй материйн илрүүлэлтийн туржилтыг сайжруулахад Anthropic компанийн Claude хиймэл оюун ухаан хэрхэн тусалсныг дэлгэрэнгүй тайлбарлажээ.",
+   "body_mn": "Харанхуй материйн судалгаагаар дагнасан эрдэмтэд шинэ туршилт зохион бүтээх явцдаа Anthropic компанийн Claude хиймэл оюун ухааныг ашиглаж, өртгийг нь бараг хоёр дахин хямдруулж чадсанаа хуваалцжээ. Энэхүү судалгаа нь орчин үеийн шинжлэх ухаанд хиймэл оюун ухаан хэр бодитой хувь нэмэр оруулж болохыг харуулсан байна.\n\nЭрдэмтдийн зүгээс axion гэж нэрлэгдэх боломжит бөөмсийг илрүүлэхэд зориулсан хэт дамжуулагч соронзон туршилтын загварыг сайжруулахад Claude-ийг ашигласан байна. Хиймэл оюун ухааны тусламжтайгаар C++ болон Python хэл дээрх зуу зуун мянган мөр код бүхий тусгай багц боловсруулж, туршилтын төхөөрөмжийг оновчтой болгох боломж бүрджээ.\n\nСудлаачид энэхүү кодыг нээлттэй болгохоор төлөвлөж байгаа бөгөөд Беркли хотод босох туршилтын төхөөрөмжийг 2027 оны эхээр ашиглалтад оруулахаар ажиллаж байна. Энэхүү туршилт амжилттай болвол сансар огторгуй болон квант физикийн нууцыг тайлахад томоохон түлхэц болох юм.",
+   "published": "2026-12-22T17:24:46Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4ec7d1bac5d1045a",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "summary_en": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+   "lines": [],
+   "title_mn": "Demon Cookies фишинг хэрэгсэл Microsoft 365 хаягийг хуурч байна",
+   "summary_mn": "Cybersecurity судлаачид олон хүчин зүйлийн баталгаажуулалтыг (MFA) тойрч Microsoft 365 хаягийг булаадаг Demon Cookies нэртэй шинэ фишинг хэрэгслийг илрүүлжээ.",
+   "body_mn": "ZeroBEC компани Adobe Sign хүсэлт болон төлбөрийн сануулгаар халхавчилсан аюултай фишинг кампанит ажлыг илрүүлжээ. Demon Cookies гэх уг хэрэгсэл нь хохирогчийн хаяг руу нэвтрэх эрхийг олон хүчин зүйлийн баталгаажуулалтыг (MFA) үл харгалзан хулгайлах чадвартай байна.\n\nХалдлага үйлдэгчид хуурамч баримт бичиг шалгах хуудсаар дамжуулан хэрэглэгчийг хуурч, Microsoft 365 харагдац бүхий хуурамч нэвтрэх хуудас руу чиглүүлдэг аж. Энэхүү систем нь хэрэглэгчийн итгэмжлэл болон сессийн мэдээллийг дундаас нь шүүрч авах зорилготойгоор ажилладаг.\n\nСудлаачдын мэдээлснээр уг хэрэгслийн админ самбарууд Турк, Герман, Нидерланд зэрэг хэд хэдэн оронд байршиж байгаа бөгөөд зарим кодын бүтцээс нь хиймэл оюун ухаан ашиглан хөгжүүлсэн шинж тэмдэг илэрсэн байна.",
+   "published": "2026-12-22T17:31:20Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "103d800d193f97bd",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "summary_en": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+   "lines": [],
+   "title_mn": "W3C сүлжээнд халдлага гарч, хэрэглэгчдийн нууц үгийн хашийг алдж.",
+   "summary_mn": "Дэлхийн Вэб Стандартын Консорциум (W3C) HTML шалгагч дахь ноцтой эмзэг байдлаас болж бүх хэрэглэгчдийнхээ нууц үгийг шинэчлэхэд хүржээ.",
+   "body_mn": "Дэлхийн Вэб Стандартын Консорциум (W3C) өөрийн систем рүү хакер нэвтэрч, хэрэглэгчдийн нууц үгийн хаш болон зарим дотоод баримт бичгийг хуулж авсны дараа бүх хэрэглэгчдийн нууц үгийг албадан шинэчиллээ. Халдлага үйлдэгч нь Nu HTML Checker программ хангамжийн эмзэг байдлыг ашиглан сүлжээнд нэвтэрчээ.\n\nУг эмзэг байдал нь ямар нэгэн баталгаажуулалтгүйгээр серверийн түвшинд тушаал гүйцэтгэх боломжийг олгодог бөгөөд CVSS үнэлгээ нь 9.8 буюу критикал түвшинд үнэлэгдсэн байна. Хакер уг цоорхойгоор дамжин дотоод систем рүү нэвтэрч, SSH түлхүүр болон бусад итгэмжлэлүүдийг ашиглан олон тооны серверийн мэдээлэлд хүрсэн аж.\n\nW3C байгууллага уг асуудлыг илрүүлсний дараа халдагчийн хандалтыг тасалж, бүх систем дэх нууц үг, TLS сертификат болон датабазын нууц үгсийг солих арга хэмжээ авч эхэлжээ. Одоогоор энэхүү мэдээлэл бодит байдал дээр буруугаар ашиглагдсан ямар нэгэн нотолгоо олдоогүй байна.",
+   "published": "2026-12-22T17:42:41Z",
+   "added": "2026-12-25T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

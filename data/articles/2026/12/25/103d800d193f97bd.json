@@ -1,0 +1,19 @@
+{
+ "id": "103d800d193f97bd",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+ "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+ "summary_en": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+ "lines": [],
+ "title_mn": "W3C сүлжээнд халдлага гарч, хэрэглэгчдийн нууц үгийн хашийг алдж.",
+ "summary_mn": "Дэлхийн Вэб Стандартын Консорциум (W3C) HTML шалгагч дахь ноцтой эмзэг байдлаас болж бүх хэрэглэгчдийнхээ нууц үгийг шинэчлэхэд хүржээ.",
+ "body_mn": "Дэлхийн Вэб Стандартын Консорциум (W3C) өөрийн систем рүү хакер нэвтэрч, хэрэглэгчдийн нууц үгийн хаш болон зарим дотоод баримт бичгийг хуулж авсны дараа бүх хэрэглэгчдийн нууц үгийг албадан шинэчиллээ. Халдлага үйлдэгч нь Nu HTML Checker программ хангамжийн эмзэг байдлыг ашиглан сүлжээнд нэвтэрчээ.\n\nУг эмзэг байдал нь ямар нэгэн баталгаажуулалтгүйгээр серверийн түвшинд тушаал гүйцэтгэх боломжийг олгодог бөгөөд CVSS үнэлгээ нь 9.8 буюу критикал түвшинд үнэлэгдсэн байна. Хакер уг цоорхойгоор дамжин дотоод систем рүү нэвтэрч, SSH түлхүүр болон бусад итгэмжлэлүүдийг ашиглан олон тооны серверийн мэдээлэлд хүрсэн аж.\n\nW3C байгууллага уг асуудлыг илрүүлсний дараа халдагчийн хандалтыг тасалж, бүх систем дэх нууц үг, TLS сертификат болон датабазын нууц үгсийг солих арга хэмжээ авч эхэлжээ. Одоогоор энэхүү мэдээлэл бодит байдал дээр буруугаар ашиглагдсан ямар нэгэн нотолгоо олдоогүй байна.",
+ "published": "2026-12-22T17:42:41Z",
+ "added": "2026-12-25T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

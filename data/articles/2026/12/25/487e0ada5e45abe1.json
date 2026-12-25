@@ -1,0 +1,19 @@
+{
+ "id": "487e0ada5e45abe1",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+ "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+ "summary_en": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+ "lines": [],
+ "title_mn": "Cognition компани Devin хиймэл оюун ухаант код бичих агентаа iPhone, iPad төхөөрөмжүүдэд гаргалаа",
+ "summary_mn": "Cognition компани өөрийн алдартай Devin хиймэл оюун ухаант код бичих агентаа App Store-д албан ёсоор гаргалаа. Хөгжүүлэгчид одоо утсаараа дамжуулан код бичих сессийг эхлүүлж, pull request шалгаж, нэгтгэх боломжтой боллоо.",
+ "body_mn": "Зах зээлийн үнэлгээ нь 78 тэрбум ам.долларт хүрсэн Cognition компани өөрийн Devin хиймэл оюун ухаант код бичих туслахаа iPhone болон iPad төхөөрөмжүүдэд зориулан гаргалаа. Ингэснээр хөгжүүлэгчид компьютерийн ард суух шаардлагагүйгээр гар утсаараа дамжуулан код бичих үйл явцыг удирдах боломжтой болж байна.\n\nУг апп нь үнэгүй татагдах бөгөөд Devin Pro болон Max багц руу шилжих апп доторх худалдан авалтуудыг дэмжинэ. Апп-ын тусламжтайгаар хөгжүүлэгчид Devin-ийн явуулсан мэдэгдлийг хүлээн авч, code review хийх болон PR нэгтгэх ажлыг явц дундаа амжуулах боломжтой юм. Мөн амьд дуут сессийг дэмждэг тул замд явж байхдаа ч хиймэл оюун ухаантай ярилцах боломжтой.\n\nCognition компанийн мэдээлснээр тэдний жилийн орлогын хэмжээ есдүгээр сард 900 сая ам.доллар байснаа өсөж, одоо 1.4 тэрбум ам.доллараас давжээ. Энэхүү гар утасны апп гарсан нь программ хангамж бүтээх салбарт AI агентуудын гүйцэтгэх үүрэг улам бүр нэмэгдэж буйн тод илрэл юм.",
+ "published": "2026-12-22T16:41:50Z",
+ "added": "2026-12-25T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}
