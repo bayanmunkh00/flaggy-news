@@ -1,0 +1,19 @@
+{
+ "id": "ddede6fdf5568bcd",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "MLQ.ai",
+ "url": "https://mlq.ai/news/moonshots-kimi-k32-flash-matches-k31-pro-on-ai-index-at-lower-price/",
+ "image": "",
+ "title": "Moonshot's Kimi K3.2 Flash matches K3.1 Pro on AI index at lower price",
+ "summary_en": "Moonshot's Kimi K3.2 Flash matches K3.1 Pro on AI index at lower price MLQ.ai",
+ "lines": [],
+ "title_mn": "Moonshot AI-ийн Kimi K3.2 Flash загвар гарлаа",
+ "summary_mn": "Moonshot AI компани өөрийн K3.1 Pro загвартай ижил түвшний гүйцэтгэлтэй, илүү хямд үнэтэй Kimi K3.2 Flash загварыг танилцууллаа.",
+ "body_mn": "Moonshot AI компани хиймэл оюун ухааны зах зээлд шинээр Kimi K3.2 Flash загвараа танилцууллаа. Энэхүү загвар нь өмнөх үеийн K3.1 Pro загварын үзүүлэлт, индексийн амжилтыг хадгалсан хэдий ч илүү хямд өртөгтэйгөөр зах зээлд нэвтэрч байна.\n\nКомпанийн зүгээс уг загварыг хөгжүүлэгчид болон өдөр тутмын хэрэглэгчдэд зориулсан хурдан шуурхай, хэмнэлттэй шийдэл болгон хөгжүүлжээ. Ингэснээр хиймэл оюун ухааны үйлчилгээний өртгийг бууруулж, илүү өргөн хүрээнд ашиглах боломжийг бүрдүүлж байна.",
+ "published": "2026-12-22T05:53:56Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "b2ca490c998960f0",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "PRESS Insider",
+ "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUllqTlN6N3h3OTdRd1RiRS1tUXZoQ1pCY1daUEF0czdheXBIN2lQSlQ2S205RDJTWDJRTlJXZ2dHU3prLS0xSUNRLXZLRGk2cjZNUmRsQ3RtMmFCdU9xb1dyT2wyUzNjbUs4LTg2SFpIckRBV2FWOVZHY1NSdEFVb1NZVW9XUlE?oc=5",
+ "image": "",
+ "title": "Moonshot cuts the price of an AI answer by 88% with a smaller Kimi model",
+ "summary_en": "Moonshot cuts the price of an AI answer by 88% with a smaller Kimi model PRESS Insider",
+ "lines": [],
+ "title_mn": "Moonshot AI хямд загвараараа AI хариултын өртгийг 88 хувиар буурууллаа",
+ "summary_mn": "Moonshot AI компани илүү жижиг оврын шинэ Kimi загвараа гаргаснаар хиймэл оюун ухааны хариулт авах өртгийг 88 хувиар хэмнэх боломжтой болголоо.",
+ "body_mn": "Moonshot AI компани хиймэл оюун ухааны үйлчилгээний өртгийг эрс бууруулсан шинэ загвараа танилцууллаа. Шинэ Kimi загварын тусламжтайгаар хэрэглэгчид болон хөгжүүлэгчид AI хариулт авах зарцуулалтаа 88 хүртэлх хувиар бууруулах боломжтой болж байна.\n\nЭнэхүү үнийн бодлого нь хиймэл оюун ухааныг өдөр тутмын болон бизнесийн үйл ажиллагаанд илүү өргөнөөр ашиглахад санхүүгийн томоохон хэмнэлт авчрах юм.",
+ "published": "2026-12-22T06:15:00Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

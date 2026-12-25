@@ -1,0 +1,19 @@
+{
+ "id": "e136ca4fde30eae9",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty_writeup-5",
+ "image": "",
+ "title": "P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection",
+ "summary_en": "Severity: P3 — Medium Vulnerability Type: Insecure Data Storage / Sensitive Information Disclosure Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Android төхөөрөмжийн гадаад санах ойд мэдээлэл алдагдах эмзэг байдал илэрчээ",
+ "summary_mn": "Android үйлдлийн системийн аппликейшнүүд эмзэг байдлаас шалтгаалан хэрэглэгчийн нууц мэдээллийг гадаад санах ойд хамгаалалтгүй хадгалдаг болохыг тогтоожээ.",
+ "body_mn": "Судлаачид Android үйлдлийн систем дэх аппликейшнүүдийн аюулгүй байдлын сул талыг илрүүлжээ. Энэхүү эмзэг байдал нь тухайн аппын эмзэг өгөгдлийг гадаад санах ойд ямар нэгэн нэмэлт хамгаалалтгүйгээр хадгалдаг болохыг харуулсан байна.\n\nЭнэ төрлийн мэдээлэл алдагдах эрсдэл нь хэрэглэгчдийн хувийн нууцад сөргөөр нөлөөлөх аюултай тул хөгжүүлэгчдэд хандаж дотоод санах ойн хамгаалалтаа чангатгахыг зөвлөж байна.",
+ "published": "2026-12-22T07:06:06Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

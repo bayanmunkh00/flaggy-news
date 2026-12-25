@@ -1,0 +1,19 @@
+{
+ "id": "8fbf978616414585",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Brief IA",
+ "url": "https://www.briefia.fr/en/article/moonshot-ai-announces-kimi-k3-2-flash-at-0-30-entry",
+ "image": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/moonshot-ai-annonce-kimi-k3-2-flash-a-0-30-dollar-en-entree.jpg",
+ "title": "Moonshot AI announces Kimi K3.2 Flash at $0.30 entry",
+ "summary_en": "Moonshot AI announces Kimi K3.2 Flash at $0.30 entry Brief IA",
+ "lines": [],
+ "title_mn": "Moonshot AI компани Kimi K3.2 Flash загварыг зарлалаа",
+ "summary_mn": "Moonshot AI компани нэг сая токенийн контекст цонхтой, хурдан бөгөөд хямд өртөгтэй Kimi K3.2 Flash загварыг олон нийтэд танилцууллаа.",
+ "body_mn": "Moonshot AI компани Flash хүрээний анхны загвар болох Kimi K3.2 Flash-ийг албан ёсоор зарлалаа. Уг загвар нь ирж буй нэг сая токенийг сая тутамд 0.30 ам.долларын үнэтэйгээр ашиглах боломжийг олгож байгаа бөгөөд өмнөх Pro загваруудтай харьцуулахад үнийг мэдэгдэхүйц бууруулсан байна.\n\nШинэ загвар нь програмчлал, логик сэтгэлгээ болон агентын үүрэг гүйцэтгэхэд чиглэгдсэн бөгөөд зураг, видео боловсруулах чадвартай. Компани уг загварыг Kimi.ai, Kimi Work болон Kimi Code платформоор дамжуулан хэрэглэгчдэд хүргэхээр төлөвлөж байна.",
+ "published": "2026-12-22T07:05:13Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

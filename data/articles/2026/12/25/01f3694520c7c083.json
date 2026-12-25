@@ -1,0 +1,19 @@
+{
+ "id": "01f3694520c7c083",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+ "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+ "summary_en": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+ "lines": [],
+ "title_mn": "ShinyHunters бүлэглэгийн гишүүдийг холбооны гэмт хэрэгт буруутгав",
+ "summary_mn": "АНУ-ын Хууль зүйн яам алдартай ShinyHunters хакерын бүлэглэлийн хоёр гишүүнийг холбооны цахим залилан, мэдээлэл хулгайлсан хэргээр яллах дүгнэлт гаргажээ. Тэд 60 гаруй компаниас нууц мэдээлэл хулгайлж, сая сая долларын шантааж хийсэн байна.",
+ "body_mn": "АНУ-ын Хууль зүйн яам 2025 оны 12 дугаар сард гарсан яллах дүгнэлтийг албан ёсоор ил болгож, Францын иргэд болох 23 настай Адел Зохайр Эль Майни болон 27 настай Рафаэль Леноар нарт холбогдох хэргийг зарлалаа. Тэднийг 2020-2021 онуудад АНУ-ын болон бусад орны 60 гаруй компанид хакердаж, эмзэг мэдээлэл хулгайлсан хэрэгт буруутгаж байна.\n\nМөрдөн байцаалтын явцад Эль Майни нь 2023-2025 онуудад дор хаяж 30 хохирогчийг шантаажилж, 30 сая доллар нэхэмжлэн 6.9 сая гаруй доллар гаргуулж авсан болох нь тогтоогджээ. Тэрбээр мөн BreachForums кибер гэмт хэргийн форумыг ажиллуулж, хулгайлсан мэдээллээ худалдаалдаг байжээ.\n\nЭдгээр этгээдүүд Франц улсад 2025 оны зун болон намрын хугацаанд АНУ болон Францын хууль сахиулах байгууллагуудын хамтын ажиллагааны үр дүнд баривчлагдсан байна. Тэдний үйлдсэн хэргүүд нь томоохон компаниуд болон кибер аюулгүй байдлын салбарт ноцтой хохирол учруулсан байна.",
+ "published": "2026-12-22T07:33:08Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

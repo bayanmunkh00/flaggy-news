@@ -1,0 +1,19 @@
+{
+ "id": "9207b7a7404b30a3",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "bloomingbit",
+ "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10YWQ1c1lxQkphUGFkX0xXdXl2XzFjRTg2Q0h2RUk5NHNnOExZWWJFQ2pmNXVlNjRmVlE5WjlEUTZ4eEw1WTRjbVplM3ptMnVaVVJpZw?oc=5",
+ "image": "",
+ "title": "China's Moonshot AI, Tencent Unveil Low-Cost AI Models as US Tightens Chip Curbs",
+ "summary_en": "China's Moonshot AI, Tencent Unveil Low-Cost AI Models as US Tightens Chip Curbs bloomingbit",
+ "lines": [],
+ "title_mn": "Moonshot AI болон Tencent хямд өртөгтэй AI загваруудыг танилцуулав",
+ "summary_mn": "АНУ-ын чипийн экспортын хориг чангарч буй энэ үед Хятадын Moonshot AI болон Tencent компаниуд хямд өртөгтэй хиймэл оюун ухааны загваруудыг олон нийтэд зарлалаа.",
+ "body_mn": "АНУ-ын зүгээс хагас дамжуулагч болон чипийн экспортод тавих хяналтаа улам чангатгаж байгаа билээ. Үүнтэй зэрэгцэн Хятадын тэргүүлэгч технологийн компаниуд болох Moonshot AI болон Tencent нар хямд өртөгтэй, үр ашигтай хиймэл оюун ухааны загваруудыг зах зээлд гаргаж эхэллээ.\n\nЭнэхүү алхам нь гадаадын дэвшилтэт технологийн хараат байдлыг бууруулах, дотоодын хэрэглэгчид болон хөгжүүлэгчдэд илүү хүртээмжтэй шийдэл санал болгох стратегитай салшгүй холбоотой юм. Компаниуд зардлыг эрс бууруулснаар зах зээлд өрсөлдөх чадвараа хадгалахыг зорьж байна.",
+ "published": "2026-12-22T04:37:36Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

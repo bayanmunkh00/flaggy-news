@@ -1,0 +1,19 @@
+{
+ "id": "ed3356ba558f3dbf",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Business Insider",
+ "url": "https://www.businessinsider.com/anthropic-claude-constitution-hard-restraints-dont-kill-humanity-2026-12",
+ "image": "https://i.insider.com/6b29e1febf37b7eb32ee0000?width=1200&format=jpeg",
+ "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity",
+ "summary_en": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity Business Insider",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude загварт зориулсан шинэ үндсэн дүрэм журам танилцууллаа",
+ "summary_mn": "Anthropic компани хиймэл оюун ухааны аюулгүй байдлыг хангах зорилгоор Claude загварынхаа үндсэн дүрэмд өөрчлөлт оруулж, хатуу хязгаарлалтуудыг нэмжээ.",
+ "body_mn": "Anthropic компани Claude загварынхаа үйл ажиллагааны чиглэл болох \"Claude's constitution\" буюу үндсэн хуулиа шинэчиллээ. Шинэчилсэн найруулгад хиймэл оюун ухааныг удирдах болон хүн төрөлхтөнд хор хөнөөл учруулахаас сэргийлэх хатуу хязгаарлалтуудыг тусгасан байна.\n\nТус компани уг өөрчлөлтийг хиймэл оюун ухааны чадавхи хурдацтай сайжирч, бие даасан байдал нь нэмэгдэж байгаатай холбон тайлбарлажээ. Тухайлбал, биологи, хими эсвэл цөмийн зэвсэг бүтээхэд дэмжлэг үзүүлэхгүй байх тухай заалтыг илүү чангатгаж, Claude загварт үнэнч шударга, найдвартай байх зарчмуудыг суулгасан байна.",
+ "published": "2026-12-22T05:01:00Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

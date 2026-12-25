@@ -1,0 +1,19 @@
+{
+ "id": "92271a4bc8de4d44",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "anthropics/claude-code",
+ "source_label": "anthropics/claude-code",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+ "image": "https://opengraph.githubassets.com/d6b31175989ed0cf90f195ff78f0b04ee30016a85a368b98311c47baa57d98f7/anthropics/claude-code/releases/tag/v2.1.355",
+ "title": "claude-code v2.1.355",
+ "summary_en": "What's changed Bug fixes and reliability improvements",
+ "lines": [],
+ "title_mn": "claude-code v2.1.355 хувилбар гарлаа",
+ "summary_mn": "Anthropic компанийн хөгжүүлэгчдэд зориулсан claude-code хэрэгслийн v2.1.355 шинэ хувилбар албан ёсоор цацагдлаа.",
+ "body_mn": "Anthropic компани өөрийн хөгжүүлэгчдэд зориулсан туслах хэрэгсэл болох claude-code-ийн шинэ v2.1.355 хувилбарыг гаргалаа.\n\nЭнэхүү шинэ хувилбарт голчлон программ хангамжийн алдаануудыг засаж, ажиллагааны найдвартай байдлыг сайжруулахад анхаарсан байна. Хөгжүүлэгчид уг шинэчлэлтийг татан авч ашиглах боломжтой.",
+ "published": "2026-12-22T05:55:45Z",
+ "added": "2026-12-25T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
