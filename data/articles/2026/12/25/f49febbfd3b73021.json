@@ -1,0 +1,19 @@
+{
+ "id": "f49febbfd3b73021",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "YourStory.com",
+ "url": "https://yourstory.com/ai-story/kimi-k3-2-flash-cheaper-long-context-ai",
+ "image": "https://images.yourstory.com/cs/286/07f6d7f0ed8e11ed819979969b4b51e2/AINews3-1786092282809.jpg",
+ "title": "Kimi K3.2 Flash brings faster, cheaper AI with a 1M context window",
+ "summary_en": "Kimi K3.2 Flash brings faster, cheaper AI with a 1M context window YourStory.com",
+ "lines": [],
+ "title_mn": "Moonshot AI компани Kimi K3.2 Flash загвараа танилцууллаа",
+ "summary_mn": "Moonshot AI компани 1 сая токенийн санах ойн цонх бүхий хямд өртөгтэй Kimi K3.2 Flash загвараа худалдаанд гаргалаа. Энэхүү шинэ загвар нь хурд, хэмнэлтийг тэргүүнд тавьжээ.",
+ "body_mn": "Moonshot AI компани их хэмжээний бичиг баримт боловсруулах шаардлагатай хэрэглэгчдэд зориулсан Kimi K3.2 Flash шинэ загвараа танилцууллаа. Энэхүү загвар нь Flash ангилалд багтаж байгаа анхны бүтээгдэхүүн бөгөөд хурд, санхүүгийн хэмнэлтийг голчилжээ.\n\nKimi K3.2 Flash нь 1 сая токенийн санах ойн цонхтой бөгөөд текст, зураг, видео хүлээн авч код бичих, судалгаа хийх зэрэг олон төрлийн ажлыг гүйцэтгэх чадвартай. Нэг сая оролтын токенийн үнэ 0.30 ам доллар байгаа нь хэрэглэгчдийн зардлыг ихээхэн хэмнэх боломж олгоно.\n\nArtificial Analysis үнэлгээгээр уг загвар нь 45 оноо авч, бусад өрсөлдөгч загваруудтай өрсөлдөхүйц түвшинд байгаагаа харуулсан байна. Гэсэн хэдий ч зарим даалгаврыг гүйцэтгэх явцдаа илүү олон токен зарцуулж болзошгүйг шинжээчид тэмдэглэжээ.",
+ "published": "2026-12-22T10:02:16Z",
+ "added": "2026-12-25T08:53:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

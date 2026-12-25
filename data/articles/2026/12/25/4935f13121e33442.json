@@ -1,0 +1,19 @@
+{
+ "id": "4935f13121e33442",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Help Net Security",
+ "url": "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+ "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/30083101/claude-plugin-1500.webp",
+ "title": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+ "summary_en": "Anthropic puts limits on Claude Opus 5.6’s hacking skills Help Net Security",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Opus 5.6 загварынхаа аюулгүй байдлын хязгаарлалтыг чангатгав",
+ "summary_mn": "Anthropic компани Claude Opus 5.6 болон Sonnet 5.6 загваруудаа гаргахдаа программ хангамжийн эмзэг байдал илрүүлэх чадварыг нь хязгаарлаж, аюулгүй байдлын шинэ хамгаалалт нэмжээ.",
+ "body_mn": "Anthropic компани шинээр танилцуулсан Claude Opus 5.6 болон Sonnet 5.6 загваруудынхаа програм хангамж хөгжүүлэх болон эмзэг байдал илрүүлэх чадварыг өргөжүүлсэн хэдий ч буруугаар ашиглахаас сэргийлж хамгаалалтаа чангатгасан байна.\n\nТуршилтаар Opus 5.6 загвар нь код доторх аюулгүй байдлын алдааг илрүүлэх тал дээр өмнөх хувилбаруудаасаа хол илүү үр дүн үзүүлжээ. Тухайлбал, Klarna компанийн зүгээс хийсэн туршилтаар уг загвар нь өмнөх хувилбараа бодвол алдаатай дүгнэлт гаргах нь эрс бага байсныг онцолсон байна.\n\nГэсэн хэдий ч аюулгүй байдлын үүднээс хортой программ хангамж бичих зэрэг хүсэлтүүдийг хааж, крипто болон биологийн судалгааны хамгаалалтыг илүү өргөжүүлжээ. Эдгээр хязгаарлалтууд нь зарим тохиолдолд хууль ёсны судлаачдын ажилд саад учруулж болзошгүйг компани хүлээн зөвшөөрсөн байна.",
+ "published": "2026-12-22T11:20:48Z",
+ "added": "2026-12-25T08:53:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

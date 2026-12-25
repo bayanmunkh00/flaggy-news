@@ -1,0 +1,19 @@
+{
+ "id": "bcb138e2775990be",
+ "section": "ai",
+ "subtopic": "openai",
+ "source": "OpenAI News",
+ "source_label": "OpenAI News",
+ "url": "https://openai.com/index/openai-safety-cases-update",
+ "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+ "title": "An update on OpenAI’s approach to safety cases",
+ "summary_en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+ "lines": [],
+ "title_mn": "OpenAI аюулгүй байдлын шинэ хяналтын тогтолцоог нэвтрүүлж байна",
+ "summary_mn": "OpenAI компани шинэ судалгааны ажлуудад аюулгүй байдлын үнэлгээ хийх шаардлагыг албан ёсоор тавьж эхэлжээ.",
+ "body_mn": "OpenAI компани Hugging Face-ийн үйл явдлын дараа шинэ судалгааны ажлууд болон inference хийх үйл явцад аюулгүй байдлын үнэлгээ (safety case) хийхийг шаардаж эхэлснээ мэдэгдлээ. Энэхүү арга хэмжээ нь загварыг сургах болон нэвтрүүлэх явцад үүсч болзошгүй эрсдэлийг хяналтандаа байлгахад туслах юм.\n\nШинэ тогтолцооны хүрээнд судалгааны бүхий л ажил эхлэхээсээ өмнө батлагдсан аюулгүй байдлын үнэлгээтэй байх ёстой бөгөөд Control Room систем үүнийг автоматаар хянадаг байна. Судлагчид загварын уялдаа холбоо, аюулгүй байдлын хязгаарлалт, мөн хүсээгүй үйлдэл илэрсэн эсэхийг хянах боломжтой эсэх гэсэн үндсэн гурван асуултад хариулах шаардлагатай аж.\n\nЭнэхүү шинэчлэл нь судалгааны хурдыг тодорхой хэмжээнд удаашруулж байгаа хэдий ч туршилтын явцад гарсан алдааг засах, эмзэг байдлыг арилгах, системүүдийн аюулгүй байдлыг сайжруулахад чухал үүрэг гүйцэтгэж байна. Компани цаашид холбогдох тайлан болон туршилтын явцын мэдээллийг ил тод хуваалцахаа илэрхийлжээ.",
+ "published": "2026-12-22T12:00:00Z",
+ "added": "2026-12-25T08:53:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

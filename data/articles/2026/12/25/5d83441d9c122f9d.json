@@ -1,0 +1,19 @@
+{
+ "id": "5d83441d9c122f9d",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Yahoo Finance",
+ "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+ "image": "https://s.yimg.com/lo/mysterio/api/69606cd3d758e57c00761cebfe34ae5a74b79f7cd87bd0db9205485d42846e14/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7382d581-f8b7-4132-bb5d-b558f7523d7c",
+ "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+ "summary_en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model Yahoo Finance",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Opus 5.6 болон Sonnet 5.6 загваруудыг танилцууллаа",
+ "summary_mn": "Anthropic компани өөрийн шинэ Claude Opus 5.6 болон Sonnet 5.6 загваруудаа худалдаанд гаргаснаа зарлалаа. Шинэ загварууд нь хэд хэдэн гол үзүүлэлтээрээ өрсөлдөгчдийн загваруудыг давж гарсан байна.",
+ "body_mn": "Anthropic компани өөрийн хамгийн сүүлийн үеийн хиймэл оюун ухааны загварууд болох Claude Opus 5.6 болон Sonnet 5.6-г албан ёсоор танилцууллаа. Шинэ Opus 5.6 загвар нь өмнөх хувилбараасаа илүү өндөр гүйцэтгэлтэй бөгөөд OpenAI болон Google-ийн тэргүүлэх загваруудыг зарим тестүүдээр ардаа орхижээ.\n\nЭнэхүү шинэ загвар нь Anthropic компани гадны судлаачдад өөрийн бүтээгдэхүүнийг ашиглан шинэ загвар сургахыг хориглосноос хойших анхны томоохон танилцуулга болж байна. Энэ нь аюулгүй байдлыг хангах зорилготой гэж компани мэдэгдсэн ч шүүмжлэгчид зах зээлд хэт их эрх мэдэл төвлөрүүлж байна гэж үзэж байгаа юм.\n\nҮүнтэй зэрэгцэн OpenAI болон Google компаниуд ч өөрсдийн шинэ загвар, хөтөлбөрүүдийг танилцуулж, хиймэл оюун ухааны зах зээл дэх өрсөлдөөн улам ширүүсч байна.",
+ "published": "2026-12-22T09:20:12Z",
+ "added": "2026-12-25T08:53:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

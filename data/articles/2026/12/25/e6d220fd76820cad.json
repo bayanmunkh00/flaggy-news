@@ -1,0 +1,19 @@
+{
+ "id": "e6d220fd76820cad",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Wccftech",
+ "url": "https://wccftech.com/anthropic-claude-ai-built-final-fantasy-vii-rebirth-mod-original-summoning-mechanics/",
+ "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-OG-Summon-Mechanics-Mod-1920x1080.jpg",
+ "title": "Anthropic’s Claude AI Built and Playtested a Final Fantasy VII Rebirth Mod That Restores Original 1997 Summoning Mechanics and Multiple Summons Per Character",
+ "summary_en": "Anthropic’s Claude AI Built and Playtested a Final Fantasy VII Rebirth Mod That Restores Original 1997 Summoning Mechanics and Multiple Summons Per Character Wccftech",
+ "lines": [],
+ "title_mn": "Claude AI ашиглан Final Fantasy VII Rebirth тоглоомын горим бүтээжээ",
+ "summary_mn": "Modder Cait GPT Anthropic-ийн Claude загварыг ашиглан Final Fantasy VII Rebirth тоглоомын 1997 оны анхны хувилбарын механикыг сэргээсэн шинэ горим бүтээжээ.",
+ "body_mn": "Мод бүтээгч Cait GPT нь Anthropic компанийн Claude хиймэл оюун ухааны тусламжтайгаар Final Fantasy VII Rebirth тоглоомын шинэ горимыг амжилттай бүтээж, туршиж байна. Энэхүү горим нь тоглогчдод 1997 оны анхны хувилбарынхаа дуудлагын механикийг мэдрэх боломжийг олгох аж.\n\nШинэ горимын тусламжтайгаар дуудлагын баатрууд тулаанд шууд оролцож, өөрийн үндсэн дайралтуудаа хийсний дараа тулааны талбарт үлдэх боломжтой болжээ. Мөн тоглогчид ямар нэгэн зэвсэг болон хуягт Materia байрлуулах замаар тоглоомыг илүү уян хатан байдлаар тоглох боломжтой болсон байна.\n\nSquare Enix компани албан ёсны шинэ цувралаа гаргахаар бэлтгэж байгаа энэ үед тоглогчид өмнөх тоглоомоо илүү сонирхолтой байдлаар давтан тоглоход энэхүү хиймэл оюун ухаанаар бүтээгдсэн горим чухал хувь нэмэр оруулж байна.",
+ "published": "2026-12-22T11:37:45Z",
+ "added": "2026-12-25T08:53:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
