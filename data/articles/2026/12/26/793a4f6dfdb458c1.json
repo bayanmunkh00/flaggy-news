@@ -1,0 +1,19 @@
+{
+ "id": "793a4f6dfdb458c1",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+ "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+ "summary_en": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+ "lines": [],
+ "title_mn": "Хакерууд тоглоомын болон программ татах 5 сайхныг хиймэл оюунаар дамжуулан халджээ",
+ "summary_mn": "Орос хэлтэй хакерууд хиймэл оюуны хэрэгсэл ашиглан Vimm's Lair болон MyRealGames зэрэг алдартай таван сайтын файлыг хортой программ суулгагчаар сольжээ. Уг халдлага нь хэрэглэгчдийн компьютер рүү алсаас хандах эрх олж авах зорилготой байсан байна.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид хиймэл оюун ухаанд суурилсан нэвтрэлт шалгах хэрэгсэл ашиглан тоглоом болон программ татах таван сайтын мэдээллийг хуурамчаар сольсон кампанит ажлыг илрүүлжээ. Халдлагад өртсөн сайтуудын тоонд Vimm's Lair, MyRealGames, Ziperto, Windows10Download болон ETS2World багтаж байна.\n\nCensys платформын судлаачдын мэдээлснээр хакерууд татах линкийг өөрсдийн бэлтгэсэн Windows суулгагч файлуудаар солих замаар хэрэглэгчдийн төхөөрөмжид хортой программ суулгажээ. Мөн зарим сайтад администраторын эрх үүсгэж, өгөгдлийн санд нэмэлт тохиргоо хийх замаар халдлагаа нууцлахыг оролдсон байна.\n\nУг хортой программ нь Windows Defender-ийн шалгалтаас зайлсхийж, виртуал орчин болон санбокс ажиллаж байгаа эсэхийг шалгах чадвартай аж. Энэхүү хэрэг явдал нь хакерууд кибер халдлагад хиймэл оюуны агент болон автоматжуулалтыг хэрхэн идэвхтэй ашиглаж эхэлснийг харуулж байна.",
+ "published": "2026-12-23T15:29:06Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "5044b6107467da0c",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4CK4RXlhVlZq0bpwvR9E5Z/35b2391e7d1ac7b36b4d53803514efc7/mcp-observability-response-sizes-og.png",
+ "title": "MCP Observability now shows response sizes",
+ "summary_en": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in MCP Observability . An agent reads every response your MCP server returns, so large responses use up its context window. Previously, the MCP tab showed call volume, failures, and latency, with no way to tell which tools or methods send the most data. The MCP tab in project Observability now includes: Tool Call Response Size : P50 and P95 response size of tool calls over time Tools : P95 Response Size and Total Response Size for each tool. Hover over a P95 value to compare P50, P95, and Max Methods…",
+ "lines": [],
+ "title_mn": "Vercel MCP Observability хэрэгсэлд хариултын хэмжээг харуулах боломж нэмэгдлээ",
+ "summary_mn": "Vercel компанийн MCP Observability хэрэгсэл одоо хэрэглэгчдэд Model Context Protocol серверээс ямар хэмжээтэй өгөгдөл буцаж ирж байгааг хянах боломжийг олгож байна. Энэ нь хиймэл оюуны агентын контекст цонхны хэрэглээг илүү сайн хянах боломж олгоно.",
+ "body_mn": "Vercel платформ өөрийн MCP Observability хэрэгсэлд шинэ функц нэмж, хэрэглэгчид MCP серверээс буцаж буй хариултын хэмжээг байтаар хянах боломжтой болголоо. Хиймэл оюуны агентууд серверээс ирж буй бүх хариултыг уншдаг тул том хэмжээний өгөгдөл нь контекст цонхыг хэт ачаалах эрсдэлтэй байдаг.\n\nШинэчлэгдсэн MCP самбар нь Tool Call Response Size, P95 Response Size болон бусад методуудын хүсэлтийн тоог нарийвчлан харуулна. Энэхүү боломж нь mcp-handler 2.6.0 болон түүнээс хойшхи хувилбаруудад дэмжигдэх ба Hobby, Pro, Enterprise төлөвлөгөө ашиглагчдад нээлттэй болжээ.",
+ "published": "2026-12-23T15:39:00Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

@@ -1,0 +1,19 @@
+{
+ "id": "4664bbacdfcd35bb",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+ "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+ "summary_en": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+ "lines": [],
+ "title_mn": "Grafana програм хангамжийн критик эмзэгдлийг засварлав",
+ "summary_mn": "Grafana Labs компани сервер унах болон дурын код ажиллуулах эрсдэлтэй SQL Expressions боломж дахь критик эмзэгдэлд засвар гаргалаа. Уг эмзэгдлийг илрүүлэхэд OpenAI компани хувь нэмэр оруулсан байна.",
+ "body_mn": "Grafana хяналтын самбарын программ хангамжид серверийн санах ойг гэмтээж, дурын код гүйцэтгэх эрсдэлтэй критик эмзэгдэл илэрснийг Grafana Labs албан ёсоор засварлалаа. CVE-2026-142621 дугаараар бүртгэгдсэн уг эмзэгдэл нь CVSS үнэлгээгээр 9.2 оноо авсан байна.\n\nЭнэхүү асуудал нь SQL Expressions гэсэн боломж дахь өрсөлдөх нөхцөлөөс үүдэлтэй бөгөөд Viewer эрхтэй хэрэглэгч болон эрхгүй зочид хандах боломжтой системүүдэд илэрдэг. Тус компани холбогдох засваруудыг гаргасан бөгөөд хэрэв шинэчлэх боломжгүй бол sqlExpressions тохиргоог идэвхгүй болгохыг зөвлөжээ.",
+ "published": "2026-12-23T15:43:25Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "b3c8df720cee7c15",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+ "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+ "summary_en": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+ "lines": [],
+ "title_mn": "WhatsApp Web болон хөтчийн мэдээлэл хулгайлдаг шинэ хортой програм илрүүлжээ",
+ "summary_mn": "Ази-Номхон далайн бүс нутгийн жижиг, дунд бизнесүүдийг чиглэсэн WhatsApp-ийн данс хулгайлах томоохон халдлага илэрлээ. Хакерууд ManageEngine агентыг ашиглан хэрэглэгчийн сесс болон хадгалсан нууц үгсийг хуулж авч байна.",
+ "body_mn": "Кибер аюулгүй байдлын судлаачид Ази-Номхон далайн бүс нутаг, ялангуяа Зүүн Өмнөд Азийн жижиг, дунд бизнесүүдийг бай болгосон корпорацийн WhatsApp данс хулгайлах томоохон ажиллагааны талаар мэдээллээ. Хортой баримт бичгийг нээх үед ManageEngine Endpoint Central хэмээх алсын удирдлагын хууль ёсны программ суурилж, улмаар халдагчид систем рүү нэвтрэх боломж бүрддэг байна.\n\nШинэ боловсруулсан WA Extractor болон WA Sync хэрэгслүүдийг ашиглан халдагчид WhatsApp Web-ийн идэвхтэй сессийг нууц үг, нэг удаагийн код шаардлагагүйгээр шууд хуулж авдаг аж. Тус хэрэгсэл нь зөвхөн WhatsApp төдийгүй хөтөч дээр хадгалагдсан бүх күүки болон нууц үгсийг цуглуулан халдагчийн сервер рүү илгээдэг байна.\n\nИйнхүү алдагдсан бизнесийн дансыг ашиглан харилцагчид руу хуурамч нэхжлэх илгээж, халдлагыг цаашид өргөжүүлдэг болохыг судлаачид тогтоожээ. Уг халдлага нь ямар нэгэн цоорхой ашиглахгүйгээр хэрэглэгчээс админы эрх зөвшөөрүүлэх замаар тархдаг тул байгууллагууд сонор сэрэмжтэй байхыг анхааруулж байна.",
+ "published": "2026-12-23T16:50:51Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

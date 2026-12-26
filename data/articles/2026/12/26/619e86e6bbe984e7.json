@@ -1,0 +1,19 @@
+{
+ "id": "619e86e6bbe984e7",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Scientific American",
+ "url": "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/",
+ "image": "https://static.scientificamerican.com/dam/asset/098a5e9e-d6b7-4833-b8ce-91e12f617f84/little-person-big-keyhole.jpg?m=1798045212.264&w=1200",
+ "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+ "summary_en": "Why scientists are pushing back against Anthropic’s Claude AI restrictions Scientific American",
+ "lines": [],
+ "title_mn": "Эрдэмтэд Anthropic болон OpenAI-ийн хязгаарлалтад шүүмжлэлтэй хандаж байна",
+ "summary_mn": "Хиймэл оюуны компаниуд криптографи болон биологийн судалгааны чиглэлээр загваруудад нь тавьсан шинэ хязгаарлалтууд нь эрдэмтэн судлаачдын ажилд саад учруулж эхэлснийг судлаачид шүүмжилж байна.",
+ "body_mn": "Хиймэл оюуны томоохон компаниуд болох Anthropic болон OpenAI хэрэглэгчдийн аюулгүй байдлыг хангах үүднээс шифрлэлт, биологи, тооны ухааны чиглэл зааварчилгаанд хязгаарлалт тогтоосон нь эрдэмтдийн эгдүүцлийг төрүүлж байна.\n\nСудлаачид систем дэх сул талыг олж илрүүлэх, аюулгүй байдлыг сайжруулахын тулд хиймэл оюуныг ашиглах шаардлагатай байдаг ч шинэ хязгаарлалтууд нь судалгааны ажлыг хүндрүүлж байгаа аж. Дэлхийн өнцөг булан бүрээс олон зуун эрдэмтэд хиймэл оюуны компаниудад хандаж, дэвшилтэт загваруудыг судалгааны зорилгоор ашиглах боломжоор хангахыг хүссэн нээлттэй захидал илгээжээ.",
+ "published": "2026-12-23T16:30:00Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

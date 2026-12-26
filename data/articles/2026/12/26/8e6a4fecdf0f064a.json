@@ -1,0 +1,19 @@
+{
+ "id": "8e6a4fecdf0f064a",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "CRN",
+ "url": "https://www.crn.com/news/security/2026/vobis-arc-brings-anthropic-claude-to-security-operations-with-new-offering-ceo",
+ "image": "https://www.crn.com/news/security/2026/media_1bfc89d5fb53f312a8ba212ac6b1c333295faa5a3.png?width=1200&format=pjpg&optimize=medium",
+ "title": "Vobis ARC Brings Anthropic Claude To Security Operations With New Offering: CEO",
+ "summary_en": "Vobis ARC Brings Anthropic Claude To Security Operations With New Offering: CEO CRN",
+ "lines": [],
+ "title_mn": "Vobis ARC компани Anthropic-ийн Claude загварыг ашиглан аюулгүй байдлын төвийг шинэчиллээ",
+ "summary_mn": "Vobis ARC компани Anthropic-тэй хамтран ажиллах гэрээ байгуулж, аюулгүй байдлын үйл ажиллагааны төвдөө Claude загваруудыг нэвтрүүллээ. Энэ нь аюулгүй байдлын анхааруулгыг эрэмбэлэх, шалгах үйл явцыг эрс сайжруулах зорилготой юм.",
+ "body_mn": "Optiv компанийн зөвлөх үйлчилгээний бизнесээс бүрдсэн Vobis ARC үйлчилгээ үзүүлэгч компани Anthropic компанитай түншилж, хиймэл оюунд суурилсан аюулгүй байдлын үйл ажиллагааны шинэ шийдлийг зах зээлд гаргалаа. Тус компани томоохон аж ахуйн нэгж үйлчлүүлэгчдийнхээ кибер аюулгүй байдлын анхааруулгыг эрэмбэлэх, шалгахад Claude загваруудыг ашиглаж эхэлсэн байна.\n\nГүйцэтгэх захирал Ануп Кумарын мэдээлснээр, байгууллагуудад ирж буй аюулгүй байдлын асар их мэдээллийг хянахад хиймэл оюун ухаан чухал үүрэгтэй бөгөөд уг систем нь хүний оролцоог бүрэн орлохгүй ч шинжээчдийн бүтээмжийг 10 дахин нэмэгдүүлэх боломж олгож байгаа аж. Vobis ARC нь Claude Security чиглэлээр мэргэшсэн 130 орчим мэргэжилтэнтэй болжээ.\n\nЭнэхүү шинэ шийдлийг Fortune 500 жагсаалтад багтах томоохон үйлчлүүлэгчийн системд амжилттай нэвтрүүлсэн бөгөөд цаашид автомат хариу арга хэмжээ авахад өргөнөөр ашиглахаар төлөвлөж байна.",
+ "published": "2026-12-23T17:03:00Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

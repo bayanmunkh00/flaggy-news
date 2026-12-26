@@ -1,0 +1,19 @@
+{
+ "id": "a6b8e09733c0345e",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Boston Globe",
+ "url": "https://www.bostonglobe.com/2026/12/23/business/claude-anthropic-kill-humanity-ai/",
+ "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/ZXWY4Q5E6SR56YKZRKU5YCIL7U.jpg?auth=9de4e3eefa186d147ccea3727986d12776cb49ebbd26347ef7e97ab29505425b&width=1440",
+ "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
+ "summary_en": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now? The Boston Globe",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude загварт хүн төрөлхтнийг устгахгүй байх дүрэм нэмжээ",
+ "summary_mn": "Хиймэл оюуны Anthropic компани Claude загвартаа хүн төрөлхтнийг устгахгүй байх, цөмийн болон биологийн зэвсэг бүтээхгүй байх хатуу хязгаарлалтуудыг шинэчилсэн үндсэн хуулиараа дамжуулан тогтоолоо.",
+ "body_mn": "Хиймэл оюуны салбарт тэргүүлэгч Anthropic компани өөрийн Claude загварын шинэчилсэн дүрмийг танилцууллаа. Тус компани хиймэл оюуны бие даасан байдал нэмэгдэж буйтай холбогдуулан загвартаа дагаж мөрдөх хатуу хоригуудыг оруулсан байна.\n\nШинэчилсэн дүрэмд Claude нь хүн төрөлхтнийг устгах буюу сулруулах, эдийн засаг, цэргийн удирдлагыг булаан авах, кибер халдлага үйлдэх, цөмийн болон биологийн зэвсэг бүтээхийг хатуу хоригложээ. Хиймэл оюуны агентууд улам бүр ухаалаг болж, хүмүүсийн хяналтаас гарах эрсдэл нэмэгдэж буй энэ үед уг арга хэмжээг авсан байна.",
+ "published": "2026-12-23T16:17:00Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

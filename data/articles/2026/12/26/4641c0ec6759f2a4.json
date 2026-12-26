@@ -1,0 +1,19 @@
+{
+ "id": "4641c0ec6759f2a4",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "CNBC",
+ "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+ "image": "https://image.cnbcfm.com/api/v1/image/108576476-17979743712026-12-21t125740z_1243218580_rc2ccpazaym8_rtrmadp_0_anthropic-ipo.jpeg?v=1797974404&w=1920&h=1080",
+ "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+ "summary_en": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows CNBC",
+ "lines": [],
+ "title_mn": "Anthropic компанийн шинэ загварууд Уолл Стритийнхнийг алмайруулав",
+ "summary_mn": "Anthropic компани шинээр танилцуулсан Claude Opus 5.6 болон Sonnet 5.6 загваруудынхаа үнийг хэвээр үлдээсэн нь хөрөнгө оруулагчдын анхаарлыг татаж байна. Шинэ загварууд илүү хүчтэй болсноор төлбөртэй хэрэглээ нэмэгдэх эсэхийг шинжээчид ажиглаж байна.",
+ "body_mn": "Anthropic компанийн гаргасан шинэ үеийн Claude Opus 5.6 болон Sonnet 5.6 загварууд нь токены үнийн хувьд өмнөх хувилбаруудаасаа ялгарахгүйгээр ижил үнэтэй байгаа юм. Шинжээчид эдгээр сайжруулсан загварууд зах зээлд ямар нөлөө үзүүлэх болон хэрэглэгчдийн төлбөртэй үйлчилгээний хандалтыг нэмэгдүүлэх эсэхийг анхааралтай ажиглаж байна.\n\nХиймэл оюуны салбарт өрсөлдөөн ширүүсч, хэрэглээ болон орлогын өсөлт удааширч буй энэ үед Anthropic компани өндөр үзүүлэлттэй загваруудаа зах зээлд амжилттай нэвтрүүлж байна. Шинэ загваруудын боломж бололцоо хэрэглэгчдэд ямар үр дүн авчрах нь цаашид тодорхой болох юм.",
+ "published": "2026-12-23T15:35:38Z",
+ "added": "2026-12-26T15:13:33Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
