@@ -1,0 +1,19 @@
+{
+ "id": "54049e9b12cae2ee",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
+ "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+ "summary_en": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+ "lines": [],
+ "title_mn": "Мэдээний сайтуудад байршуулсан DarkSword хортой програм нь iPhone хэрэглэгчдийн мэдээллийг хулгайлж байна",
+ "summary_mn": "Арабын Нэгдсэн Эмират, Турк, Аргентин зэрэг олон улсын томоохон мэдээллийн сайтуудад халдаж, iPhone хэрэглэгчдийн нууц үг, зурвас болон крипто хэтэвчийг хулгайлдаг Coruna болон DarkSword хортой кодуудыг тараажээ.",
+ "body_mn": "Олон улсын есөн орны мэдээллийн сайтууд, тэр дундаа Персийн булангийн томоохон хэвлэл болох Khaleej Times-ын вэб хуудсанд кибер халдагчид хортой код суулгасан болохыг аюулгүй байдлын судлаачид тогтоожээ. Эдгээр сайтуудын ашигладаг CDN буюу контент түгээх сүлжээний JavaScript файлуудад нууц iframe элемент байршуулж, iOS үйлдлийн систем рүү чиглэсэн халдлагыг хийсэн байна.\n\nЭнэхүү халдлагын зорилго нь iOS 18.7.2 болон түүнээс өмнөх хувилбарыг ашиглаж буй хэрэглэгчдийн мессеж, түлхүүрийн сангийн нууц үг болон крипто хэтэвчний мэдээллийг хулгайлахад чиглэжээ. Хакерууд Google Chrome болон апп доторх хөтчүүдээс Safari рүү шилжихыг шаардах замаар хортой кодын санбоксоос зугтах үйлдлийг гүйцэтгэдэг байсан аж.\n\nХэдийгээр холбогдох байгууллагууд халдлагад өртсөн сайтуудын кодыг цэвэрлэж амжсан боловч халдагчдын ашигласан серверүүд хэвэндээ үлдэж, цаашид дахин ашиглагдах эрсдэлтэй хэвээр байгааг судлаачид анхаарууллаа.",
+ "published": "2026-12-23T11:41:17Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "1e07ea1a86526948",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Ynetnews",
+ "url": "https://www.ynetnews.com/tech-and-digital/article/ryulh4ywml",
+ "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/16/HyXm1Uod0Me/HyXm1Uod0Me_0_40_3000_1689_0_large.jpg",
+ "title": "Don't kill humanity or take control of it: Claude's new rules for an increasingly autonomous AI",
+ "summary_en": "Don't kill humanity or take control of it: Claude's new rules for an increasingly autonomous AI Ynetnews",
+ "lines": [],
+ "title_mn": "Anthropic компани бие даасан хиймэл оюунд зориулсан Claude-ийн шинэ дүрэм журмыг зарлалаа",
+ "summary_mn": "Anthropic компани хиймэл оюуны бие даасан байдал нэмэгдэж байгаатай холбогдуулан хүн төрөлхтнийг хяналтандаа авахгүй байх хатуу дүрэм бүхий шинэ зааварчилгааг гаргажээ.",
+ "body_mn": "Хиймэл оюуны салбарт дэвшил гарч, системүүд өөрөө өөрийгөө хөгжүүлэх боломж ойртож буй энэ үед Anthropic компани Claude загварынхаа аюулгүй байдлын дүрэм журмыг чангатгалаа.\n\nШинэ дүрэмд хиймэл оюун ухаан нь хүн төрөлхтний эсрэг үйлдэл хийхгүй байх, хяналтыг булаан авахгүй байх зэрэг үндсэн зарчмуудыг багтаасан байна. Энэ нь хиймэл оюун ухааны хувьслын явцад хүний хяналтыг алдахгүй байх чухал алхам гэж үзэж байна.",
+ "published": "2026-12-23T12:31:49Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

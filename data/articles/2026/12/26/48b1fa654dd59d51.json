@@ -1,0 +1,19 @@
+{
+ "id": "48b1fa654dd59d51",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+ "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+ "summary_en": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+ "lines": [],
+ "title_mn": "Linux Kernel: Нэг өдөр 548 CVE бүртгэгдсэний дотор 14 жилийн түүхтэй эмзэгдэл багтжээ",
+ "summary_mn": "Linux kernel төсөл нэг өдөр рекорд тогтоох шахуу 548 CVE зарласны дотор 14 жилийн түүхтэй сүлжээний драйверын эмзэгдэл багтжээ.",
+ "body_mn": "Linux kernel хөгжүүлэгчид нэг өдрийн дотор 548 шинэ CVE (эмзэгдлийн дугаар) зарласан нь сүүлийн үеийн дунджаас хавьгүй өндөр үзүүлэлт юм. Эдгээр олон алдааны дунд 2012 оноос хойш оршиж байсан TUN сүлжээний драйверын 14 жилийн түүхтэй санах ойн эмзэгдэл (CVE-2026-146388) багтсан байна.\n\nЭнэхүү эмзэгдэл нь эрхгүй хэрэглэгчдэд кернелийн санах ойноос дур мэдэн мэдээлэл унших боломж олгох эрсдэлтэй байжээ. Гэсэн хэдий ч хөгжүүлэгчид засварыг тогтвортой хувилбаруудад аль хэдийн нэгтгэсэн бөгөөд одоогоор эдгээр эмзэгдлийг бодит халдлагад ашигласан ямар нэгэн нотолгоо олдоогүй байна.",
+ "published": "2026-12-23T12:16:48Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

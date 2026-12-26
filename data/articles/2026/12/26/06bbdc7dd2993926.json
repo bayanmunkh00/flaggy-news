@@ -1,0 +1,19 @@
+{
+ "id": "06bbdc7dd2993926",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+ "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+ "summary_en": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+ "lines": [],
+ "title_mn": "ScyllaDB: Хакер ашиглагдсан эрхийг устгасан ч Jenkins-ийн сул тал ашиглан системд дахин нэвтэржээ",
+ "summary_mn": "Scylla Cloud үйлчилгээг өмнө нь амжилттай халдлагад өртсөнөөс хойш хакерууд устгагдсан гэж үзсэн Jenkins креденциалыг ашиглан системд дахин нэвтэрчээ. Мөрдөн шалгалтаар уг үйлчилгээ өмнө нь олгосон эрхийг цуцалж амжаагүй байсан нь энэ зөрчилд хүргэсэн байна.",
+ "body_mn": "Scylla Cloud үйлчилгээ өнгөрсөн долоо хоногт халдлагад өртсөн хэдий ч хакерууд Jenkins серверээс устгагдсан гэж үзсэн хуучин креденциалыг ашиглан системд дахин нэвтэрсэн болохыг мөрдөн шалгах баг тогтоожээ. Хакерын бүлэглэл интернэтэд нээлттэй байсан дотоод багажийн эмзэг байдлыг ашиглан Jenkins админы токенийг хулгайлж, улмаар серверийн креденциалуудыг олж авсан байна.\n\nКомпанийн аюулгүй байдлын баг халдлагыг илрүүлсний дараа AWS үүрэг болон хандалтын эрхийг хязгаарлаж, серверийн нууц үгсийг шинэчилсэн юм. Гэсэн хэдий ч тухайн креденциалыг олгосон үйлчилгээ шууд цуцлалт хийгээгүй байсан нь хакерудад системийг ашиглах боломжийг олгожээ.\n\nЭнэхүү хэрэг явдал нь креденциалыг зөвхөн хадгалж буй серверээс устгах хангалтгүй бөгөөд уг эрхийг олгосон систем бүр дээр нэгэн зэрэг цуцлах шаардлагатайг харуулж байна. Хакерууд 11 хэрэглэгчийн мэдээлэлд хандсан боловч ямар нэгэн өөрчлөлт хийгээгүй болох нь тогтоогджээ.",
+ "published": "2026-12-23T10:00:46Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

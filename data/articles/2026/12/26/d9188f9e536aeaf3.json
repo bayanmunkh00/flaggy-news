@@ -1,0 +1,19 @@
+{
+ "id": "d9188f9e536aeaf3",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*j_zQt1liuurRacqz7S4y_Q.png",
+ "title": "Red Team Polymorphic Engine in Python",
+ "summary_en": "Learn how to create a simple polymorphic generator for red team payloads in Python to bypass anti-malware detections on disk and over the network. In penetration testing and red teaming engagements; it’s commonplace to obfuscate and encode payloads, or tweak exploits in hopes to bypass simple detection signatures. Many testers tend to stop at common encryption, base64 encodings, or using other published tools, typically in the form of binary packers . But why go through an engagement utilizing tools that have been closely analyzed by blue teams already? Let’s learn to build our own instead…",
+ "lines": [],
+ "title_mn": "Python хэл дээр бүтээгдсэн улаан багийн полиморф хортой кодын үүсгүүр",
+ "summary_mn": "Пентестинг болон улаан багийн ажиллагаанд ашиглагддаг, хортой кодын гарын үсгийг өөрчилж хамгаалалтын системээс зайлсхийх энгийн полиморф генераторыг Python хэл дээр хэрхэн бүтээх талаар тайлбарлажээ.",
+ "body_mn": "Кибер аюулгүй байдлын чиглэлээр ажиллагсад буюу пентестерүүд хортой кодын энгийн гарын үсэг илрүүлэлтээс (signature detection) бултахын тулд кодыг хувиргах аргуудыг өргөнөөр ашигладаг. Үүний нэг хэлбэр нь полиморф код бөгөөд энэ нь үе шат бүрт кодыг шинэчлэн хувиргах шифр эсвэл алгоритмыг ашигладаг.\n\nPython 3 хэл дээр суурилсан энэхүү энгийн генератор нь системийн цаг хугацааны утгыг санамсаргүй тооны үр (seed) болгон ашиглаж, кодлогдсон түлхүүр болон шифрлэлтийн аргыг динамикаар өөрчилдөг. Жишээлбэл, subprocess модулийг ашиглан тушаалуудыг гүйцэтгэхдээ ROT-13 болон арван зургаатын систем (hex) зэрэг энгийн шифрлэлтүүдийг хослуулан хэрэглэжээ.\n\nЭнэхүү арга нь хамгаалалтын багийнхны шинжилгээг төөрөгдүүлж, статик илрүүлэлтээс зайлсхийхэд тусалдаг боловч зохих шифрлэлт болон энтропийн түвшинг хадгалах шаардлагатай байдаг байна.",
+ "published": "2026-12-23T10:25:07Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

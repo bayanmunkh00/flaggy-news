@@ -1,0 +1,19 @@
+{
+ "id": "0d3d09ed0caa8ff1",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg",
+ "title": "Why Helpdesk Verification Has to Work Both Ways",
+ "summary_en": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+ "lines": [],
+ "title_mn": "Туслах үйлчилгээний баталгаажуулалт хоёр талдаа байх ёстой юу?",
+ "summary_mn": "Хакерууд IT туслах үйлчилгээ болон гадны хамтын ажиллагааны хэрэгслүүдийг ашиглан ажилтнуудыг хуурч, алсын зайнаас төхөөрөмж дээрх хяналтаа алдах тохиолдол нэмэгдсээр байна. Байгууллагууд дан ганц ажилтнуудын соёмбыг дээшлүүлэх бус, харин дэмжлэгийн багийнхаа жинхэнэ эсэхийг баталгаажуулах хэрэгтэй болжээ.",
+ "body_mn": "Компанийн ажилтнууд Microsoft Teams зэрэг хэрэгслүүдээр дамжин ирж буй IT үйлчилгээний хүсэлтэд итгэж, алсын зайнаас холбогдох код оруулах явцдаа халдлагад өртөх эрсдэл өндөр байна. Хакерууд IT ажилтны дүрд хувиран ажилтнуудыг ятгаж, төхөөрөмждөө нэвтрэх эрх олгосноор дотоод сүлжээнд нэвтрэх боломжийг бүрдүүлдэг.\n\nМгм Resorts болон Marks & Spencer зэрэг томоохон компаниуд туслах үйлчилгээний түвшинд гарсан социал инженерийн халдлагын улмаас ноцтой хохирол амссан байдаг. Түүнчлэн Google болон Microsoft-ын аюулгүй байдлын тайлангуудад халдагчид SSO нэвтрэлт болон олон хүчин зүйлийн баталгаажуулалтыг (MFA) тойрч гарч буйг онцолжээ.\n\nБайгууллагууд үйлчилгээний хэсэгт хиймэл оюун ухааны агентууд болон чатботуудыг ашиглах болсон нь энэхүү баталгаажуулалтын эмзэг байдлыг улам бүр хурцатгаж байна. Иймд зөвхөн ажилтнуудыг сургахаас гадна байгууллагын зүгээс харилцаж буй IT ажилтан эсвэл систем бодитой эсэхийг баталгаажуулах давхар хяналтын системийг бий болгох шаардлагатай байна.",
+ "published": "2026-12-23T11:43:04Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

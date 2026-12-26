@@ -1,0 +1,19 @@
+{
+ "id": "c15c7b0015660e5a",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+ "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+ "summary_en": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+ "lines": [],
+ "title_mn": "DNSSEC эмзэгдэл: Халдагчид хуурамч домайн хаягийг баталгаажуулж чадах эрсдэл илэрчээ",
+ "summary_mn": "BIND, Knot Resolver, PowerDNS зэрэг түгээмэл DNS серверүүдэд DNSSEC баталгаажуулалтын ноцтой эмзэгдэл илэрч, хуурамч хаяг буцаах боломжтой болжээ.",
+ "body_mn": "Unit 42 болон их сургуулийн судлаачдын баг DNSSEC протоколын хэрэгжилтэд ноцтой эмзэгдэл илрүүлсэн бөгөөд энэ нь халдагчдад байхгүй домайн нэрсийн оронд хуурамч хаяг буцааж, түүнийгээ баталгаажуулсан мэт харуулах боломж олгож байжээ.\n\nЭнэхүү эмзэгдэл нь BIND, Knot Resolver, PowerDNS Recursor болон Unbound зэрэг өргөн хэрэглэгддэг DNS серверүүдэд нөлөөлсөн байна. Холбогдох төслүүд болон нээлттэй эхийн хөгжүүлэгчид долдугаар сард уг алдааг зассан шинэчлэлтүүдийг гаргасан бөгөөд хэрэглэгчдийг системээ яаралтай шинэчлэхийг анхааруулжээ.",
+ "published": "2026-12-23T12:56:04Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "0abda17ccc7f5005",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
+ "title": "Financial services giant Voya discloses data breach affecting advisors",
+ "summary_en": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+ "lines": [],
+ "title_mn": "Америкийн санхүүгийн аварга Voya компани үйлчилгээний ажилтнуудын мэдээлэл алдагдсаныг зарлав",
+ "summary_mn": "Америкийн санхүүгийн үйлчилгээ үзүүлэгч Voya Financial компани кибер халдлагад өртөж, олон мянган санхүүгийн зөвлөхүүдийн хувийн мэдээлэл алдагдсан болохыг мэдээллээ. Халдлагаар хэрэглэгчдийн хөрөнгө болон үндсэн үйл ажиллагаанд нөлөөлөөгүй гэдгийг тус компани баталжээ.",
+ "body_mn": "Америкийн томоохон санхүүгийн үйлчилгээний компани болох Voya Financial өнгөрсөн аравдугаар сарын сүүлээр цахим порталууд руу нь зөвшөөрөлгүйгээр нэвтэрсэн кибер халдлага гарсан тухай SEC-д албан ёсоор мэдээллээ. Тус компани нь 1.19 триллион долларын хөрөнгө удирддаг бөгөөд 18 сая гаруй үйлчлүүлэгчтэй юм.\n\nКомпанийн мэдэгдэж буйгаар халдагчид хоёр онлайн портал руу нэвтэрч, санхүүгийн зөвлөхүүдийн хувийн мэдээллийг хулгайлжээ. Техас болон Массачусетс мужийн хууль сахиулах байгууллагуудад өгсөн мэдээллээр 8,400 гаруй зөвлөхийн нэр, нийгмийн даатгалын дугаар зэрэг мэдээлэл алдагдсан байна.\n\nЭнэхүү халдлагын үеэр үйлчлүүлэгчдийн хөрөнгө болон дансны аюулгүй байдал алдагдаагүй бөгөөд систем хэвийн ажиллаж байгаа аж. Гэсэн хэдий ч сүүлийн үед Америкийн санхүүгийн салбарын компаниуд кибер халдлагад өртөх тохиолдол эрс нэмэгдэж байгаа нь анхаарал татаж байна.",
+ "published": "2026-12-23T10:40:05Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

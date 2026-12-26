@@ -1,0 +1,19 @@
+{
+ "id": "8b68fa54c0e6d5bb",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Emergent",
+ "url": "https://emergent.sh/learn/qwen-vs-grok",
+ "image": "https://cdn.prod.website-files.com/6a0f028de6df6a6fd88c3f89/6b2bb072cb0d66868fca6bdb_AIpPl2B1y3ebZRYQs94Exj6tmwnhUti_wJEG60nPGh_X4132_GyxC7P8CbX7wIquji3Q8i7zjc2erVJSwrKkP4fEunxbi78LXxthKeqtBmaXx7Ve1uaYYBitDeBBc-gyWYve7-Ai03HIbusjrWfG7asreegPnJYJMkndTrfAThrBmwYH1UW5%3Ds2048.png",
+ "title": "Qwen vs Grok (2026): Alibaba vs. xAI Models Compared",
+ "summary_en": "Qwen vs Grok (2026): Alibaba vs. xAI Models Compared Emergent",
+ "lines": [],
+ "title_mn": "Qwen3.8 Max болон Grok 4.7 загваруудын харьцуулалт: Хэн нь илүү вэ?",
+ "summary_mn": "Alibaba-гийн Qwen3.8 Max болон xAI-ийн Grok 4.7 загварууд нь бие даасан тестийн үр дүнгээрээ ижил түвшинд үнэлэгдэж байна. Хэдийгээр үнийн хувьд ижил боловч хурд, нээлттэй код болон контекстийн цонхны хэмжээгээрээ хоорондоо ялгаатай ажээ.",
+ "body_mn": "Alibaba компани болон Elon Musk-ийн үүсгэн байгуулсан xAI компанийн бүтээсэн Qwen3.8 Max болон Grok 4.7 хиймэл оюун ухааны загварууд зах зээлд өндөр байр суурь эзэлж байна. Шинжилгээний байгууллагуудын гаргасан үр дүнгээр эдгээр загварууд бараг ижил оноо авсан бөгөөд API-ийн үнийн хувьд ч сая оролт тутамд 2 доллар, гаралт тутамд 6 доллар гэсэн ижил өртөгтэй байна.\n\nГэсэн хэдий ч хэрэглэгчид сонголт хийхдээ тэдгээрийн техникийн үзүүлэлтүүдийг харьцуулах шаардлагатай. Grok 4.7 нь илүү хурдан бөгөөд даалгаврын өртөг хямд байдаг бол Qwen3.8 Max нь илүү урт контекстийн цонх, видео оролт болон анхны хувилбарын нээлттэй жингүүдийг (open weights) санал болгодог байна.\n\nQwen загварууд нь хөгжүүлэгчид өөрсдийн сервер дээр татаж ажиллуулах боломжтойгоороо давуу талтай бол Grok нь X платформ болон бодит цагийн хайлтын системтэй нягт уялдаатайгаараа онцлог юм.",
+ "published": "2026-12-23T11:34:00Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

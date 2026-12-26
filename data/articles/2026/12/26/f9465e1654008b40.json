@@ -1,0 +1,19 @@
+{
+ "id": "f9465e1654008b40",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*c5DeGaZ0GgoB9raFcVaFfw.png",
+ "title": "Blind OS Command Injection with Time Delays",
+ "summary_en": "Making the Server Reveal a Hidden Vulnerability While working through PortSwigger’s Web Security Academy labs, I came across a scenario where traditional command injection techniques didn’t work. The application didn’t display command output, error messages, or any other clues that could help confirm whether commands were executing. At first, it seemed as though every payload was failing. But in reality, the commands were running just fine. The challenge was finding a way to prove it. This is where time-based command injection comes into play. Understanding the Problem The application…",
+ "lines": [],
+ "title_mn": "Хариу үйлдэл үзүүлдэггүй систем дэх хугацааны саатал ашигласан команд шахах эмзэг байдал",
+ "summary_mn": "Вэб аюулгүй байдлын сургалтын үеэр ямар нэгэн хариу гаргадаггүй системд команд шахах буюу blind command injection эмзэг байдлыг илрүүлэх аргуудыг судлав. Системийн хариу өгөх хугацааны саатал дээр үндэслэн командыг амжилттай ажилласныг батлах боломжтой ажээ.",
+ "body_mn": "Вэб програмын аюулгүй байдлыг шалгах явцад хэрэглэгчийн оруулсан мэдээллийг шууд буцаадаггүй эсвэл ямар нэгэн алдааны мессеж харуулдаггүй системүүдтэй тулгарах нь элбэг байдаг. Энэ тохиолдолд командыг ажилласан эсэхийг мэдэхийн тулд цаг хугацааны хоцрогдол дээр суурилсан аргачлалыг ашиглах шаардлагатай болдог.\n\nЖишээ болгоомжлох хэсэгт `ping` командыг ашиглан серверт 10 удаагийн дохио илгээх замаар хариу өгөх хугацааг тодорхой хугацаагаар хойшлуулах аргыг хэрэглэжээ. Хэрэв сервер хэвийн үеэсээ тодорхой хугацаагаар (жишээ нь 10 секундээр) удаан хариу өгвөл injected буюу ша шахсан команд амжилттай ажилласан гэсэн үг юм.\n\nЭнэ төрлийн эмзэг байдлаас урьдчилан сэргийлэхийн тулд хэрэглэгчийн оролтыг шууд үйлдлийн системийн команд руу дамжуулахаас зайлсхийж, аюулгүй API ашиглах болон оролтын утгыг хатуу хянах шаардлагатайг зөвлөсөн байна.",
+ "published": "2026-12-23T10:24:29Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

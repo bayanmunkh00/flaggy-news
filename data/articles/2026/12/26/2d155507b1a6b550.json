@@ -1,0 +1,19 @@
+{
+ "id": "2d155507b1a6b550",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Dataconomy",
+ "url": "https://dataconomy.com/2026/12/23/moonshot-ai-unveils-low-cost-kimi-k32-flash-with-1m-token/",
+ "image": "https://dataconomy.com/wp-content/uploads/2026/12/moonshot-ai-kimi-k3-2-flash-1.jpg",
+ "title": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context",
+ "summary_en": "Moonshot AI Unveils Low-cost Kimi K3.2 Flash With 1M-token Context Dataconomy",
+ "lines": [],
+ "title_mn": "Moonshot AI компани 1 сая токенийн контекст бүхий Kimi K3.2 Flash загварыг танилцуүүлав",
+ "summary_mn": "Moonshot AI хямд өртөгтэй бөгөөд хурдан ажилладаг, 1 сая токенийн контекст цонхтой Kimi K3.2 Flash загвараа олон нийтэд зарлалаа.",
+ "body_mn": "Moonshot AI компани Huawei болон Alibaba-гийн хурдасгуур чипүүдэд зориулан оновчруулсан шинэ хэлний загвар болох Kimi K3.2 Flash-ийг албан ёсоор танилцууллаа. Тус загвар нь програмчлал, логик сэтгэлгээ болон хиймэл оюун ухааны агентын үүргүүдэд онцгойлон зориулагдсан байна.\n\nКомпанийн мэдээлснээр уг загвар нь олон төрлийн тестүүдэд өндөр оноо авсан бөгөөд API ашиглалтын үнэ нь өмнөх flagship K3.1 Pro загвараас даруй 7-8 дахин хямд буюу 1 сая оролтын токенийг 0.30 ам доллараар үнэлжээ.",
+ "published": "2026-12-23T12:22:37Z",
+ "added": "2026-12-26T08:31:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
