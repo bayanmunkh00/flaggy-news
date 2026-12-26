@@ -1,0 +1,19 @@
+{
+ "id": "789d5377403fddd6",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
+ "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+ "summary_en": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-23T17:40:49Z",
+ "added": "2026-12-26T16:00:51Z",
+ "ai": "",
+ "score": null
+}
