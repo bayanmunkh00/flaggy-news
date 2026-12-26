@@ -1,0 +1,19 @@
+{
+ "id": "4dd3bd62ddb05d27",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/laundering-crypto-hacker.jpg",
+ "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+ "summary_en": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+ "lines": [],
+ "title_mn": "Nomad Bridge-ээс хулгайлсан криптог угаасан хэрэгтэн гэм буруугаа хүлээв",
+ "summary_mn": "2022 онд Nomad Bridge платформоос 190 сая доллар алдагдсан халдлагаас 2.89 сая доллар завшиж, угаасан гэмт хэрэгтэн шүүхэд буруугаа хүлээлээ.",
+ "body_mn": "ОХУ болон Израил улсын давхар иргэншилтэй 49 настай Alexander Gurevich 2022 онд Nomad Bridge крипто платформоос хулгайлагдсан мөнгийг угаасан гэдгээ хүлээн зөвшөөрсөн байна. Түүнийг 2025 оны тавдугаар сард Тель-Авиваас Орос руу нисэх гэж байхад нь баривчилсан байжээ.\n\n2022 оны 8-р сард Nomad Bridge-ийн Replica ухаалаг гэрээний цоорхойг ашиглан 190 гаруй сая ам.долларын криптовалют алдагдсан бөгөөд Gurevich уг алдааг далимдуулан 2.89 сая доллартой тэнцэх WBTC, WETH хулгайлсан байна. Тэрээр эдгээр хөрөнгийг бусад криптовалют руу хөрвүүлж, оффшор дансууд болон OTC брокеруудаар дамжуулан угаахыг оролджээ.\n\nХалдлага үйлдэгчдийн нэг Gurevich шүүхээс мөнгө угаасан хэргээр тус бүр 20 хүртэлх жилийн хорих ял авах эрсдэлтэй бөгөөд ялын тогтоолыг 2027 оны гуравдугаар сард танилцуулахаар товложээ.",
+ "published": "2026-12-23T08:30:49Z",
+ "added": "2026-12-26T04:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

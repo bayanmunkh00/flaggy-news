@@ -1,0 +1,19 @@
+{
+ "id": "c64642f5acc640f9",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+ "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+ "summary_en": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+ "lines": [],
+ "title_mn": "WhatsApp чатууддаа квантын дараах холимог шифрлэлтийг нэвтрүүлж эхэллээ",
+ "summary_mn": "Meta компани WhatsApp аппликейшны хоёр хүний хоорондын мессежинд квант компьютерийн халдлагаас сэргийлэх холимог хамгаалалтыг албан ёсоор нэвтрүүлж байна.",
+ "body_mn": "Meta компани даваа гарагт WhatsApp-ийн төгсгөлөөс төгсгөлд шифрлэх (E2EE) системд квантын дараах (post-quantum) холимог шифрлэлтийг нэвтрүүлж эхэлснээ зарлалаа. Энэхүү технологи нь ирээдүйд бий болох хүчирхэг квант компьютерууд өнөөдөр хадгалж авсан мессежүүдийг тайлж уншихаас урьдчилан сэргийлэх зорилготой юм.\n\nШинэчлэл нь уламжлалт шифрлэлтийн алгоритм дээр квант тэсвэртэй шинэ алгоритмыг давхарлан суулгасан бүтэцтэй байна. Түлхүүр үүсгэхэд ML-KEM, тоон гарын үсэгт ML-DSA стандартыг сонгосон бөгөөд эхний ээлжинд гар утас болон вэб хувилбарын ганцаарчилсан чатуудад хэрэгжиж эхэлжээ.\n\nХэрэглэгчид ямар нэгэн тохиргоо хийх шаардлагагүй бөгөөд систем автоматаар ажиллана. Meta компани бүх чухал бүтээгдэхүүн, үйлчилгээгээ квантын дараах хамгаалалтад бүрэн шилжүүлэх ажлыг 2027 оны эцэс гэхэд дуусгахаар төлөвлөж байгаа ажээ.",
+ "published": "2026-12-23T08:21:46Z",
+ "added": "2026-12-26T04:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

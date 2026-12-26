@@ -1,0 +1,19 @@
+{
+ "id": "7246d5716bcf3bec",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-d141b0ef43d0?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1607/1*E8FBlHZgVG0laUDJ0ZfeRA.png",
+ "title": "I Found an Authentication Bypass in Sony Pictures Entertainment. Got Swags :)",
+ "summary_en": "An unauthenticated API endpoint was issuing valid JWTs. Those tokens opened access to an internal Digital Asset Management platform, and… Continue reading on InfoSec Write-ups »",
+ "lines": [],
+ "title_mn": "Sony Pictures-ийн баталгаажуулалтыг тойрч гарсан алдааг илрүүлжээ",
+ "summary_mn": "Аюулгүй байдлын судлаач Sony Pictures Entertainment-ийн нээлттэй API төгсгөлийн цэгээс хүчинтэй JWT токен авч, дотоод системд нэвтрэх боломжтой эмзэг байдлыг илрүүлснээ мэдээлэв.",
+ "body_mn": "Аюулгүй байдлын судлаач Sony Pictures Entertainment компанийн дэд бүтцээс нэвтрэлт танилт шаарддаггүй API төгсгөлийн цэгийг илрүүлсэн байна. Уг цэг нь хэрэглэгчийг баталгаажуулахгүйгээр хүчинтэй JWT (JSON Web Token) олгож байжээ.\n\nЭдгээр токеныг ашиглан компанийн дотоод Digital Asset Management платформ руу амжилттай нэвтэрч, баталгаажуулалтыг бүрэн тойрч гарах боломжтой байсныг тогтоож, холбогдох аюулгүй байдлын багт мэдээлсэн байна.",
+ "published": "2026-12-23T10:00:33Z",
+ "added": "2026-12-26T04:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

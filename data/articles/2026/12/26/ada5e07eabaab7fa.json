@@ -1,0 +1,19 @@
+{
+ "id": "ada5e07eabaab7fa",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/unpatched-zero-day-in-ios-27-3-e7c706edf1a5?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/1024/1*4PRasx_6mK7Y1e9mp1Le2w.png",
+ "title": "Unpatched zero-day in iOS 27.3",
+ "summary_en": "The last few months of 2026 have seen a whole wave of vulnerability disclosures. Here are just a few of the best-known ones: “NemesIIS”, “IIS2Bleed”, the zero-day in Microsoft Exchange Server OWA, and the RCE in Cisco Secure Email Gateway. iOS on the iPhone has not been spared either: attacks exploiting vulnerabilities were so widespread that even Telegram was sending users messages urging them to update. And iOS itself, which many considered the most secure platform out there (it never really was), has been losing ground. In this article I want to share my experiments with an iOS…",
+ "lines": [],
+ "title_mn": "iOS-ийн хамгаалалтын sandbox-ийг тойрч гарах эмзэг байдлын шинжилгээг нийтэлжээ",
+ "summary_mn": "Аюулгүй байдлын судлаач iOS дээрх siriactionsd сервисийг ашиглан ердийн аппликейшн бусад аппын хувийн болон системийн файлд хандах боломж олгодог zero-day эмзэг байдлын ажиллах зарчмыг тайлбарлалаа.",
+ "body_mn": "iOS үйлдлийн систем дээр аппликейшн бүр өөрийн тусгаарлагдсан sandbox орчинд ажилладаг бөгөөд зэргэлдээх аппликейшнуудын хавтас руу дур мэдэн хандах боломжгүй байдаг. Хэрэглэгчийн зөвшөөрөлтэйгөөр тодорхой файлд хандахын тулд цөмөөс баталгаажуулсан sandbox extension токеныг тусгай эрхтэй broker daemon-уудаар дамжуулан авдаг зарчимтай.\n\nСудлаачийн туршилтаар Siri болон Shortcuts-ийн ард ажилладаг com.apple.siri.VoiceShortcuts.xpc сервисийг хариуцдаг siriactionsd daemon нь дурын замын хувьд FPSandboxingURLWrapper токен үүсгэж буйг тогтоожээ. Энэхүү үйлчилгээ нь хүсэлт гаргаж буй аппликейшн тухайн заасан зам руу хандах эрхтэй эсэхийг огт шалгахгүйгээр бэлэн токен буцаадаг ноцтой цоорхойтой байна.\n\nҮүний үр дүнд хортой аппликейшн нь тусгай эрх шаардахгүйгээр уг XPC холболтыг ашиглан бусад аппын нууц файлууд, цаашлаад системийн хамгаалалттай файлуудыг унших, өөрчлөх боломж бүрдэж байна. Энэ нь iOS платформын гол тулгуур болсон sandbox хамгаалалтыг бүрэн үгүйсгэж байгаа юм.",
+ "published": "2026-12-23T09:59:26Z",
+ "added": "2026-12-26T04:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

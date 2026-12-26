@@ -1,0 +1,19 @@
+{
+ "id": "3c2d1b2947c428ae",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "InfoSec Write-ups",
+ "source_label": "InfoSec Write-ups",
+ "url": "https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4",
+ "image": "https://cdn-images-1.medium.com/max/220/0*MMG7WyOAIBg9_Pw9.gif",
+ "title": "Attacking AI & LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…",
+ "summary_en": "Attacking AI & LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core Banking REST API on a HackerOne Program Chaining Unauthenticated Dynamic Client Registration, Hidden redirect URLs and Broken audience(aud) Binding to access Third-Party Financial Data and PII Hello Everyone! Today I want to share on of my favorites findings on my bug bounty journey so far, A Security research targeting AI and LLM infrastructure on a bug FinTech and banking platform on HackerOne At this new AI times many companies rush to connect LLMs and AI agents to their products, many are…",
+ "lines": [],
+ "title_mn": "AI MCP серверийн токеныг хулгайлж, банкны үндсэн REST API-д нэвтэрсэн нь",
+ "summary_mn": "Bug bounty судлаач финтек платформын MCP серверийн эмзэг байдлыг ашиглан 30 хоногийн OAuth токен хулгайлж, улмаар банкны REST API руу бүрэн нэвтрэх боломжийг илрүүлжээ.",
+ "body_mn": "Аюулгүй байдлын судлаач HackerOne хөтөлбөрийн хүрээнд нэгэн томоохон финтек банкны AI дэд бүтцээс ноцтой халдлагын гинжин хэлхээг (attack chain) олж илрүүлснээ танилцууллаа. Тухайн компани LLM болон хиймэл оюуны туслахуудыг холбохын тулд Model Context Protocol (MCP) серверийг ашиглаж байжээ.\n\nСудлаач MCP сервер дээрх зөвшөөрөл шаарддаггүй Dynamic Client Registration (DCR) цоорхойг ашиглан халдагчийн сервер рүү чиглүүлсэн хуурамч клиент бүртгүүлж, улмаар хохирогчийн 30 хоногийн хугацаатай OAuth токеныг нууцаар хулгайлж чадсан байна. Цаашлаад уг токены audience (aud) шалгалтын алдааг ашиглан, банкны үндсэн REST API дээр уг токеныг амжилттай хэрэглэжээ.\n\nҮүний үр дүнд халдагч хохирогчийн банкны дансны мэдээлэл, гүйлгээний түүх болон хувийн өгөгдлийг уншиж, шилжүүлэг хийх түвшний бүрэн эрх олж авч чадсан байна. Энэ нь хиймэл оюуны шинэ протокол, серверийг байгууллагын үндсэн системтэй холбоход баталгаажуулалтын хязгаарыг маш нарийн тохируулах шаардлагатайг харуулсан чухал жишээ боллоо.",
+ "published": "2026-12-23T09:53:10Z",
+ "added": "2026-12-26T04:00:49Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}
