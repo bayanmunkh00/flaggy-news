@@ -1,0 +1,19 @@
+{
+ "id": "00c8792a290a8afa",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+ "title": "Popular to-do app Things now works with ChatGPT and Claude",
+ "summary_en": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+ "lines": [],
+ "title_mn": "Тэмдэглэлийн Things апп ChatGPT болон Claude хиймэл оюунтай холбогддог боллоо",
+ "summary_mn": "Things апп Model Context Protocol (MCP) стандартыг дэмждэг болсноо нийтийн бета хувилбараар танилцууллаа. Ингэснээр хэрэглэгчид Claude болон ChatGPT туслахуудаараа дамжуулан төлөвлөгөө, жагсаалтаа удирдах боломжтой болов.",
+ "body_mn": "Apple-ийн Mac платформын шилдэг аппуудын нэг Things нь Model Context Protocol (MCP) стандартыг нэвтрүүлж, нийтийн бета хувилбараа танилцууллаа. Ингэснээр хэрэглэгчид Claude, ChatGPT зэрэг хиймэл оюуны туслахууддаа шууд даалгавар өгч, Things дээр төлөвлөгөө, тэмдэглэл болон ажлын жагсаалтаа үүсгэн удирдах боломжтой болж байна.\n\nХөгжүүлэгч Cultured Code компанийн мэдээлснээр уг холболтыг Mac дээр локал ажиллах болон үүлэн дэд бүтцэд ажиллах гэсэн хоёр төрлийн MCP серверээр шийджээ. Локал сервер нь хиймэл оюунд аппын өгөгдлийг бүрэн унших, засах эрх олгодог бол үүлэн хувилбар нь хэрэглэгчийн датаг уншихгүйгээр зөвхөн шинэ ажил, төсөл нэмэх үйлдлийг гүйцэтгэдэг байна.\n\nЭнэхүү боломж Things 3.26 хувилбараас эхлэн нээгдэж байгаа бөгөөд бүтээмжийн програмууд өөрсдийн хаалттай системээс гарч, нээлттэй хиймэл оюуны агент экосистемд нэгдэж буй томоохон хандлагыг харуулж байна.",
+ "published": "2026-12-24T15:00:00Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

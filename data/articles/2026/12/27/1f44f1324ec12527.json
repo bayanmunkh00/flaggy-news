@@ -1,0 +1,19 @@
+{
+ "id": "1f44f1324ec12527",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+ "image": "",
+ "title": "Anthropic’s 222 Cryptography Research Results",
+ "summary_en": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken…",
+ "lines": [],
+ "title_mn": "Anthropic-ийн 222 криптограф судалгааны бүтээл шинжээчдийн шүүмжлэлд өртөв",
+ "summary_mn": "Anthropic криптографийн 222 судалгааны ажлыг нэгэн зэрэг нийтэлсэн ч практик амьдралд бодитоор хэрэгжих боломжгүй, хэт онолын чанартай байгааг судлаачид шүүмжилж байна.",
+ "body_mn": "Anthropic компани ямар нэг мэдэгдэлгүйгээр криптографийн судалгааны 222 ажлыг багтаасан нээлттэй GitHub санг нийтэлсэн байна. Гэвч аюулгүй байдлын шинжээчдийн хийсэн анхны дүгнэлтээр эдгээр судалгаануудын ихэнх нь бодит инженерийн хэрэгцээг хангахгүй байгаа нь тогтоогджээ.\n\nСудлаачдын үзэж буйгаар Lean зэрэг хэрэгслээр албан ёсоор баталсан гэх тэмдэглэгээтэй ажлууд нь практикт ажиллах боломжгүй аварга түлхүүрүүд ашигласан эсвэл NIST стандартын загваруудад үл тоомсорлож боломгүй дутагдал гаргасан байжээ. Тухайлбал Apple M2 чип дээр нууц мэдээлэл алддаг алгоритм, практикт ашиглагдахгүй математик загварууд багтсан байна.\n\nЭнэхүү явдал нь хиймэл оюун ухаанаар асар олон судалгааны баримт бичгийг богино хугацаанд үүсгэж болох ч тэдгээрийн бодит үнэ цэнэ, чанарыг хүн өөрөө нягтлан шалгах зайлшгүй шаардлагатайг харуулж байна.",
+ "published": "2026-12-24T12:07:46Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

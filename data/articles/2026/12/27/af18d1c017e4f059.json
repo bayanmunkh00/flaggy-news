@@ -1,0 +1,19 @@
+{
+ "id": "af18d1c017e4f059",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg",
+ "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+ "summary_en": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+ "lines": [],
+ "title_mn": "PaperCut серверийн тэг дэх өдрийн эмзэг байдлыг хиймэл оюунаар халдаж байна",
+ "summary_mn": "Халдагчид AI хэрэгсэл ашиглан PaperCut NG болон MF серверүүд рүү олон шатлалт нарийн төвөгтэй дайралт хийж байгаа тул яаралтай сүлжээнээс салгахыг анхаарууллаа.",
+ "body_mn": "Хэвлэх төхөөрөмжийн программ хангамж хөгжүүлэгч PaperCut компани интернэтэд холбогдсон PaperCut NG болон MF серверүүд рүү хиймэл оюун ашигласан цоо шинэ төрлийн халдлага чиглэж буйг анхаарууллаа. Тус компани нь халдлагад өртөж болзошгүй эмзэг байдлуудын засварыг бэлтгэж байгаа бөгөөд 12-р сарын 28-нд 26.0.8 болон 25.0.15 хувилбаруудыг гаргахаар төлөвлөжээ.\n\nЭнэхүү эмзэг байдлын мэдээллийг Anthropic болон кибер аюулгүй байдлын бусад багуудаас ирүүлсэн бөгөөд халдагчид AI ашиглан системийн хамгаалалтыг хэдхэн хоногийн дотор задалж, олон шатлалт нарийн дайралт зохион байгуулж байгааг онцолсон байна.\n\nЗасварын шинэчлэл гарах хүртэл системийн администраторуудад PaperCut серверүүдийг интернэт сүлжээнээс бүрэн тусгаарлахыг уриаллаа. Хэрэв системийн тохиргоонд сэжигтэй өөрчлөлт орсон, админ эрхтэй шинэ хэрэглэгч нэмэгдсэн шинж тэмдэг илэрвэл серверийг цэвэр нөөц хуулбараас дахин ачаалахыг зөвлөж байна.",
+ "published": "2026-12-24T13:02:50Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

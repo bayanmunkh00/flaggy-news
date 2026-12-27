@@ -1,0 +1,19 @@
+{
+ "id": "08ed2dd594a42345",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+ "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+ "summary_en": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+ "lines": [],
+ "title_mn": "Кибер аюулгүй байдлын тойм: Засгийн газрын порталууд болон PyPI хортой багц",
+ "summary_mn": "Австралийн төрийн байгууллагууд баярын өдрүүдэд сүлжээний халдалтыг бууруулах зорилгоор системүүдээ түр унтрааж, PyPI сангаас шинэ хортой багц илэрлээ.",
+ "body_mn": "Өнгөрсөн долоо хоногт кибер аюулгүй байдлын хүрээнд хэд хэдэн анхаарал татсан үйл явдал өрнөлөө. Австралийн Үнэт цаас, хөрөнгө оруулалтын комисс (ASIC) баярын өдрүүдэд халдлагад өртөх эрсдэлийг бууруулах үүднээс өөрсдийн онлайн портал, бүртгэлийн системүүдийг 1-р сарын 4 хүртэл түр хугацаанд салгахаар шийджээ. Тус улсад хиймэл оюун ашигласан халдлагын тоо өнгөрсөн оны мөн үеэс бараг хоёр дахин өссөн байна.\n\nҮүнээс гадна Python сангийн албан ёсны PyPI платформ дээр pyxcp багцаар дамжуулан хортой код түгээсэн явдал илэрчээ. Халдагчид хөгжүүлэгчийн эрхийг ашиглан хортой скрипт байршуулсан байсныг устгасан бөгөөд уг хортой код нь хэрэглэгчийн нэвтрэх нууц мэдээллийг хулгайлах зорилготой байсан аж.\n\nМөн Anthropic компани өөрийн Claude агентдаа даалгавар биелүүлэх үед хэрэглэгчийн өмнөөс системүүдэд нэвтрэх нууц үгийг аюулгүй шифрлэн хадгалах боломжийг туршиж эхэлснийг мэдэгдсэн байна.",
+ "published": "2026-12-24T14:06:20Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

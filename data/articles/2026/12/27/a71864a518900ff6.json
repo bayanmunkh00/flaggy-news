@@ -1,0 +1,19 @@
+{
+ "id": "a71864a518900ff6",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+ "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+ "summary_en": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+ "lines": [],
+ "title_mn": "KFC Japan-ий 17.4 сая хэрэглэгчийн мэдээлэл халдлагад өртөв",
+ "summary_mn": "KFC Japan-ий үүлэн дата үйлчилгээ хакердуулж, тус сүлжээний гар утасны аппликейшний 17.45 сая хэрэглэгчийн хувийн мэдээлэл задарсан байж болзошгүй болов.",
+ "body_mn": "KFC брэндийн Японы салбар KFC Japan нь гуравдагч талын үүлэн аналитик үйлчилгээ рүү халдагчид зөвшөөрөлгүй нэвтэрч, хэрэглэгчдийн хувийн мэдээллийг татаж авсныг мэдэгдлээ. Тус компанийн аппликейшнийг нийт 17.45 сая хүн ашигладаг бөгөөд хохирлын бодит хэмжээг тодорхойлохоор ажиллаж байна.\n\nУг халдлагаар хэрэглэгчид болон ажилтнуудын хувийн мэдээлэл алдагдсан байж болзошгүй ч банкны карт болон санхүүгийн бусад мэдээлэл өртөөгүй гэж компани онцолжээ. Учир нь аппликейшн төлбөрийн картын мэдээллийг хадгалдаггүй, цахим шуудангаар баталгаажуулж нэвтэрдэг бүтэцтэй юм.\n\nЭнэхүү хэрэг явдал нь Японд KFC тахианы махан хоол хамгийн их зарагддаг Зул сарын баярын өмнөхөн тохиосон нь анхаарал татаж байна. Тус улсад сүүлийн саруудад McDonald's Japan, Burger King Japan зэрэг томоохон сүлжээнүүд мөн дараалан мэдээлэл алдсан явдал гарсан билээ.",
+ "published": "2026-12-24T14:00:43Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "355e25057fd518ae",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+ "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+ "summary_en": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+ "lines": [],
+ "title_mn": "Хакерууд төрийн үйлчилгээ, татварын 300 гаруй системд төлбөрийн карт хулгайлагч байршуулжээ",
+ "summary_mn": "Guardio Labs-ийн мэдээлснээр хакерууд PartyLine нэртэй ажиллагаа явуулж, татвар, нийгмийн даатгал болон төлбөрийн 300 гаруй хуудсанд карт хулгайлагч скрипт суулгажээ. Халдагчид мэдээллийг WebRTC сувгаар нууцаар дамжуулж байсан байна.",
+ "body_mn": "Guardio Labs судалгааны баг найман орны 300 гаруй төлбөрийн системд картын мэдээлэл хулгайлах код байршуулсан өргөн хүрээтэй халдлагыг илрүүлжээ. Энэхүү PartyLine нэртэй ажиллагаанд татварын систем, нийгмийн даатгал, нийтийн үйлчилгээний төлбөр, зогсоолын торгуулийн платформууд болон 220 гаруй тавилгын дэлгүүрийн цахим хуудас өртсөн байна.\n\nХалдагчид өнгөрсөн сараас эхлэн түгээмэл хэрэглэгддэг Payway, UserWay зэрэг гуравдагч талын сангууд болон CDN сүлжээг хакердаж, хортой JavaScript кодыг нэмэлтээр оруулсан байна. Энэхүү код нь вэб хуудсанд ачаалагдахдаа жинхэнэ сангуудтай адил нэрээр халхавлагдаж, зөвхөн хэрэглэгч төлбөрийн картын мэдээлэл оруулах үед л идэвхждэг болох нь тогтоогджээ.\n\nТүүнчлэн хулгайлсан картын мэдээллийг сүлжээний хамгаалалтын системүүдэд анзаарагдахгүйгээр дамжуулахын тулд энгийн HTTP хүсэлт ашиглахын оронд WebRTC өгөгдлийн сувгийг ашиглан шифрлэгдсэн хэлбэрээр өөрсдийн сервер рүү дамжуулж байжээ. Энэхүү арга нь уламжлалт Content Security Policy (CSP) болон сүлжээний урсгал хянах хэрэгслүүдийг тойрч гарах боломж олгож байгаа аж.",
+ "published": "2026-12-24T14:09:37Z",
+ "added": "2026-12-27T10:04:34Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
