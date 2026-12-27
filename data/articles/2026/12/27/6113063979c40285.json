@@ -1,0 +1,19 @@
+{
+ "id": "6113063979c40285",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/43zOZrIIZZ32GHKgbuk4Sb/cd112136405d81a1f5e0773966e33344/nitro-v3-silver_4x.png",
+ "title": "Nitro v3 on Vercel",
+ "summary_en": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re running Workflow Server, the backend for Vercel’s Workflow SDK , on Nitro v3 at about 500 million requests a day. Running Workflow Server on Nitro Workflow Server has 120 API routes for REST requests, streams, and WebSocket connections. We…",
+ "lines": [],
+ "title_mn": "Vercel дээр Nitro v3 албан ёсны тогтвортой хувилбараар ажиллаж эхэллээ",
+ "summary_mn": "API болон вэб аппликейшн хөгжүүлэхэд зориулсан нээлттэй эх сурвалжтай Nitro v3 сервер фреймворк тогтвортой хувилбараараа гарч Vercel дээр ашиглагдаж эхэллээ. Шинэ хувилбар нь стандартын Вэб API дээр суурилж, илүү хурдан бөгөөд бага нөөц зарцуулдаг болжээ.",
+ "body_mn": "API, вэб апп болон агентуудад зориулсан Nitro v3 сервер фреймворк албан ёсоор тогтвортой болж, Vercel дээр амжилттай нэвтэрч байна. v3 хувилбар нь стандарт Web API дээр суурилан бүрэн шинэчлэгдсэн бөгөөд өмнөх хувилбараа бодвол илүү жижиг цөмтэй, хурдан бүтээгддэг болжээ.\n\nVercel компани өөрийн Workflow SDK-ийн ар талын систем болох Workflow Server-ийг өдөрт ойролцоогоор 500 сая хүсэлттэйгээр Nitro v3 дээр ажиллуулж эхэлжээ. Энэхүү шилжилтийн үр дүнд ажлын урсгалын үйл явцын хоцрогдол хоёр дахин буурч, ойролцоогоор 150 мс байснаас 70 мс болж багассан байна. Мөн REST API-ийн p99 хоцрогдол 13%-иар буурчээ.\n\nХөгжүүлэгчид Nitro ашиглан Vercel Functions дээр маршрут үүсгэхдээ санах ой болон хугацааны хязгаарлалтыг хялбархан тохируулах боломжтой болсон байна. Тухайлбал, vercel.config дотор тодорхой маршрутуудад илүү их санах ой хуваарилах эсвэл бүс нутгаар нь байршуулах тохиргоо хийх боломжтой.\n\nШинэ төсөл эхлүүлэхдээ npx nitro@latest create команд ашиглан үүсгээд vercel deploy командын тусламжтайгаар Vercel платформ руу хялбархан байршуулах боломжтой юм.",
+ "published": "2026-12-24T07:00:00Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "dee84109b17a1217",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Dataconomy",
+ "url": "https://dataconomy.com/2026/12/24/anthropic-makes-auto-mode-default-for-claude-code/",
+ "image": "",
+ "title": "Anthropic Makes Auto Mode Default For Claude Code Permissions",
+ "summary_en": "Anthropic Makes Auto Mode Default For Claude Code Permissions Dataconomy",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Code зөвшөөрлийн Auto горимыг үндсэн тохиргоо болголо",
+ "summary_mn": "Anthropic компани Claude Code хэрэгслийн зөвшөөрлийн системд Auto горимыг анхдагч буюу үндсэн тохиргоо болгон өөрчиллөө.",
+ "body_mn": "Anthropic компани хөгжүүлэгчдэд зориулсан Claude Code хэрэгслийнхээ зөвшөөрлийн удирдлагыг шинэчилж, Auto горимыг үндсэн тохиргоо болгожээ. Энэхүү өөрчлөлт нь хэрэглэгчдэд AI агентуудтай илүү хялбар бөгөөд саадгүй ажиллах боломжийг олгох зорилготой юм.\n\nClaude Code нь программ хангамж хөгжүүлэлтийн явцыг автоматжуулахад чухал үүрэг гүйцэтгэдэг бөгөөд зөвшөөрлийн шинэ тохиргоо нь ажлын урсгалыг илүү хурдасгах давуу талтай. Гэсэн хэдий ч аюулгүй байдал болон хяналтын үүднээс хөгжүүлэгчид анхааралтай хандах шаардлагатай байна.",
+ "published": "2026-12-24T09:07:02Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

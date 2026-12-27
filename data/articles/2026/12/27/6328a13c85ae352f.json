@@ -1,0 +1,19 @@
+{
+ "id": "6328a13c85ae352f",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Fello AI",
+ "url": "https://felloai.com/grok-pricing/",
+ "image": "https://felloai.com/wp-content/uploads/2026/04/grok-pricing-hero.webp",
+ "title": "Grok Pricing Dec 2026: Subscription Plans $8 to $200",
+ "summary_en": "Grok Pricing Dec 2026: Subscription Plans $8 to $200 Fello AI",
+ "lines": [],
+ "title_mn": "xAI компани Grok загварын шинэчилсэн үнийн тарифуудаа зарлалаа",
+ "summary_mn": "xAI компани Grok хиймэл оюун ухааны үйлчилгээнийхээ үнийн бүтцийг шинэчилж, The X Subscription багцад нэгтгэжээ. Шинэ тариф нь сарын 8 дол нараас 200 доллар хүртэлх таван түвшинтэй байхаар тогтоогджээ.",
+ "body_mn": "xAI компани Grok үйлчилгээнийхээ үнийн бодлогод өөрчлөлт оруулж, хуучин тарифуудаа шинэчилсэн байна. Grok нь одоо The X Subscription багцын хүрээнд санал болгогдож байгаа бөгөөд уг багцад Grok, Grok Build код засварлагч болон X Premium эрхүүд багтаж байна.\n\nШинэ үнийн бүтэц нь Free ($0), Plus ($8), Premium ($30), Super ($100), Ultra ($200) гэсэн таван түвшинтэй байна. Хуучин SuperGrok болон X Premium багцууд шинэ тариф руу шилжсэн хэдий ч өмнөх захиалагчид өөрсдийн хуучин эрхээ хадгалах боломжтой юм.\n\nAPI тал дээр флагман загвар болох Grok 4.7 нь оролтын сая токеныг 2 ам.доллар, гаралтын сая токеныг 6 ам.доллараар тус тус үнэлж байгаа ажээ. Мөн Grok Imagine видео үүсгэх үйлчилгээ болон бусад функцууд нь багцын түвшнээс хамааран тодорхой хязгаарлалттайгаар ажилладаг байна.",
+ "published": "2026-12-24T08:00:00Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

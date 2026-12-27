@@ -1,0 +1,19 @@
+{
+ "id": "1d81e82624abee63",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+ "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+ "summary_en": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+ "lines": [],
+ "title_mn": "Microsoft Windows 11 болон Server систем дэх SMB гарын үсгийн эмзэгдлийн талаар анхаарууллаа",
+ "summary_mn": "Microsoft компани Windows 11 болон Windows Server системүүдэд SMB гарын үсгийн хамгаалалтыг алдагдуулж болзошгүй шинэ эмзэгдэл байгааг анхааруулав. AES-GMAC алгоритмаар үйл ажиллагаа явуулдаг сессийг хорлон судагчид хуурамчаар үйлдэж, файл руу нэвтрэх эрсдэлтэй байна.",
+ "body_mn": "Microsoft компани Windows 11 болон Windows Server системүүдэд SMB (Server Message Block) гарын үсэг хамгаалалтын протоколын эмзэгдэл илэрснийг мэдэгдлээ. Энэхүү цоорхой нь файлын сүлжээний урсгалыг дундуур нь тасалдуулах буюу хуурамчаар үйлдэхээс хамгаалах хамгаалалтыг алдагдуулах эрсдэлтэй юм.\n\nCVE-2026-126983 гэж тэмдэглэгдсэн уг эмзэгдэл нь 7.4 CVSS үнэлгээтэй бөгөөд халдагч сервер дээр ямар нэгэн хэрэглэгчийн эрхгүйгээр холболтыг таслан хуурамчаар үйлдэх боломжийг олгодог. Энэ нь AES-GMAC алгоритмыг ашиглах үед сессийн үед үүсэх nonce утга давхар ашиглагдах сул талаас үүдэлтэй ажээ.\n\nMicrosoft компани одоогоор энэхүү асуудлыг шийдвэрлэх аюулгүй байдлын шинэчлэлтийг боловсруулж байгаа бөгөөд администраторуудад SMB шифрлэлтийг шаардах зэрэг түр зуурын шийдлүүдийг санал болгож байна. Нөлөөлөлд өртсөн хувилбаруудад Windows 11-ийн 23H2-оос 26H2 хүртэлх хувилбарууд болон Windows Server 2022, 2025 багтаж байна.\n\nУг эмзэгдлийн талаар өмнө нь Samba төслөөс мөн мэдээлж байсан бөгөөд Linux болон бусад нээлттэй эх сурвалжтай серверүүдэд мөн адил нөлөөлөх магадлалтай юм. Албан ёсны засвар гарах хүртэл сүлжээний администраторууд холбогдох түр зуурын тохиргоонуудыг хийх шаардлагатай байна.",
+ "published": "2026-12-24T06:32:03Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

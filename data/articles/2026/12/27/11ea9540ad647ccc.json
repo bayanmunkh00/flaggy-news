@@ -1,0 +1,19 @@
+{
+ "id": "11ea9540ad647ccc",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Notebookcheck",
+ "url": "https://www.notebookcheck.net/Anthropic-staffer-used-100-Claude-Opus-5-6-agents-to-build-a-rideable-3D-Manhattan-with-670-bike-docks.1486897.0.html",
+ "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Bike-Around-NYC-Bicycle-Sim-created-using-Claude-Opus-5.6-image-Source-AISI-with-Daniel-YouTube.jpg.jpeg",
+ "title": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks",
+ "summary_en": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks Notebookcheck",
+ "lines": [],
+ "title_mn": "Anthropic-ийн ажилтан 100 гаруй Claude Opus 5.6 агент ашиглан Манхэттэн хотыг тоглоом болгон бүтээжээ",
+ "summary_mn": "Anthropic компанийн ажилтан Анмол Тукрел шинэ Claude Opus 5.6 загварыг турших зорилгоор 100 гаруй AI агент ашиглан Манхэттэн хотыг дуурайлган браузер тоглоом бүтээжээ. Энэхүү төсөл нь жижиг ажлуудад агентуудыг хэрхэн үр дүнтэй хувааж ажиллуулахыг харуулсан чухал туршлага болсон байна.",
+ "body_mn": "Anthropic компанийн техникийн ажилтан Анмол Тукрел шинээр гарсан Claude Opus 5.6 загварын чадавхыг шалгахаар 100 гаруй хиймэл оюун ухааны агентаас бүрдсэн баг ашиглан Манхэттэн хотыг дуурайлгасан браузер тоглоом бүтээжээ. Тоглогчид уг виртуал хотод дугуйгаар аялж, гудамж болон барилгуудыг судлах боломжтой ажээ.\n\nТөслийн гол онцлог нь агентуудад маш жижиг бөгөөд тодорхой үүрэг хуваарилсанд оршино. Тухайлбал, нэг агент зөвхөн моддыг хариуцаж байсан бол өөр нэг агент 670 дугуйн зогсоолыг шалгажээ. Мөн агентууд өөрсдөө виртуал дугуйчин тестлэгч бүтээж, алдаа гарч болох газруудыг хайж засварласан байна.\n\nТоглоомын газрын зураг болон барилгын суурь мэдээлэл нь OpenStreetMap болон Overture Maps зэрэг бодит эх сурвалж дээр суурилсан байна. Гудамж болон байршлууд бодит байдаглай нийцэж байгаа хэдий ч дэлгүүрийн нэрсийг зохиомол болгожээ.\n\nAnthropic компани шинэ Opus 5.6 загвар нь сайжруулсан харааны болон орон зайн баримжаатай болсноороо загварчлал, дүрслэл, 3D объектын хувьд өмнөх хувилбаруудаасаа эрс давуу болсныг онцолж байна. Энэхүү төсөл нь AI агентуудыг хөгжүүлэлтийн явцад хэрхэн оновчтой ашиглах талаарх томоохон жишээ болж байна.",
+ "published": "2026-12-24T04:03:00Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

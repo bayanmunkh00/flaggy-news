@@ -1,0 +1,19 @@
+{
+ "id": "907259fbf8591ebf",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5u4JjgSE8QenT5bpPGPU3N/ca6f4b48ed79b2aa24b2b48c0bea70fe/vgpu_og.png",
+ "title": "Building vgpu, a WebGPU library designed by and for agents",
+ "summary_en": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able to render and inspect the results themselves, including in sandboxes without a GPU. So we built vgpu , an open-source TypeScript library for WebGPU with the same rendering API in the…",
+ "lines": [],
+ "title_mn": "Vercel Labs агентуудад зориулсан WebGPU сан болох vgpu-г танилцууллаа",
+ "summary_mn": "Vercel Labs компани хиймэл оюун ухааны агентуудад зориулсан WebGPU сан болох vgpu-г нээлттэй эх сурвалж хэлбэрээр гаргажээ. Уг сан нь браузер болон Node.js орчинд ижил төстэй дүрслэлийн API ашиглан шейдер бүтээх, алдааг шалгах боломжийг олгодог.",
+ "body_mn": "Хиймэл оюун ухааны агентууд кодыг бичиж, шейдер компилдэх явцад алдаа гарахгүйгээр дүрслэл буруу гарах тохиолдлууд олон байдаг. Энэ асуудлыг шийдвэрлэхийн тулд Vercel Labs компани агентуудад зориулсан WebGPU сан болох vgpu-г бүтээжээ.\n\nvgpu сан нь браузер болон Node.js орчинд ижил төстэй дүрслэлийн API ашиглах боломжийг олгодог бөгөөд Linux дээр CPU render ашиглан GPU шаардлагагүйгээр дүрслэлийг шалгах боломжтой юм. Ингэснээр агентууд вэб хуудасны шейдер болон дүрслэлийг бие даан тестэлж, пикселийн утгыг шалгах чадвартай болж байна.\n\nЖишээлбэл, Node.js орчинд vgpu нь Chrome-ийн Dawn WebGPU хэрэгжилтийг ашиглан браузер нээхгүйгээр зураг гаргаж, пикселийн утгыг массиваар уншин тест хийх боломжийг бүрдүүлдэг. Энэ нь агентуудад визуал алдааг олж тогтоох, тооцооллыг шалгахад чухал үүрэг гүйцэтгэдэг байна.\n\nVercel уг номын санг vercel.com сайтад ашигладаг бөгөөд цаашид хөгжүүлэгчид болон AI агентуудын хамтын ажиллагааг сайжруулахад чиглэсэн нээлттэй төсөл болгон хөгжүүлж байна.",
+ "published": "2026-12-24T07:00:00Z",
+ "added": "2026-12-27T04:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
