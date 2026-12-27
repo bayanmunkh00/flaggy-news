@@ -1,0 +1,19 @@
+{
+ "id": "62d22063adea4fdb",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Crypto Briefing",
+ "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hMjNMd2pkMm0xQXJpLTRMWFh5bDE1ZmNvcHlyVkphS0Frcy0wWklhVGdNU28zUWVJSnpua3BFMFVKQl8ycHE1dzE0S1paN05hUzBZeTdqLXVnaVRaU19FaTVWSzlONTBGMWFGX2NBR18?oc=5",
+ "image": "",
+ "title": "Alibaba’s Qwen Audio 3.1 Realtime Flash scores 84.7 on Artificial Analysis speech index",
+ "summary_en": "Alibaba’s Qwen Audio 3.1 Realtime Flash scores 84.7 on Artificial Analysis speech index Crypto Briefing",
+ "lines": [],
+ "title_mn": "Alibaba-гийн Qwen Audio 3.1 Realtime Flash дуу хоолойн индексэд өндөр оноо авжээ",
+ "summary_mn": "Alibaba компанийн бүтээсэн Qwen Audio 3.1 Realtime Flash загвар Artificial Analysis ярианы индексэд 84.7 оноо авч амжилт үзүүллээ.",
+ "body_mn": "Alibaba компанийн хөгжүүлж буй хиймэл оюун ухааны аудио загвар болох Qwen Audio 3.1 Realtime Flash нь Artificial Analysis ярианы үнэлгээний индексэд 84.7 оноог авжээ. Энэ нь тухайн салбартаа өндөр үзүүлэлтэд тооцогдож байна.\n\nЭнэхүү загвар нь хүний яриаг бодит цаг хугацаанд маш өндөр нарийвчлалтайгаар таньж, боловсруулах чадвартай бөгөөд дуу хоолойд суурилсан хиймэл оюун ухааны хэрэглээг өргөжүүлэхэд чухал үүрэг гүйцэтгэж байна.\n\nХятадын технологийн аварга компаниуд хиймэл оюун ухааны текст боловсруулалтаас гадна дуу хоолой болон дүрс бичлэгийн салбарт өндөр амжилт үзүүлж байгаагийн нэг илрэл нь энэхүү үр дүн юм.",
+ "published": "2026-12-25T01:07:36Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

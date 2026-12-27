@@ -1,0 +1,19 @@
+{
+ "id": "fcd30b53b6d5085b",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+ "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
+ "title": "Automations cron trigger and more in Copilot for JetBrains",
+ "summary_en": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
+ "lines": [],
+ "title_mn": "JetBrains-д зориулсан GitHub Copilot шинэчлэгдэж, автоматжуулалт болон MCP дэмжлэгтэй боллоо",
+ "summary_mn": "JetBrains орчинд ажилладаг GitHub Copilot шинэчлэгдэж, чат руу яриа шилжүүлэх, cron хуваарь болон алсын удирдлагын дэмжлэгтэй боллоо.",
+ "body_mn": "GitHub Copilot-ын JetBrains-д зориулсан шинэ хувилбар гарч, хөгжүүлэгчдэд зориулсан олон шинэ боломжуудыг нэмжээ. Үүнд inline чатаас Copilot Chat руу яриаг шууд шилжүүлэх боломж багтсан байна.\n\nMөн автоматжуулалтын ажлыг cron хуваарийн дагуу товлох, алсын орчинд шууд чат эхлүүлэх боломжтой болжээ. Үүнээс гадна Model Context Protocol (MCP) серверүүд шаардлагатай үед хэрэглэгчээс оролт авах хүсэлтийг чат дотор шууд харуулах хэлбэрээр сайжруулсан байна.\n\nСүлжээний тохиргоонд дотоод хостуудыг проксигоос чөлөөлөх боломж нэмэгдсэн нь хөгжүүлэгчдэд дотоод MCP серверүүдэд саадгүй холбогдох нөхцлийг бүрдүүлжээ.",
+ "published": "2026-12-24T19:35:18Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "4a6d862bca05acde",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "NewsBreak: Local News & Alerts",
+ "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc0NxbDcwVzFQMzlTblZGYnlaQVA3a0FxM1lkTUdRZWlJeEhlbW1HSGVmMTd5X0ZrZGpndjA2aXlidW5fVEUxVXcxbzdnRlJTTjJod1dNZFVMU0xiVzc3dlFZWnpTWG5SSzV4N2xpSFFJZkdxX2VtOUxQNF9aZGV5RVlERGJkM3BCZnBQSEVWS0FpNTIxM1BWR3ZHRGRnYmw3cDJ2dk1kcGxIbmdzMU9QTjliUTdjZG92V2NRVURIa2NRRTJ0N09ReThB?oc=5",
+ "image": "",
+ "title": "Moonshot AI Reportedly Uses Google and Meta Outputs to Train Models",
+ "summary_en": "Moonshot AI Reportedly Uses Google and Meta Outputs to Train Models NewsBreak: Local News & Alerts",
+ "lines": [],
+ "title_mn": "Moonshot AI компани загвараа сургахдаа Google болон Meta-гийн бүтээлийг ашигласан уу?",
+ "summary_mn": "Moonshot AI компани өөрийн хиймэл оюун ухааны загваруудыг сургах зорилгоор Google болон Meta компаниудын гаргасан өгөгдөл, үр дүнг ашигласан гэх мэдээлэл тархав.",
+ "body_mn": "Хятадын хиймэл оюун ухааны тэргүүлэгч компаниудын нэг болох Moonshot AI нь өөрийн Kimi загваруудыг хөгжүүлэх болон сургах явцдаа Google болон Meta компаниудын гаргасан загварын үр дүн, өгөгдлийг ашигласан гэж мэдээллийн эх сурвалжууд мэдээллээ.\n\nЭнэхүү мэдээлэл нь хиймэл оюун ухааны салбарт өрсөлдөөн ширүүсч буй энэ үед загвар сургах өгөгдлийн гарал үүсэл, зохиогчийн эрх болон нээлттэй эхийн стандартын талаарх маргааныг дахин сэдрэүүлж байна. Одоогоор Moonshot AI болон холбогдох компаниуд энэ талаар ямар нэгэн албан ёсны тайлбар хийгээгүй байна.\n\nСалбарын шинжээчдийн үзэж байгаагаар хиймэл оюун ухааны компаниуд өндөр хүчин чадалтай загвар бүтээхийн тулд олон төрлийн эх сурвалжийн өгөгдлийг ашиглах нь түгээмэл болсон хэдий ч энэ нь цаашид хууль эрх зүйн томоохон маргааныг үүсгэж болзошгүй юм.",
+ "published": "2026-12-24T21:11:17Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

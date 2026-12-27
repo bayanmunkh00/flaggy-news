@@ -1,0 +1,19 @@
+{
+ "id": "24e4f15965b19bf3",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Forbes",
+ "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/24/anthropic-rockets-to-all-time-high-amid-bullish-coverage-and-claude-release/",
+ "image": "",
+ "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
+ "summary_en": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Forbes",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude загварын амжилттай холбоотойгоор шинэ дээд амжилт тогтооло\"",
+ "summary_mn": "Anthropic компанийн зах зээл дэх байр суурь Claude загварын шинэчлэл болон эерэг үнэлгээний ачаар өссөөр байна.",
+ "body_mn": "Anthropic компани зах зээлд өндөр үнэлгээ авч, Claude хиймэл оюуны шинэ хувилбаруудыг амжилттай нэвтрүүлснээр үнэлгээ болон хэрэглэгчдийн сонирхол дээд цэгтээ хүрчээ. Энэ нь хиймэл оюуны зах зээл дэх өрсөлдөөнийг улам бүр хурцатгаж байна.\n\nКомпанийн гаргаж буй бүтээгдэхүүнүүд хөгжүүлэгчид болон энгийн хэрэглэгчдийн дунд өндөр үнэлгээ авч байгаа нь зах зээл дэх байр сууриа бэхжүүлэхэд чухал түлхэц болж байна.",
+ "published": "2026-12-24T17:50:58Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

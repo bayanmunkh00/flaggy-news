@@ -1,0 +1,19 @@
+{
+ "id": "b530191e8086f437",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+ "image": "https://image.theregister.com/5274310.jpg?imageId=5274310&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "Apply mitigations now for this unpatched Windows SMB bug",
+ "summary_en": "Publicly disclosed, but no known exploitation - yet",
+ "lines": [],
+ "title_mn": "Windows SMB-ийн шийдэгдээгүй эмзэгдэл гарлаа: Хамгаалалтаа яаралтай хийххийг сануулав",
+ "summary_mn": "Microsoft Windows үйлдлийн системийн SMB протоколд илэрсэн шинэ эмзэгдэл нь халдагчдад серверийн эрхгүйгээр файлуудыг унших, өөрчлөх боломж олгож болзошгүйг анхааруулав.",
+ "body_mn": "Microsoft компани Windows-ийн Server Message Block (SMB) хэрэгжилтэд шинээр илэрсэн CVE-2026-126983 дугаартай эмзэгдлийн талаар аюулгүй байдлын зөвлөмж гаргажээ. Энэхүү эмзэгдэл нь Windows 11 болон Windows Server 2022, 2025 хувилбаруудад нөлөөлж байна.\n\nУг сул тал нь халдагчдад AES-GMAC гарын үсэгтэй SMB урсгалыг дундаас нь таслан өөрчилж, хэрэглэгчийн хандах боломжтой файлуудыг унших, өөрчлөх эсвэл устгах боломжийг олгож болзошгүй юм. Одоогоор бодит халдлага бүртгэгдээгүй болон эрсдэл багатай гэж үзэж байгаа аж.\n\nMicrosoft засвар гартал SMB шифрлөлтийг идэвхжүүлэх, AES-GMAC алгоритмыг хасах эсвэл SMB Multichannel-ийг идэвхгүй болгох зэрэг түр арга хэмжээнүүдийг хэрэглэхийг байгууллагуудад зөвлөж байна.",
+ "published": "2026-12-24T16:48:25Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

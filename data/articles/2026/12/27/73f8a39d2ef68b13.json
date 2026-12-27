@@ -1,0 +1,19 @@
+{
+ "id": "73f8a39d2ef68b13",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
+ "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+ "summary_en": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across low , high , and max effort levels. Select zai/glm-5.4 in any coding agent or app connected to Vercel AI Gateway , or run vercel ai-gateway setup to connect. Both Token Pass plans include GLM 5.4: Token…",
+ "lines": [],
+ "title_mn": "Z.ai компанийн GLM 5.4 загвар Vercel Token Pass дээр ашиглах боломжтой боллоо",
+ "summary_mn": "Z.ai компанийн код бичих болон агент горимд зориулсан GLM 5.4 загвар Vercel Token Pass платфортод нэмэгдэж, хөгжүүлэгчдэд хүрч эхэллээ.",
+ "body_mn": "Z.ai компанийн бүтээсэн кодын болон агентын шинэ загвар болох GLM 5.4 нь Vercel Token Pass дээр албан ёсоор нээгдлээ. Энэхүү загвар нь Loop Transformer архитектур дээр суурилсан бөгөөд текст болон зурган оролт хүлээн авдаг.\n\nGLM 5.4 нь 1 сая токен бүхий контекст цонхтой бөгөөд бага, өндөр болон дээд түвшний бодолтын горимуудыг дэмждэг байна. Мөн хэрэгслүүд дуудах, бүтцэлсэн өгөгдөл гаргах зэрэг чадамжтай.\n\nХөгжүүлэгчид Vercel AI Gateway холбогдсон аливаа код бичих агент дээр уг загварыг сонгон ашиглах боломжтой ба Token Pass үйлчилгээгээр дамжуулан ашиглах нөхцөлүүдийг бүрдүүлжээ.",
+ "published": "2026-12-24T19:00:00Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

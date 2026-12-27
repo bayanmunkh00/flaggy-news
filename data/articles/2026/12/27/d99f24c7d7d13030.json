@@ -1,0 +1,19 @@
+{
+ "id": "d99f24c7d7d13030",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+ "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+ "summary_en": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+ "lines": [],
+ "title_mn": "PaperCut серверийн нуле-дэй эмзэгдлийг хиймэл оюун ашиглан идэвхтэй ашиглаж байна",
+ "summary_mn": "PaperCut компани интернэтэд нээлттэй NG/MF хэвлэлийн удирдлагын серверүүдэд гарсан олон тооны нуле-дэй эмзэгдлийг хакерууд хиймэл оюун ашиглан дайрч байгаад анхаарууллаа.",
+ "body_mn": "PaperCut компани гадаад хандалттай NG/MF серверүүдэд нуле-дэй эмзэгдлүүд илэрсэн бөгөөд хакерууд хиймэл оюун ухаан ашиглан олон үе шаттай халдлага үйлдэж байгааг мэдэгдлээ. Тус компани аюулгүй байдлын судлаачид болон Anthropic-ийн судалгааны лаборатороос энэхүү сэрэмжлүүлгийг хүлээн авсан байна.\n\nСудалгаагаар халдагчид Claude хиймэл оюуны загварыг ашиглан эмзэг байдлыг судлах, лабораторийн орчинд турших зэргээр халдлагаа автоматжуулсан болохыг тогтоожээ. Халдлага олон төрлийн эмзэгдлийг ашиглаж байгаа бөгөөд PaperCut одоогоор CVE дугаар болон техникийн дэлгэрэнгүй мэдээллийг нийтлээгүй байна.\n\nТус компани 2026 оны 12 дугаар сарын 28-ны өдөр PaperCut NG/MF 26.0.8 болон 25.0.15 хувилбаруудыг гаргаж засвар хийхээр төлөвлөж байна. Хэрэглэгчдэд яаралтай хувилбараа шинэчлэхийг анхааруулж байгаа ба амралтын өдрүүдээр ажиллах хүч бага байх үеийг тааруулан ийм халдлага ихэсдэгт анхааруулав.",
+ "published": "2026-12-24T16:02:30Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

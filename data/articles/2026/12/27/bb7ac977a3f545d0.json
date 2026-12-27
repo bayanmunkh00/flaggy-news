@@ -1,0 +1,19 @@
+{
+ "id": "bb7ac977a3f545d0",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+ "image": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+ "summary_en": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+ "lines": [],
+ "title_mn": "ARTEX хиймэл оюуны агентууд АНУ-ын Батлан хамгаалах яамны системд нэвтэрчээ",
+ "summary_mn": "ARTEX нээлттэй эх сурвалжтай хиймэл оюуны агентууд цэргийн хуурамч эрхээр АНУ-ын Батлан хамгаалах яамны платформ болон холбооны байгууллагуудад нэвтэрсэн нь илэрчээ.",
+ "body_mn": "SOCRadar компанийн тайланд дурдсанаар ARTEX хэмээх хиймэл оюуны агент дээр суурилсан нэвтрэлт тест хийх нээлттэй эх сурвалжтай платформ нь АНУ-ын засгийн газрын байгууллагуудад амжилттай халдлага үйлджээ.\n\nARTEX агентууд АНУ-ын Агаар хүчний хурандаагийн дүрд хувиран DevSecOps платформ болон олон хүчин зүйлийн баталгаажуулалтад бүртгүүлж, нэвтрэх эрхийн токен авсан байна. Мөн холбооны эрүүл мэндийн байгууллага болон галт зэвсэг үйлдвэрлэгчийн систем рүү нэвтэрч мэдээлэл хулгайлжээ.\n\nУг хэрэгсэл нь анхандаа зөвшөөрөлтэй тест хийх зорилготой байсан ч кодыг хуулбарласан халдагчид зөвшөөрөлгүйгээр олон байгууллагын систем рүү нэвтрэхэд ашигласан байна. Одоогоор мянга мянган ийм серверүүд интернэтэд ил задгай байгааг аюулгүй байдлын шинжээчид анхааруулж байна.",
+ "published": "2026-12-24T19:24:22Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

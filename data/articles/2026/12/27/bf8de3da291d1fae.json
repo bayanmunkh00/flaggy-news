@@ -1,0 +1,19 @@
+{
+ "id": "bf8de3da291d1fae",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "ollama/ollama",
+ "source_label": "ollama/ollama",
+ "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+ "image": "https://opengraph.githubassets.com/555aedd797c8370328b744499debdd9f906e6254f20d85d64c3593d44d8115e9/ollama/ollama/releases/tag/v0.40.26",
+ "title": "ollama v0.40.26",
+ "summary_en": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments ( #20595 ) Fixed the macOS install script failing to launch Ollama on some systems ( #16640 ) Clearer docs on cloud model authentication ( #20763 ) New Contributors @BeauDevCode…",
+ "lines": [],
+ "title_mn": "Ollama v0.40.26 хувилбар шинэчлэгдэн гарлаа",
+ "summary_mn": "Ollama хэрэгслийн v0.40.26 хувилбар гарч, Muse Glimmer загваруудын хэрэгсэл дуудах чадварыг сайжруулж, Claude Code дахь санах ойн хурдыг нэмэгдүүлжээ.",
+ "body_mn": "Ollama төсөл v0.40.26 хувилбараа албан ёсоор гаргалаа. Шинэ хувилбарт зарим чухал алдаануудыг засаж, хиймэл оюун ухааны загваруудын ажиллах хурдыг сайжруулсан байна.\n\nТодруулбал, Muse Glimmer 1.0 болон 1.5 загваруудыг ашиглах үед хэрэгсэл дуудах (tool calling) үйлдэл илүү найдвартай болсон бөгөөд Claude Code дээрх MLX runner ашиглах үед санах ойн хадгалалт сайжирч, хариу хурдан ирэх боломжтой болжээ. Мөн macOS үйлдлийн систем дээр суурилуулах явцад гардаг байсан зарим алдааг зассан байна.\n\nХөгжүүлэгчид шинэ хувилбарыг ашиглан дотоод орчинд ажиллах хиймэл оюун ухааны загваруудынхаа хурд болон тогтвортой байдлыг сайжруулах боломжтой юм.",
+ "published": "2026-12-25T00:38:52Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

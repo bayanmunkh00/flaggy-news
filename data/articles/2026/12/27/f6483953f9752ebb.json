@@ -1,0 +1,19 @@
+{
+ "id": "f6483953f9752ebb",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/225AWAIWv2RMha71Mbfsw/edfbfcc4a6f9ff01d4be571d03d672f4/Vercel_x_Moonshot.png",
+ "title": "Kimi K3.2 Flash now available on AI Gateway",
+ "summary_en": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic tasks at a fraction of the cost of Kimi K3.1 Pro. Moonshot still recommends K3.1 Pro for the most demanding tasks. Lower price per token: 85%+ cheaper than K3.1 Pro. Built for high-volume and latency-sensitive work: document processing, information extraction, classification, real-time assistants, and…",
+ "lines": [],
+ "title_mn": "Moonshot AI-ийн Kimi K3.2 Flash загвар AI Gateway дээр ашиглах боломжтой боллоо",
+ "summary_mn": "Moonshot AI компанийн хамгийн анхны Flash загвар болох Kimi K3.2 Flash нь Vercel AI Gateway дээр албан ёсоор нэмэгдлээ. Энэхүү загвар нь хурд болон үнийн хувьд өндөр хэмнэлттэй бөгөөд 1 сая токенийн контекст цонхтой.",
+ "body_mn": "Moonshot AI компанийн бүтээсэн Kimi K3.2 Flash загвар одоо Vercel AI Gateway дээр бэлэн болжээ. Энэ нь Moonshot компаниас гаргасан анхны Flash төрлийн загвар бөгөөд өндөр хурд шаардсан, их хэмжээний өгөгдөл боловсруулах ажлуудад зориулан бүтээгдсэн байна.\n\nKimi K3.2 Flash загвар нь өмнөх K3.1 Pro загвартай харьцуулахад өртөг зардлын хувьд 85 хувиас илүү хямд бөгөөд код бичих, логик дүгнэлт хийх болон агентын даалгавруудыг гүйцэтгэх өндөр гүйцэтгэлтэй аж. Ялангуяа баримт бичиг боловсруулах, мэдээлэл ялган авах, бодит цагийн туслах болон хөтөч дээр суурилсан ажлуудад илүү тохиромжтой.\n\nХөгжүүлэгчид Vercel CLI ашиглан Claude Code, Codex, Cursor зэрэг хэрэгслүүдэд уг загварыг хялбархан тохируулан ашиглах боломжтой. AI Gateway нь ямар нэгэн нэмэлт хураамжгүйгээр хэрэглэгчдэд хүрдэг байна.",
+ "published": "2026-12-25T00:00:00Z",
+ "added": "2026-12-27T16:00:51Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
