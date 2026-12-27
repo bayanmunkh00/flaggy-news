@@ -1,0 +1,19 @@
+{
+ "id": "b9ca2ca4fb5a1a14",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+ "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+ "summary_en": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+ "lines": [],
+ "title_mn": "Google: Debian болон Ubuntu-ийн anacron багцаас хортой хаалга илэрлээ",
+ "summary_mn": "Кибер аюулгүй байдлын судлаачид Debian болон Ubuntu системд ашиглагддаг anacron багцад root эрхээр хортой код ажиллуулах чадвартай арын хаалга (backdoor) нуугдсаныг илрүүлжээ.",
+ "body_mn": "Google компанийн судлаач Чарльз Шезлайн Debian үйлдлийн системийн anacron хуваарьлагч багцад нуугдсан арын хаалганы талаар олон нийтэд мэдээллээ. Уг өөрчлөлт нь 2025 оны 12 дугаар сард гарсан бөгөөд 2.3-46-аас 2.3-53 хүртэлх хувилбаруудад нөлөөлсөн байна.\n\nСудалгаагаар энэхүү арын хаалга нь тодорхой SHA-256 хэш утга бүхий 4 KB хэмжээтэй ачааллыг root эрхээр гүйцэтгэх боломжийг халдагчдад олгодог болох нь тогтоогджээ. Энэхүү эмзэг байдалд CVE-2026-159651 гэсэн дугаар оноосон бөгөөд CVSS суурь оноо нь 7.0 байна.\n\nDebian болон Ubuntu багийнхан уг кодыг албан ёсоор засварлаж, шинэ хувилбарыг гаргасан байна. Хэдийгээр уг эмзэг байдлыг хэрхэн ашигласан эсэх нь одоогоор тодорхойгүй байгаа ч найдвартай сувгуудаар дамжин орж ирж буй хангамжийн гинжин хэлхээний аюултай халдлагуудын нэг тод жишээ боллоо.",
+ "published": "2026-12-25T05:46:28Z",
+ "added": "2026-12-27T16:55:36Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

@@ -1,0 +1,19 @@
+{
+ "id": "7817774d5d0affaa",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+ "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+ "summary_en": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+ "lines": [],
+ "title_mn": "Eclipse Adoptium: Нууц түлхүүр алдагдсаны улмаас Temurin 17 холбоос өөрчлөгджээ",
+ "summary_mn": "Eclipse Adoptium төслийн бот бүртгэл алдааны улмаас GitHub бүртгэлд нууц түлхүүрүүдээ алдсаны дараа Java хөгжүүлэлтийн хэрэгслийн татаж авах холбоос богино хугацаанд өөрчлөгдсөн байна.",
+ "body_mn": "Eclipse Adoptium төслийн Java хөгжүүлэлтийн алдартай хэрэгсэл болох Eclipse Temurin 17-ийн линукс хувилбарын татаж авах холбоос гадны вэб сервер рүү богино хугацаанд чиглэсэн аюулгүй байдлын зөрчил гаржээ. Уг өөрчлөлт нь ердөө дөрвөн минут үргэлжилсэн байна.\n\nСудлаачдын үзэснээр GitHub үйл ажиллагааны бүртгэлд (log) CI систем дэх чухал нууц түлхүүрүүд ил тод хэвлэгдсэний улмаас халдагчид эсвэл бот бүртгэл үүнийг ашигласан байж болзошгүй аж. Уг зах зээлийн гарын үсэг зурах түлхүүр алдагдсан нь батлагдсан бөгөөд мэдээллийн аюулгүй байдлын мэргэжилтнүүд анхааруулга өгчээ.\n\nEclipse Adoptium төслийнхөн уг асуудлыг илрүүлсний дараа холбогдох бүх нууц үг, түлхүүрүүдийг солиж, татаж авах API системийг түр хугацаагаар шалгалтад зориулан салгасан байна. Одоогоор Temurin линкүүдийн жинхэнэ байдал болон хэрэглэгчдэд ямар нэгэн хор хохирол учирсан эсэхийг нягтлан шалгаж байна.",
+ "published": "2026-12-25T06:09:38Z",
+ "added": "2026-12-27T16:55:36Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
