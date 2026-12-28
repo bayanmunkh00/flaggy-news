@@ -1,0 +1,19 @@
+{
+ "id": "ae7e46dbea821d3f",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+ "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+ "summary_en": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+ "lines": [],
+ "title_mn": "Supré сүлжээний халдлагаар 32,000 гаруй үйлчлүүлэгчдийн карт алдагджээ",
+ "summary_mn": "Австралийн хувцас загварын Supré компани цахим худалдааны вэб сайтаараа дамжин 32,000 гаруй үйлчлүүлэгчийн төлбөрийн картын мэдээлэл алдагдсанаа хүлээн зөвшөөрөв. Хакерууд WebRTC болон гуравдагч талын скриптүүдийг ашиглан картын мэдээллийг хулгайлжээ.",
+ "body_mn": "Австралийн хувцас загварын Supré жижиглэн худалдааны сүлжээ сайтдаа гарсан кибер халдлагын улмаас 32,000 гаруй үйлчлүүлэгчийн төлбөрийн картын мэдээлэл алдагдсан байж болзошгүйг мэдээллээ. Тус халдлага нь арваннэгдүгээр сарын 10-наас арванхоёрдугаар сарын 24-ний хооронд үргэлжилсэн байна.\n\nСудалгаагаар энэхүү халдлагыг KghRtc буюу QuickFetch гэгдэх бүлэглэл үйлдсэн бөгөөд тэд вэб хуудасны checkout буюу төлбөр тооцооны хэсэгт WebRTC технологийг ашиглан картын мэдээллийг нууцаар хулгайлж байжээ. Хакерууд вэб сайтын үндсэн код руу шууд халдахаас гадна jsDelivr зэрэг нээлттэй эх сурвалжийн CDN болон төрөл бүрийн виджет, гуравдагч талын скриптүүдээр дамжуулж хортой кодыг тараасан байна.\n\nЭнэ төрлийн халдлага сүүлийн үед эрчимжиж байгаа бөгөөд Electrolux зэрэг бусад томоохон компаниуд ч мөн ижил төстэй WebRTC болон ухаалаг гэрээнд суурилсан Magecart skimmer халдлагын улмаас онлайн төлбөрийн гарцуудаа түр хугацаагаар хаахад хүрээд байна. Мэргэжилтнүүд компаниудыг гуравдагч талын скриптүүдийн аюулгүй байдлыг сайтар шалгахыг зөвлөж байна.",
+ "published": "2026-12-26T06:46:11Z",
+ "added": "2026-12-28T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

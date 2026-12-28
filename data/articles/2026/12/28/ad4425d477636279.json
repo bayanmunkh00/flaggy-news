@@ -1,0 +1,19 @@
+{
+ "id": "ad4425d477636279",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "UkrMedia News",
+ "url": "https://ukrmedia.news/en/science-tech/musk-grok-4-8-1-8t-looped-release-plan/",
+ "image": "https://ukrmedia.news/wp-content/uploads/2026/12/maxresdefault-1.jpg",
+ "title": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model",
+ "summary_en": "Elon Musk updates Grok 4.8 launch plans with 1.8T parameter model UkrMedia News",
+ "lines": [],
+ "title_mn": "Elon Musk Grok 4.8 загварын хуваарийг шинэчилж, 1.8T параметртэй болгов",
+ "summary_mn": "Elon Musk X платформ дээр Grok 4.8 хувилбарын төлөвлөгөөг шинэчилж, 1.8 триллион параметртэй looped загварыг шууд гаргахаар болсноо зарлалаа.",
+ "body_mn": "xAI компанийг үүсгэн байгуулагч Elon Musk шинэчилсэн төлөвлөгөө ёсоор 1.8 триллион параметр бүхий looped архитектуртай загварыг Grok 4.8 нэрийн дор Зул сарын баярын дараа шууд гаргахаар болжээ. Уг загвар нь сургалтын явцад өмнөх 1.7T хувилбараас хамаагүй сайн үр дүн үзүүлсэн байна.\n\nЭнэхүүlooped архитектур нь өгөгдлийг ижил үе шатуудаар олон удаа дамжуулж, загварын хэмжээг хэт томруулахгүйгээр илүү гүнзгий тооцоолол хийх боломжийг олгодог. Гэсэн хэдий ч туршилтын албан ёсны үр дүн болон үнийн мэдээлэл одоогоор олон нийтэд зарлагдаагүй байна.\n\nТүүнчлэн xAI компани 220,000 ширхэг GB300 хурдасгуур ашиглан 3.6T хэмжээтэй том загварын сургалтыг эхлүүлсэн бөгөөд үүнийг голчлон багш загвар болон бататгал сургалтын үнэлгээчинд ашиглах ажээ.",
+ "published": "2026-12-26T12:17:50Z",
+ "added": "2026-12-28T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "e2f7fc1710f01712",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+ "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+ "summary_en": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+ "lines": [],
+ "title_mn": "Nexi төлбөрийн групп халдлагад өртөж, 42,000 гүйлгээний мэдээлэл алдагджээ",
+ "summary_mn": "Италийн Nexi төлбөрийн групп кибер халдлагад өртөж, ойролцоогоор 42,000 гүйлгээний картын мэдээлэл болон зарим тохиолдолд CVV код алдагдсанаа мэдээллээ.",
+ "body_mn": "Италийн төлбөрийн үйлчилгээ үзүүлэгч Nexi групп системийн аюулгүй байдал алдагдаж, халдагчид цөөн тооны үйлчлүүлэгчдийн гүйлгээний мэдээлэлд зөвшөөрөлгүйгээр хандсаныг илрүүлжээ. Арванхоёрдугаар сарын 10-нд илэрсэн энэхүү хэргийн улмаас ойролцоогоор 42,000 гүйлгээний картын дэлгэрэнгүй мэдээлэл алдагдсан байна.\n\nКомпанийн мэдээлснээр энэ нь тус группын жилийн турш боловсруулдаг 42 тэрбум гүйлгээний ердөө 0.0001 хувийг эзэлж байгаа юм. Цөөн зарим тохиолдолд картын CVV код болон холбоо барих мэдээллүүд алдагдсан байж болзошгүй аж. Гэсэн хэдий ч хүчтэй баталгаажуулалтын протоколууд ажилладаг тул зөвхөн энэхүү мэдээллийг ашиглаад гүйлгээ хийх боломжгүй гэдгийг тус компани онцолжээ.\n\nNexi холбогдох эрх бүхий байгууллага болон төлбөрийн сүлжээнүүдэд мэдэгдэж, хяналт шалгалтыг чангатган шаардлагатай арга хэмжээг авсан байна. Мөн үйлчлүүлэгчдэд сэжигтэй гүйлгээ гарсан эсэхийг анхааралтай ажиглаж, банкандаа яаралтай мэдэгдэхийг уриалжээ.",
+ "published": "2026-12-26T08:47:44Z",
+ "added": "2026-12-28T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

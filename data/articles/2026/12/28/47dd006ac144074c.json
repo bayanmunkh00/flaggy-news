@@ -1,0 +1,19 @@
+{
+ "id": "47dd006ac144074c",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "TestingCatalog AI News",
+ "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXNRaEpUU19zMXlUSTgwdWVabkV2bmVzNU9yeGhxQkExbmczbHBwUmszN0M2VDdXSWZpYTZZbzhsWmczRFNTNGV3RGdlTWZHNmliZExYeHJkQ0hyc1VlR2FUc1l4SFNUeHBHdEhNOVhCbFQyTHhxWHBYZFNaeXRIZTBrTHlfQWF4?oc=5",
+ "image": "",
+ "title": "Anthropic is developing Playable pages for Claude",
+ "summary_en": "Anthropic is developing Playable pages for Claude TestingCatalog AI News",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude-д зориулсан Playable pages хөгжүүлж байна",
+ "summary_mn": "Anthropic компани хэрэглэгчдэд зориулсан Playable pages буюу интерактив хуудас бүтээх боломжийг Claude системд хөгжүүлж эхэлжээ.",
+ "body_mn": "TestingCatalog мэдээллэснээр Anthropic компани Claude хиймэл оюун ухаанд зориулсан Playable pages хэмээх шинэ боломжийг хөгжүүлж байна.\n\nЭнэхүү шинэ функц нь хэрэглэгчдэд Claude ашиглан шууд ажиллах боломжтой интерактив хуудас, бүтээгдэхүүнүүдийг бүтээхэд туслах зорилготой юм.\n\nТанилцуулгын дэлгэрэнгүй мэдээлэл болон албан ёсны хугацааг компани хараахан зарлаагүй байна.",
+ "published": "2026-12-26T13:34:36Z",
+ "added": "2026-12-28T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

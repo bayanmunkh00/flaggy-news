@@ -1,0 +1,19 @@
+{
+ "id": "8c1b65507ea0b233",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://scriptjacker.medium.com/when-authentication-loses-the-race-admin-panel-5d4cc441d0fe?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1672/1*9TRKZXQKxGJZKcJAzaWhBw.png",
+ "title": "When Authentication Loses the Race: Admin Panel",
+ "summary_en": "Hey Hackers, I am Parth Narula. A penetration tester, bug hunter, red teamer and overall a security researcher. I live for those moments… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "Удирдлагын хэсэг дэх баталгаажуулалтын эмзэг байдал",
+ "summary_mn": "Аюулгүй байдлын судлаач Парт Нарула админ хэсэг дэх нэвтрэлт баталгаажуулалтын шалгалт алдагдсан тохиолдлын талаар бичжээ.",
+ "body_mn": "Кибер аюулгүй байдлын судлаач бөгөөд нэвтэрч шалгагч Парт Нарула веб системүүдийн удирдлагын хэсэгт тулгардаг баталгаажуулалтын сул талуудын талаар өөрийн туршлагаасаа хуваалцжээ.\n\nУг нийтлэлд вэб програмын хамгаалалтын алдааг хэрхэн илрүүлэх, хакерууд администратор эрхийг хэрхэн олж авч болох талаар практик жишээн дээр тайлбарласан байна.\n\nЭнэ төрлийн судалгаанууд нь хөгжүүлэгчдэд системийнхээ нууцлалыг чангатгах, болзошгүй халдлагаас урьдчилан сэргийлэхэд чухал хувь нэмэр оруулдаг.",
+ "published": "2026-12-26T13:34:45Z",
+ "added": "2026-12-28T16:01:08Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
