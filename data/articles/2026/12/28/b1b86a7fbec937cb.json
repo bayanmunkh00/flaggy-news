@@ -1,0 +1,19 @@
+{
+ "id": "b1b86a7fbec937cb",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+ "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+ "summary_en": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+ "lines": [],
+ "title_mn": "Интерпол кибер луйврын эсрэг ажиллагаагаар 142 сая доллар битүүмжилж, 5760 сэжигтнийг илрүүлжээ",
+ "summary_mn": "Интерполын зохион байгуулсан таван сарын хугацаатай HAECHI-VII ажиллагааны үр дүнд 5,760 сэжигтнийг илрүүлж, 142 сая ам.долларын хөрөнгийг битүүмжилсэн байна. Уг ажиллагаанд 48 улсын хууль сахиулах байгууллагууд хамтран оролцжээ.",
+ "body_mn": "Олон улсын цагдаагийн байгууллага буюу Интерполоос зохион байгуулсан Operation HAECHI-VII ажиллагааны үр дүнд санхүүгийн кибер гэмт хэрэгт холбогдуулан 5,760 сэжигтнийг илрүүлж, нийт 142 сая орчим ам.долларын хууль бус хөрөнгийг битүүмжилжээ. 2026 оны долоодугаас арваннэгдүгээр сарын хооронд үргэлжилсэн уг ажиллагаа нь утсаар залилах, хөрөнгө оруулалтын луйвар болон цахим мөрийтэй тоглоомын мөнгө угаах зэрэг гэмт хэргүүдийг онилсон байна.\n\nАжиллагааны явцад 163,000 орчим банкны дансыг хааж, 50 виртуал хэтэвчийг царцаасан бөгөөд битүүмжилсэн хөрөнгийн 132 сая ам.доллар нь бэлэн мөнгө, найман сая ам.доллар нь криптовалют, хоёр сая ам.доллар нь үл хөдлөх хөрөнгө болон автомашин байжээ. Гэмт этгээдүүд хуурамч эскроу платформууд үүсгэн, хохирогчдыг хууран мэхлэх замаар хөрөнгийг нь шилжүүлэн авдаг нийтлэг арга барил ашигласан байна.\n\nНийт 48 улс орныг хамарсан уг ажиллагааг БНСУ-ын Цагдаагийн ерөнхий газар санхүүжүүлж, Meta зэрэг технологийн компаниуд дэмжлэг үзүүлжээ. Meta компанийн хувьд луйврын сүлжээнд ашиглагдаж байсан 222,000 гаруй хэрэглэгчийн данс, 11,000 сурталчилгааны хаягийг хаасан байна.",
+ "published": "2026-12-25T22:10:54Z",
+ "added": "2026-12-28T09:40:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

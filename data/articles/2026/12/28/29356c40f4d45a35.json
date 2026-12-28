@@ -1,0 +1,19 @@
+{
+ "id": "29356c40f4d45a35",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+ "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+ "summary_en": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+ "lines": [],
+ "title_mn": "Coinbase-ийн алдааг ашиглан байгууллагын сангаас хөрөнгө хулгайлжээ",
+ "summary_mn": "Coinbase крипто биржийн орлого боловсруулах систем дэх алдааг халдагчид ашиглаж, байгууллагын сангаас хөрөнгө хулгайлсан байна. Хэрэглэгчдийн данс, хөрөнгө хөндөгдөөгүй бөгөөд сэжигтэй гүйлгээгээр 85 сая гаруй ам.доллар татан авсан байж болзошгүй гэж шинжээчид мэдээллээ.",
+ "body_mn": "Криптовалютын томоохон бирж болох Coinbase-ийн орлого хүлээн авах, боловсруулах системд гарсан алдааг халдагчид ашиглаж, тус байгууллагын өөрийн хөрөнгөөс тодорхой хэмжээний мөнгө хулгайлжээ. Тус компанийн аюулгүй байдлын албаны дарга Jeff Lunglhofer уг алдааг засварласан бөгөөд хэрэглэгчдийн хөрөнгө болон үндсэн системүүд халдлагад өртөөгүй гэдгийг мэдэгдсэн байна.\n\nОдоогоор Coinbase алдагдсан хөрөнгийн албан ёсны хэмжээг тодорхой зарлаагүй байгаа ч сүлжээний гинжин хэлхээг хянадаг шинжээчид сэжигтэй гүйлгээнүүдийг бүртгэжээ. Шинжээчдийн тооцоолсноор нэг этгээд Coinbase-ээс богино хугацаанд 85.6 сая ам.долларыг ихэвчлэн USDC стейблкойноор татан авч, дараа нь 42,454 ширхэг Ether болон 18.68 сая DAI болгон хөрвүүлсэн байна.\n\nТус бирж хулгайд алдагдсан хөрөнгийг буцаан авахаар хууль сахиулах байгууллагуудтай хамтран ажиллаж эхэлжээ. Компанийн тайлангаар 9 дүгээр сарын 30-ны байдлаар тэдний өөрийн бэлэн мөнгө болон түүнтэй адилтгах хөрөнгө 8.6 тэрбум ам.долларт хүрч байсан бөгөөд хэрэглэгчдийн 4.46 тэрбум ам.долларын хөрөнгөөс тусдаа хадгалагддаг байна.",
+ "published": "2026-12-25T17:19:21Z",
+ "added": "2026-12-28T09:40:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

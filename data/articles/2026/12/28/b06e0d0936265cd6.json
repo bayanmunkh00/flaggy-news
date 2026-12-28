@@ -1,0 +1,19 @@
+{
+ "id": "b06e0d0936265cd6",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+ "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+ "summary_en": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+ "lines": [],
+ "title_mn": "Халдагчид их сургуулийн галт ханыг ашиглан 351 мянган WordPress сайтыг шалгажээ",
+ "summary_mn": "Индонезийн их сургуулийн OPNsense галт ханыг эвдэж дэд бүтэц болгон ашигласан халдагчид 351,000 гаруй WordPress сайтыг сканнердсан байна. Тэд файл хуулах залгаасуудын эмзэг байдлыг ашиглан веб бүрхүүл байршуулахыг оролджээ.",
+ "body_mn": "Censys-ийн судалгааны баг Индонезийн нэгэн их сургуулийн OPNsense галт ханыг сүлжээний халдлагын дэд бүтэц болгон ашигласан өргөн хүрээтэй кампанит ажлыг илрүүлжээ. Халдагчид 103.69.197.43 болон 44 IP хаяг бүхий уг төхөөрөмж дээр өөрсдийн скриптүүд, хортой файлууд болон холболт хүлээн авагч серверийг байршуулсан байжээ.\n\nУг ажиллагаа нь WordPress системийн Drag and Drop Multiple File Upload, Forminator болон File Manager зэрэг өргөн хэрэглэгддэг залгаасуудын сул талыг онилсон бөгөөд нийт 351,000 гаруй вэбсайтыг автоматаар сканнердсан байна. Халдагчид файлын өргөтгөл шалгах механизм дахь цоорхойгоор дамжуулан Alfa Team нэртэй веб бүрхүүл суулгаж, системд байнга нэвтрэх боломж бүрдүүлэхийг зорьжээ.\n\nШинжээчид халдагчийн серверээс 1,100 гаруй нээлттэй файл, 424 Python скрипт олж илрүүлсэн бөгөөд скриптүүдийг зохион бүтээхдээ OpenCode нэртэй хиймэл оюуны агентыг ашигласан байж болзошгүй шинж тэмдэг илэрсэн байна. Өргөн хүрээг хамарсан шалгалт явуулсан боловч ихэнх сайтууд засвар хийгдсэн байсан тул цөөн тооны систем л амжилттай халдлагад өртжээ.",
+ "published": "2026-12-25T18:28:52Z",
+ "added": "2026-12-28T09:40:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}
