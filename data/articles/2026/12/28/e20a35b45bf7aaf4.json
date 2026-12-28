@@ -1,0 +1,19 @@
+{
+ "id": "e20a35b45bf7aaf4",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg",
+ "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+ "summary_en": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-25T15:21:32Z",
+ "added": "2026-12-28T04:00:53Z",
+ "ai": "",
+ "score": null
+}

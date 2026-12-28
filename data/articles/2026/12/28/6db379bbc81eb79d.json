@@ -1,0 +1,19 @@
+{
+ "id": "6db379bbc81eb79d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+ "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+ "summary_en": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+ "lines": [],
+ "title_mn": "Adminer систем дэх критик RCE эмзэгдэл болон албан ёсны Docker дүрсийг засав",
+ "summary_mn": "Adminer мэдээллийн санг удирдах хэрэгсэл нь нэвтрэх эрх шаардалгүйгээр кодын удирдлагыг авах боломжтой критик эмзэгдлийг илрүүлж, 6.3.4 хувилбарыг гаргажээ. Гэхдээ албан ёсны Docker дүрс одоогоор эмзэг хэвээр байна.",
+ "body_mn": "Adminer баг вэб сервер дээр дур мэдэн код гүйцэтгэх боломжтой критик эмзэгдлийг засахаар 6.3.4 хувилбарыг гаргалаа. Уг сул тал нь PostgreSQL холболтын кодтой холбоотой бөгөөд нэвтрэх эрхгүй хэрэглэгч нэвтрэх хуудсаар дамжуулан код ажиллуулах эрсдэлтэй аж.\n\nЭмзэгдэл нь хэрэглэгч нэвтрэхээс өмнө өгөгдлийн сангийн холболт үүсгэдэг дарааллаас үүдэлтэй. PostgreSQL холболтын нэрэнд NUL байт ашиглан хүсэлтийг хуурч, OpenSSL ашиглан дур мэдэн програм хангамжийн сан ачаалах боломжийг хакеруудад олгодог байна. Энэ нь adminer хэрэглэгчийн эрхээр код ажиллуулах аюултай.\n\nШинэчлэгдсэн 6.3.4 хувилбар энэ асуудлыг шийдвэрлэсэн боловч албан ёсны Docker дүрс шинэчлэгдэж амжаагүй байгааг судлаачид анхаарууллаа. Энэхүү сул тал нь CVE дугаар оцолж амжаагүй байгаа бөгөөд GHSA-ppcf-545x-q33p болон PKSA-spqx-vywz-bqz9 кодоор бүртгэгдсэн байна.",
+ "published": "2026-12-25T15:53:47Z",
+ "added": "2026-12-28T04:00:53Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}
