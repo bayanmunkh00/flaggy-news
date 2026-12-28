@@ -1,0 +1,19 @@
+{
+ "id": "27e0bcdf424e949b",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "TechRadar",
+ "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
+ "image": "https://cdn.mos.cms.futurecdn.net/SEK4KJLWJoZpLf8jGQpu8e-1920-80.jpg",
+ "title": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future",
+ "summary_en": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future TechRadar",
+ "lines": [],
+ "title_mn": "Илон Маскийн компаниудын 2026 оны тайлан: SpaceX амжилт гаргав",
+ "summary_mn": "2026 онд Илон Маскийн удирддаг SpaceX болон Starlink компаниуд томоохон амжилт гаргаж, Nasdaq биржид бүртгүүлжээ.",
+ "body_mn": "Илон Маскийн хувьд 2026 он завгүй жил байлаа. SpaceX болон Starlink компаниуд сансар судлал болон хиймэл дагуулын интернэтийн салбарт томоохон амжилтад хүрч, Starship пуужингийн хоёр шатыг амжилттай газардуулж чадсан юм.\n\nТүүнчлэн SpaceX энэ оны 6 дугаар сард Nasdaq биржид хувьцаагаа гаргаж, зах зээлийн үнэлгээ нь асар хурдацтай өссөн байна. Starlink үйлчилгээний хэрэглэгчдийн тоо мэдэгдэхүйц өсөж, агаарын тээврийн компаниудтай хамтран ажиллах болжээ.\n\nГэсэн хэдий ч тус компани X болон xAI-ийг худалдаж авсан нь зардлыг нэмэгдүүлсэн байна. Мөн Neuralink компани тархины суулгац чипнийхээ туршилтын хүрээнд АНУ-ын Хүнс, эм бэлдмэлийн газраас зөвшөөрөл авч чаджээ.",
+ "published": "2026-12-26T14:00:00Z",
+ "added": "2026-12-28T20:44:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

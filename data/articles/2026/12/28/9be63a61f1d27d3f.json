@@ -1,0 +1,19 @@
+{
+ "id": "9be63a61f1d27d3f",
+ "section": "ai",
+ "subtopic": "xai",
+ "source": "xAI (Google News)",
+ "source_label": "Android Police",
+ "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+ "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/10/3d-icons-of-grok-chatgpt-gemini-and-claude-floating-against-a-blue-gradient-background.png?w=1600&h=900&fit=crop",
+ "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
+ "summary_en": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one? Android Police",
+ "lines": [],
+ "title_mn": "AI агентууд гэж юу вэ, танд үнэхээр хэрэгтэй гэж үү?",
+ "summary_mn": "Сүүлийн үед эрчимтэй хөгжиж буй Grok Bot, Meta Muse, ChatGPT Dots болон Gemini Agent зэрэг хиймэл оюун ухааны агентуудын талаарх тойм.",
+ "body_mn": "Хиймэл оюун ухаан энгийн асуултад хариулах эсвэл үсгийн алдаа засахаас хальж, хэрэглэгчийн өмнөөс өдөр тутмын ажлыг нь амжуулах чадвартай агентууд болон хөгжиж байна. Энэ оны сүүлээр xAI, Meta, OpenAI, Anthropic болон Google компаниуд өөрсдийн AI агентуудыг зах зээлд гаргасан юм.\n\nЭнгийн чатботаас ялгаатай нь агент нь таны утас түгжээтэй байсан ч үүлэн технологи дээр ажиллаж, веб хуудсаар зочлох, цахим шуудан унших, календарь зохицуулах зэрэг ажлыг бие даан гүйцэтгэдэг. Тухайлбал, Google-ийн Gemini Agent нь хэрэглэгчийн Gmail, Calendar, Drive аппликейшнүүдтэй шууд холбогдож ажилладаг.\n\nГэсэн хэдий ч Эдгээр агентууд нь таны хувийн мэдээлэл, цахим шуудан болон санхүүгийн мэдээлэлд хандах шаардлагатай болдог тул хэрэглэгч аль агентад итгэж эрх өгөх вэ гэдгээ сайтар бодох хэрэгтэй юм. Эдгээр хэрэгслүүд нь ажлын бүтээмжийг нэмэгдүүлэх хэдий ч нууцлалын асуудлыг дагуулж байна.",
+ "published": "2026-12-26T13:45:10Z",
+ "added": "2026-12-28T20:44:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

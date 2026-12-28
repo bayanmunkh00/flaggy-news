@@ -1,0 +1,19 @@
+{
+ "id": "d2c15a6e4daa0fc9",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+ "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+ "summary_en": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+ "lines": [],
+ "title_mn": "Kali Linux 2026.4 хувилбар шинэ хэрэгслүүд болон GNOME 51-тэйгээр гарлаа",
+ "summary_mn": "Ёс зүйн хакеруудад зориулсан Kali Linux үйлдлийн системийн энэ оны хамгийн сүүлийн хувилбар шинэ хэрэгслүүд болон аюулгүй байдлын сайжруулалттайгаар цацагдлаа.",
+ "body_mn": "Кибер аюулгүй байдлын мэргэжилтнүүд болон ёс зүйн хакеруудад зориулсан Kali Linux систем 2026.4 хувилбараа гаргалаа. Энэ нь оны хамгийн сүүлийн шинэчлэлт бөгөөд таван шинэ хакердах хэрэгсэл, GNOME 51 десктоп орчин болон олон тооны аюулгүй байдлын шинэчлэлтийг багтаажээ.\n\nШинэ хувилбарт Linux цөмийг 7.1.5 хувилзраас 7.2.15 болгон шинэчилсэн байна. Түүнчлэн GNOME 51 нь систем ачаалалтай үед илүү хурдан ажиллах, дэлгэц бичих болон сүлжээний тохиргооны сайжруулалтуудыг авчиржээ. Мөн Kali NetHunter гар утасны платформ нь ухаалаг цагнуудын дэмжлэгийг өргөжүүлсэн байна.\n\nХөгжүүлэгчид Debian Testing дээр суурилсан уг системд Ruby, Node.js, PHP 8.4 болон NGINX зэрэг багцуудын аюулгүй байдлын шинэчлэлтүүдийг суулгажээ. Мөн Google-ийн илрүүлсэн Anacron багц дахь аюулгүй байдлын эмзэгдлийг засварласан байна.",
+ "published": "2026-12-26T14:31:40Z",
+ "added": "2026-12-28T20:44:38Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

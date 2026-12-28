@@ -957,5 +957,128 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 3
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a4f109c5ff4ed013",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "TIKR.com",
+   "url": "https://www.tikr.com/blog/credo-is-the-real-winner-in-musks-major-limiting-factors-comment-on-spacexs-grok-training?ref=yahoofinance&tlnk=yf-261228-cqj32hfw",
+   "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1796417326/images/elon-musk-at-a-microphone-computer-chip/elon-musk-at-a-microphone-computer-chip.png?_i=AA",
+   "title": "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training",
+   "summary_en": "Credo Is the Real Winner in Musk’s “Major Limiting Factors” Comment on SpaceX’s Grok Training TIKR.com",
+   "lines": [],
+   "title_mn": "Credo Technology компани xAI-ийн сүлжээний гол тоглогч болох нь",
+   "summary_mn": "Илон Маскийн хгожүүлж буй xAI болон SpaceX-ийн серверүүдийг холбоход Credo Technology компанийн кабель чухал үүрэг гүйцэтгэж байна.",
+   "body_mn": "Илон Маск саяхан xAI болон SpaceX-ийн сургалтын дэд бүтцийн гол хязгаарлагч хүчин зүйл нь сүлжээний дамжуулах чадвар болохыг онцолсон юм. Үүнтэй холбоотойгоор Credo Technology компани зах зээлд томоохон байр суурь эзэлж байна.\n\nCredo-гийн идэвхтэй цахилгаан кабельнууд нь сервер болон сүлжээний унтраалгуудыг хооронд нь холбоход чухал үүрэгтэй бөгөөд xAI нь тус компанийн томоохон үйлчлүүлэгчдийн нэг юм. Шинжээчдийн тооцоолсноор тус компанийн орлого энэ санхүүгийн жилд бараг хоёр дахин өсөх төлөвтэй байна.\n\nГэсэн хэдий ч нэг томоохон үйлчлүүлэгчээс хэт хамааралтай байх нь эрсдэл дагуулж болох талтай. Гэсэн хэдий ч xAI-ийн дэд бүтцийн өргөжилт нь Credo зэрэг сүлжээний тоног төхөөрөмж нийлүүлэгчдэд томоохон боломжийг олгож байна.",
+   "published": "2026-12-26T08:00:00Z",
+   "added": "2026-12-28T20:44:38Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9be63a61f1d27d3f",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "Android Police",
+   "url": "https://www.androidpolice.com/do-you-need-an-ai-agent/",
+   "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/10/3d-icons-of-grok-chatgpt-gemini-and-claude-floating-against-a-blue-gradient-background.png?w=1600&h=900&fit=crop",
+   "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
+   "summary_en": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one? Android Police",
+   "lines": [],
+   "title_mn": "AI агентууд гэж юу вэ, танд үнэхээр хэрэгтэй гэж үү?",
+   "summary_mn": "Сүүлийн үед эрчимтэй хөгжиж буй Grok Bot, Meta Muse, ChatGPT Dots болон Gemini Agent зэрэг хиймэл оюун ухааны агентуудын талаарх тойм.",
+   "body_mn": "Хиймэл оюун ухаан энгийн асуултад хариулах эсвэл үсгийн алдаа засахаас хальж, хэрэглэгчийн өмнөөс өдөр тутмын ажлыг нь амжуулах чадвартай агентууд болон хөгжиж байна. Энэ оны сүүлээр xAI, Meta, OpenAI, Anthropic болон Google компаниуд өөрсдийн AI агентуудыг зах зээлд гаргасан юм.\n\nЭнгийн чатботаас ялгаатай нь агент нь таны утас түгжээтэй байсан ч үүлэн технологи дээр ажиллаж, веб хуудсаар зочлох, цахим шуудан унших, календарь зохицуулах зэрэг ажлыг бие даан гүйцэтгэдэг. Тухайлбал, Google-ийн Gemini Agent нь хэрэглэгчийн Gmail, Calendar, Drive аппликейшнүүдтэй шууд холбогдож ажилладаг.\n\nГэсэн хэдий ч Эдгээр агентууд нь таны хувийн мэдээлэл, цахим шуудан болон санхүүгийн мэдээлэлд хандах шаардлагатай болдог тул хэрэглэгч аль агентад итгэж эрх өгөх вэ гэдгээ сайтар бодох хэрэгтэй юм. Эдгээр хэрэгслүүд нь ажлын бүтээмжийг нэмэгдүүлэх хэдий ч нууцлалын асуудлыг дагуулж байна.",
+   "published": "2026-12-26T13:45:10Z",
+   "added": "2026-12-28T20:44:38Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "27e0bcdf424e949b",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "TechRadar",
+   "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
+   "image": "https://cdn.mos.cms.futurecdn.net/SEK4KJLWJoZpLf8jGQpu8e-1920-80.jpg",
+   "title": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future",
+   "summary_en": "Elon Musk’s 2026 report card — SpaceX and Starlink take off, but Tesla gets a 'C' amid an uncertain future TechRadar",
+   "lines": [],
+   "title_mn": "Илон Маскийн компаниудын 2026 оны тайлан: SpaceX амжилт гаргав",
+   "summary_mn": "2026 онд Илон Маскийн удирддаг SpaceX болон Starlink компаниуд томоохон амжилт гаргаж, Nasdaq биржид бүртгүүлжээ.",
+   "body_mn": "Илон Маскийн хувьд 2026 он завгүй жил байлаа. SpaceX болон Starlink компаниуд сансар судлал болон хиймэл дагуулын интернэтийн салбарт томоохон амжилтад хүрч, Starship пуужингийн хоёр шатыг амжилттай газардуулж чадсан юм.\n\nТүүнчлэн SpaceX энэ оны 6 дугаар сард Nasdaq биржид хувьцаагаа гаргаж, зах зээлийн үнэлгээ нь асар хурдацтай өссөн байна. Starlink үйлчилгээний хэрэглэгчдийн тоо мэдэгдэхүйц өсөж, агаарын тээврийн компаниудтай хамтран ажиллах болжээ.\n\nГэсэн хэдий ч тус компани X болон xAI-ийг худалдаж авсан нь зардлыг нэмэгдүүлсэн байна. Мөн Neuralink компани тархины суулгац чипнийхээ туршилтын хүрээнд АНУ-ын Хүнс, эм бэлдмэлийн газраас зөвшөөрөл авч чаджээ.",
+   "published": "2026-12-26T14:00:00Z",
+   "added": "2026-12-28T20:44:38Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d2c15a6e4daa0fc9",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "summary_en": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "lines": [],
+   "title_mn": "Kali Linux 2026.4 хувилбар шинэ хэрэгслүүд болон GNOME 51-тэйгээр гарлаа",
+   "summary_mn": "Ёс зүйн хакеруудад зориулсан Kali Linux үйлдлийн системийн энэ оны хамгийн сүүлийн хувилбар шинэ хэрэгслүүд болон аюулгүй байдлын сайжруулалттайгаар цацагдлаа.",
+   "body_mn": "Кибер аюулгүй байдлын мэргэжилтнүүд болон ёс зүйн хакеруудад зориулсан Kali Linux систем 2026.4 хувилбараа гаргалаа. Энэ нь оны хамгийн сүүлийн шинэчлэлт бөгөөд таван шинэ хакердах хэрэгсэл, GNOME 51 десктоп орчин болон олон тооны аюулгүй байдлын шинэчлэлтийг багтаажээ.\n\nШинэ хувилбарт Linux цөмийг 7.1.5 хувилзраас 7.2.15 болгон шинэчилсэн байна. Түүнчлэн GNOME 51 нь систем ачаалалтай үед илүү хурдан ажиллах, дэлгэц бичих болон сүлжээний тохиргооны сайжруулалтуудыг авчиржээ. Мөн Kali NetHunter гар утасны платформ нь ухаалаг цагнуудын дэмжлэгийг өргөжүүлсэн байна.\n\nХөгжүүлэгчид Debian Testing дээр суурилсан уг системд Ruby, Node.js, PHP 8.4 болон NGINX зэрэг багцуудын аюулгүй байдлын шинэчлэлтүүдийг суулгажээ. Мөн Google-ийн илрүүлсэн Anacron багц дахь аюулгүй байдлын эмзэгдлийг засварласан байна.",
+   "published": "2026-12-26T14:31:40Z",
+   "added": "2026-12-28T20:44:38Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "de819ca28c937fcf",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401879197",
+   "image": "",
+   "title": "Everton 0–2 Sunderland",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Nilson Angulo 41' [Sunderland], Noah Sadiki 70' [Sunderland]",
+    "",
+    "Stats (home – away)",
+    "Possession: 63% – 37%",
+    "Shots (on target): 18 (2) – 11 (5)",
+    "Corners: 11 – 4",
+    "Passes: 449/515 – 235/313",
+    "Fouls: 10 – 8",
+    "Yellow cards: 3 – 2 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-26T15:00:00Z",
+   "added": "2026-12-28T20:44:38Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/28/de819ca28c937fcf.png"
+  }
  }
 ]
