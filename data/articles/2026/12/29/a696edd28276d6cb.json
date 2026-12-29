@@ -1,0 +1,19 @@
+{
+ "id": "a696edd28276d6cb",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google DeepMind",
+ "source_label": "Google DeepMind",
+ "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+ "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+ "title": "Dedicated cryptanalysis safeguards for Gemini",
+ "summary_en": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-27T14:50:31Z",
+ "added": "2026-12-29T11:37:55Z",
+ "ai": "",
+ "score": null
+}

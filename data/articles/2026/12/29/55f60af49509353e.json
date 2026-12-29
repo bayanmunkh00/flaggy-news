@@ -1,0 +1,32 @@
+{
+ "id": "55f60af49509353e",
+ "section": "football",
+ "subtopic": "premier-league",
+ "source": "ESPN Premier League",
+ "source_label": "ESPN",
+ "url": "https://www.espn.com/soccer/match/_/gameId/401879195",
+ "image": "",
+ "title": "Manchester United 2–0 Nottingham Forest",
+ "summary_en": "Premier League · FT",
+ "lines": [
+  "Premier League · FT",
+  "",
+  "Goals: Youri Tielemans 47' [Manchester United], Marcus Rashford 51' [Manchester United]",
+  "",
+  "Stats (home – away)",
+  "Possession: 55% – 45%",
+  "Shots (on target): 16 (3) – 13 (4)",
+  "Corners: 7 – 2",
+  "Passes: 426/528 – 342/423",
+  "Fouls: 9 – 14",
+  "Yellow cards: 2 – 2 · Red: 0 – 0"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-27T16:30:00Z",
+ "added": "2026-12-29T11:37:55Z",
+ "ai": "",
+ "score": null,
+ "card": "articles/2026/12/29/55f60af49509353e.png"
+}

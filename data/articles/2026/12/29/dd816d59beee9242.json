@@ -1,0 +1,19 @@
+{
+ "id": "dd816d59beee9242",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@redhunter01/bypassing-a-paid-dm-restriction-and-spoofing-messages-through-a-trusted-ui-component-5fef8ed06ae8?source=rss------bug_bounty_writeup-5",
+ "image": "",
+ "title": "Bypassing a Paid DM Restriction and Spoofing Messages Through a Trusted UI Component",
+ "summary_en": "A Real-World Bug Bounty Case Study: How an Unprotected API Endpoint Allowed Free Accounts to Message Users Without Permission Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-27T13:30:38Z",
+ "added": "2026-12-29T11:37:55Z",
+ "ai": "",
+ "score": null
+}
