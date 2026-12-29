@@ -930,5 +930,250 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "15c630099126cd83",
+   "section": "ai",
+   "subtopic": "xai",
+   "source": "xAI (Google News)",
+   "source_label": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
+   "image": "",
+   "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
+   "summary_en": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok MLQ.ai",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-26T19:24:53Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bfa8007436b5e601",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Kotaku",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "image": "",
+   "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
+   "summary_en": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’ Kotaku",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-27T18:48:38Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1a8debc02b457936",
+   "section": "football",
+   "subtopic": "premier-league",
+   "source": "ESPN Premier League",
+   "source_label": "ESPN",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401878735",
+   "image": "",
+   "title": "Crystal Palace 1–1 Arsenal",
+   "summary_en": "Premier League · FT",
+   "lines": [
+    "Premier League · FT",
+    "",
+    "Goals: Kai Havertz 71' [Arsenal], Axel Disasi 80' [Crystal Palace]",
+    "",
+    "Stats (home – away)",
+    "Possession: 34% – 66%",
+    "Shots (on target): 6 (1) – 9 (7)",
+    "Corners: 1 – 9",
+    "Passes: 230/296 – 487/567",
+    "Fouls: 14 – 13",
+    "Yellow cards: 2 – 3 · Red: 0 – 0"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-27T19:00:00Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null,
+   "card": "articles/2026/12/29/1a8debc02b457936.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1d6a6d5017899f72",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "summary_en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-27T19:32:22Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d5f6740a406e197b",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Barchart.com",
+   "url": "https://www.barchart.com/story/news/9448096/anthropic-stock-gets-a-new-claude-story-to-watch",
+   "image": "",
+   "title": "Anthropic Stock Gets a New Claude Story to Watch",
+   "summary_en": "Anthropic Stock Gets a New Claude Story to Watch Barchart.com",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-27T21:51:20Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d8dc4330fcca4455",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "summary_en": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-27T22:15:00Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "045f82264eebf05f",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "image": "",
+   "title": "CVE-2026-152654 added to CISA KEV (exploited in the wild)",
+   "summary_en": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+   "lines": [
+    "SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "Patch by: 2026-12-31"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T00:00:00Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e6ff5770d4ef1e11",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "image": "",
+   "title": "CVE-2026-139968 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "lines": [
+    "Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+    "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "Patch by: 2026-12-31"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T00:00:00Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "515f7f7f9dbb76df",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "image": "",
+   "title": "CVE-2026-155261 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+   "lines": [
+    "Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "Patch by: 2026-12-31"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T00:00:00Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a7016433e97b5adc",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary_en": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T03:04:29Z",
+   "added": "2026-12-29T16:00:51Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

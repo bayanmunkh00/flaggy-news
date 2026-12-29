@@ -1,0 +1,23 @@
+{
+ "id": "e6ff5770d4ef1e11",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+ "image": "",
+ "title": "CVE-2026-139968 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+ "lines": [
+  "Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+  "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+  "Patch by: 2026-12-31"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T00:00:00Z",
+ "added": "2026-12-29T16:00:51Z",
+ "ai": "",
+ "score": null
+}
