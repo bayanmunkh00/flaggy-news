@@ -1,0 +1,19 @@
+{
+ "id": "d83bcec0872da022",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+ "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+ "summary_en": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+ "lines": [],
+ "title_mn": "Orlando Health-ийн систем AI-д суурилсан ARTEX халдлагаас болж доголджээ",
+ "summary_mn": "Флоридагийн эрүүл мэндийн систем Orlando Health AI-д суурилсан ARTEX кибер халдлагын улмаас IT системээ салгахад хүрчээ. Тус байгууллага эмнэлгийн тусламж үйлчилгээг цаасан хэлбэрт шилжүүлэн ажиллаж байна.",
+ "body_mn": "Флорида мужийн Orlando Health эрүүл мэндийн систем нь AI-д суурилсан ARTEX хэмээх кибер халдлагад өртөж, мэдээллийн технологийн системээ түр хугацаагаар салгахад хүрснээ баталжээ. Өвчтөнүүд болон ажилтнуудын аюулгүй байдлыг хангах үүднээс арванхоёрдугаар сарын 20-ны оройноос эхлэн системээ зогсоосон байна.\n\nХалдлагын улмаас эмнэлгийн ажилтнууд үзлэг оношилгоог цаас болон үзэг ашиглан явуулж, эмийн жор бичих тусгай зөвшөөрлийг авчээ. Мөн MyChart үйлчлүүлэгчийн портал руу нэвтрэх эрхийг хэсэгчлэн сэргээсэн ч цаг захиалах, төлбөр төлөх үйлчилгээ хаалттай хэвээр байна.\n\nЭрүүл мэндийн байгууллага болон аюулгүй байдлын шинжээчид хамтран халдлагыг хязгаарлаж, системийг хэвийн болгохоор ажиллаж байна. ARTEX бол хиймэл оюун ухааны агентуудыг ашиглан халдлагын үе шатуудыг автоматжуулдаг дэвшилтэт хэрэгсэл бөгөөд Холбооны мөрдөх товчоо үүнтэй холбоотойгоор дэлхий даяар анхааруулга хүргүүлээд байсан юм.",
+ "published": "2026-12-26T16:49:38Z",
+ "added": "2026-12-29T03:36:43Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

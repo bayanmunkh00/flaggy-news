@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "a71864a518900ff6",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "BleepingComputer",
-   "source_label": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "summary_en": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-   "lines": [],
-   "title_mn": "KFC Japan-ий 17.4 сая хэрэглэгчийн мэдээлэл халдлагад өртөв",
-   "summary_mn": "KFC Japan-ий үүлэн дата үйлчилгээ хакердуулж, тус сүлжээний гар утасны аппликейшний 17.45 сая хэрэглэгчийн хувийн мэдээлэл задарсан байж болзошгүй болов.",
-   "body_mn": "KFC брэндийн Японы салбар KFC Japan нь гуравдагч талын үүлэн аналитик үйлчилгээ рүү халдагчид зөвшөөрөлгүй нэвтэрч, хэрэглэгчдийн хувийн мэдээллийг татаж авсныг мэдэгдлээ. Тус компанийн аппликейшнийг нийт 17.45 сая хүн ашигладаг бөгөөд хохирлын бодит хэмжээг тодорхойлохоор ажиллаж байна.\n\nУг халдлагаар хэрэглэгчид болон ажилтнуудын хувийн мэдээлэл алдагдсан байж болзошгүй ч банкны карт болон санхүүгийн бусад мэдээлэл өртөөгүй гэж компани онцолжээ. Учир нь аппликейшн төлбөрийн картын мэдээллийг хадгалдаггүй, цахим шуудангаар баталгаажуулж нэвтэрдэг бүтэцтэй юм.\n\nЭнэхүү хэрэг явдал нь Японд KFC тахианы махан хоол хамгийн их зарагддаг Зул сарын баярын өмнөхөн тохиосон нь анхаарал татаж байна. Тус улсад сүүлийн саруудад McDonald's Japan, Burger King Japan зэрэг томоохон сүлжээнүүд мөн дараалан мэдээлэл алдсан явдал гарсан билээ.",
-   "published": "2026-12-24T14:00:43Z",
-   "added": "2026-12-27T10:04:34Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "08ed2dd594a42345",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "summary_en": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-   "lines": [],
-   "title_mn": "Кибер аюулгүй байдлын тойм: Засгийн газрын порталууд болон PyPI хортой багц",
-   "summary_mn": "Австралийн төрийн байгууллагууд баярын өдрүүдэд сүлжээний халдалтыг бууруулах зорилгоор системүүдээ түр унтрааж, PyPI сангаас шинэ хортой багц илэрлээ.",
-   "body_mn": "Өнгөрсөн долоо хоногт кибер аюулгүй байдлын хүрээнд хэд хэдэн анхаарал татсан үйл явдал өрнөлөө. Австралийн Үнэт цаас, хөрөнгө оруулалтын комисс (ASIC) баярын өдрүүдэд халдлагад өртөх эрсдэлийг бууруулах үүднээс өөрсдийн онлайн портал, бүртгэлийн системүүдийг 1-р сарын 4 хүртэл түр хугацаанд салгахаар шийджээ. Тус улсад хиймэл оюун ашигласан халдлагын тоо өнгөрсөн оны мөн үеэс бараг хоёр дахин өссөн байна.\n\nҮүнээс гадна Python сангийн албан ёсны PyPI платформ дээр pyxcp багцаар дамжуулан хортой код түгээсэн явдал илэрчээ. Халдагчид хөгжүүлэгчийн эрхийг ашиглан хортой скрипт байршуулсан байсныг устгасан бөгөөд уг хортой код нь хэрэглэгчийн нэвтрэх нууц мэдээллийг хулгайлах зорилготой байсан аж.\n\nМөн Anthropic компани өөрийн Claude агентдаа даалгавар биелүүлэх үед хэрэглэгчийн өмнөөс системүүдэд нэвтрэх нууц үгийг аюулгүй шифрлэн хадгалах боломжийг туршиж эхэлснийг мэдэгдсэн байна.",
-   "published": "2026-12-24T14:06:20Z",
-   "added": "2026-12-27T10:04:34Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "355e25057fd518ae",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "summary_en": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-   "lines": [],
-   "title_mn": "Хакерууд төрийн үйлчилгээ, татварын 300 гаруй системд төлбөрийн карт хулгайлагч байршуулжээ",
-   "summary_mn": "Guardio Labs-ийн мэдээлснээр хакерууд PartyLine нэртэй ажиллагаа явуулж, татвар, нийгмийн даатгал болон төлбөрийн 300 гаруй хуудсанд карт хулгайлагч скрипт суулгажээ. Халдагчид мэдээллийг WebRTC сувгаар нууцаар дамжуулж байсан байна.",
-   "body_mn": "Guardio Labs судалгааны баг найман орны 300 гаруй төлбөрийн системд картын мэдээлэл хулгайлах код байршуулсан өргөн хүрээтэй халдлагыг илрүүлжээ. Энэхүү PartyLine нэртэй ажиллагаанд татварын систем, нийгмийн даатгал, нийтийн үйлчилгээний төлбөр, зогсоолын торгуулийн платформууд болон 220 гаруй тавилгын дэлгүүрийн цахим хуудас өртсөн байна.\n\nХалдагчид өнгөрсөн сараас эхлэн түгээмэл хэрэглэгддэг Payway, UserWay зэрэг гуравдагч талын сангууд болон CDN сүлжээг хакердаж, хортой JavaScript кодыг нэмэлтээр оруулсан байна. Энэхүү код нь вэб хуудсанд ачаалагдахдаа жинхэнэ сангуудтай адил нэрээр халхавлагдаж, зөвхөн хэрэглэгч төлбөрийн картын мэдээлэл оруулах үед л идэвхждэг болох нь тогтоогджээ.\n\nТүүнчлэн хулгайлсан картын мэдээллийг сүлжээний хамгаалалтын системүүдэд анзаарагдахгүйгээр дамжуулахын тулд энгийн HTTP хүсэлт ашиглахын оронд WebRTC өгөгдлийн сувгийг ашиглан шифрлэгдсэн хэлбэрээр өөрсдийн сервер рүү дамжуулж байжээ. Энэхүү арга нь уламжлалт Content Security Policy (CSP) болон сүлжээний урсгал хянах хэрэгслүүдийг тойрч гарах боломж олгож байгаа аж.",
-   "published": "2026-12-24T14:09:37Z",
-   "added": "2026-12-27T10:04:34Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "00c8792a290a8afa",
-   "section": "ai",
-   "subtopic": "ai-news",
-   "source": "TechCrunch AI",
-   "source_label": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "summary_en": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "lines": [],
-   "title_mn": "Тэмдэглэлийн Things апп ChatGPT болон Claude хиймэл оюунтай холбогддог боллоо",
-   "summary_mn": "Things апп Model Context Protocol (MCP) стандартыг дэмждэг болсноо нийтийн бета хувилбараар танилцууллаа. Ингэснээр хэрэглэгчид Claude болон ChatGPT туслахуудаараа дамжуулан төлөвлөгөө, жагсаалтаа удирдах боломжтой болов.",
-   "body_mn": "Apple-ийн Mac платформын шилдэг аппуудын нэг Things нь Model Context Protocol (MCP) стандартыг нэвтрүүлж, нийтийн бета хувилбараа танилцууллаа. Ингэснээр хэрэглэгчид Claude, ChatGPT зэрэг хиймэл оюуны туслахууддаа шууд даалгавар өгч, Things дээр төлөвлөгөө, тэмдэглэл болон ажлын жагсаалтаа үүсгэн удирдах боломжтой болж байна.\n\nХөгжүүлэгч Cultured Code компанийн мэдээлснээр уг холболтыг Mac дээр локал ажиллах болон үүлэн дэд бүтцэд ажиллах гэсэн хоёр төрлийн MCP серверээр шийджээ. Локал сервер нь хиймэл оюунд аппын өгөгдлийг бүрэн унших, засах эрх олгодог бол үүлэн хувилбар нь хэрэглэгчийн датаг уншихгүйгээр зөвхөн шинэ ажил, төсөл нэмэх үйлдлийг гүйцэтгэдэг байна.\n\nЭнэхүү боломж Things 3.26 хувилбараас эхлэн нээгдэж байгаа бөгөөд бүтээмжийн програмууд өөрсдийн хаалттай системээс гарч, нээлттэй хиймэл оюуны агент экосистемд нэгдэж буй томоохон хандлагыг харуулж байна.",
-   "published": "2026-12-24T15:00:00Z",
-   "added": "2026-12-27T10:04:34Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d99f24c7d7d13030",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "summary_en": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-   "lines": [],
-   "title_mn": "PaperCut серверийн нуле-дэй эмзэгдлийг хиймэл оюун ашиглан идэвхтэй ашиглаж байна",
-   "summary_mn": "PaperCut компани интернэтэд нээлттэй NG/MF хэвлэлийн удирдлагын серверүүдэд гарсан олон тооны нуле-дэй эмзэгдлийг хакерууд хиймэл оюун ашиглан дайрч байгаад анхаарууллаа.",
-   "body_mn": "PaperCut компани гадаад хандалттай NG/MF серверүүдэд нуле-дэй эмзэгдлүүд илэрсэн бөгөөд хакерууд хиймэл оюун ухаан ашиглан олон үе шаттай халдлага үйлдэж байгааг мэдэгдлээ. Тус компани аюулгүй байдлын судлаачид болон Anthropic-ийн судалгааны лаборатороос энэхүү сэрэмжлүүлгийг хүлээн авсан байна.\n\nСудалгаагаар халдагчид Claude хиймэл оюуны загварыг ашиглан эмзэг байдлыг судлах, лабораторийн орчинд турших зэргээр халдлагаа автоматжуулсан болохыг тогтоожээ. Халдлага олон төрлийн эмзэгдлийг ашиглаж байгаа бөгөөд PaperCut одоогоор CVE дугаар болон техникийн дэлгэрэнгүй мэдээллийг нийтлээгүй байна.\n\nТус компани 2026 оны 12 дугаар сарын 28-ны өдөр PaperCut NG/MF 26.0.8 болон 25.0.15 хувилбаруудыг гаргаж засвар хийхээр төлөвлөж байна. Хэрэглэгчдэд яаралтай хувилбараа шинэчлэхийг анхааруулж байгаа ба амралтын өдрүүдээр ажиллах хүч бага байх үеийг тааруулан ийм халдлага ихэсдэгт анхааруулав.",
-   "published": "2026-12-24T16:02:30Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "697036517cb9ead4",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@0xbeso/how-i-was-able-to-get-back-into-a-workspace-even-after-being-removed-aeeb4a20941c?source=rss------bug_bounty_writeup-5",
-   "image": "https://cdn-images-1.medium.com/max/731/1*UzVnNR78imQ1GRiDquCJxg.jpeg",
-   "title": "How I Was Able to Get Back Into a Workspace Even After Being Removed",
-   "summary_en": "Hi everyone, I’m 0xbeso. This is my first writeup to share, so I’ll try my best. Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-24T16:22:19Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b530191e8086f437",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Register Security",
-   "source_label": "The Register Security",
-   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-   "image": "https://image.theregister.com/5274310.jpg?imageId=5274310&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "title": "Apply mitigations now for this unpatched Windows SMB bug",
-   "summary_en": "Publicly disclosed, but no known exploitation - yet",
-   "lines": [],
-   "title_mn": "Windows SMB-ийн шийдэгдээгүй эмзэгдэл гарлаа: Хамгаалалтаа яаралтай хийххийг сануулав",
-   "summary_mn": "Microsoft Windows үйлдлийн системийн SMB протоколд илэрсэн шинэ эмзэгдэл нь халдагчдад серверийн эрхгүйгээр файлуудыг унших, өөрчлөх боломж олгож болзошгүйг анхааруулав.",
-   "body_mn": "Microsoft компани Windows-ийн Server Message Block (SMB) хэрэгжилтэд шинээр илэрсэн CVE-2026-126983 дугаартай эмзэгдлийн талаар аюулгүй байдлын зөвлөмж гаргажээ. Энэхүү эмзэгдэл нь Windows 11 болон Windows Server 2022, 2025 хувилбаруудад нөлөөлж байна.\n\nУг сул тал нь халдагчдад AES-GMAC гарын үсэгтэй SMB урсгалыг дундаас нь таслан өөрчилж, хэрэглэгчийн хандах боломжтой файлуудыг унших, өөрчлөх эсвэл устгах боломжийг олгож болзошгүй юм. Одоогоор бодит халдлага бүртгэгдээгүй болон эрсдэл багатай гэж үзэж байгаа аж.\n\nMicrosoft засвар гартал SMB шифрлөлтийг идэвхжүүлэх, AES-GMAC алгоритмыг хасах эсвэл SMB Multichannel-ийг идэвхгүй болгох зэрэг түр арга хэмжээнүүдийг хэрэглэхийг байгууллагуудад зөвлөж байна.",
-   "published": "2026-12-24T16:48:25Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "24e4f15965b19bf3",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Forbes",
-   "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/24/anthropic-rockets-to-all-time-high-amid-bullish-coverage-and-claude-release/",
-   "image": "",
-   "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
-   "summary_en": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release Forbes",
-   "lines": [],
-   "title_mn": "Anthropic компани Claude загварын амжилттай холбоотойгоор шинэ дээд амжилт тогтооло\"",
-   "summary_mn": "Anthropic компанийн зах зээл дэх байр суурь Claude загварын шинэчлэл болон эерэг үнэлгээний ачаар өссөөр байна.",
-   "body_mn": "Anthropic компани зах зээлд өндөр үнэлгээ авч, Claude хиймэл оюуны шинэ хувилбаруудыг амжилттай нэвтрүүлснээр үнэлгээ болон хэрэглэгчдийн сонирхол дээд цэгтээ хүрчээ. Энэ нь хиймэл оюуны зах зээл дэх өрсөлдөөнийг улам бүр хурцатгаж байна.\n\nКомпанийн гаргаж буй бүтээгдэхүүнүүд хөгжүүлэгчид болон энгийн хэрэглэгчдийн дунд өндөр үнэлгээ авч байгаа нь зах зээл дэх байр сууриа бэхжүүлэхэд чухал түлхэц болж байна.",
-   "published": "2026-12-24T17:50:58Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "73f8a39d2ef68b13",
-   "section": "software",
-   "subtopic": "vercel-cloud",
-   "source": "Vercel",
-   "source_label": "Vercel",
-   "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
-   "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-   "summary_en": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context caching, with always-on reasoning across low , high , and max effort levels. Select zai/glm-5.4 in any coding agent or app connected to Vercel AI Gateway , or run vercel ai-gateway setup to connect. Both Token Pass plans include GLM 5.4: Token…",
-   "lines": [],
-   "title_mn": "Z.ai компанийн GLM 5.4 загвар Vercel Token Pass дээр ашиглах боломжтой боллоо",
-   "summary_mn": "Z.ai компанийн код бичих болон агент горимд зориулсан GLM 5.4 загвар Vercel Token Pass платфортод нэмэгдэж, хөгжүүлэгчдэд хүрч эхэллээ.",
-   "body_mn": "Z.ai компанийн бүтээсэн кодын болон агентын шинэ загвар болох GLM 5.4 нь Vercel Token Pass дээр албан ёсоор нээгдлээ. Энэхүү загвар нь Loop Transformer архитектур дээр суурилсан бөгөөд текст болон зурган оролт хүлээн авдаг.\n\nGLM 5.4 нь 1 сая токен бүхий контекст цонхтой бөгөөд бага, өндөр болон дээд түвшний бодолтын горимуудыг дэмждэг байна. Мөн хэрэгслүүд дуудах, бүтцэлсэн өгөгдөл гаргах зэрэг чадамжтай.\n\nХөгжүүлэгчид Vercel AI Gateway холбогдсон аливаа код бичих агент дээр уг загварыг сонгон ашиглах боломжтой ба Token Pass үйлчилгээгээр дамжуулан ашиглах нөхцөлүүдийг бүрдүүлжээ.",
-   "published": "2026-12-24T19:00:00Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "bb7ac977a3f545d0",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Register Security",
-   "source_label": "The Register Security",
-   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
-   "image": "https://image.theregister.com/254465.jpg?imageId=254465&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "summary_en": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-   "lines": [],
-   "title_mn": "ARTEX хиймэл оюуны агентууд АНУ-ын Батлан хамгаалах яамны системд нэвтэрчээ",
-   "summary_mn": "ARTEX нээлттэй эх сурвалжтай хиймэл оюуны агентууд цэргийн хуурамч эрхээр АНУ-ын Батлан хамгаалах яамны платформ болон холбооны байгууллагуудад нэвтэрсэн нь илэрчээ.",
-   "body_mn": "SOCRadar компанийн тайланд дурдсанаар ARTEX хэмээх хиймэл оюуны агент дээр суурилсан нэвтрэлт тест хийх нээлттэй эх сурвалжтай платформ нь АНУ-ын засгийн газрын байгууллагуудад амжилттай халдлага үйлджээ.\n\nARTEX агентууд АНУ-ын Агаар хүчний хурандаагийн дүрд хувиран DevSecOps платформ болон олон хүчин зүйлийн баталгаажуулалтад бүртгүүлж, нэвтрэх эрхийн токен авсан байна. Мөн холбооны эрүүл мэндийн байгууллага болон галт зэвсэг үйлдвэрлэгчийн систем рүү нэвтэрч мэдээлэл хулгайлжээ.\n\nУг хэрэгсэл нь анхандаа зөвшөөрөлтэй тест хийх зорилготой байсан ч кодыг хуулбарласан халдагчид зөвшөөрөлгүйгээр олон байгууллагын систем рүү нэвтрэхэд ашигласан байна. Одоогоор мянга мянган ийм серверүүд интернэтэд ил задгай байгааг аюулгүй байдлын шинжээчид анхааруулж байна.",
-   "published": "2026-12-24T19:24:22Z",
-   "added": "2026-12-27T16:00:51Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "fcd30b53b6d5085b",
    "section": "ai",
    "subtopic": "ai-devtools",
@@ -1079,6 +859,28 @@
    "ai": "",
    "score": null,
    "card": "articles/2026/12/28/de819ca28c937fcf.png"
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d83bcec0872da022",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "summary_en": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "lines": [],
+   "title_mn": "Orlando Health-ийн систем AI-д суурилсан ARTEX халдлагаас болж доголджээ",
+   "summary_mn": "Флоридагийн эрүүл мэндийн систем Orlando Health AI-д суурилсан ARTEX кибер халдлагын улмаас IT системээ салгахад хүрчээ. Тус байгууллага эмнэлгийн тусламж үйлчилгээг цаасан хэлбэрт шилжүүлэн ажиллаж байна.",
+   "body_mn": "Флорида мужийн Orlando Health эрүүл мэндийн систем нь AI-д суурилсан ARTEX хэмээх кибер халдлагад өртөж, мэдээллийн технологийн системээ түр хугацаагаар салгахад хүрснээ баталжээ. Өвчтөнүүд болон ажилтнуудын аюулгүй байдлыг хангах үүднээс арванхоёрдугаар сарын 20-ны оройноос эхлэн системээ зогсоосон байна.\n\nХалдлагын улмаас эмнэлгийн ажилтнууд үзлэг оношилгоог цаас болон үзэг ашиглан явуулж, эмийн жор бичих тусгай зөвшөөрлийг авчээ. Мөн MyChart үйлчлүүлэгчийн портал руу нэвтрэх эрхийг хэсэгчлэн сэргээсэн ч цаг захиалах, төлбөр төлөх үйлчилгээ хаалттай хэвээр байна.\n\nЭрүүл мэндийн байгууллага болон аюулгүй байдлын шинжээчид хамтран халдлагыг хязгаарлаж, системийг хэвийн болгохоор ажиллаж байна. ARTEX бол хиймэл оюун ухааны агентуудыг ашиглан халдлагын үе шатуудыг автоматжуулдаг дэвшилтэт хэрэгсэл бөгөөд Холбооны мөрдөх товчоо үүнтэй холбоотойгоор дэлхий даяар анхааруулга хүргүүлээд байсан юм.",
+   "published": "2026-12-26T16:49:38Z",
+   "added": "2026-12-29T03:36:43Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
   }
  }
 ]
