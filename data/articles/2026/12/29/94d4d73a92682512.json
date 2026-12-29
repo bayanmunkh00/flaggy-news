@@ -1,0 +1,19 @@
+{
+ "id": "94d4d73a92682512",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Changelog",
+ "source_label": "GitHub Changelog",
+ "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+ "image": "https://blog.github.com/changelog-social/improvements.jpg",
+ "title": "Secret scanning adds Anthropic and Baseten detectors",
+ "summary_en": "This update expands secret scanning's detection coverage:",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-26T20:43:11Z",
+ "added": "2026-12-29T04:00:46Z",
+ "ai": "",
+ "score": null
+}

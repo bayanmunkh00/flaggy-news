@@ -1,0 +1,19 @@
+{
+ "id": "71675eac9ce3e38e",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "South China Morning Post",
+ "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+ "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg?itok=xNaR72i8&v=1798361898",
+ "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
+ "summary_en": "Ant Group AI team joins global backlash to block Anthropic from using its models South China Morning Post",
+ "lines": [],
+ "title_mn": "Ant Group компани Anthropic-ийн эсрэг хязгаарлалтын лицензийг дэмжив",
+ "summary_mn": "Alibaba-гийн харьяа Ant Group компани Anthropic-ийг өөрсдийн нээлттэй бүтээлүүдийг хиймэл оюуны сургалт болон үнэлгээнд ашиглахыг хориглосон лицензэд нэгджээ.",
+ "body_mn": "Alibaba Group-ийн санхүүгийн салбар болох Ant Group хиймэл оюуны багаараа дамжуулан Anthropic компанийн эсрэг эхлүүлсэн дэлхийн хэмжээний эсэргүүцэлд нэгдлээ. Тэд өөрсдийн бүтээлийг хиймэл оюуны моделийн сургалт болон үнэлгээнд ашиглахыг хориглох зорилготой \"MIT + No Claude\" лицензийг хэрэгжүүлж эхэлсэн байна.\n\nЭнэхүү хязгаарлалт нь Anthropic компанид тухайн лицензтэй материалыг өөрийн Claude загваруудаа сайжруулах, өгөгдөл цуглуулах зорилгоор ашиглах эрхийг олгохгүй байх зохицуулалттай юм. Сүүлийн үед хиймэл оюуны салбарын зарим компаниуд өөрсдийн код, өгөгдлийг бусад өрсөлдөгчдөд үнэ төлбөргүй ашиглуулахгүй байх үүднээс ийм төрлийн хязгаарлалтуудыг нэвтрүүлж байна.",
+ "published": "2026-12-27T08:59:17Z",
+ "added": "2026-12-29T04:00:46Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

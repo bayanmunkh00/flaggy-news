@@ -1,0 +1,19 @@
+{
+ "id": "e9db4e23ddc5c1d5",
+ "section": "software",
+ "subtopic": "vercel-cloud",
+ "source": "Vercel",
+ "source_label": "Vercel",
+ "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+ "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/Wc7wNlfz5AEp9cvoSpejG/4dd140cb00e8f0d4709a521f1384a50d/ai-gateway-auto-routing-og.png",
+ "title": "Auto Routing is now available on AI Gateway",
+ "summary_en": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently. You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. How it works When you use Auto Routing, AI Gateway's decision model, vercel/decision , rates the request across four difficulty tiers: Light , Standard , Advanced…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-26T23:44:00Z",
+ "added": "2026-12-29T04:00:46Z",
+ "ai": "",
+ "score": null
+}
