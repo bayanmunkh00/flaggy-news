@@ -907,5 +907,159 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8fbe8f60e3d672ac",
+   "section": "cs2",
+   "subtopic": "cs2",
+   "source": "CS2 The MongolZ news",
+   "source_label": "Esports Insider",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlR4MTBSZm5paG9PV2VpWVYwUU91YUFRT2JEd3F4NkpZU1FodHRYLWpQV2pCMThqVUp1WjR2Q1AyUzB0SjJIaW5qUTQwM2lpZW9BOGV2WDh0REVBajhrX2ZUWURMT2JpNWVNd2pDekRJaFJFWnN2TUV4YmVGWnhCV242aExRTVNUaG5MVTRhdG5OaWM1QTI2SGVGaUxMSHRYelVYbzhwX3o2WGFLUXJaYjdBUlFrX0FUT0VPVXdDVUZZU3hRQkQxbw?oc=5",
+   "image": "",
+   "title": "Spirit, Aurora and The MongolZ decline PGL Łódź 2027 invites as BIG takes the last direct place",
+   "summary_en": "Spirit, Aurora and The MongolZ decline PGL Łódź 2027 invites as BIG takes the last direct place Esports Insider",
+   "lines": [],
+   "title_mn": "The MongolZ болон бусад багууд PGL Łódź 2027 тэмцээний урилгаас татгалзжээ",
+   "summary_mn": "Spirit, Aurora болон The MongolZ багууд PGL Łódź 2027 тэмцээний урилгаас татгалзсанаар BIG баг шууд оролцох эрхийг авла.",
+   "body_mn": "Spirit, Aurora болон The MongolZ багууд PGL Łódź 2027 тэмцээний урилгаас албан ёсоор татгалзсан байна. Үүний улмаас BIG баг уг тэмцээний сүүлийн шууд оролцох эрхийг авчээ.\n\nЭнэхүү өөрчлөлт нь тэмцээний оролцогчдын бүрэлдэхүүнд нөлөөлж байгаа бөгөөд багууд хуваарь болон бэлтгэлээс шалтгаалан ийм шийдвэр гаргажээ.",
+   "published": "2026-12-28T08:00:00Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "25cd586db4c24d28",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "summary_en": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
+   "lines": [],
+   "title_mn": "LiteLLM руу халдсан хакерууд API түлхүүрүүдийг хулгайлжээ",
+   "summary_mn": "Хакерууд LiteLLM болон Kubernetes орчин дахь эмзэг байдлыг ашиглан OpenAI, Anthropic зэрэг хиймэл оюун ухааны үйлчилгээ үзүүлэгчдийн нууц түлхүүрүүдийг хулгайлжээ.",
+   "body_mn": "Аюулгүй байдлын судлаачид хиймэл оюун ухааны gateway технологи болох LiteLLM рүү чиглэсэн хоёр өөр халдлагын кампанит ажлыг илрүүлжээ. Хакерууд Kubernetes кластер дахь Next.js аппликейшн болон SQL injection зэрэг арга замаар дотоод сүлжээнд нэвтэрсэн байна.\n\nХалдлага үйлдэгчид Anthropic, OpenAI, Gemini зэрэг томоохон компаниудын амьд API түлхүүрүүдийг олж авч баталгаажуулсан бөгөөд санхүүгийн мэдээлэл болон бусад систем рүү хандах оролдлого хийжээ. Энэ нь хиймэл оюун ухааны дэд бүтцийн аюулгүй байдалд ноцтой анхааруулга болж байна.",
+   "published": "2026-12-28T16:27:40Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "45e72846103a06bc",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J?oc=5",
+   "image": "",
+   "title": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount",
+   "summary_en": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount Superpower Daily",
+   "lines": [],
+   "title_mn": "Vercel AI Gateway дээр Kimi Flash загвар гарлаа",
+   "summary_mn": "Vercel платформ AI Gateway дээрээ Kimi Flash загварыг нэвтрүүлж, токен үнийн хөнгөлөлт зарлалаа.",
+   "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээндээ Moonshot AI компанийн Kimi Flash загварыг нэмж оруулснаа зарлав.\n\nЭнэхүү интеграцийн хүрээнд хэрэглэгчид токенийн үнийн хувьд 85 хувиас дээш хөнгөлөлттэйгээр уг загварыг ашиглах боломжтой болж байгаа юм. Энэ нь хөгжүүлэгчдэд зардал хэмнэх боломжийг олгож байна.",
+   "published": "2026-12-28T16:58:22Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "38d99e058ae28099",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+   "summary_en": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+   "lines": [],
+   "title_mn": "Apple iPhone-ийн аюулгүй байдлын цоорхойг яаралтай заслаа",
+   "summary_mn": "Apple компани iOS болон iPadOS үйлдлийн систем дэх идэвхтэй ашиглагдаж байсан тэг өдрийн (zero-day) цоорхойг заслаа.",
+   "body_mn": "Apple компани iPhone болон iPad төхөөрөмжүүдэд гарсан CVE-2026-145459 дугаартай аюулгүй байдлын сул талыг засварласан шинэчлэлтийг гаргалаа. Уг сул тал нь MobileBackup хэсэгт байрлах ба хортой SQLite өгөгдлийн сан боловсруулах үед дур мэдэн код гүйцэтгэх боломжийг олгодог байжээ.\n\nМөн энэ долоо хоногт OpenWrt, MongoDB, Grafana, Apache Tomcat зэрэг олон программ хангамжид илэрсэн өндөр эрсдэлтэй эмзэг байдлуудыг яаралтай засварлахыг мэргэжилтнүүд зөвлөж байна.",
+   "published": "2026-12-28T17:00:39Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b3c45f6ac635e94d",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "عرب هاردوير",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByM0h1emp3ejBwWlFXc1RSZTV0d2Z5am5TNGEzV3ZGT2xSVUVnNUt3N0l1REVyaVJCZERkRkRqcFR5cUZNdkNSS0J5QlVZZnlTMWZBMmNqZHpkcHdORmk0ZDNB?oc=5",
+   "image": "",
+   "title": "Moonshot opens the Kimi K3.2 Flash API to developers",
+   "summary_en": "Moonshot opens the Kimi K3.2 Flash API to developers عرب هاردوير",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T17:32:00Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0eddb742afb7d7f3",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Gizmodo",
+   "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+   "image": "",
+   "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+   "summary_en": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Gizmodo",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T18:45:08Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f563536b7ba9c156",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Tech",
+   "url": "https://tech.yahoo.com/ai/claude/articles/users-spyware-claude-desktop-anthropic-185630648.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/93d930807727d6355bde83966139b0df6d66e5ba096f803db346d4956d19ea76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fe7809b7f8274d9b7978f0664bda08bea.png",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "summary_en": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test Yahoo Tech",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T18:56:30Z",
+   "added": "2026-12-30T16:00:52Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

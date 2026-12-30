@@ -1,0 +1,19 @@
+{
+ "id": "25cd586db4c24d28",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+ "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+ "summary_en": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
+ "lines": [],
+ "title_mn": "LiteLLM руу халдсан хакерууд API түлхүүрүүдийг хулгайлжээ",
+ "summary_mn": "Хакерууд LiteLLM болон Kubernetes орчин дахь эмзэг байдлыг ашиглан OpenAI, Anthropic зэрэг хиймэл оюун ухааны үйлчилгээ үзүүлэгчдийн нууц түлхүүрүүдийг хулгайлжээ.",
+ "body_mn": "Аюулгүй байдлын судлаачид хиймэл оюун ухааны gateway технологи болох LiteLLM рүү чиглэсэн хоёр өөр халдлагын кампанит ажлыг илрүүлжээ. Хакерууд Kubernetes кластер дахь Next.js аппликейшн болон SQL injection зэрэг арга замаар дотоод сүлжээнд нэвтэрсэн байна.\n\nХалдлага үйлдэгчид Anthropic, OpenAI, Gemini зэрэг томоохон компаниудын амьд API түлхүүрүүдийг олж авч баталгаажуулсан бөгөөд санхүүгийн мэдээлэл болон бусад систем рүү хандах оролдлого хийжээ. Энэ нь хиймэл оюун ухааны дэд бүтцийн аюулгүй байдалд ноцтой анхааруулга болж байна.",
+ "published": "2026-12-28T16:27:40Z",
+ "added": "2026-12-30T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

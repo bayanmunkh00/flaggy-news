@@ -1,0 +1,19 @@
+{
+ "id": "45e72846103a06bc",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Superpower Daily",
+ "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J?oc=5",
+ "image": "",
+ "title": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount",
+ "summary_en": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount Superpower Daily",
+ "lines": [],
+ "title_mn": "Vercel AI Gateway дээр Kimi Flash загвар гарлаа",
+ "summary_mn": "Vercel платформ AI Gateway дээрээ Kimi Flash загварыг нэвтрүүлж, токен үнийн хөнгөлөлт зарлалаа.",
+ "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээндээ Moonshot AI компанийн Kimi Flash загварыг нэмж оруулснаа зарлав.\n\nЭнэхүү интеграцийн хүрээнд хэрэглэгчид токенийн үнийн хувьд 85 хувиас дээш хөнгөлөлттэйгээр уг загварыг ашиглах боломжтой болж байгаа юм. Энэ нь хөгжүүлэгчдэд зардал хэмнэх боломжийг олгож байна.",
+ "published": "2026-12-28T16:58:22Z",
+ "added": "2026-12-30T16:00:52Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}
