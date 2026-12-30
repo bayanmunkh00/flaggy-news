@@ -1,0 +1,19 @@
+{
+ "id": "253a7835f2b99045",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
+ "title": "Mistral AI discloses breach, asks users to rotate credentials",
+ "summary_en": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T15:45:22Z",
+ "added": "2026-12-30T08:32:20Z",
+ "ai": "",
+ "score": null
+}

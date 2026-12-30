@@ -1,0 +1,19 @@
+{
+ "id": "574c930342af3379",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg",
+ "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+ "summary_en": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T16:04:50Z",
+ "added": "2026-12-30T08:32:20Z",
+ "ai": "",
+ "score": null
+}
