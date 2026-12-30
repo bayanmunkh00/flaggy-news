@@ -1,0 +1,19 @@
+{
+ "id": "dfa680a563ea7a01",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@midoo3abed/testing-auth-state-transitions-2-real-world-session-otp-lifecycle-flaws-69387519fe9a?source=rss------bug_bounty_writeup-5",
+ "image": "",
+ "title": "Testing Auth State Transitions: 2 Real-World Session & OTP Lifecycle Flaws",
+ "summary_en": "Disclaimer: Both findings were identified on the same target (target.com) during security testing. Hostnames and sensitive details have… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T20:20:25Z",
+ "added": "2026-12-30T16:28:19Z",
+ "ai": "",
+ "score": null
+}

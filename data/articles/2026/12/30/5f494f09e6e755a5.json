@@ -1,0 +1,19 @@
+{
+ "id": "5f494f09e6e755a5",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@midoo3abed/4-broken-auth-bugs-i-found-on-one-target-using-nothing-fancy-just-burp-intruder-9affa07fca4e?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1284/1*lMMYveiGU9lGRB_ixyE3uQ.jpeg",
+ "title": "4 Broken Auth Bugs I Found on One Target Using Nothing Fancy (Just Burp Intruder)",
+ "summary_en": "Disclaimer: All findings below were discovered during an authorized security assessment and have since been fixed by the development team… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T19:54:31Z",
+ "added": "2026-12-30T16:28:19Z",
+ "ai": "",
+ "score": null
+}

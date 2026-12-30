@@ -1061,5 +1061,93 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "216644da99497a94",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Futurism",
+   "url": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
+   "image": "https://futurism.com/wp-content/uploads/2026/12/claude-anthropic-data-privacy-gathering-information-computers.jpg?w=1200",
+   "title": "Claude Desktop Caught Gathering Information About Users’ Computers",
+   "summary_en": "Claude Desktop Caught Gathering Information About Users’ Computers Futurism",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T18:59:55Z",
+   "added": "2026-12-30T16:28:19Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5f494f09e6e755a5",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@midoo3abed/4-broken-auth-bugs-i-found-on-one-target-using-nothing-fancy-just-burp-intruder-9affa07fca4e?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1284/1*lMMYveiGU9lGRB_ixyE3uQ.jpeg",
+   "title": "4 Broken Auth Bugs I Found on One Target Using Nothing Fancy (Just Burp Intruder)",
+   "summary_en": "Disclaimer: All findings below were discovered during an authorized security assessment and have since been fixed by the development team… Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T19:54:31Z",
+   "added": "2026-12-30T16:28:19Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "eecdaf742d839f70",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty_writeup-5",
+   "image": "",
+   "title": "Triggering an Event-Driven DOM XSS: jQuery $(), hashchange, and an iframe",
+   "summary_en": "Context: Notes from a DOM XSS scenario I practiced on PortSwigger Web Security Academy. Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T20:08:11Z",
+   "added": "2026-12-30T16:28:19Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dfa680a563ea7a01",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@midoo3abed/testing-auth-state-transitions-2-real-world-session-otp-lifecycle-flaws-69387519fe9a?source=rss------bug_bounty_writeup-5",
+   "image": "",
+   "title": "Testing Auth State Transitions: 2 Real-World Session & OTP Lifecycle Flaws",
+   "summary_en": "Disclaimer: Both findings were identified on the same target (target.com) during security testing. Hostnames and sensitive details have… Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-28T20:20:25Z",
+   "added": "2026-12-30T16:28:19Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]

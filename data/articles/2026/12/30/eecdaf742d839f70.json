@@ -1,0 +1,19 @@
+{
+ "id": "eecdaf742d839f70",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty_writeup-5",
+ "image": "",
+ "title": "Triggering an Event-Driven DOM XSS: jQuery $(), hashchange, and an iframe",
+ "summary_en": "Context: Notes from a DOM XSS scenario I practiced on PortSwigger Web Security Academy. Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T20:08:11Z",
+ "added": "2026-12-30T16:28:19Z",
+ "ai": "",
+ "score": null
+}
