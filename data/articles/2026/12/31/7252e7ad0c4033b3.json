@@ -1,0 +1,19 @@
+{
+ "id": "7252e7ad0c4033b3",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Register Security",
+ "source_label": "The Register Security",
+ "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+ "image": "https://image.theregister.com/243874.jpg?imageId=243874&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+ "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+ "summary_en": "Researchers gained full control of the device without needing physical access",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-28T20:40:38Z",
+ "added": "2026-12-31T04:01:03Z",
+ "ai": "",
+ "score": null
+}
