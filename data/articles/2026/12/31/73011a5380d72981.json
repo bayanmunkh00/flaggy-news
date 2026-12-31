@@ -1,0 +1,23 @@
+{
+ "id": "73011a5380d72981",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+ "image": "",
+ "title": "CVE-2026-161211 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+ "lines": [
+  "Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+  "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+  "Patch by: 2027-01-01"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-29T00:00:00Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "",
+ "score": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "8c6f2f9b7024edcc",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+ "image": "",
+ "title": "CVE-2026-52728 added to CISA KEV (exploited in the wild)",
+ "summary_en": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+ "lines": [
+  "pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+  "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+  "Patch by: 2027-01-01"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-29T00:00:00Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "",
+ "score": null
+}

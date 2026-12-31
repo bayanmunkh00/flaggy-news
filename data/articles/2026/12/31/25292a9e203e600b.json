@@ -1,0 +1,19 @@
+{
+ "id": "25292a9e203e600b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+ "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+ "summary_en": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+ "lines": [],
+ "title_mn": "Citrix клоуд үйлчилгээнд халдлага гарч хэрэглэгчдийн өгөгдөл алдагджээ",
+ "summary_mn": "Citrix Endpoint Management үүлэн үйлчилгээнд Apache Axis-ийн хуучин цоорхойгоор дамжин халдлага гарч, хэрэглэгчдийн нууц үг, түлхүүрүүд алдагдсан тул шинэчлэхийг уриалав.",
+ "body_mn": "Citrix компанийн байгууллагын төхөөрөмжүүдийг удирддаг Citrix Endpoint Management (CEM) үүлэн үйлчилгээ халдлагад өртөж, хэрэглэгчдийн өгөгдөл хулгайлагдсан болохыг тус компани зарлалаа. Үүнтэй холбогдуулан уг үйлчилгээг ашигладаг бүх хэрэглэгчдэдээ тохируулсан бүх төрлийн нууц үг, түлхүүрүүдээ яаралтай солихыг анхааруулав.\n\nТус үйлчилгээ нь байгууллагын Active Directory, Microsoft Entra ID эрхүүд, төхөөрөмжид суулгадаг Wi-Fi болон VPN нууц үгс, түүнчлэн Apple төхөөрөмжийн удирдлагын гэрчилгээ зэрэг маш эмзэг мэдээллүүдийг хадгалдаг. Компанийн үзэж буйгаар хадгалагдаж байсан шифрлэгдсэн өгөгдлүүд ч задарсан байх эрсдэлтэй байна.\n\nХалдлага нь дэмжлэг нь дууссан Apache Axis 1.4 сангийн CVE-2026-90436 дугаартай цоорхойгоор дамжсан байна. Уг алдаа нь хэдийнэ олон нийтэд ил тод болсон, халдлагад идэвхтэй ашиглагдаж байсан бөгөөд CISA-ийн жагсаалтад орсон байжээ. Citrix-ийн зүгээс системээ шинэ серверүүд дээр шинэчлэн бүтээж, өөрсдийн түлхүүрүүдийг сольсон боловч хэрэглэгчдийн зүгээс өөрсдийн итгэмжлэлүүдийг бие даан шинэчлэх шаардлагатай байгаа юм.",
+ "published": "2026-12-29T03:48:40Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "3bc5bd7cdf774012",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+ "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+ "summary_en": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+ "lines": [],
+ "title_mn": "Lantern VPN-ийн Android болон Linux түлхүүрүүд халдлагаар алдагджээ",
+ "summary_mn": "Lantern VPN-ийн халдлагын улмаас программыг баталгаажуулах түлхүүрүүд задарсан ч шууд татах сувгуудаар хуучин түлхүүрийг ашигласан хэвээр байна.",
+ "body_mn": "Цензурыг тойрч гарах зориулалттай Lantern VPN үйлчилгээ 12-р сард халдлагад өртөх үеэр Android болон Linux хувилбарын гарын үсэг зурах түлхүүрүүдээ алдсан болох нь тодорхой боллоо. Гэсэн хэдий ч тус төсөл олон нийтэд шууд татахаар байршуулж буй APK файлууддаа уг алдагдсан түлхүүрийг ашигласан хэвээр байгаа аж.\n\nХөгжүүлэгчид түлхүүрээ шинэчилбэл одоогийн суулгасан хэрэглэгчдийн апп шинэчлэлт авч чадахгүй тасрах эрсдэлтэй тул уг алхмыг түр хойшлуулсан гэж тайлбарлаж байна. Харин Google Play дээр нийлүүлэгддэг хувилбаруудын түлхүүрийг шинэчилсэн бөгөөд Play Store нь тусдаа түлхүүр ашигладаг тул аюулгүй гэж мэдэгджээ.\n\nХамгийн ноцтой нь 12-р сарын 19-нийг хүртэл lantern.io сайтын файл хадгалах сан руу хэн ч дур мэдэн файл хуулах боломжтой байсан нь илэрчээ. Одоогоор өөрчилсөн хуурамч файл түгээсэн баримт илрээгүй байгаа ч албан бус сувгаас уг VPN-ийг татаж авахгүй байхыг шинжээчид анхааруулж байна.",
+ "published": "2026-12-29T04:07:44Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

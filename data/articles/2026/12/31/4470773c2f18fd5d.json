@@ -1,0 +1,23 @@
+{
+ "id": "4470773c2f18fd5d",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+ "image": "",
+ "title": "CVE-2026-149358 added to CISA KEV (exploited in the wild)",
+ "summary_en": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+ "lines": [
+  "CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+  "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+  "Patch by: 2027-01-01"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-29T00:00:00Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "",
+ "score": null
+}

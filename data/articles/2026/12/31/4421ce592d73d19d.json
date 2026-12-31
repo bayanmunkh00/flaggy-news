@@ -1,0 +1,19 @@
+{
+ "id": "4421ce592d73d19d",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+ "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+ "summary_en": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+ "lines": [],
+ "title_mn": "Хакерууд Ansible Galaxy-д халдаж хэрэглэгчдийн GitHub токенийг онилжээ",
+ "summary_mn": "Ansible Galaxy платформ халдлагад өртөж серверийг офлайн болгосон бөгөөд халдагчид GitHub OAuth токен руу халдахыг оролдсон байна.",
+ "body_mn": "Автоматжуулалтын кодын нээлттэй сан болох Ansible Galaxy платформ хакеруудын халдлагад өртөж, системээ бүрэн түр зогсоосон тухай StepSecurity компани мэдээллээ. Халдагчид системийн сервер дээр дуудагдаж мэдээлэл цуглуулах зориулалттай хортой кодуудыг цувралаар байршуулсан байжээ.\n\nШинжилгээгээр 12-р сарын 7-нд байршуулсан хортой кодууд нь орчны хувьсагчид, AWS болон Kubernetes токенуудаас гадна Galaxy-ийн өгөгдлийн сан дахь хэрэглэгчдийн GitHub OAuth нэвтрэх түлхүүрүүд болон админ нууц үгийн хэшийг авахаар оролдсон байна. Тус хортой үйлдлийг импортын алдааны тайланд үр дүнг нь бичиж харуулахаар тохируулсан байжээ.\n\nRed Hat болон Ansible-ийн баг платформыг унтрааж, сэжигтэй тохиргоог цуцлан сүлжээний сессүүдийг хүчингүй болгосон байна. Аюулгүй байдлын шинжээчид Galaxy-д GitHub эрхээрээ нэвтэрч байсан бүх хэрэглэгчдийг GitHub тохиргооноосоо Galaxy-ийн холболтын эрхийг яаралтай цуцлахыг уриалж байна.",
+ "published": "2026-12-29T03:17:05Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

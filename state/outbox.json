@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "612c3fd435e0462a",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://0x0meowsec.medium.com/how-any-app-on-your-phone-could-hijack-your-encrypted-messengers-voice-calls-beab6e21f342?source=rss------bug_bounty_writeup-5",
-   "image": "https://cdn-images-1.medium.com/max/600/0*PFr8AQrjBKVSueWv.gif",
-   "title": "How Any App on Your Phone Could Hijack Your Encrypted Messenger’s Voice Calls",
-   "summary_en": "Dec 28, 2026 · @0x0meowsec Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T03:18:11Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6b6899539012a119",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "summary_en": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T03:49:24Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "7554ecbe47e372d1",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "summary_en": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T04:16:20Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c9236509423e6aa4",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "summary_en": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T04:34:56Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "fe5e5d7699d51489",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "summary_en": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T05:46:55Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c5d1a0f03aa18918",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Digital Trends",
-   "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
-   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/Claude-feature.jpg?resize=1200%2C630&ssl=1",
-   "title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode",
-   "summary_en": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode Digital Trends",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T07:12:23Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "68f95d8e92e5ca51",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "CyberInsider",
-   "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/",
-   "image": "https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-caught-fingerprinting-Claude-Desktop-users-computers.jpg",
-   "title": "Anthropic caught fingerprinting Claude Desktop users’ computers",
-   "summary_en": "Anthropic caught fingerprinting Claude Desktop users’ computers CyberInsider",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T09:41:33Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "c501454599c3ac67",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Anadolu Ajansı",
-   "url": "https://www.aa.com.tr/en/world/anthropic-admits-to-collecting-extensive-user-data-through-claude-desktop-app/4173377",
-   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/28/thumbs_b_c_d9a995090fc986d2954bd270855f8fb4.jpg",
-   "title": "Anthropic admits to collecting extensive user data through Claude desktop app",
-   "summary_en": "Anthropic admits to collecting extensive user data through Claude desktop app Anadolu Ajansı",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T11:05:45Z",
-   "added": "2026-12-30T04:00:48Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d3d4d12e303ec72f",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "The Defiant",
-   "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-turned-off-claude-desktop-device-check",
-   "image": "",
-   "title": "Anthropic Says It Turned Off Claude Desktop Device Check",
-   "summary_en": "Anthropic Says It Turned Off Claude Desktop Device Check The Defiant",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T12:13:22Z",
-   "added": "2026-12-30T08:32:20Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "ac54bce72b1aabcf",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Register Security",
-   "source_label": "The Register Security",
-   "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-   "image": "https://image.theregister.com/5318372.jpg?imageId=5318372&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-   "summary_en": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T14:01:00Z",
-   "added": "2026-12-30T08:32:20Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "381d7c1c5e58c0c9",
    "section": "ai",
    "subtopic": "xai",
@@ -833,6 +613,220 @@
    "added": "2026-12-31T04:01:03Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f8a8cfb28ee6521a",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Tech",
+   "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-accused-copying-research-banning-191720964.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/4139186f9a9b1fcc8af458a0671484c0b8e94a2945413a39e720866ea232e86b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2F77057e7dc671094393f2f54b347454b6.jpg",
+   "title": "Anthropic is accused of copying research and banning the people behind it",
+   "summary_en": "Anthropic is accused of copying research and banning the people behind it Yahoo Tech",
+   "lines": [],
+   "title_mn": "Anthropic судалгааны ажлыг хуулбарлан данс хаасан гэх буруутгалд өртөв",
+   "summary_mn": "Судлаачид Anthropic-ийг Claude чатботоор дамжуулж хэвлэгдээгүй бүтээлийг хулгайлж, улмаар хэрэглэгчдийн эрхийг хаасан хэмээн X сүлжээнд буруутгалаа.",
+   "body_mn": "Өнгөрсөн амралтын өдрүүдэд X платформ дээр судлаачид Anthropic компанийг Claude хиймэл оюунаар дамжуулж хувийн, хэвлэгдээгүй шинжлэх ухааны санаануудыг хуулбарласан хэмээн шүүмжилж эхэллээ. Сөүлийн их сургуулийн Мартин Штайнеггер болон Жейкоб Вест-Робертс зэрэг хэд хэдэн судлаач өөрсдийн санал болгосон судалгааны ажлыг загвар нь өөрийнх мэт ашигласан гэж сэжиглэж байгаагаа илэрхийлжээ.\n\nТүүнчлэн уг асуудлыг хөндсөн хэрэглэгчид Anthropic-ийг эрдэмтдийн бүртгэлийг үндэслэлгүйгээр хаасан хэмээн үзэж #DeClaude хөдөлгөөнийг эхлүүлсэн байна. Гэсэн хэдий ч одоогоор өгөгдөл хулгайлсны дараа бүртгэлийг зориуд хаасан гэдгийг нотлох баттай нотлох баримт илрээгүй бөгөөд харуулсан зургууд нь ердийн захиалга цуцалсантай ижил байв.\n\nAnthropic-ийн төлөөлөгч Мэтт Дуррант хариу өгөхдөө хэрэглэгчийн чатын мэдээлэл загварын сургалтад ашиглагдаагүй, загвар олон нийтэд нээлттэй өгөгдөл болон 2023 оны эх сурвалжийг эш татсан болохыг тайлбарласан байна. Компани судлаачдад тус тусад нь тайлбар өгсөн боловч нэгдсэн албан мэдэгдэл хараахан гаргаагүй байна.",
+   "published": "2026-12-28T19:17:20Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "73011a5380d72981",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "image": "",
+   "title": "CVE-2026-161211 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "lines": [
+    "Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "Patch by: 2027-01-01"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "8c6f2f9b7024edcc",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "image": "",
+   "title": "CVE-2026-52728 added to CISA KEV (exploited in the wild)",
+   "summary_en": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+   "lines": [
+    "pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+    "Patch by: 2027-01-01"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "eafa75688b77a651",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "image": "",
+   "title": "CVE-2020-15175 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "lines": [
+    "GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+    "Patch by: 2027-01-01"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4470773c2f18fd5d",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "image": "",
+   "title": "CVE-2026-149358 added to CISA KEV (exploited in the wild)",
+   "summary_en": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+   "lines": [
+    "CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+    "Patch by: 2027-01-01"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "cd012c811f7ff589",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "summary_en": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+   "lines": [],
+   "title_mn": "mailcow систем SOGo-ийн бүх шуудангийн хайрцгийг задлах цоорхойг анхааруулав",
+   "summary_mn": "mailcow имэйл серверийн багц SOGo үйлчилгээний нэвтрэлт шаарддаггүй ноцтой эмзэг байдлын эсрэг яаралтай 2026-12b шинэчлэлтийг гаргалаа.",
+   "body_mn": "Нээлттэй эхийн шуудангийн серверийн багц болох mailcow систем SOGo вэбмэйл үйлчилгээнд илэрсэн аюултай цоорхойг хакерууд бодит халдлагадаа ашиглаж эхэлснийг анхаарууллаа. Уг алдаа нь халдагчдад ямар ч нэвтрэх эрхгүйгээр SOGo контейнер доторх файлуудыг шууд унших боломж олгодог байна.\n\nЭдгээр файлуудаас сервер дээрх шуудан хадгалах Dovecot системийн мастер итгэмжлэлийг гарган авснаар сервер дээрх бүх хэрэглэгчийн шууданд бүрэн нэвтрэх ноцтой эрсдэл үүсдэг аж. Хөгжүүлэгчид уг цоорхойг хаасан 2026-12b хувилбарыг яаралтай гаргасан бөгөөд 12-р сарын 16, 17-нд гарсан хувилбарууд уг хамгаалалтыг агуулаагүй байжээ.\n\nSOGo-ийг хөгжүүлэгч Alinto компани тусдаа албан ёсны шинэчлэлт гаргаагүй байгаа тул mailcow ашигладаггүй системүүд эрсдэлтэй хэвээр байна. Системийн админуудад шинэ хувилбарыг суулгах эсвэл Nginx дээр path traversal урсгалыг хаах тусгай дүрэм нэвтрүүлэхийг зөвлөж байна.",
+   "published": "2026-12-29T03:01:25Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4421ce592d73d19d",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "summary_en": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+   "lines": [],
+   "title_mn": "Хакерууд Ansible Galaxy-д халдаж хэрэглэгчдийн GitHub токенийг онилжээ",
+   "summary_mn": "Ansible Galaxy платформ халдлагад өртөж серверийг офлайн болгосон бөгөөд халдагчид GitHub OAuth токен руу халдахыг оролдсон байна.",
+   "body_mn": "Автоматжуулалтын кодын нээлттэй сан болох Ansible Galaxy платформ хакеруудын халдлагад өртөж, системээ бүрэн түр зогсоосон тухай StepSecurity компани мэдээллээ. Халдагчид системийн сервер дээр дуудагдаж мэдээлэл цуглуулах зориулалттай хортой кодуудыг цувралаар байршуулсан байжээ.\n\nШинжилгээгээр 12-р сарын 7-нд байршуулсан хортой кодууд нь орчны хувьсагчид, AWS болон Kubernetes токенуудаас гадна Galaxy-ийн өгөгдлийн сан дахь хэрэглэгчдийн GitHub OAuth нэвтрэх түлхүүрүүд болон админ нууц үгийн хэшийг авахаар оролдсон байна. Тус хортой үйлдлийг импортын алдааны тайланд үр дүнг нь бичиж харуулахаар тохируулсан байжээ.\n\nRed Hat болон Ansible-ийн баг платформыг унтрааж, сэжигтэй тохиргоог цуцлан сүлжээний сессүүдийг хүчингүй болгосон байна. Аюулгүй байдлын шинжээчид Galaxy-д GitHub эрхээрээ нэвтэрч байсан бүх хэрэглэгчдийг GitHub тохиргооноосоо Galaxy-ийн холболтын эрхийг яаралтай цуцлахыг уриалж байна.",
+   "published": "2026-12-29T03:17:05Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "25292a9e203e600b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "summary_en": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+   "lines": [],
+   "title_mn": "Citrix клоуд үйлчилгээнд халдлага гарч хэрэглэгчдийн өгөгдөл алдагджээ",
+   "summary_mn": "Citrix Endpoint Management үүлэн үйлчилгээнд Apache Axis-ийн хуучин цоорхойгоор дамжин халдлага гарч, хэрэглэгчдийн нууц үг, түлхүүрүүд алдагдсан тул шинэчлэхийг уриалав.",
+   "body_mn": "Citrix компанийн байгууллагын төхөөрөмжүүдийг удирддаг Citrix Endpoint Management (CEM) үүлэн үйлчилгээ халдлагад өртөж, хэрэглэгчдийн өгөгдөл хулгайлагдсан болохыг тус компани зарлалаа. Үүнтэй холбогдуулан уг үйлчилгээг ашигладаг бүх хэрэглэгчдэдээ тохируулсан бүх төрлийн нууц үг, түлхүүрүүдээ яаралтай солихыг анхааруулав.\n\nТус үйлчилгээ нь байгууллагын Active Directory, Microsoft Entra ID эрхүүд, төхөөрөмжид суулгадаг Wi-Fi болон VPN нууц үгс, түүнчлэн Apple төхөөрөмжийн удирдлагын гэрчилгээ зэрэг маш эмзэг мэдээллүүдийг хадгалдаг. Компанийн үзэж буйгаар хадгалагдаж байсан шифрлэгдсэн өгөгдлүүд ч задарсан байх эрсдэлтэй байна.\n\nХалдлага нь дэмжлэг нь дууссан Apache Axis 1.4 сангийн CVE-2026-90436 дугаартай цоорхойгоор дамжсан байна. Уг алдаа нь хэдийнэ олон нийтэд ил тод болсон, халдлагад идэвхтэй ашиглагдаж байсан бөгөөд CISA-ийн жагсаалтад орсон байжээ. Citrix-ийн зүгээс системээ шинэ серверүүд дээр шинэчлэн бүтээж, өөрсдийн түлхүүрүүдийг сольсон боловч хэрэглэгчдийн зүгээс өөрсдийн итгэмжлэлүүдийг бие даан шинэчлэх шаардлагатай байгаа юм.",
+   "published": "2026-12-29T03:48:40Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3bc5bd7cdf774012",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "summary_en": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+   "lines": [],
+   "title_mn": "Lantern VPN-ийн Android болон Linux түлхүүрүүд халдлагаар алдагджээ",
+   "summary_mn": "Lantern VPN-ийн халдлагын улмаас программыг баталгаажуулах түлхүүрүүд задарсан ч шууд татах сувгуудаар хуучин түлхүүрийг ашигласан хэвээр байна.",
+   "body_mn": "Цензурыг тойрч гарах зориулалттай Lantern VPN үйлчилгээ 12-р сард халдлагад өртөх үеэр Android болон Linux хувилбарын гарын үсэг зурах түлхүүрүүдээ алдсан болох нь тодорхой боллоо. Гэсэн хэдий ч тус төсөл олон нийтэд шууд татахаар байршуулж буй APK файлууддаа уг алдагдсан түлхүүрийг ашигласан хэвээр байгаа аж.\n\nХөгжүүлэгчид түлхүүрээ шинэчилбэл одоогийн суулгасан хэрэглэгчдийн апп шинэчлэлт авч чадахгүй тасрах эрсдэлтэй тул уг алхмыг түр хойшлуулсан гэж тайлбарлаж байна. Харин Google Play дээр нийлүүлэгддэг хувилбаруудын түлхүүрийг шинэчилсэн бөгөөд Play Store нь тусдаа түлхүүр ашигладаг тул аюулгүй гэж мэдэгджээ.\n\nХамгийн ноцтой нь 12-р сарын 19-нийг хүртэл lantern.io сайтын файл хадгалах сан руу хэн ч дур мэдэн файл хуулах боломжтой байсан нь илэрчээ. Одоогоор өөрчилсөн хуурамч файл түгээсэн баримт илрээгүй байгаа ч албан бус сувгаас уг VPN-ийг татаж авахгүй байхыг шинжээчид анхааруулж байна.",
+   "published": "2026-12-29T04:07:44Z",
+   "added": "2026-12-31T10:36:17Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
   }
  }
 ]

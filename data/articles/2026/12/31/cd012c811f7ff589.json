@@ -1,0 +1,19 @@
+{
+ "id": "cd012c811f7ff589",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+ "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+ "summary_en": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+ "lines": [],
+ "title_mn": "mailcow систем SOGo-ийн бүх шуудангийн хайрцгийг задлах цоорхойг анхааруулав",
+ "summary_mn": "mailcow имэйл серверийн багц SOGo үйлчилгээний нэвтрэлт шаарддаггүй ноцтой эмзэг байдлын эсрэг яаралтай 2026-12b шинэчлэлтийг гаргалаа.",
+ "body_mn": "Нээлттэй эхийн шуудангийн серверийн багц болох mailcow систем SOGo вэбмэйл үйлчилгээнд илэрсэн аюултай цоорхойг хакерууд бодит халдлагадаа ашиглаж эхэлснийг анхаарууллаа. Уг алдаа нь халдагчдад ямар ч нэвтрэх эрхгүйгээр SOGo контейнер доторх файлуудыг шууд унших боломж олгодог байна.\n\nЭдгээр файлуудаас сервер дээрх шуудан хадгалах Dovecot системийн мастер итгэмжлэлийг гарган авснаар сервер дээрх бүх хэрэглэгчийн шууданд бүрэн нэвтрэх ноцтой эрсдэл үүсдэг аж. Хөгжүүлэгчид уг цоорхойг хаасан 2026-12b хувилбарыг яаралтай гаргасан бөгөөд 12-р сарын 16, 17-нд гарсан хувилбарууд уг хамгаалалтыг агуулаагүй байжээ.\n\nSOGo-ийг хөгжүүлэгч Alinto компани тусдаа албан ёсны шинэчлэлт гаргаагүй байгаа тул mailcow ашигладаггүй системүүд эрсдэлтэй хэвээр байна. Системийн админуудад шинэ хувилбарыг суулгах эсвэл Nginx дээр path traversal урсгалыг хаах тусгай дүрэм нэвтрүүлэхийг зөвлөж байна.",
+ "published": "2026-12-29T03:01:25Z",
+ "added": "2026-12-31T10:36:17Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
