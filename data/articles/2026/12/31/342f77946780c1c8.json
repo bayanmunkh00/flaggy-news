@@ -1,0 +1,19 @@
+{
+ "id": "342f77946780c1c8",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+ "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+ "summary_en": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+ "lines": [],
+ "title_mn": "ByteDance UI-TARS хэрэгслийн шүүмжлэлтэй эмзэгдлийг хакерууд ашиглаж эхэлжээ",
+ "summary_mn": "ByteDance-ийн UI-TARS хиймэл оюун ухааны агент дахь CVSS 10.0 оноотой шүүмжлэлтэй эмзэгдлийг хакерууд идэвхтэй ашиглаж байна. Энэ нь npm сан дахь зарим багцад засваргүй хэвээр байгаа ажээ.",
+ "body_mn": "ByteDance компанийн боловсруулсан UI-TARS хиймэл оюун ухааны нээлттэй эх сурвалж бүхий агент дахь CVE-2026-81735 (CVSS: 10.0) шүүмжлэлтэй эмзэгдэл идэвхтэй ашиглагдаж эхэлснийг судлаачид тогтоожээ. Уг сул тал нь сервер ажиллуулж буй хэрэглэгчийн эрхээр дур дураараа тушаал гүйцэтгэх боломжийг олгодог байна.\n\nPluto Security компани уг эмзэгдлийг анх зургадугаар сард илрүүлж, GitHub дээр засвар оруулсан хэдий ч npm дээрх холбогдох багцуудад уг засвар нь ороогүй хэвээр байгаа аж. HTTP горимд ажилладаг MCP серверүүд ямар нэгэн баталгаажуулалт шаарддаггүй тул халдагчид алсаас команд өгөх эрсдэлтэй байна.\n\nҮүнээс гадна серверийн дотоод сүлжээнд нэвтрэх DNS rebinding (GHSA-h392-jwjc-v348) зэрэг өөр нэгэн ноцтой сул тал илэрсэн байна. Хэрэглэгчид болон хөгжүүлэгчдийг npm сан дахь холбогдох багцуудаа яаралтай шинэчилж, аюулгүй байдлаа хангахыг мэргэжилтнүүд зөвлөж байна.",
+ "published": "2026-12-29T07:50:25Z",
+ "added": "2026-12-31T16:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

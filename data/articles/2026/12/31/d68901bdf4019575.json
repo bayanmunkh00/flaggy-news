@@ -1,0 +1,19 @@
+{
+ "id": "d68901bdf4019575",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Schneier on Security",
+ "source_label": "Schneier on Security",
+ "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+ "image": "",
+ "title": "On the AI Cryptography “Crisis”",
+ "summary_en": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who’s-who of sites that were tested, including Amazon…",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-29T12:04:28Z",
+ "added": "2026-12-31T16:00:49Z",
+ "ai": "",
+ "score": null
+}

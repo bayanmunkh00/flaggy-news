@@ -1,0 +1,19 @@
+{
+ "id": "79d042d4de231b31",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "TechNode",
+ "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3p6R0dUNUpFazZfVmtfM2dpUktuVlRTN3VUVEpvWFIzMk93Y3FQQlJMbjRSVF9hZkhXODNUUU8xRW1UOVFhZnF3UWJYM2duLWt0ZE91YWpZSUp1NEIweVJmd1ZwT2NuSkFMaVRFd2NXeUUwRzFvVEhXM0FQbWJrXzZVUmtRbFlmWVU5UzZPcm8?oc=5",
+ "image": "",
+ "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
+ "summary_en": "Alibaba’s Qwen to showcase new AI wearables at CES 2027 TechNode",
+ "lines": [],
+ "title_mn": "Alibaba-гийн Qwen баг CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмж танилцуулна",
+ "summary_mn": "Alibaba компани CES 2027 үзэсгэлэнд Qwen загварт суурилсан хиймэл оюун ухаант шинэ зүүдэг төхөөрөмжөө танилцуулахаар бэлтгэж байна.",
+ "body_mn": "Alibaba компанийн хөгжүүлж буй Qwen хиймэл оюун ухааны систем CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмжүүдээрээ оролцох ажээ. Энэ нь хэрэглэгчдийн өдөр тутмын амьдралд хиймэл оюун ухааныг илүү ойртуулах зорилготой юм.\n\nТехнологийн салбарын анхаарлыг татаж буй уг төхөөрөмж нь хэрэглэгчийн хүсэлтийг шуурхай боловсруулах чадвартай байх бөгөөд Qwen загварын шинэ боломжуудыг өөртөө шингээсэн байна.",
+ "published": "2026-12-29T06:21:51Z",
+ "added": "2026-12-31T16:00:49Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

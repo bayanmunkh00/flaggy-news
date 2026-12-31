@@ -828,5 +828,159 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "79d042d4de231b31",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "TechNode",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3p6R0dUNUpFazZfVmtfM2dpUktuVlRTN3VUVEpvWFIzMk93Y3FQQlJMbjRSVF9hZkhXODNUUU8xRW1UOVFhZnF3UWJYM2duLWt0ZE91YWpZSUp1NEIweVJmd1ZwT2NuSkFMaVRFd2NXeUUwRzFvVEhXM0FQbWJrXzZVUmtRbFlmWVU5UzZPcm8?oc=5",
+   "image": "",
+   "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
+   "summary_en": "Alibaba’s Qwen to showcase new AI wearables at CES 2027 TechNode",
+   "lines": [],
+   "title_mn": "Alibaba-гийн Qwen баг CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмж танилцуулна",
+   "summary_mn": "Alibaba компани CES 2027 үзэсгэлэнд Qwen загварт суурилсан хиймэл оюун ухаант шинэ зүүдэг төхөөрөмжөө танилцуулахаар бэлтгэж байна.",
+   "body_mn": "Alibaba компанийн хөгжүүлж буй Qwen хиймэл оюун ухааны систем CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмжүүдээрээ оролцох ажээ. Энэ нь хэрэглэгчдийн өдөр тутмын амьдралд хиймэл оюун ухааныг илүү ойртуулах зорилготой юм.\n\nТехнологийн салбарын анхаарлыг татаж буй уг төхөөрөмж нь хэрэглэгчийн хүсэлтийг шуурхай боловсруулах чадвартай байх бөгөөд Qwen загварын шинэ боломжуудыг өөртөө шингээсэн байна.",
+   "published": "2026-12-29T06:21:51Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "342f77946780c1c8",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "summary_en": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+   "lines": [],
+   "title_mn": "ByteDance UI-TARS хэрэгслийн шүүмжлэлтэй эмзэгдлийг хакерууд ашиглаж эхэлжээ",
+   "summary_mn": "ByteDance-ийн UI-TARS хиймэл оюун ухааны агент дахь CVSS 10.0 оноотой шүүмжлэлтэй эмзэгдлийг хакерууд идэвхтэй ашиглаж байна. Энэ нь npm сан дахь зарим багцад засваргүй хэвээр байгаа ажээ.",
+   "body_mn": "ByteDance компанийн боловсруулсан UI-TARS хиймэл оюун ухааны нээлттэй эх сурвалж бүхий агент дахь CVE-2026-81735 (CVSS: 10.0) шүүмжлэлтэй эмзэгдэл идэвхтэй ашиглагдаж эхэлснийг судлаачид тогтоожээ. Уг сул тал нь сервер ажиллуулж буй хэрэглэгчийн эрхээр дур дураараа тушаал гүйцэтгэх боломжийг олгодог байна.\n\nPluto Security компани уг эмзэгдлийг анх зургадугаар сард илрүүлж, GitHub дээр засвар оруулсан хэдий ч npm дээрх холбогдох багцуудад уг засвар нь ороогүй хэвээр байгаа аж. HTTP горимд ажилладаг MCP серверүүд ямар нэгэн баталгаажуулалт шаарддаггүй тул халдагчид алсаас команд өгөх эрсдэлтэй байна.\n\nҮүнээс гадна серверийн дотоод сүлжээнд нэвтрэх DNS rebinding (GHSA-h392-jwjc-v348) зэрэг өөр нэгэн ноцтой сул тал илэрсэн байна. Хэрэглэгчид болон хөгжүүлэгчдийг npm сан дахь холбогдох багцуудаа яаралтай шинэчилж, аюулгүй байдлаа хангахыг мэргэжилтнүүд зөвлөж байна.",
+   "published": "2026-12-29T07:50:25Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d64f7e627609de26",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T12:03:05Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d68901bdf4019575",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Schneier on Security",
+   "source_label": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "image": "",
+   "title": "On the AI Cryptography “Crisis”",
+   "summary_en": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who’s-who of sites that were tested, including Amazon…",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T12:04:28Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "be18a232f8b69f2f",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "summary_en": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T12:15:11Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "9b064897a592f374",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "summary_en": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T12:31:15Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "de7af41a0586752a",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "summary_en": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T12:46:39Z",
+   "added": "2026-12-31T16:00:49Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
