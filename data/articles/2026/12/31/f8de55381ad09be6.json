@@ -1,0 +1,19 @@
+{
+ "id": "f8de55381ad09be6",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v11.2.16",
+ "image": "https://opengraph.githubassets.com/e53ebaa45da18382b4d976265265fc3fb7a64b3f49106aa1b77aa516d4f5a8f0/nestjs/nest/releases/tag/v11.2.16",
+ "title": "nest v11.2.16",
+ "summary_en": "What's changed @nestjs/microservices fix(microservices): keep grpc streams that get ahead of their client — a gRPC handler that streams faster than its client reads, for example while it streams the rows of a database cursor, no longer fails with RESOURCE_EXHAUSTED . Since 11.2.10 this could happen to streams of more than about 1,000 responses, even when the client was reading them. A call now fails once more than maxPendingResponses responses have waited for 30 seconds, or at once when 100 times as many wait. Thanks to @skybleak333 @nestjs/common docs(common): say which versions a…",
+ "lines": [],
+ "title_mn": "NestJS v11.2.16 засварын хувилбар гарлаа",
+ "summary_mn": "NestJS хуучин салбартаа v11.2.16 засварын хувилбарыг гаргаж, gRPC стрим клиентээсээ түрүүлж ажиллах үед алдаа заадаг байсан асуудлыг заслаа.",
+ "body_mn": "NestJS төслийн баг өмнөх үеийн тогтвортой салбартаа зориулан v11.2.16 хувилбарыг нийтэллээ.\n\nЭнэхүү жижиг шинэчлэлтээр @nestjs/microservices багц дахь gRPC стримийн асуудлыг зассан бөгөөд үйлчлүүлэгчийн уншиж буй хурднаас түрүүлж олон өгөгдөл илгээх үед RESOURCE_EXHAUSTED алдаа гардаг байсныг зохицуулжээ. Мөн баримт бичгийн жижиг засвар орсон байна.",
+ "published": "2026-12-29T13:37:36Z",
+ "added": "2026-12-31T18:08:28Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 2
+}

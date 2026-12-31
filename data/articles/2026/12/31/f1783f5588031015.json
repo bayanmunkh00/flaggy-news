@@ -1,0 +1,19 @@
+{
+ "id": "f1783f5588031015",
+ "section": "software",
+ "subtopic": "nestjs",
+ "source": "nestjs/nest",
+ "source_label": "nestjs/nest",
+ "url": "https://github.com/nestjs/nest/releases/tag/v12.8.0",
+ "image": "https://opengraph.githubassets.com/8a907ec15b986222a551acf9bbd320442e4e0e847f8eb9299c45ef8a9abaa059/nestjs/nest/releases/tag/v12.8.0",
+ "title": "nest v12.8.0",
+ "summary_en": "v12.8.0 (2026-12-29) Notable changes Regression fixes WebSockets: a store that a guard enters with AsyncLocalStorage#enterWith() is visible in a gateway handler behind an interceptor again. Since 12.7.4 it was missing, for example for cls.get() with nestjs-cls – #19008 EventPattern('topic') returns a MethodDecorator again, as in v11. Since 12.0.0, wrapping it in a decorator of your own, or using it on a handler with two parameters, did not compile – #19059 IoAdapter#createIOServer() accepts partial server options again, so adapters that spread options compile as they did in v11 – #19079…",
+ "lines": [],
+ "title_mn": "NestJS v12.8.0 хувилбар гарч, эхлүүлэлтийн хурд болон регрессийн алдаануудыг заслаа",
+ "summary_mn": "NestJS фрэймворкийн v12.8.0 шинэчлэлтээр 1,000 орчим провайдер бүхий томоохон аппликейшний асах хугацаа 360 мс-ээс 80 мс болж хурдассанаас гадна WebSockets, gRPC, файлын шалгалтын хэд хэдэн алдааг засварлажээ.",
+ "body_mn": "Node.js-ийн түгээмэл бэкэнд фрэймворк NestJS v12.8.0 хувилбараа танилцууллаа. Энэхүү хувилбараар dependency injection болон аппликейшн эхлүүлэх (startup) үе шатанд томоохон сайжруулалт хийгдэж, 1,000 провайдертай аппликейшний асах хурд локал тест дээр 360 мс байснаас 80 мс болж эрс хурдасжээ.\n\nМөн өмнөх хувилбаруудад үүссэн регрессийн алдаануудыг зассан байна. Тухайлбал, WebSockets доторх AsyncLocalStorage нэвтрэх хамгаалалт, EventPattern декорэйтор, түүнчлэн ClassSerializerInterceptor-ийн дэд ангиллууд 500 статус код буцаадаг байсныг хэвийн болгожээ. gRPC дээр өгөгдлийн сангийн курсор зэрэг үйлчлүүлэгчээсээ хурдан дамжуулалт хийх үед RESOURCE_EXHAUSTED алдаа заадаг байсныг хүлээлтийн хугацааны шинэ хязгаарлалтаар шийдсэн байна.\n\nҮүнээс гадна файлын төрөл шалгах FileTypeValidator-т стрим файл болон multer-ээр дискэнд хадгалагдсан файлуудыг зөв таних шинэ боломжууд нэмэгдэж, forwardRef() дахь цикль хамаарлын шалгалтуудыг чангатгасан байна.",
+ "published": "2026-12-29T13:10:21Z",
+ "added": "2026-12-31T18:08:28Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

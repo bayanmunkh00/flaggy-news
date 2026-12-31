@@ -1,0 +1,19 @@
+{
+ "id": "2f075e0b64815a8d",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://medium.com/@warneraman.rbj/how-i-found-a-bug-in-gmail-for-android-with-an-app-that-had-zero-permissions-3627f37b2402?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/736/1*NE1_E3_NZ1LL1DTpW9dQ6Q.jpeg",
+ "title": "How I Found a Bug in Gmail for Android With an App That Had Zero Permissions",
+ "summary_en": "I built a Python server to watch Gmail set up a work account. In one test, the first 18 requests arrived in under four seconds. The first… Continue reading on Medium »",
+ "lines": [],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-29T14:29:51Z",
+ "added": "2026-12-31T18:08:28Z",
+ "ai": "",
+ "score": null
+}

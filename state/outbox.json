@@ -982,5 +982,137 @@
    "ai": "",
    "score": null
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2cec0b6052b0e5c4",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Securities.io",
+   "url": "https://www.securities.io/investing-in-moonshot-ai-how-to-buy-pre-ipo-shares/",
+   "image": "https://www.securities.io/wp-content/uploads/2026/11/494255-securities-preipo-hero.jpg",
+   "title": "Investing in Moonshot AI | How to Buy Pre-IPO Shares",
+   "summary_en": "Investing in Moonshot AI | How to Buy Pre-IPO Shares Securities.io",
+   "lines": [],
+   "title_mn": "Moonshot AI компани 50 тэрбум ам.долларын үнэлгээнд хүрч, Хонконгт IPO хийхээр төлөвлөж байна",
+   "summary_mn": "Kimi загварыг хөгжүүлэгч Бээжингийн Moonshot AI компанийн зах зээлийн үнэлгээ 50 тэрбум ам.долларт хүрсэн бөгөөд 2027 оны эхээр Хонконгийн биржид хувьцаагаа гаргахаар (IPO) төлөвлөж байна.",
+   "body_mn": "БНХАУ-ын тэргүүлэх хиймэл оюуны стартапуудын нэг Moonshot AI-ийн үнэлгээ 50 тэрбум ам.долларт хүрч, 2027 оны эхээр Хонконгийн хөрөнгийн биржид IPO хийхээр зорьж буйг Bloomberg мэдээллээ. Тус компани 2024 оны 2-р сард Alibaba болон HongShan-аас 2.5 тэрбум долларын үнэлгээтэйгээр хөрөнгө оруулалт татаж байсан бол 2026 оны дундуур үнэлгээ нь 20 тэрбум долларыг давж, жилийн давтагдах орлого нь (ARR) 200 сая долларт хүрсэн байна.\n\n2023 онд байгуулагдсан тус компани Kimi чатбот болон хэт урт контексттэй ажиллах чадвараараа алдаршсан юм. Тухайлбал, 2026 оны 7-р сард танилцуулсан Kimi K3 загвар нь 2.8 их наяд параметртэй mixture-of-experts бүтэцтэй, 1 сая токен хүртэлх контекст цонхтой бөгөөд загварын жин, дэд бүтцийг нээлттэй болгосон байна.\n\nОдоогоор хувийн хэвшилд хадгалагдаж буй Moonshot AI нь цаашид тооцоолох хүчин чадал болон судалгааны өндөр өртгийг нөхөхийн тулд хэрэглэгчдийн захиалга болон хөгжүүлэгчдэд зориулсан API орлогоо нэмэгдүүлэхэд гол анхаарлаа хандуулж байна.",
+   "published": "2026-12-29T13:00:00Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f1783f5588031015",
+   "section": "software",
+   "subtopic": "nestjs",
+   "source": "nestjs/nest",
+   "source_label": "nestjs/nest",
+   "url": "https://github.com/nestjs/nest/releases/tag/v12.8.0",
+   "image": "https://opengraph.githubassets.com/8a907ec15b986222a551acf9bbd320442e4e0e847f8eb9299c45ef8a9abaa059/nestjs/nest/releases/tag/v12.8.0",
+   "title": "nest v12.8.0",
+   "summary_en": "v12.8.0 (2026-12-29) Notable changes Regression fixes WebSockets: a store that a guard enters with AsyncLocalStorage#enterWith() is visible in a gateway handler behind an interceptor again. Since 12.7.4 it was missing, for example for cls.get() with nestjs-cls – #19008 EventPattern('topic') returns a MethodDecorator again, as in v11. Since 12.0.0, wrapping it in a decorator of your own, or using it on a handler with two parameters, did not compile – #19059 IoAdapter#createIOServer() accepts partial server options again, so adapters that spread options compile as they did in v11 – #19079…",
+   "lines": [],
+   "title_mn": "NestJS v12.8.0 хувилбар гарч, эхлүүлэлтийн хурд болон регрессийн алдаануудыг заслаа",
+   "summary_mn": "NestJS фрэймворкийн v12.8.0 шинэчлэлтээр 1,000 орчим провайдер бүхий томоохон аппликейшний асах хугацаа 360 мс-ээс 80 мс болж хурдассанаас гадна WebSockets, gRPC, файлын шалгалтын хэд хэдэн алдааг засварлажээ.",
+   "body_mn": "Node.js-ийн түгээмэл бэкэнд фрэймворк NestJS v12.8.0 хувилбараа танилцууллаа. Энэхүү хувилбараар dependency injection болон аппликейшн эхлүүлэх (startup) үе шатанд томоохон сайжруулалт хийгдэж, 1,000 провайдертай аппликейшний асах хурд локал тест дээр 360 мс байснаас 80 мс болж эрс хурдасжээ.\n\nМөн өмнөх хувилбаруудад үүссэн регрессийн алдаануудыг зассан байна. Тухайлбал, WebSockets доторх AsyncLocalStorage нэвтрэх хамгаалалт, EventPattern декорэйтор, түүнчлэн ClassSerializerInterceptor-ийн дэд ангиллууд 500 статус код буцаадаг байсныг хэвийн болгожээ. gRPC дээр өгөгдлийн сангийн курсор зэрэг үйлчлүүлэгчээсээ хурдан дамжуулалт хийх үед RESOURCE_EXHAUSTED алдаа заадаг байсныг хүлээлтийн хугацааны шинэ хязгаарлалтаар шийдсэн байна.\n\nҮүнээс гадна файлын төрөл шалгах FileTypeValidator-т стрим файл болон multer-ээр дискэнд хадгалагдсан файлуудыг зөв таних шинэ боломжууд нэмэгдэж, forwardRef() дахь цикль хамаарлын шалгалтуудыг чангатгасан байна.",
+   "published": "2026-12-29T13:10:21Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "f8de55381ad09be6",
+   "section": "software",
+   "subtopic": "nestjs",
+   "source": "nestjs/nest",
+   "source_label": "nestjs/nest",
+   "url": "https://github.com/nestjs/nest/releases/tag/v11.2.16",
+   "image": "https://opengraph.githubassets.com/e53ebaa45da18382b4d976265265fc3fb7a64b3f49106aa1b77aa516d4f5a8f0/nestjs/nest/releases/tag/v11.2.16",
+   "title": "nest v11.2.16",
+   "summary_en": "What's changed @nestjs/microservices fix(microservices): keep grpc streams that get ahead of their client — a gRPC handler that streams faster than its client reads, for example while it streams the rows of a database cursor, no longer fails with RESOURCE_EXHAUSTED . Since 11.2.10 this could happen to streams of more than about 1,000 responses, even when the client was reading them. A call now fails once more than maxPendingResponses responses have waited for 30 seconds, or at once when 100 times as many wait. Thanks to @skybleak333 @nestjs/common docs(common): say which versions a…",
+   "lines": [],
+   "title_mn": "NestJS v11.2.16 засварын хувилбар гарлаа",
+   "summary_mn": "NestJS хуучин салбартаа v11.2.16 засварын хувилбарыг гаргаж, gRPC стрим клиентээсээ түрүүлж ажиллах үед алдаа заадаг байсан асуудлыг заслаа.",
+   "body_mn": "NestJS төслийн баг өмнөх үеийн тогтвортой салбартаа зориулан v11.2.16 хувилбарыг нийтэллээ.\n\nЭнэхүү жижиг шинэчлэлтээр @nestjs/microservices багц дахь gRPC стримийн асуудлыг зассан бөгөөд үйлчлүүлэгчийн уншиж буй хурднаас түрүүлж олон өгөгдөл илгээх үед RESOURCE_EXHAUSTED алдаа гардаг байсныг зохицуулжээ. Мөн баримт бичгийн жижиг засвар орсон байна.",
+   "published": "2026-12-29T13:37:36Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 2
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d4be85838920ac49",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "PCMag",
+   "url": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
+   "image": "https://i.pcmag.com/imagery/articles/04vBN4jlImHsiWWd0E96G9U-1.fit_lim.size_1200x630.v1798548513.jpg",
+   "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+   "summary_en": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data PCMag",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T13:58:24Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6bf5058c2d349548",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "summary_en": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it The Decoder",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T14:02:07Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2f075e0b64815a8d",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://medium.com/@warneraman.rbj/how-i-found-a-bug-in-gmail-for-android-with-an-app-that-had-zero-permissions-3627f37b2402?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/736/1*NE1_E3_NZ1LL1DTpW9dQ6Q.jpeg",
+   "title": "How I Found a Bug in Gmail for Android With an App That Had Zero Permissions",
+   "summary_en": "I built a Python server to watch Gmail set up a work account. In one test, the first 18 requests arrived in under four seconds. The first… Continue reading on Medium »",
+   "lines": [],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-29T14:29:51Z",
+   "added": "2026-12-31T18:08:28Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
