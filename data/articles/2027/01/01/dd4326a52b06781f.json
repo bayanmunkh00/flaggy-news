@@ -1,0 +1,19 @@
+{
+ "id": "dd4326a52b06781f",
+ "section": "ai",
+ "subtopic": "ai-devtools",
+ "source": "GitHub Blog",
+ "source_label": "GitHub Blog",
+ "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+ "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+ "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+ "summary_en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+ "lines": [],
+ "title_mn": "bcrypt-ийг бүтээгч Нильс Провос хиймэл оюуны аюулгүй байдлын талаар ярилаа",
+ "summary_mn": "bcrypt алгоритмыг хамтран зохиогч Нильс Провос өөрийнх нь 27 жилийн өмнөх кодын алдааг AI илрүүлсэн тухай болон AI агентуудын хамгаалалтын талаар хуваалцав.",
+ "body_mn": "Нууц үг хэшлэх bcrypt алгоритмыг хамтран бүтээгч, аюулгүй байдлын шинжээч Нильс Провос GitHub-д өгсөн ярилцлагадаа өөрийн карьер болон хиймэл оюуны шинэ эрин үеийн аюулгүй байдлын талаар хуваалцжээ.\n\n2026 оны дөрөвдүгээр сард Anthropic-ийн Mythos загвар OpenBSD үйлдлийн системээс ноцтой эмзэг байдал илрүүлсэн бөгөөд шалгаж үзэхэд энэ нь Нильс Провосын 1998 онд бичсэн сүлжээний код байсан аж. Энэхүү алдаа нь 27 жилийн турш нууц байсан ч ганц сүлжээний пакет илгээхэд л төхөөрөмжийг унагах аюултай байсныг хиймэл оюун илрүүлжээ.\n\nТэрээр криптографын түүхэн хөгжил болон өнөөгийн хиймэл оюуны агентуудын аюулгүй байдлыг хэрхэн хангах, системийн сул талуудыг урьдчилан хамгаалах аргуудын талаар дэлгэрэнгүй ярилцсан байна.",
+ "published": "2026-12-29T16:00:00Z",
+ "added": "2027-01-01T06:36:33Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

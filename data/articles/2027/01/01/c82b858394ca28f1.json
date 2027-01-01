@@ -1,0 +1,19 @@
+{
+ "id": "c82b858394ca28f1",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+ "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+ "title": "AI will get cheaper to use, and pricier to build, in 2027",
+ "summary_en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+ "lines": [],
+ "title_mn": "2027 онд AI хэрэглээ хямдарч, бүтээх зардал нь өсөх төлөвтэй байна",
+ "summary_mn": "Нээлттэй загваруудын хөгжлөөр хиймэл оюуны хэрэглээ хямдарч байгаа ч дэд бүтцийн зардал өссөөр байгаа нь стартапуудад томоохон сорилт болж байна.",
+ "body_mn": "Хиймэл оюуны хүчин чадал нэмэгдэж, нээлттэй жинтэй загварууд сайжрахын хэрээр хиймэл оюуны хэрэглээ улам хямд болж байгаа ч түүнийг хөгжүүлэх дэд бүтцийн зардал эсрэгээрээ өсөж байгааг шинжээчид анхааруулж байна.\n\nЗуны саруудаас хойш токений нийт хэрэглээ 89 хувиар өссөн боловч компаниудын токенд зарцуулж буй төсөв бараг нэмэгдээгүй байна. Үүний зэрэгцээ GPU чипийн үнэ өсөж, нийлүүлэлтийн хомсдол үүссэнээс гадна зээлийн хүү өссөн нь үүлэн тооцооллын дэд бүтцийн стартапуудад санхүүгийн хүндрэл учруулж эхэлжээ.\n\nМөн JPMorgan-ий судалгаанаас үзэхэд аж ахуйн нэгжүүдийн дөнгөж 21 хувь нь хиймэл оюунаас үүдэлтэй бодит орлогын өсөлт бүртгэсэн байна. Үүнээс шалтгаалан олон байгууллага Claude зэрэг хаалттай, өндөр үнэтэй загваруудаас татгалзаж, өдөр тутмын хэрэгцээндээ нээлттэй загваруудыг ашиглах хандлага руу шилжиж байна.",
+ "published": "2026-12-29T15:45:00Z",
+ "added": "2027-01-01T06:36:33Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

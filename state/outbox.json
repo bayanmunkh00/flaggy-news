@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "25cd586db4c24d28",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "summary_en": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
-   "lines": [],
-   "title_mn": "LiteLLM руу халдсан хакерууд API түлхүүрүүдийг хулгайлжээ",
-   "summary_mn": "Хакерууд LiteLLM болон Kubernetes орчин дахь эмзэг байдлыг ашиглан OpenAI, Anthropic зэрэг хиймэл оюун ухааны үйлчилгээ үзүүлэгчдийн нууц түлхүүрүүдийг хулгайлжээ.",
-   "body_mn": "Аюулгүй байдлын судлаачид хиймэл оюун ухааны gateway технологи болох LiteLLM рүү чиглэсэн хоёр өөр халдлагын кампанит ажлыг илрүүлжээ. Хакерууд Kubernetes кластер дахь Next.js аппликейшн болон SQL injection зэрэг арга замаар дотоод сүлжээнд нэвтэрсэн байна.\n\nХалдлага үйлдэгчид Anthropic, OpenAI, Gemini зэрэг томоохон компаниудын амьд API түлхүүрүүдийг олж авч баталгаажуулсан бөгөөд санхүүгийн мэдээлэл болон бусад систем рүү хандах оролдлого хийжээ. Энэ нь хиймэл оюун ухааны дэд бүтцийн аюулгүй байдалд ноцтой анхааруулга болж байна.",
-   "published": "2026-12-28T16:27:40Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "45e72846103a06bc",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3c2ZlFuVHBMc2JqREhSdUU3ZWVhMjZ1alpIN1gtZmMwRFdSWF84TjJ0b0xuekJndmFjenAwZUJJM1otSFI0aV90cjVrRmlBM0djczl2aVVheXpSYktOQ2w3WV85bFFBT3VfdVVuZ3B5VFRlbkp5ZGZuMjhicHc1VnZsWWxfZ0lRa2NUeFNyVjBlWWZ5SUxUVGlmNFhlVjNhNk40MHhVT2V3WXg0QW1J?oc=5",
-   "image": "",
-   "title": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount",
-   "summary_en": "Vercel offers Kimi Flash through AI Gateway, citing an 85%-plus token discount Superpower Daily",
-   "lines": [],
-   "title_mn": "Vercel AI Gateway дээр Kimi Flash загвар гарлаа",
-   "summary_mn": "Vercel платформ AI Gateway дээрээ Kimi Flash загварыг нэвтрүүлж, токен үнийн хөнгөлөлт зарлалаа.",
-   "body_mn": "Vercel компани өөрийн AI Gateway үйлчилгээндээ Moonshot AI компанийн Kimi Flash загварыг нэмж оруулснаа зарлав.\n\nЭнэхүү интеграцийн хүрээнд хэрэглэгчид токенийн үнийн хувьд 85 хувиас дээш хөнгөлөлттэйгээр уг загварыг ашиглах боломжтой болж байгаа юм. Энэ нь хөгжүүлэгчдэд зардал хэмнэх боломжийг олгож байна.",
-   "published": "2026-12-28T16:58:22Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "38d99e058ae28099",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-   "summary_en": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-   "lines": [],
-   "title_mn": "Apple iPhone-ийн аюулгүй байдлын цоорхойг яаралтай заслаа",
-   "summary_mn": "Apple компани iOS болон iPadOS үйлдлийн систем дэх идэвхтэй ашиглагдаж байсан тэг өдрийн (zero-day) цоорхойг заслаа.",
-   "body_mn": "Apple компани iPhone болон iPad төхөөрөмжүүдэд гарсан CVE-2026-145459 дугаартай аюулгүй байдлын сул талыг засварласан шинэчлэлтийг гаргалаа. Уг сул тал нь MobileBackup хэсэгт байрлах ба хортой SQLite өгөгдлийн сан боловсруулах үед дур мэдэн код гүйцэтгэх боломжийг олгодог байжээ.\n\nМөн энэ долоо хоногт OpenWrt, MongoDB, Grafana, Apache Tomcat зэрэг олон программ хангамжид илэрсэн өндөр эрсдэлтэй эмзэг байдлуудыг яаралтай засварлахыг мэргэжилтнүүд зөвлөж байна.",
-   "published": "2026-12-28T17:00:39Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "b3c45f6ac635e94d",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "عرب هاردوير",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByM0h1emp3ejBwWlFXc1RSZTV0d2Z5am5TNGEzV3ZGT2xSVUVnNUt3N0l1REVyaVJCZERkRkRqcFR5cUZNdkNSS0J5QlVZZnlTMWZBMmNqZHpkcHdORmk0ZDNB?oc=5",
-   "image": "",
-   "title": "Moonshot opens the Kimi K3.2 Flash API to developers",
-   "summary_en": "Moonshot opens the Kimi K3.2 Flash API to developers عرب هاردوير",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T17:32:00Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "0eddb742afb7d7f3",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Gizmodo",
-   "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-   "image": "",
-   "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
-   "summary_en": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Gizmodo",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T18:45:08Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f563536b7ba9c156",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Yahoo Tech",
-   "url": "https://tech.yahoo.com/ai/claude/articles/users-spyware-claude-desktop-anthropic-185630648.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/93d930807727d6355bde83966139b0df6d66e5ba096f803db346d4956d19ea76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fe7809b7f8274d9b7978f0664bda08bea.png",
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "summary_en": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test Yahoo Tech",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T18:56:30Z",
-   "added": "2026-12-30T16:00:52Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "216644da99497a94",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "Futurism",
-   "url": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
-   "image": "https://futurism.com/wp-content/uploads/2026/12/claude-anthropic-data-privacy-gathering-information-computers.jpg?w=1200",
-   "title": "Claude Desktop Caught Gathering Information About Users’ Computers",
-   "summary_en": "Claude Desktop Caught Gathering Information About Users’ Computers Futurism",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T18:59:55Z",
-   "added": "2026-12-30T16:28:19Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "5f494f09e6e755a5",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@midoo3abed/4-broken-auth-bugs-i-found-on-one-target-using-nothing-fancy-just-burp-intruder-9affa07fca4e?source=rss------bug_bounty_writeup-5",
-   "image": "https://cdn-images-1.medium.com/max/1284/1*lMMYveiGU9lGRB_ixyE3uQ.jpeg",
-   "title": "4 Broken Auth Bugs I Found on One Target Using Nothing Fancy (Just Burp Intruder)",
-   "summary_en": "Disclaimer: All findings below were discovered during an authorized security assessment and have since been fixed by the development team… Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T19:54:31Z",
-   "added": "2026-12-30T16:28:19Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "eecdaf742d839f70",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty_writeup-5",
-   "image": "",
-   "title": "Triggering an Event-Driven DOM XSS: jQuery $(), hashchange, and an iframe",
-   "summary_en": "Context: Notes from a DOM XSS scenario I practiced on PortSwigger Web Security Academy. Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T20:08:11Z",
-   "added": "2026-12-30T16:28:19Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "dfa680a563ea7a01",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@midoo3abed/testing-auth-state-transitions-2-real-world-session-otp-lifecycle-flaws-69387519fe9a?source=rss------bug_bounty_writeup-5",
-   "image": "",
-   "title": "Testing Auth State Transitions: 2 Real-World Session & OTP Lifecycle Flaws",
-   "summary_en": "Disclaimer: Both findings were identified on the same target (target.com) during security testing. Hostnames and sensitive details have… Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-28T20:20:25Z",
-   "added": "2026-12-30T16:28:19Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "91958a597ca8f842",
    "section": "ai",
    "subtopic": "ai-news",
@@ -893,6 +673,116 @@
    "added": "2026-12-31T18:08:28Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3a38614c1e110685",
+   "section": "ai",
+   "subtopic": "gemini",
+   "source": "Google AI Blog",
+   "source_label": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+   "title": "The latest AI news we announced in December 2026",
+   "summary_en": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "lines": [],
+   "title_mn": "Google шинэ Gemini Helium болон Gemini Titanium загваруудаа зарлалаа",
+   "summary_mn": "Google арванхоёрдугаар сард тооцооллын зардал, хоцролтыг эрс бууруулсан Gemini Helium болон кибер аюулгүй байдлын Gemini Titanium загвараа танилцууллаа.",
+   "body_mn": "Google компани 2026 оны арванхоёрдугаар сард хиймэл оюуны шинэ загваруудаа танилцууллаа. Эдгээрийн дунд өндөр хурд, бага зардлыг хослуулсан Gemini Helium болон кибер аюулгүй байдлын судалгаанд зориулагдсан Gemini Titanium загварууд багтаж байна.\n\nGemini Helium нь өмнөх Hydrogen загварын чадвартай дүйцэхүйц боловч хариулт үүсгэх токенийг 40 гаруй хувиар бага ашигладаг бөгөөд шууд код бичих зардлыг 20-30 хувиар хэмнэдэг болохыг туршилтууд харуулжээ. Энэхүү загварыг одоогоор Gemini API, Google AI Studio болон Google Antigravity зэрэг платформуудад нэвтрүүлж байна.\n\nХарин кибер хамгаалалтад зориулсан Gemini Titanium загвар нь өрсөлдөгчдөөсөө тав дахин олон эмзэг байдлыг илрүүлж чаддаг болохыг Chrome болон Wiz-ийн туршилтууд баталжээ. Үүнээс гадна Google дүрс засварлагч Nano Banana 3 болон хөгжим хамтран бүтээх Lyria 4 хэрэгслүүдийг албан ёсоор танилцуулсан байна.",
+   "published": "2026-12-29T15:00:00Z",
+   "added": "2027-01-01T06:36:33Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "c82b858394ca28f1",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "summary_en": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "lines": [],
+   "title_mn": "2027 онд AI хэрэглээ хямдарч, бүтээх зардал нь өсөх төлөвтэй байна",
+   "summary_mn": "Нээлттэй загваруудын хөгжлөөр хиймэл оюуны хэрэглээ хямдарч байгаа ч дэд бүтцийн зардал өссөөр байгаа нь стартапуудад томоохон сорилт болж байна.",
+   "body_mn": "Хиймэл оюуны хүчин чадал нэмэгдэж, нээлттэй жинтэй загварууд сайжрахын хэрээр хиймэл оюуны хэрэглээ улам хямд болж байгаа ч түүнийг хөгжүүлэх дэд бүтцийн зардал эсрэгээрээ өсөж байгааг шинжээчид анхааруулж байна.\n\nЗуны саруудаас хойш токений нийт хэрэглээ 89 хувиар өссөн боловч компаниудын токенд зарцуулж буй төсөв бараг нэмэгдээгүй байна. Үүний зэрэгцээ GPU чипийн үнэ өсөж, нийлүүлэлтийн хомсдол үүссэнээс гадна зээлийн хүү өссөн нь үүлэн тооцооллын дэд бүтцийн стартапуудад санхүүгийн хүндрэл учруулж эхэлжээ.\n\nМөн JPMorgan-ий судалгаанаас үзэхэд аж ахуйн нэгжүүдийн дөнгөж 21 хувь нь хиймэл оюунаас үүдэлтэй бодит орлогын өсөлт бүртгэсэн байна. Үүнээс шалтгаалан олон байгууллага Claude зэрэг хаалттай, өндөр үнэтэй загваруудаас татгалзаж, өдөр тутмын хэрэгцээндээ нээлттэй загваруудыг ашиглах хандлага руу шилжиж байна.",
+   "published": "2026-12-29T15:45:00Z",
+   "added": "2027-01-01T06:36:33Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "dd4326a52b06781f",
+   "section": "ai",
+   "subtopic": "ai-devtools",
+   "source": "GitHub Blog",
+   "source_label": "GitHub Blog",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "summary_en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+   "lines": [],
+   "title_mn": "bcrypt-ийг бүтээгч Нильс Провос хиймэл оюуны аюулгүй байдлын талаар ярилаа",
+   "summary_mn": "bcrypt алгоритмыг хамтран зохиогч Нильс Провос өөрийнх нь 27 жилийн өмнөх кодын алдааг AI илрүүлсэн тухай болон AI агентуудын хамгаалалтын талаар хуваалцав.",
+   "body_mn": "Нууц үг хэшлэх bcrypt алгоритмыг хамтран бүтээгч, аюулгүй байдлын шинжээч Нильс Провос GitHub-д өгсөн ярилцлагадаа өөрийн карьер болон хиймэл оюуны шинэ эрин үеийн аюулгүй байдлын талаар хуваалцжээ.\n\n2026 оны дөрөвдүгээр сард Anthropic-ийн Mythos загвар OpenBSD үйлдлийн системээс ноцтой эмзэг байдал илрүүлсэн бөгөөд шалгаж үзэхэд энэ нь Нильс Провосын 1998 онд бичсэн сүлжээний код байсан аж. Энэхүү алдаа нь 27 жилийн турш нууц байсан ч ганц сүлжээний пакет илгээхэд л төхөөрөмжийг унагах аюултай байсныг хиймэл оюун илрүүлжээ.\n\nТэрээр криптографын түүхэн хөгжил болон өнөөгийн хиймэл оюуны агентуудын аюулгүй байдлыг хэрхэн хангах, системийн сул талуудыг урьдчилан хамгаалах аргуудын талаар дэлгэрэнгүй ярилцсан байна.",
+   "published": "2026-12-29T16:00:00Z",
+   "added": "2027-01-01T06:36:33Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ef63d4b2c97edde3",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "lines": [],
+   "title_mn": "Nvidia хиймэл оюуны томоохон стартапуудад их хэмжээний хөрөнгө оруулжээ",
+   "summary_mn": "Nvidia 2026 онд 139 хөрөнгө оруулалтын хэлцэлд оролцсон бөгөөд OpenAI, Anthropic зэрэг тэргүүлэгч стартапуудад олон тэрбум долларын санхүүжилт олгожээ.",
+   "body_mn": "Хиймэл оюуны тэсрэлтээс хамгийн их өсөлтийг үзүүлсэн Nvidia компани график процессороо нийлүүлэхээс гадна AI салбарын стартапуудын хамгийн идэвхтэй хөрөнгө оруулагч болсон талаар TechCrunch мэдээллээ. PitchBook-ийн тоо баримтаар тус компани 2026 онд нийт 139 хөрөнгө оруулалтын хэлцэлд оролцсон нь 2024 оны 54 хэлцлээс огцом өссөн үзүүлэлт юм.\n\nNvidia нь OpenAI компанид 2024 онд анх 100 сая долларын хөрөнгө оруулж байсан бол 2026 оны гуравдугаар сард 30 тэрбум долларын нэмэлт хөрөнгө оруулалт хийжээ. Мөн 2025 оны сүүлчээр өрсөлдөгч Anthropic компанид 10 тэрбум доллар хүртэлх хөрөнгө оруулалтын гэрээ байгуулсан байна.\n\nХэдийгээр оны төгсгөлд үүссэн дуулианы улмаас хувьцааны ханш нь 40 орчим хувиар унасан ч Nvidia-ийн зах зээлийн үнэлгээ 3.4 их наяд ам.долларт хадгалагдаж байгаа бөгөөд стартапуудад хийх хөрөнгө оруулалтын стратегиа эргэн нягталж байна.",
+   "published": "2026-12-29T16:05:00Z",
+   "added": "2027-01-01T06:36:33Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "809908d1d23c763b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "summary_en": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+   "lines": [],
+   "title_mn": "QEMU-ийн эмзэг байдлын улмаас VPS серверийг бүрэн унтрааж асаах шаардлага тулгарав",
+   "summary_mn": "QEMU виртуалчлалын системээс үндсэн хост руу нэвтрэх боломж олгодог CVE-2026-137688 эмзэг байдал илэрчээ. Засварыг бүрэн суулгахын тулд серверийг үйлдлийн систем дотроос ребут хийх биш, бүрэн унтрааж асаах шаардлагатайг хостинг нийлүүлэгчид анхаарууллаа.",
+   "body_mn": "QEMU виртуалчлалын системээс виртуал машины хязгаарыг давж үндсэн хост сервер рүү халдах (VM escape) ноцтой эмзэг байдал илэрлээ. Үүний улмаас Германы хостинг нийлүүлэгч netcup компани хэрэглэгчдийнхээ виртуал серверийг засвар бүрэн үйлчлэх хүртэл унтрааж дахин асаахыг (power cycle) шаардаж эхэлсэн байна.\n\nCVE-2026-137688 дугаартай уг алдаа нь виртуал сүлжээний картыг хурдасгагч vhost-net модульд үүссэн use-after-free төрлийн санах ойн цоорхой юм. Виртуал машин дотор админ эрхтэй хэрэглэгч хост системийн санах ойд халдаж, хост дээр дурын код ажиллуулах эрсдэлтэй бөгөөд Red Hat үүнд CVSS 8.2 оноо өгчээ. Түрээсийн VPS хэрэглэгчид өөрсдийн сервер дээрээ админ эрхтэй байдаг тул энэ нь үйлчилгээ үзүүлэгчдэд шууд аюул учруулж байна.\n\nЗасварыг хэрэгжүүлэхэд үйлдлийн систем дотроос энгийн reboot хийх нь хангалтгүй бөгөөд хост дээр ажиллаж буй QEMU процесс хуучин кодтойгоо үлддэг байна. Иймд серверийг бүрэн зогсоож дахин асаах эсвэл засвар хийгдсэн өөр хост руу шууд шилжүүлэх шаардлагатайг Proxmox болон netcup компаниуд хэрэглэгчдэдээ мэдэгджээ.",
+   "published": "2026-12-29T16:07:53Z",
+   "added": "2027-01-01T06:36:33Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
   }
  }
 ]

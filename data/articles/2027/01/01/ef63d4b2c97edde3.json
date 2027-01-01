@@ -1,0 +1,19 @@
+{
+ "id": "ef63d4b2c97edde3",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+ "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+ "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+ "lines": [],
+ "title_mn": "Nvidia хиймэл оюуны томоохон стартапуудад их хэмжээний хөрөнгө оруулжээ",
+ "summary_mn": "Nvidia 2026 онд 139 хөрөнгө оруулалтын хэлцэлд оролцсон бөгөөд OpenAI, Anthropic зэрэг тэргүүлэгч стартапуудад олон тэрбум долларын санхүүжилт олгожээ.",
+ "body_mn": "Хиймэл оюуны тэсрэлтээс хамгийн их өсөлтийг үзүүлсэн Nvidia компани график процессороо нийлүүлэхээс гадна AI салбарын стартапуудын хамгийн идэвхтэй хөрөнгө оруулагч болсон талаар TechCrunch мэдээллээ. PitchBook-ийн тоо баримтаар тус компани 2026 онд нийт 139 хөрөнгө оруулалтын хэлцэлд оролцсон нь 2024 оны 54 хэлцлээс огцом өссөн үзүүлэлт юм.\n\nNvidia нь OpenAI компанид 2024 онд анх 100 сая долларын хөрөнгө оруулж байсан бол 2026 оны гуравдугаар сард 30 тэрбум долларын нэмэлт хөрөнгө оруулалт хийжээ. Мөн 2025 оны сүүлчээр өрсөлдөгч Anthropic компанид 10 тэрбум доллар хүртэлх хөрөнгө оруулалтын гэрээ байгуулсан байна.\n\nХэдийгээр оны төгсгөлд үүссэн дуулианы улмаас хувьцааны ханш нь 40 орчим хувиар унасан ч Nvidia-ийн зах зээлийн үнэлгээ 3.4 их наяд ам.долларт хадгалагдаж байгаа бөгөөд стартапуудад хийх хөрөнгө оруулалтын стратегиа эргэн нягталж байна.",
+ "published": "2026-12-29T16:05:00Z",
+ "added": "2027-01-01T06:36:33Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

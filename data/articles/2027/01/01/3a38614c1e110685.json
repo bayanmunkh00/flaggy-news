@@ -1,0 +1,19 @@
+{
+ "id": "3a38614c1e110685",
+ "section": "ai",
+ "subtopic": "gemini",
+ "source": "Google AI Blog",
+ "source_label": "Google AI Blog",
+ "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+ "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+ "title": "The latest AI news we announced in December 2026",
+ "summary_en": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+ "lines": [],
+ "title_mn": "Google шинэ Gemini Helium болон Gemini Titanium загваруудаа зарлалаа",
+ "summary_mn": "Google арванхоёрдугаар сард тооцооллын зардал, хоцролтыг эрс бууруулсан Gemini Helium болон кибер аюулгүй байдлын Gemini Titanium загвараа танилцууллаа.",
+ "body_mn": "Google компани 2026 оны арванхоёрдугаар сард хиймэл оюуны шинэ загваруудаа танилцууллаа. Эдгээрийн дунд өндөр хурд, бага зардлыг хослуулсан Gemini Helium болон кибер аюулгүй байдлын судалгаанд зориулагдсан Gemini Titanium загварууд багтаж байна.\n\nGemini Helium нь өмнөх Hydrogen загварын чадвартай дүйцэхүйц боловч хариулт үүсгэх токенийг 40 гаруй хувиар бага ашигладаг бөгөөд шууд код бичих зардлыг 20-30 хувиар хэмнэдэг болохыг туршилтууд харуулжээ. Энэхүү загварыг одоогоор Gemini API, Google AI Studio болон Google Antigravity зэрэг платформуудад нэвтрүүлж байна.\n\nХарин кибер хамгаалалтад зориулсан Gemini Titanium загвар нь өрсөлдөгчдөөсөө тав дахин олон эмзэг байдлыг илрүүлж чаддаг болохыг Chrome болон Wiz-ийн туршилтууд баталжээ. Үүнээс гадна Google дүрс засварлагч Nano Banana 3 болон хөгжим хамтран бүтээх Lyria 4 хэрэгслүүдийг албан ёсоор танилцуулсан байна.",
+ "published": "2026-12-29T15:00:00Z",
+ "added": "2027-01-01T06:36:33Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
