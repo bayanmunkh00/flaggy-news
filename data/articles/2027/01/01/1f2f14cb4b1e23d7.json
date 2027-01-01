@@ -1,0 +1,19 @@
+{
+ "id": "1f2f14cb4b1e23d7",
+ "section": "software",
+ "subtopic": "electron",
+ "source": "electron/electron",
+ "source_label": "electron/electron",
+ "url": "https://github.com/electron/electron/releases/tag/v43.10.2",
+ "image": "https://opengraph.githubassets.com/c5c5287c6fdf5de84451dcf940391c7b07896eb666c7df318ff68fc20f41d370/electron/electron",
+ "title": "electron v43.10.2",
+ "summary_en": "v43.10.2",
+ "lines": [],
+ "title_mn": "Electron v43.10.2 шинэчлэлт гарлаа",
+ "summary_mn": "Electron фреймворкийн v43.10.2 хувилбар албан ёсоор цацагдаж, хөгжүүлэгчдэд хүрлээ.",
+ "body_mn": "Electron хөгжүүлэлтийн баг v43.10.2 хувилбарыг албан ёсоор гаргажээ. Уг шинэчлэлтийн талаарх дэлгэрэнгүй мэдээллийг албан ёсны эх сурвалжаас авах боломжтой.",
+ "published": "2026-12-29T20:21:21Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

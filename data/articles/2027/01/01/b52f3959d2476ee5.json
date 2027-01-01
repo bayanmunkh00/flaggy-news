@@ -1,0 +1,19 @@
+{
+ "id": "b52f3959d2476ee5",
+ "section": "vibe",
+ "subtopic": "vibe-coding",
+ "source": "Simon Willison",
+ "source_label": "Simon Willison",
+ "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+ "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+ "title": "Datasette video advent calendar retrospective",
+ "summary_en": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to…",
+ "lines": [],
+ "title_mn": "Datasette төслийн 2026 оны видео хуанлийн дүгнэлт",
+ "summary_mn": "Simon Willison 2026 оны турш Datasette экосистемд хийсэн шинэчлэлтүүдээ өдөр бүр видео хэлбэрээр танилцуулсан advent calendar төслөө дүгнэв.",
+ "body_mn": "Хөгжүүлэгч Simon Willison 2026 оны 12 дугаар сарын 1-нээс 25-ны хооронд Datasette экосистемд нэмэгдсэн шинэ боломжуудыг тайлбарласан өдөр тутмын богино видеонуудыг нийтэлжээ. Тэрээр уг төслийнхөө гол зорилгыг Datasette-ийн баримтжуулалтад дутуу буй видео хэсгийг нөхөх болон өөрийнхөө видео контент бүтээх чадварыг сайжруулах зорилготой байсан хэмээн тайлбарлав.\n\nЭнэхүү төслөөр дамжуулан тэрээр Descript хэрэгслийг ашиглан дэлгэц болон камерын бичлэгийг зэрэг хийх, транскрипт дээр үндэслэн засварлах арга барилыг эзэмшсэн байна. Мөн видео бүтээх явцад гарсан туршлагаасаа хуваалцаж, нэг удаагийн бичлэг хийж дараа нь давхардсан хэсгүүдийг хасах нь илүү хурдан бөгөөд үр дүнтэй болохыг онцолжээ.\n\nШинэ бүтээгдэхүүн гаргах явцад контент бүтээх, олон нийтэд ойлгомжтойгоор хүргэх нь программ хангамж хөгжүүлэлтийн чухал хэсэг болохыг уг төсөл харуулсан байна. Хөгжүүлэгчид энэ туршлагаас санаа авч өөрсдийн бүтээгдэхүүнийг видео хэлбэрээр илүү сайн танилцуулах боломжтой.",
+ "published": "2026-12-29T20:24:35Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d24cc44c5cddf807",
+ "section": "hacker",
+ "subtopic": "bug-bounty",
+ "source": "Medium bug bounty writeup",
+ "source_label": "Medium bug bounty writeup",
+ "url": "https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5",
+ "image": "https://cdn-images-1.medium.com/max/1532/1*tBB8diaAn4uysjNOmXnOpA.png",
+ "title": "Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata",
+ "summary_en": "Blind SSRF in a private program on HackerOne Continue reading on InfoSec Write-ups »",
+ "lines": [],
+ "title_mn": "HTTP Redirect ашиглан IP шүүлтийг тойрч, OCI метадатаг шалгасан Blind SSRF эмзэг байдал",
+ "summary_mn": "HackerOne-ийн хаалттай хөтөлбөрт HTTP Redirect ашиглан сүлжээний хамгаалалтын IP шүүлтийг тойрч гарсан Blind SSRF эмзэг байдлыг илрүүлжээ.",
+ "body_mn": "HackerOne платформ дээрх нэгэн хувийн bug bounty хөтөлбөрийн хүрээнд Blind SSRF (Server-Side Request Forgery) эмзэг байдал илэрсэн тайланг InfoSec Write-ups нийтэлжээ. Уг эмзэг байдал нь өгөгдөл хүлээн авах (ingestion) үеийн IP хаягийн шүүлтүүрийг тойрч гарах боломж олгосон байна.\n\nСудлаач HTTP Redirect буюу чиглүүлэлтийн техникийг ашиглан серверээс дотоод сүлжээ рүү хандах хүсэлт илгээж, улмаар Oracle Cloud Infrastructure (OCI)-ийн дотоод метадата сервер рүү хүсэлт илгээж чаджээ. Үүний үр дүнд сүлжээний хамгаалалтын заагийг алгасч, үүлэн дэд бүтцийн мэдээллийг тандах боломж бүрдсэн байна.",
+ "published": "2026-12-29T16:14:46Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

@@ -1,0 +1,19 @@
+{
+ "id": "4885f6cbacffb491",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+ "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+ "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+ "lines": [],
+ "title_mn": "XPeng компани хүн дүрст роботууд автомашинаас нь илүү ашигтай болно гэж үзэж байна",
+ "summary_mn": "Хятадын цахилгаан автомашин үйлдвэрлэгч XPeng компани хүн дүрст роботын бизнес нь 3-4 жилийн дотор авто бизнесийг нь орлогоороо гүйцэх магадлалтай гэж мэдэгдлээ.",
+ "body_mn": "Хятадын цахилгаан автомашин үйлдвэрлэгч XPeng компани хүн дүрст роботын зах зээлд хүчтэй нэвтэрч байгаа бөгөөд уг бизнес нь ойрын гурван жилдээ багтан автомашины бизнелээсээ илүү их ашиг олох боломжтой гэж үзэж байна. Тус компанийн үүсгэн байгуулагч бөгөөд Гүйцэтгэх захирал Хэ Сяопэн TechCrunch-д өгсөн ярилцлагадаа энэ тухай онцолжээ.\n\nXPeng компани 2018 оноос хойш робот техникийн салбарт хөрөнгө оруулалт хийж ирсэн ба 2027 оны 1 дүгээр сард IRON нэртэй хүн дүрст роботоо олноор үйлдвэрлэж эхлэхээр төлөвлөж байна. Тэдний автомат жолоодлогын технологи болон физик хиймэл оюун ухааны архитектур нь автомашин болон роботуудад хоёуланд нь ашиглагдах ажээ.\n\nКомпанийн зүгээс автомашины технологийн 75 хувийг хүн дүрст роботуудад ашиглах боломжтой гэж үзэж байна. Үүнд навигаци, саад тотроос зайлсхийх, AI тооцоолол зэрэг чадварууд багтаж байгаа ба эхний ээлжид бизнес хэрэглэгчдэд чиглэнэ.",
+ "published": "2026-12-29T20:15:00Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

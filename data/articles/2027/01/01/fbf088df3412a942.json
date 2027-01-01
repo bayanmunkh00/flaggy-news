@@ -1,0 +1,19 @@
+{
+ "id": "fbf088df3412a942",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Crypto Briefing",
+ "url": "https://cryptobriefing.com/kimi-k32-flash-ranks-first-among-open-weight-models-in-agent-arena-index/",
+ "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/29133656/cb-image-hVryLQau.jpg",
+ "title": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index",
+ "summary_en": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index Crypto Briefing",
+ "lines": [],
+ "title_mn": "Moonshot AI-гийн Kimi K3.2 Flash загвар Agent Arena Index жагсаалтыг тэргүүллээ",
+ "summary_mn": "Moonshot AI-гийн бүтээсэн Kimi K3.2 Flash загвар Agent Arena Index-т 1,224 оноогоор тэргүүлж, open-weight загваруудын дунд өртөг-гүйцэтгэлээрээ шилдэг нь боллоо.",
+ "body_mn": "Moonshot AI компанийн хөгжүүлсэн Kimi K3.2 Flash загвар нь Agent Arena Index жагсаалтад 1,224 оноо авч, нэг удаагийн даалгаврын дундаж өртөг нь 0.31 ам доллар болсноор томоохон амжилт үзүүллээ. Энэхүү загвар нь хурд болон өртөг хэмнэлтийг чухалчилдаг бөгөөд 1 сая токенийн контекст цонх, олон төрлийн мэдээлэл хүлээн авах чадвартай юм.\n\nЗагварын жингүүдийг одоогоор албан ёсоор дэлгээгүй байгаа хэдий ч энэхүү үзүүлэлт нь open-source ангилалд тэргүүлэх боломжтойг харуулж байна. Зах зээл үүнд эерэгээр хандаж, холбогдох таамаглалын зах зээл дэх магадлал өсжээ.\n\nАжиглагчид Moonshot AI компани Kimi K3.2 Flash загварын жин болон лицензийг олон нийтэд нээх зарлалыг анхааралтай ажиглаж байна. Энэ нь тухайн загварын open-weight ангилал дахь байр суурийг илүү баталгаажуулах юм.",
+ "published": "2026-12-29T18:37:55Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

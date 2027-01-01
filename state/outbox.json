@@ -784,5 +784,159 @@
    "ai": "gemini:gemini-3.8-flash",
    "score": 4
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "d24cc44c5cddf807",
+   "section": "hacker",
+   "subtopic": "bug-bounty",
+   "source": "Medium bug bounty writeup",
+   "source_label": "Medium bug bounty writeup",
+   "url": "https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5",
+   "image": "https://cdn-images-1.medium.com/max/1532/1*tBB8diaAn4uysjNOmXnOpA.png",
+   "title": "Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata",
+   "summary_en": "Blind SSRF in a private program on HackerOne Continue reading on InfoSec Write-ups »",
+   "lines": [],
+   "title_mn": "HTTP Redirect ашиглан IP шүүлтийг тойрч, OCI метадатаг шалгасан Blind SSRF эмзэг байдал",
+   "summary_mn": "HackerOne-ийн хаалттай хөтөлбөрт HTTP Redirect ашиглан сүлжээний хамгаалалтын IP шүүлтийг тойрч гарсан Blind SSRF эмзэг байдлыг илрүүлжээ.",
+   "body_mn": "HackerOne платформ дээрх нэгэн хувийн bug bounty хөтөлбөрийн хүрээнд Blind SSRF (Server-Side Request Forgery) эмзэг байдал илэрсэн тайланг InfoSec Write-ups нийтэлжээ. Уг эмзэг байдал нь өгөгдөл хүлээн авах (ingestion) үеийн IP хаягийн шүүлтүүрийг тойрч гарах боломж олгосон байна.\n\nСудлаач HTTP Redirect буюу чиглүүлэлтийн техникийг ашиглан серверээс дотоод сүлжээ рүү хандах хүсэлт илгээж, улмаар Oracle Cloud Infrastructure (OCI)-ийн дотоод метадата сервер рүү хүсэлт илгээж чаджээ. Үүний үр дүнд сүлжээний хамгаалалтын заагийг алгасч, үүлэн дэд бүтцийн мэдээллийг тандах боломж бүрдсэн байна.",
+   "published": "2026-12-29T16:14:46Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "6e7c41a1c6568ca9",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/claude-users-canceling-anger-anthropic-170713023.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/27cb1255cfbcd98f9e66ab5c352ae6586e1b7e93cdd8546aeb6d47277ece56d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fd0dffe9cb7a77068b4a182d83d18ead6.png",
+   "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
+   "summary_en": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling Yahoo Finance",
+   "lines": [],
+   "title_mn": "Claude-ийн хэрэглэгчид цуцлалт хийж байгаа ч Anthropic-ийн хувьцаа тогтвортой байна",
+   "summary_mn": "Umber Finch дуулианаас үүдэн хэрэглэгчид захиалгаа цуцалж байгаа ч байгууллагын орлого өндөр тул хөрөнгө оруулагчид тайван байна.",
+   "body_mn": "Claude Desktop аппликейшнд нууцаар суусан Umber Finch хяналтын модулиас болж хэрэглэгчид захиалгаа олноор цуцалж эхэлснийг Axios мэдээллээ. Хэдий тийм боловч Anthropic-ийн хувьцааны ханшид төдийлөн савлагаа ажиглагдсангүй, $156.40 түвшинд тогтвортой байна.\n\nУчир нь хувийн захиалгын төлбөр нь Anthropic-ийн нийт орлогын ердөө 21 хувийг бүрдүүлдэг бол үлдсэн 79 хувийг Enterprise болон API ашиглалтын төлбөрөөс олдог байна. Тус компанид жилд 100 мянгаас дээш доллар төлдөг 11,900 гаруй томоохон байгууллага орлогын дийлэнхийг бүрдүүлдэг бөгөөд тэдний системд дээрх туршилтыг явуулаагүй ажээ.\n\nТүүнчлэн 1-р сарын 5-нд тус компанийн 303 сая ширхэг хувьцааны түгжээ тайлагдах (unlock) хугацаа ойртож байгаа тул хөрөнгө оруулагчид эдгээр хүчин зүйлсийг илүүтэй анхаарч байна.",
+   "published": "2026-12-29T17:07:13Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fbf088df3412a942",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/kimi-k32-flash-ranks-first-among-open-weight-models-in-agent-arena-index/",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/29133656/cb-image-hVryLQau.jpg",
+   "title": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index",
+   "summary_en": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index Crypto Briefing",
+   "lines": [],
+   "title_mn": "Moonshot AI-гийн Kimi K3.2 Flash загвар Agent Arena Index жагсаалтыг тэргүүллээ",
+   "summary_mn": "Moonshot AI-гийн бүтээсэн Kimi K3.2 Flash загвар Agent Arena Index-т 1,224 оноогоор тэргүүлж, open-weight загваруудын дунд өртөг-гүйцэтгэлээрээ шилдэг нь боллоо.",
+   "body_mn": "Moonshot AI компанийн хөгжүүлсэн Kimi K3.2 Flash загвар нь Agent Arena Index жагсаалтад 1,224 оноо авч, нэг удаагийн даалгаврын дундаж өртөг нь 0.31 ам доллар болсноор томоохон амжилт үзүүллээ. Энэхүү загвар нь хурд болон өртөг хэмнэлтийг чухалчилдаг бөгөөд 1 сая токенийн контекст цонх, олон төрлийн мэдээлэл хүлээн авах чадвартай юм.\n\nЗагварын жингүүдийг одоогоор албан ёсоор дэлгээгүй байгаа хэдий ч энэхүү үзүүлэлт нь open-source ангилалд тэргүүлэх боломжтойг харуулж байна. Зах зээл үүнд эерэгээр хандаж, холбогдох таамаглалын зах зээл дэх магадлал өсжээ.\n\nАжиглагчид Moonshot AI компани Kimi K3.2 Flash загварын жин болон лицензийг олон нийтэд нээх зарлалыг анхааралтай ажиглаж байна. Энэ нь тухайн загварын open-weight ангилал дахь байр суурийг илүү баталгаажуулах юм.",
+   "published": "2026-12-29T18:37:55Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4885f6cbacffb491",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "lines": [],
+   "title_mn": "XPeng компани хүн дүрст роботууд автомашинаас нь илүү ашигтай болно гэж үзэж байна",
+   "summary_mn": "Хятадын цахилгаан автомашин үйлдвэрлэгч XPeng компани хүн дүрст роботын бизнес нь 3-4 жилийн дотор авто бизнесийг нь орлогоороо гүйцэх магадлалтай гэж мэдэгдлээ.",
+   "body_mn": "Хятадын цахилгаан автомашин үйлдвэрлэгч XPeng компани хүн дүрст роботын зах зээлд хүчтэй нэвтэрч байгаа бөгөөд уг бизнес нь ойрын гурван жилдээ багтан автомашины бизнелээсээ илүү их ашиг олох боломжтой гэж үзэж байна. Тус компанийн үүсгэн байгуулагч бөгөөд Гүйцэтгэх захирал Хэ Сяопэн TechCrunch-д өгсөн ярилцлагадаа энэ тухай онцолжээ.\n\nXPeng компани 2018 оноос хойш робот техникийн салбарт хөрөнгө оруулалт хийж ирсэн ба 2027 оны 1 дүгээр сард IRON нэртэй хүн дүрст роботоо олноор үйлдвэрлэж эхлэхээр төлөвлөж байна. Тэдний автомат жолоодлогын технологи болон физик хиймэл оюун ухааны архитектур нь автомашин болон роботуудад хоёуланд нь ашиглагдах ажээ.\n\nКомпанийн зүгээс автомашины технологийн 75 хувийг хүн дүрст роботуудад ашиглах боломжтой гэж үзэж байна. Үүнд навигаци, саад тотроос зайлсхийх, AI тооцоолол зэрэг чадварууд багтаж байгаа ба эхний ээлжид бизнес хэрэглэгчдэд чиглэнэ.",
+   "published": "2026-12-29T20:15:00Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "1f2f14cb4b1e23d7",
+   "section": "software",
+   "subtopic": "electron",
+   "source": "electron/electron",
+   "source_label": "electron/electron",
+   "url": "https://github.com/electron/electron/releases/tag/v43.10.2",
+   "image": "https://opengraph.githubassets.com/c5c5287c6fdf5de84451dcf940391c7b07896eb666c7df318ff68fc20f41d370/electron/electron",
+   "title": "electron v43.10.2",
+   "summary_en": "v43.10.2",
+   "lines": [],
+   "title_mn": "Electron v43.10.2 шинэчлэлт гарлаа",
+   "summary_mn": "Electron фреймворкийн v43.10.2 хувилбар албан ёсоор цацагдаж, хөгжүүлэгчдэд хүрлээ.",
+   "body_mn": "Electron хөгжүүлэлтийн баг v43.10.2 хувилбарыг албан ёсоор гаргажээ. Уг шинэчлэлтийн талаарх дэлгэрэнгүй мэдээллийг албан ёсны эх сурвалжаас авах боломжтой.",
+   "published": "2026-12-29T20:21:21Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "b52f3959d2476ee5",
+   "section": "vibe",
+   "subtopic": "vibe-coding",
+   "source": "Simon Willison",
+   "source_label": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+   "title": "Datasette video advent calendar retrospective",
+   "summary_en": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to…",
+   "lines": [],
+   "title_mn": "Datasette төслийн 2026 оны видео хуанлийн дүгнэлт",
+   "summary_mn": "Simon Willison 2026 оны турш Datasette экосистемд хийсэн шинэчлэлтүүдээ өдөр бүр видео хэлбэрээр танилцуулсан advent calendar төслөө дүгнэв.",
+   "body_mn": "Хөгжүүлэгч Simon Willison 2026 оны 12 дугаар сарын 1-нээс 25-ны хооронд Datasette экосистемд нэмэгдсэн шинэ боломжуудыг тайлбарласан өдөр тутмын богино видеонуудыг нийтэлжээ. Тэрээр уг төслийнхөө гол зорилгыг Datasette-ийн баримтжуулалтад дутуу буй видео хэсгийг нөхөх болон өөрийнхөө видео контент бүтээх чадварыг сайжруулах зорилготой байсан хэмээн тайлбарлав.\n\nЭнэхүү төслөөр дамжуулан тэрээр Descript хэрэгслийг ашиглан дэлгэц болон камерын бичлэгийг зэрэг хийх, транскрипт дээр үндэслэн засварлах арга барилыг эзэмшсэн байна. Мөн видео бүтээх явцад гарсан туршлагаасаа хуваалцаж, нэг удаагийн бичлэг хийж дараа нь давхардсан хэсгүүдийг хасах нь илүү хурдан бөгөөд үр дүнтэй болохыг онцолжээ.\n\nШинэ бүтээгдэхүүн гаргах явцад контент бүтээх, олон нийтэд ойлгомжтойгоор хүргэх нь программ хангамж хөгжүүлэлтийн чухал хэсэг болохыг уг төсөл харуулсан байна. Хөгжүүлэгчид энэ туршлагаас санаа авч өөрсдийн бүтээгдэхүүнийг видео хэлбэрээр илүү сайн танилцуулах боломжтой.",
+   "published": "2026-12-29T20:24:35Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "4366badecf792280",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "summary_en": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "lines": [],
+   "title_mn": "PaperCut серверийн эмзэг байдлыг ашигласан zero-day халдлагуудад засвар хийлээ",
+   "summary_mn": "PaperCut компани NG болон MF серверүүдэд илэрсэн, хиймэл оюун ухаан ашигласан zero-day халдлагад өртөж болзошгүй 7 эмзэг байдлыг яаралтай засварлалаа.",
+   "body_mn": "PaperCut компани өөрийн NG болон MF хэвлэлийн удирдлагын программ хангамжид илэрсэн долоон ширхэг эмзэг байдлыг засах яаралтай шинэчлэлтийг гаргалаа. Зарим серверүүд интернэтэд нээлттэй байршсаны улмаас энэхүү эмзэг байдлыг ашигласан халдлагууд бүртгэгдсэн байна.\n\nКомпанийн мэдээлснээр хакерууд систем рүү нэвтрэхийн тулд хэд хэдэн эмзэг байдлыг хооронд нь холбож ашигласан бөгөөд энэ нь хиймэл оюун ухааны тусламжтай хийгдсэн zero-day халдлагууд байжээ. Эдгээр эмзэг байдал нь Windows, Linux, macOS үйлдлийн систем дээрх PaperCut NG болон MF хувилбаруудад нөлөөлж байгаа юм.\n\nPaperCut хэрэглэгчдэд хандан хамгийн сүүлийн үеийн 26.0.8 болон 25.0.15 хувилбарууд руу яаралтай шилжихийг зөвлөв. Мөн систем админуудад шинэчлэлт хийх хүртэл интернэт хандалтыг хаах, серверүүдээ сайтар шалгахыг анхааруулжээ.",
+   "published": "2026-12-29T20:36:45Z",
+   "added": "2027-01-01T15:22:15Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 5
+  }
  }
 ]

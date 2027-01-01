@@ -1,0 +1,19 @@
+{
+ "id": "4366badecf792280",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg",
+ "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+ "summary_en": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+ "lines": [],
+ "title_mn": "PaperCut серверийн эмзэг байдлыг ашигласан zero-day халдлагуудад засвар хийлээ",
+ "summary_mn": "PaperCut компани NG болон MF серверүүдэд илэрсэн, хиймэл оюун ухаан ашигласан zero-day халдлагад өртөж болзошгүй 7 эмзэг байдлыг яаралтай засварлалаа.",
+ "body_mn": "PaperCut компани өөрийн NG болон MF хэвлэлийн удирдлагын программ хангамжид илэрсэн долоон ширхэг эмзэг байдлыг засах яаралтай шинэчлэлтийг гаргалаа. Зарим серверүүд интернэтэд нээлттэй байршсаны улмаас энэхүү эмзэг байдлыг ашигласан халдлагууд бүртгэгдсэн байна.\n\nКомпанийн мэдээлснээр хакерууд систем рүү нэвтрэхийн тулд хэд хэдэн эмзэг байдлыг хооронд нь холбож ашигласан бөгөөд энэ нь хиймэл оюун ухааны тусламжтай хийгдсэн zero-day халдлагууд байжээ. Эдгээр эмзэг байдал нь Windows, Linux, macOS үйлдлийн систем дээрх PaperCut NG болон MF хувилбаруудад нөлөөлж байгаа юм.\n\nPaperCut хэрэглэгчдэд хандан хамгийн сүүлийн үеийн 26.0.8 болон 25.0.15 хувилбарууд руу яаралтай шилжихийг зөвлөв. Мөн систем админуудад шинэчлэлт хийх хүртэл интернэт хандалтыг хаах, серверүүдээ сайтар шалгахыг анхааруулжээ.",
+ "published": "2026-12-29T20:36:45Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 5
+}

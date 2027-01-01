@@ -1,0 +1,19 @@
+{
+ "id": "6e7c41a1c6568ca9",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "Yahoo Finance",
+ "url": "https://finance.yahoo.com/markets/stocks/articles/claude-users-canceling-anger-anthropic-170713023.html",
+ "image": "https://s.yimg.com/lo/mysterio/api/27cb1255cfbcd98f9e66ab5c352ae6586e1b7e93cdd8546aeb6d47277ece56d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2Fd0dffe9cb7a77068b4a182d83d18ead6.png",
+ "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
+ "summary_en": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling Yahoo Finance",
+ "lines": [],
+ "title_mn": "Claude-ийн хэрэглэгчид цуцлалт хийж байгаа ч Anthropic-ийн хувьцаа тогтвортой байна",
+ "summary_mn": "Umber Finch дуулианаас үүдэн хэрэглэгчид захиалгаа цуцалж байгаа ч байгууллагын орлого өндөр тул хөрөнгө оруулагчид тайван байна.",
+ "body_mn": "Claude Desktop аппликейшнд нууцаар суусан Umber Finch хяналтын модулиас болж хэрэглэгчид захиалгаа олноор цуцалж эхэлснийг Axios мэдээллээ. Хэдий тийм боловч Anthropic-ийн хувьцааны ханшид төдийлөн савлагаа ажиглагдсангүй, $156.40 түвшинд тогтвортой байна.\n\nУчир нь хувийн захиалгын төлбөр нь Anthropic-ийн нийт орлогын ердөө 21 хувийг бүрдүүлдэг бол үлдсэн 79 хувийг Enterprise болон API ашиглалтын төлбөрөөс олдог байна. Тус компанид жилд 100 мянгаас дээш доллар төлдөг 11,900 гаруй томоохон байгууллага орлогын дийлэнхийг бүрдүүлдэг бөгөөд тэдний системд дээрх туршилтыг явуулаагүй ажээ.\n\nТүүнчлэн 1-р сарын 5-нд тус компанийн 303 сая ширхэг хувьцааны түгжээ тайлагдах (unlock) хугацаа ойртож байгаа тул хөрөнгө оруулагчид эдгээр хүчин зүйлсийг илүүтэй анхаарч байна.",
+ "published": "2026-12-29T17:07:13Z",
+ "added": "2027-01-01T15:22:15Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
