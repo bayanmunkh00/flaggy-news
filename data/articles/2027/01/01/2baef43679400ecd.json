@@ -1,0 +1,19 @@
+{
+ "id": "2baef43679400ecd",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "TechCrunch AI",
+ "source_label": "TechCrunch AI",
+ "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+ "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+ "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+ "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+ "lines": [],
+ "title_mn": "TechCrunch 2026 оны шилдэг онцлох мэдээ болон сурвалжлагаа эргэн дурсав",
+ "summary_mn": "TechCrunch редакци 2026 онд хийсэн кибер аюулгүй байдал, хиймэл оюун ухаан болон венчур хөрөнгө оруулалтын салбарын хамгийн сонирхолтой эрэн сурвалжлах мэдээллээ хуваалцлаа.",
+ "body_mn": "TechCrunch сайт 2026 оны туршид хийсэн хамгийн онцлох бөгөөд дуулиант сурвалжлага, мэдээллээ эргэн харлаа. Үүнд стартап компаниудын санхүүжилт, технологийн гигантуудын үйл ажиллагаа болон кибер аюулгүй байдлын нууцлаг ертөнцийг хамарсан олон чухал баримтууд багтжээ.\n\nТухайлбал, утас болон компьютерийн халдлагын хэрэгсэл үйлдвэрлэгч компаниудтай холбоотой дуулиант хэргүүд, хагас дамжуулагчийн Positron стартапын тэрбум долларын үнэлгээтэй санхүүжилтийн тойрог зэрэг анхаарал татсан мэдээллүүд багтсан байна. Мөн технологийн салбарын нөлөө бүхий хүмүүсийн нууц баримтуудыг ил болгосон байна.\n\nЭдгээр сурвалжлага нь технологийн бизнес болон хиймэл оюун ухааны салбарын хөгжлийн далд өрнөлийг уншигчдад ил тод хүргэснээрээ онцлог байжээ.",
+ "published": "2026-12-29T23:23:56Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 3
+}

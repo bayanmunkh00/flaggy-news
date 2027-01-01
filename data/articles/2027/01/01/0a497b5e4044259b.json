@@ -1,0 +1,19 @@
+{
+ "id": "0a497b5e4044259b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "Krebs on Security",
+ "source_label": "Krebs on Security",
+ "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+ "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+ "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+ "summary_en": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+ "lines": [],
+ "title_mn": "KrebsOnSecurity 17 жилийн ойгоо тэмдэглэж, 2026 оны аюулгүй байдлын тоймыг хүргэлээ",
+ "summary_mn": "Алдарт аюулгүй байдлын блог KrebsOnSecurity 17 жилийн ойгоо тэмдэглэж, хиймэл оюун ухааны хулгай, botnet сүлжээ болон оны гол аюулгүй байдлын сорилтуудыг дүгнэв.",
+ "body_mn": "Аюулгүй байдлын судлаач Брайан Кребсийн хөтөлдөг KrebsOnSecurity сайт 17 жилийн ойгоо тэмдэглэн өнгөрүүллээ. Өнгөрсөн онд кибер аюулгүй байдлын салбар маш олон сорилттой тулгарсан хэдий ч тус блог уншигчдынхаа рекорд хандалтыг авч чаджээ.\n\nТайланд дурдсанаар, IoT төхөөрөмжүүдийг хамарсан Kimwolf botnet болон орон сууцны прокси үйлчилгээг хиймэл оюун ухааны мэдээлэл цуглуулахад ашиглаж буй байдал энэ жилийн гол анхаарал татсан асуудал байв. Холбогдох хууль сахиулах байгууллагууд болон судлаачид олон сая төхөөрөмжийг хамран сүлжээ үүсгэсэн этгээдүүдийг илрүүлж, зохих арга хэмжээ авсан байна.\n\nМөн программ хангамжийн нийлүүлэлтийн сүлжээнд гарсан TeamPCP бүлэглэлийн халдлагууд болон холбогдох байгууллагуудын мэдээлэл алдагдсан хэргүүд нь кибер аюулгүй байдлын дэд бүтцийг сайжруулах зайлшгүй шаардлагатайг харуулсан байна.",
+ "published": "2026-12-29T23:17:21Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

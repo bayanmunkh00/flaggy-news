@@ -1,0 +1,23 @@
+{
+ "id": "199b9e80170fb7fe",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+ "image": "",
+ "title": "CVE-2026-107105 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+ "lines": [
+  "Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+  "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+  "Patch by: 2027-01-02"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "",
+ "score": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "e1515b990a0d879d",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+ "image": "",
+ "title": "CVE-2026-149566 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+ "lines": [
+  "Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+  "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+  "Patch by: 2027-01-02"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "",
+ "score": null
+}

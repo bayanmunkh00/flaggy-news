@@ -1,0 +1,19 @@
+{
+ "id": "bd9980bea6647d2d",
+ "section": "ai",
+ "subtopic": "ai-news",
+ "source": "Hugging Face",
+ "source_label": "Hugging Face",
+ "url": "https://huggingface.co/blog/agentic-resource-discovery",
+ "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+ "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+ "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+ "lines": [],
+ "title_mn": "Agentic Resource Discovery 1.0 болон Banyan: Хиймэл оюунд нээлттэй өгөгдлийг холбох нь",
+ "summary_mn": "ARD 1.0 болон Open Knowledge Format стандартууд нь хиймэл оюун ухааны агентудад SEC, Дэлхийн банк зэрэг дэлхийн нээлттэй мэдээллийн сантай шууд холбогдох боломжийг олгож байна.",
+ "body_mn": "Agentic Resource Discovery (ARD) 1.0 болон Open Knowledge Format (OKF) стандартууд албан ёсоор гарч, хиймэл оюун ухааны агентудад нээлттэй өгөгдлийг хайж олох, ашиглах стандарт арга замыг бий болголоо. Үүнтэй зэрэгцэн Hugging Face дээр нээгдсэн Banyan үйлчилгээ нь SEC, Дэлхийн банк, Eurostat зэрэг байгууллагуудын 125,000 гаруй олон нийтийн хувьсагчдыг нэгтгэжээ.\n\nЭнэхүү шинэ протоколын тусламжтайгаар хиймэл оюун ухааны агент нь шаардлагатай мэдээллийн эх сурвалжийг шууд хайж олох бөгөөд урьдчилан бэлтгэсэн текст эсвэл хуссан вэб хуудас ашиглалгүйгээр хэвлэн нийтлэгчээс шууд бодит тоон мэдээллийг татаж авах боломжтой болж байна.\n\nИнгэснээр хөгжүүлэгчид агентуудад зориулж API холболт эсвэл тусгай зааварчилгааг гараар кодлох шаардлагагүйгээр олон төрлийн нээлттэй өгөгдлийн сангуудтай автоматаар ажиллах боломж бүрдэж байна.",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

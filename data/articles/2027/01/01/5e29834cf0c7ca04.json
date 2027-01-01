@@ -1,0 +1,23 @@
+{
+ "id": "5e29834cf0c7ca04",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+ "image": "",
+ "title": "CVE-2026-13403 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+ "lines": [
+  "Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+  "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+  "Patch by: 2027-01-02"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T16:00:48Z",
+ "ai": "",
+ "score": null
+}

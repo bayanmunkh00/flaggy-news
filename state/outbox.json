@@ -938,5 +938,149 @@
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 5
   }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "0a497b5e4044259b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "Krebs on Security",
+   "source_label": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-17.png",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "summary_en": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+   "lines": [],
+   "title_mn": "KrebsOnSecurity 17 жилийн ойгоо тэмдэглэж, 2026 оны аюулгүй байдлын тоймыг хүргэлээ",
+   "summary_mn": "Алдарт аюулгүй байдлын блог KrebsOnSecurity 17 жилийн ойгоо тэмдэглэж, хиймэл оюун ухааны хулгай, botnet сүлжээ болон оны гол аюулгүй байдлын сорилтуудыг дүгнэв.",
+   "body_mn": "Аюулгүй байдлын судлаач Брайан Кребсийн хөтөлдөг KrebsOnSecurity сайт 17 жилийн ойгоо тэмдэглэн өнгөрүүллээ. Өнгөрсөн онд кибер аюулгүй байдлын салбар маш олон сорилттой тулгарсан хэдий ч тус блог уншигчдынхаа рекорд хандалтыг авч чаджээ.\n\nТайланд дурдсанаар, IoT төхөөрөмжүүдийг хамарсан Kimwolf botnet болон орон сууцны прокси үйлчилгээг хиймэл оюун ухааны мэдээлэл цуглуулахад ашиглаж буй байдал энэ жилийн гол анхаарал татсан асуудал байв. Холбогдох хууль сахиулах байгууллагууд болон судлаачид олон сая төхөөрөмжийг хамран сүлжээ үүсгэсэн этгээдүүдийг илрүүлж, зохих арга хэмжээ авсан байна.\n\nМөн программ хангамжийн нийлүүлэлтийн сүлжээнд гарсан TeamPCP бүлэглэлийн халдлагууд болон холбогдох байгууллагуудын мэдээлэл алдагдсан хэргүүд нь кибер аюулгүй байдлын дэд бүтцийг сайжруулах зайлшгүй шаардлагатайг харуулсан байна.",
+   "published": "2026-12-29T23:17:21Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "2baef43679400ecd",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "TechCrunch AI",
+   "source_label": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "lines": [],
+   "title_mn": "TechCrunch 2026 оны шилдэг онцлох мэдээ болон сурвалжлагаа эргэн дурсав",
+   "summary_mn": "TechCrunch редакци 2026 онд хийсэн кибер аюулгүй байдал, хиймэл оюун ухаан болон венчур хөрөнгө оруулалтын салбарын хамгийн сонирхолтой эрэн сурвалжлах мэдээллээ хуваалцлаа.",
+   "body_mn": "TechCrunch сайт 2026 оны туршид хийсэн хамгийн онцлох бөгөөд дуулиант сурвалжлага, мэдээллээ эргэн харлаа. Үүнд стартап компаниудын санхүүжилт, технологийн гигантуудын үйл ажиллагаа болон кибер аюулгүй байдлын нууцлаг ертөнцийг хамарсан олон чухал баримтууд багтжээ.\n\nТухайлбал, утас болон компьютерийн халдлагын хэрэгсэл үйлдвэрлэгч компаниудтай холбоотой дуулиант хэргүүд, хагас дамжуулагчийн Positron стартапын тэрбум долларын үнэлгээтэй санхүүжилтийн тойрог зэрэг анхаарал татсан мэдээллүүд багтсан байна. Мөн технологийн салбарын нөлөө бүхий хүмүүсийн нууц баримтуудыг ил болгосон байна.\n\nЭдгээр сурвалжлага нь технологийн бизнес болон хиймэл оюун ухааны салбарын хөгжлийн далд өрнөлийг уншигчдад ил тод хүргэснээрээ онцлог байжээ.",
+   "published": "2026-12-29T23:23:56Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "bd9980bea6647d2d",
+   "section": "ai",
+   "subtopic": "ai-news",
+   "source": "Hugging Face",
+   "source_label": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary_en": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "lines": [],
+   "title_mn": "Agentic Resource Discovery 1.0 болон Banyan: Хиймэл оюунд нээлттэй өгөгдлийг холбох нь",
+   "summary_mn": "ARD 1.0 болон Open Knowledge Format стандартууд нь хиймэл оюун ухааны агентудад SEC, Дэлхийн банк зэрэг дэлхийн нээлттэй мэдээллийн сантай шууд холбогдох боломжийг олгож байна.",
+   "body_mn": "Agentic Resource Discovery (ARD) 1.0 болон Open Knowledge Format (OKF) стандартууд албан ёсоор гарч, хиймэл оюун ухааны агентудад нээлттэй өгөгдлийг хайж олох, ашиглах стандарт арга замыг бий болголоо. Үүнтэй зэрэгцэн Hugging Face дээр нээгдсэн Banyan үйлчилгээ нь SEC, Дэлхийн банк, Eurostat зэрэг байгууллагуудын 125,000 гаруй олон нийтийн хувьсагчдыг нэгтгэжээ.\n\nЭнэхүү шинэ протоколын тусламжтайгаар хиймэл оюун ухааны агент нь шаардлагатай мэдээллийн эх сурвалжийг шууд хайж олох бөгөөд урьдчилан бэлтгэсэн текст эсвэл хуссан вэб хуудас ашиглалгүйгээр хэвлэн нийтлэгчээс шууд бодит тоон мэдээллийг татаж авах боломжтой болж байна.\n\nИнгэснээр хөгжүүлэгчид агентуудад зориулж API холболт эсвэл тусгай зааварчилгааг гараар кодлох шаардлагагүйгээр олон төрлийн нээлттэй өгөгдлийн сангуудтай автоматаар ажиллах боломж бүрдэж байна.",
+   "published": "2026-12-30T00:00:00Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "199b9e80170fb7fe",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "image": "",
+   "title": "CVE-2026-107105 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+   "lines": [
+    "Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+    "Patch by: 2027-01-02"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-30T00:00:00Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "e1515b990a0d879d",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "image": "",
+   "title": "CVE-2026-149566 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "lines": [
+    "Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+    "Patch by: 2027-01-02"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-30T00:00:00Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "",
+   "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "5e29834cf0c7ca04",
+   "section": "hacker",
+   "subtopic": "cve",
+   "source": "CISA KEV",
+   "source_label": "CISA",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "image": "",
+   "title": "CVE-2026-13403 added to CISA KEV (exploited in the wild)",
+   "summary_en": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+   "lines": [
+    "Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+    "Patch by: 2027-01-02"
+   ],
+   "title_mn": "",
+   "summary_mn": "",
+   "body_mn": "",
+   "published": "2026-12-30T00:00:00Z",
+   "added": "2027-01-01T16:00:48Z",
+   "ai": "",
+   "score": null
+  }
  }
 ]
