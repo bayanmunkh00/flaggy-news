@@ -1,0 +1,23 @@
+{
+ "id": "d89bf00fe4345ed5",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+ "image": "",
+ "title": "CVE-2026-94182 added to CISA KEV (exploited in the wild)",
+ "summary_en": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+ "lines": [
+  "PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability",
+  "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+  "Patch by: 2027-01-02"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T21:48:02Z",
+ "ai": "",
+ "score": null
+}

@@ -1,0 +1,23 @@
+{
+ "id": "336697ad62537fe5",
+ "section": "hacker",
+ "subtopic": "cve",
+ "source": "CISA KEV",
+ "source_label": "CISA",
+ "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+ "image": "",
+ "title": "CVE-2026-107101 added to CISA KEV (exploited in the wild)",
+ "summary_en": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+ "lines": [
+  "Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+  "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+  "Patch by: 2027-01-02"
+ ],
+ "title_mn": "",
+ "summary_mn": "",
+ "body_mn": "",
+ "published": "2026-12-30T00:00:00Z",
+ "added": "2027-01-01T21:48:02Z",
+ "ai": "",
+ "score": null
+}
