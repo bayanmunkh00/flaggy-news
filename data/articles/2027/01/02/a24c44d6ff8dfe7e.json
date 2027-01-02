@@ -1,0 +1,19 @@
+{
+ "id": "a24c44d6ff8dfe7e",
+ "section": "ai",
+ "subtopic": "anthropic",
+ "source": "Anthropic (Google News)",
+ "source_label": "The Decoder",
+ "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+ "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+ "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+ "summary_en": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 The Decoder",
+ "lines": [],
+ "title_mn": "Anthropic компани Claude Opus 5.6-д мэдээлэл хадгалахгүй байх нөхцөлийг хязгаарлав",
+ "summary_mn": "Anthropic компани Claude Opus 5.6 загварын өгөгдлийг өгөгдмөлөөр 30 хоног хадгалах шийдвэр гаргаж, байгууллагуудын Zero Data Retention гэрээг хязгаарлалаа.",
+ "body_mn": "Anthropic компани өөрийн тэргүүлэх Claude Opus 5.6 загварт хүсэлтийн өгөгдлийг өгөгдмөлөөр 30 хоног хадгалах шинэ журмыг хэрэгжүүлж эхэллээ. Урьд нь энэхүү хадгалах шаардлага зөвхөн Fable болон Mythos загваруудад хамаардаг байсан бол одоо Zero Data Retention (ZDR) гэрээтэй байгууллагуудад ч хамаарах болж байна. Энэ журам API, Claude Code, AWS Bedrock, Google Cloud зэрэг платформоор дамжуулан ашиглаж буй бизнесийн хэрэглэгчдэд хүчин төгөлдөр үйлчилнэ.\n\nКомпанийн мэдэгдсэнээр энэхүү өөрчлөлт нь аюулгүй байдалтай холбоотой ажээ. Олон зуун дараалсан өөрчлөлттэй хүсэлтээр халдлага хийх, улс орны дэмжлэгтэй тагнуулын үйл ажиллагааг илрүүлэхийн тулд нэг бүрчилсэн биш, багц хүсэлтүүдийг хамтад нь шинжлэх шаардлага үүсдэг байна. Хэрэв аюулгүй байдлын систем сэжигтэй үйлдэл илрүүлбэл эрх бүхий ажилтнууд лог өгөгдлийг шалгах ба хадгалсан өгөгдлийг загвар сургахад ашиглахгүй гэдгээ илэрхийлэв.\n\nХэрэглэгчидтэй шууд харьцдаггүй дотоод аппликейшн ашиглаж буй компаниуд тусгай зөвшөөрөл авч хуучин журмаар ажиллах боломжтой хэвээр байна. Гэсэн хэдий ч Anthropic-ийн бизнесийн хэрэглэгчид сүүлийн үед загвар ашиглалтын хязгаарлалт болон өгөгдөл цуглуулах бодлогын эсрэг шүүмжлэлтэй хандаж байна.",
+ "published": "2026-12-30T11:21:33Z",
+ "added": "2027-01-02T10:10:13Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

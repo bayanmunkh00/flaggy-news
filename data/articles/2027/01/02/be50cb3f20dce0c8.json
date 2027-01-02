@@ -1,0 +1,19 @@
+{
+ "id": "be50cb3f20dce0c8",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "GuruFocus",
+ "url": "https://www.gurufocus.com/news/9275309/baba-alibaba-unveils-qwenimage35-ai-image-model",
+ "image": "",
+ "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
+ "summary_en": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model GuruFocus",
+ "lines": [],
+ "title_mn": "Alibaba зураг үүсгэгч Qwen-Image-3.5 загвараа танилцууллаа",
+ "summary_mn": "Alibaba компани хиймэл оюунт шинэ Qwen-Image-3.5 зураг засварлах, үүсгэх загвараа албан ёсоор танилцууллаа. Энэхүү шинэ загвар нь зураг боловсруулалтын өндөр чадварыг санал болгож байна.",
+ "body_mn": "Alibaba-гийн хиймэл оюуны баг зураг үүсгэх болон засварлах зориулалттай шинэ Qwen-Image-3.5 загвараа зарлалаа.\n\nЭнэхүү шийдэл нь өмнөх хувилбаруудаа сайжруулж, дүрслэлийн чанар болон засварлах уян хатан байдалд голлон төвлөрсөн байна.",
+ "published": "2026-12-30T10:13:34Z",
+ "added": "2027-01-02T10:10:13Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 3
+}

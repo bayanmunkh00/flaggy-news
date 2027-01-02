@@ -1,0 +1,19 @@
+{
+ "id": "3adb4cae8fc3e563",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "BleepingComputer",
+ "source_label": "BleepingComputer",
+ "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+ "image": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg",
+ "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+ "summary_en": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+ "lines": [],
+ "title_mn": "Linux glibc сангаас root эрх авах боломж олгодог 26 жилийн настай алдаа илэрчээ",
+ "summary_mn": "GNU C Library (glibc) сангаас системийн администраторын бүрэн эрхийг авах боломжтой 26 жилийн настай \"glib*hit\" (CVE-2026-136270) цоорхой илэрлээ. Debian, Ubuntu, RHEL зэрэг Linux-ийн олонх тархцууд үүнд өртөж байна.",
+ "body_mn": "GNU C Library (glibc) санд 26 жилийн турш нуугдаж байсан CVE-2026-136270 буюу \"glib*hit\" нэртэй өндөр эрсдэлтэй эмзэг байдал илэрлээ. Уг алдааны улмаас энгийн хэрэглэгч систем дээр ямар нэг нууц үг оруулалгүйгээр root буюу администраторын бүрэн эрхийг хялбархан авах боломжтой болжээ.\n\nWakefield компанийн судлаачид AI агентууд ашиглан тэмдэгтийн кодоллыг шалгах явцдаа үүнийг илрүүлсэн байна. su, sudo, passwd зэрэг өндөр эрхтэй setuid программуудыг ажиллуулах үед OUTPUT_CHARSET орчны хувьсагчаар дамжуулан UTF-7 кодлол руу алдааны мэдэгдлийг хөрвүүлэхэд санах ойн хамгаалалт алдагдаж, халдагчийн байршуулсан кодыг ажиллуулах нөхцөл бүрддэг аж.\n\nТус цоорхой нь Debian (11-13), Ubuntu Desktop (20.04-26.04), RHEL 8, 9, Fedora 45, Arch Linux зэрэг томоохон системүүдэд шууд нөлөөлж байна. Харин glibc-ийн оронд musl ашигладаг Alpine Linux болон олон хэлний сан суугаагүй цомхон серверүүд өртөөгүй юм. glibc-ийн албан ёсны засвар 12-р сарын 8-нд гарсан бөгөөд системийн админуудыг багцуудаа яаралтай шинэчлэхийг анхааруулжээ.",
+ "published": "2026-12-30T12:51:52Z",
+ "added": "2027-01-02T10:10:13Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

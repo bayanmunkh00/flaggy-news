@@ -1,0 +1,19 @@
+{
+ "id": "ffd98c4b9480cf0b",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+ "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+ "summary_en": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+ "lines": [],
+ "title_mn": "macOS үйлдлийн системд зориулсан шинэ RPG Stealer хортой код илэрлээ",
+ "summary_mn": "Google Chrome-ын шинэчлэлт нэрээр халдварладаг RPG Stealer нь Mac компьютероос нууц үг, крипто түрийвч болон Claude Code, GitHub Copilot зэрэг AI хэрэгслийн эрхийг хулгайлж байна.",
+ "body_mn": "Jamf Threat Labs-ийн аюулгүй байдлын судлаачид macOS систем рүү чиглэсэн RPG Stealer хэмээх шинэ хорт кодыг илрүүлжээ. Энэхүү хортой програм нь өөрийгөө Google Chrome хөтчийн шинэчлэлт хэмээн нуун далдалж, хохирогчийн системийн нууц үг, криптовалютын түрийвчийн мэдээллийг тонодог байна. Мөн Claude Code, Codex, GitHub Copilot зэрэг хөгжүүлэгчдийн хиймэл оюунт хэрэгслүүдийн нэвтрэх токенуудыг давхар онилж буйгаараа онцлог юм.\n\nХалдлага хоёр үе шаттай хэрэгждэг бөгөөд хэрэглэгчийг Terminal дээр тусгай curl команд ажиллуулах ClickFix аргаар хуурч уншуулдаг байна. Эхний шатны ачаалагч нь Apple Developer ID-гаар баталгаажсан байсан бөгөөд Apple уг эрхийг даруй хүчингүй болгожээ. Үүний дараа системийн Full Disk Access (FDA) эрхийг нийгмийн инженерчлэлийн хуурамч цонхоор хэрэглэгчээс гаргуулан авч, хоёр дахь үндсэн бүрэлдэхүүн болох Objective-C кодыг идэвхжүүлдэг байна.\n\nУг хортой код нь Ledger болон Trezor түрийвчнүүдийн сэргээх түлхүүрийг хуурамч цонхоор хуулж авахаас гадна нууцлагдсан хөтчийн сесс (HVNC) үүсгэж, алсаас команд гүйцэтгэх, 256 МБ хүртэлх хэмжээтэй файл татах, SOCKS5 прокси үүсгэх бүрэн боломжийг халдагчдад олгож байна.",
+ "published": "2026-12-30T11:42:48Z",
+ "added": "2027-01-02T10:10:13Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 5
+}

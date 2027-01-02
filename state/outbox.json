@@ -2,226 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "d68901bdf4019575",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "Schneier on Security",
-   "source_label": "Schneier on Security",
-   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-   "image": "",
-   "title": "On the AI Cryptography “Crisis”",
-   "summary_en": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who’s-who of sites that were tested, including Amazon…",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T12:04:28Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "be18a232f8b69f2f",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
-   "title": "A Defensive Framework to Mitigate Agentic Attacks",
-   "summary_en": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T12:15:11Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "9b064897a592f374",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "summary_en": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T12:31:15Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "de7af41a0586752a",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
-   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "summary_en": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T12:46:39Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2cec0b6052b0e5c4",
-   "section": "ai",
-   "subtopic": "kimi",
-   "source": "Kimi (Google News)",
-   "source_label": "Securities.io",
-   "url": "https://www.securities.io/investing-in-moonshot-ai-how-to-buy-pre-ipo-shares/",
-   "image": "https://www.securities.io/wp-content/uploads/2026/11/494255-securities-preipo-hero.jpg",
-   "title": "Investing in Moonshot AI | How to Buy Pre-IPO Shares",
-   "summary_en": "Investing in Moonshot AI | How to Buy Pre-IPO Shares Securities.io",
-   "lines": [],
-   "title_mn": "Moonshot AI компани 50 тэрбум ам.долларын үнэлгээнд хүрч, Хонконгт IPO хийхээр төлөвлөж байна",
-   "summary_mn": "Kimi загварыг хөгжүүлэгч Бээжингийн Moonshot AI компанийн зах зээлийн үнэлгээ 50 тэрбум ам.долларт хүрсэн бөгөөд 2027 оны эхээр Хонконгийн биржид хувьцаагаа гаргахаар (IPO) төлөвлөж байна.",
-   "body_mn": "БНХАУ-ын тэргүүлэх хиймэл оюуны стартапуудын нэг Moonshot AI-ийн үнэлгээ 50 тэрбум ам.долларт хүрч, 2027 оны эхээр Хонконгийн хөрөнгийн биржид IPO хийхээр зорьж буйг Bloomberg мэдээллээ. Тус компани 2024 оны 2-р сард Alibaba болон HongShan-аас 2.5 тэрбум долларын үнэлгээтэйгээр хөрөнгө оруулалт татаж байсан бол 2026 оны дундуур үнэлгээ нь 20 тэрбум долларыг давж, жилийн давтагдах орлого нь (ARR) 200 сая долларт хүрсэн байна.\n\n2023 онд байгуулагдсан тус компани Kimi чатбот болон хэт урт контексттэй ажиллах чадвараараа алдаршсан юм. Тухайлбал, 2026 оны 7-р сард танилцуулсан Kimi K3 загвар нь 2.8 их наяд параметртэй mixture-of-experts бүтэцтэй, 1 сая токен хүртэлх контекст цонхтой бөгөөд загварын жин, дэд бүтцийг нээлттэй болгосон байна.\n\nОдоогоор хувийн хэвшилд хадгалагдаж буй Moonshot AI нь цаашид тооцоолох хүчин чадал болон судалгааны өндөр өртгийг нөхөхийн тулд хэрэглэгчдийн захиалга болон хөгжүүлэгчдэд зориулсан API орлогоо нэмэгдүүлэхэд гол анхаарлаа хандуулж байна.",
-   "published": "2026-12-29T13:00:00Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 3
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f1783f5588031015",
-   "section": "software",
-   "subtopic": "nestjs",
-   "source": "nestjs/nest",
-   "source_label": "nestjs/nest",
-   "url": "https://github.com/nestjs/nest/releases/tag/v12.8.0",
-   "image": "https://opengraph.githubassets.com/8a907ec15b986222a551acf9bbd320442e4e0e847f8eb9299c45ef8a9abaa059/nestjs/nest/releases/tag/v12.8.0",
-   "title": "nest v12.8.0",
-   "summary_en": "v12.8.0 (2026-12-29) Notable changes Regression fixes WebSockets: a store that a guard enters with AsyncLocalStorage#enterWith() is visible in a gateway handler behind an interceptor again. Since 12.7.4 it was missing, for example for cls.get() with nestjs-cls – #19008 EventPattern('topic') returns a MethodDecorator again, as in v11. Since 12.0.0, wrapping it in a decorator of your own, or using it on a handler with two parameters, did not compile – #19059 IoAdapter#createIOServer() accepts partial server options again, so adapters that spread options compile as they did in v11 – #19079…",
-   "lines": [],
-   "title_mn": "NestJS v12.8.0 хувилбар гарч, эхлүүлэлтийн хурд болон регрессийн алдаануудыг заслаа",
-   "summary_mn": "NestJS фрэймворкийн v12.8.0 шинэчлэлтээр 1,000 орчим провайдер бүхий томоохон аппликейшний асах хугацаа 360 мс-ээс 80 мс болж хурдассанаас гадна WebSockets, gRPC, файлын шалгалтын хэд хэдэн алдааг засварлажээ.",
-   "body_mn": "Node.js-ийн түгээмэл бэкэнд фрэймворк NestJS v12.8.0 хувилбараа танилцууллаа. Энэхүү хувилбараар dependency injection болон аппликейшн эхлүүлэх (startup) үе шатанд томоохон сайжруулалт хийгдэж, 1,000 провайдертай аппликейшний асах хурд локал тест дээр 360 мс байснаас 80 мс болж эрс хурдасжээ.\n\nМөн өмнөх хувилбаруудад үүссэн регрессийн алдаануудыг зассан байна. Тухайлбал, WebSockets доторх AsyncLocalStorage нэвтрэх хамгаалалт, EventPattern декорэйтор, түүнчлэн ClassSerializerInterceptor-ийн дэд ангиллууд 500 статус код буцаадаг байсныг хэвийн болгожээ. gRPC дээр өгөгдлийн сангийн курсор зэрэг үйлчлүүлэгчээсээ хурдан дамжуулалт хийх үед RESOURCE_EXHAUSTED алдаа заадаг байсныг хүлээлтийн хугацааны шинэ хязгаарлалтаар шийдсэн байна.\n\nҮүнээс гадна файлын төрөл шалгах FileTypeValidator-т стрим файл болон multer-ээр дискэнд хадгалагдсан файлуудыг зөв таних шинэ боломжууд нэмэгдэж, forwardRef() дахь цикль хамаарлын шалгалтуудыг чангатгасан байна.",
-   "published": "2026-12-29T13:10:21Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "f8de55381ad09be6",
-   "section": "software",
-   "subtopic": "nestjs",
-   "source": "nestjs/nest",
-   "source_label": "nestjs/nest",
-   "url": "https://github.com/nestjs/nest/releases/tag/v11.2.16",
-   "image": "https://opengraph.githubassets.com/e53ebaa45da18382b4d976265265fc3fb7a64b3f49106aa1b77aa516d4f5a8f0/nestjs/nest/releases/tag/v11.2.16",
-   "title": "nest v11.2.16",
-   "summary_en": "What's changed @nestjs/microservices fix(microservices): keep grpc streams that get ahead of their client — a gRPC handler that streams faster than its client reads, for example while it streams the rows of a database cursor, no longer fails with RESOURCE_EXHAUSTED . Since 11.2.10 this could happen to streams of more than about 1,000 responses, even when the client was reading them. A call now fails once more than maxPendingResponses responses have waited for 30 seconds, or at once when 100 times as many wait. Thanks to @skybleak333 @nestjs/common docs(common): say which versions a…",
-   "lines": [],
-   "title_mn": "NestJS v11.2.16 засварын хувилбар гарлаа",
-   "summary_mn": "NestJS хуучин салбартаа v11.2.16 засварын хувилбарыг гаргаж, gRPC стрим клиентээсээ түрүүлж ажиллах үед алдаа заадаг байсан асуудлыг заслаа.",
-   "body_mn": "NestJS төслийн баг өмнөх үеийн тогтвортой салбартаа зориулан v11.2.16 хувилбарыг нийтэллээ.\n\nЭнэхүү жижиг шинэчлэлтээр @nestjs/microservices багц дахь gRPC стримийн асуудлыг зассан бөгөөд үйлчлүүлэгчийн уншиж буй хурднаас түрүүлж олон өгөгдөл илгээх үед RESOURCE_EXHAUSTED алдаа гардаг байсныг зохицуулжээ. Мөн баримт бичгийн жижиг засвар орсон байна.",
-   "published": "2026-12-29T13:37:36Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 2
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d4be85838920ac49",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "PCMag",
-   "url": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
-   "image": "https://i.pcmag.com/imagery/articles/04vBN4jlImHsiWWd0E96G9U-1.fit_lim.size_1200x630.v1798548513.jpg",
-   "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
-   "summary_en": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data PCMag",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T13:58:24Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "6bf5058c2d349548",
-   "section": "ai",
-   "subtopic": "anthropic",
-   "source": "Anthropic (Google News)",
-   "source_label": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
-   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-   "summary_en": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it The Decoder",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T14:02:07Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "2f075e0b64815a8d",
-   "section": "hacker",
-   "subtopic": "bug-bounty",
-   "source": "Medium bug bounty writeup",
-   "source_label": "Medium bug bounty writeup",
-   "url": "https://medium.com/@warneraman.rbj/how-i-found-a-bug-in-gmail-for-android-with-an-app-that-had-zero-permissions-3627f37b2402?source=rss------bug_bounty_writeup-5",
-   "image": "https://cdn-images-1.medium.com/max/736/1*NE1_E3_NZ1LL1DTpW9dQ6Q.jpeg",
-   "title": "How I Found a Bug in Gmail for Android With an App That Had Zero Permissions",
-   "summary_en": "I built a Python server to watch Gmail set up a work account. In one test, the first 18 requests arrived in under four seconds. The first… Continue reading on Medium »",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T14:29:51Z",
-   "added": "2026-12-31T18:08:28Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "3a38614c1e110685",
    "section": "ai",
    "subtopic": "gemini",
@@ -765,6 +545,116 @@
    "added": "2027-01-02T04:00:45Z",
    "ai": "gemini:gemini-3.5-flash-lite",
    "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "be50cb3f20dce0c8",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9275309/baba-alibaba-unveils-qwenimage35-ai-image-model",
+   "image": "",
+   "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model",
+   "summary_en": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model GuruFocus",
+   "lines": [],
+   "title_mn": "Alibaba зураг үүсгэгч Qwen-Image-3.5 загвараа танилцууллаа",
+   "summary_mn": "Alibaba компани хиймэл оюунт шинэ Qwen-Image-3.5 зураг засварлах, үүсгэх загвараа албан ёсоор танилцууллаа. Энэхүү шинэ загвар нь зураг боловсруулалтын өндөр чадварыг санал болгож байна.",
+   "body_mn": "Alibaba-гийн хиймэл оюуны баг зураг үүсгэх болон засварлах зориулалттай шинэ Qwen-Image-3.5 загвараа зарлалаа.\n\nЭнэхүү шийдэл нь өмнөх хувилбаруудаа сайжруулж, дүрслэлийн чанар болон засварлах уян хатан байдалд голлон төвлөрсөн байна.",
+   "published": "2026-12-30T10:13:34Z",
+   "added": "2027-01-02T10:10:13Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 3
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3337342b417c721c",
+   "section": "uiux",
+   "subtopic": "motion",
+   "source": "motiondivision/motion",
+   "source_label": "motiondivision/motion",
+   "url": "https://github.com/motiondivision/motion/releases/tag/v15.0.4",
+   "image": "https://repository-images.githubusercontent.com/157846876/2a38d0a3-269e-45b1-bd76-d95cdc971579",
+   "title": "motion v15.0.4",
+   "summary_en": "v15.0.4",
+   "lines": [],
+   "title_mn": "Вэб анимэйшны Motion сангийн v15.0.4 хувилбар гарлаа",
+   "summary_mn": "Хэрэглэгчийн интерфэйсийн хөдөлгөөнт анимэйшн үүсгэхэд өргөн ашиглагддаг Motion сангийн v15.0.4 засварын шинэчлэлт нийтлэгдлээ.",
+   "body_mn": "Вэб хөгжүүлэгчдийн дунд түгээмэл ашиглагддаг Motion (хуучнаар Framer Motion) сангийн v15.0.4 хувилбар гарлаа.\n\nЭнэхүү жижиг хувилбарт тодорхой алдааны засварууд болон тогтвортой ажиллагааны сайжруулалтууд багтсан байна.",
+   "published": "2026-12-30T10:20:26Z",
+   "added": "2027-01-02T10:10:13Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 2
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "a24c44d6ff8dfe7e",
+   "section": "ai",
+   "subtopic": "anthropic",
+   "source": "Anthropic (Google News)",
+   "source_label": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "summary_en": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 The Decoder",
+   "lines": [],
+   "title_mn": "Anthropic компани Claude Opus 5.6-д мэдээлэл хадгалахгүй байх нөхцөлийг хязгаарлав",
+   "summary_mn": "Anthropic компани Claude Opus 5.6 загварын өгөгдлийг өгөгдмөлөөр 30 хоног хадгалах шийдвэр гаргаж, байгууллагуудын Zero Data Retention гэрээг хязгаарлалаа.",
+   "body_mn": "Anthropic компани өөрийн тэргүүлэх Claude Opus 5.6 загварт хүсэлтийн өгөгдлийг өгөгдмөлөөр 30 хоног хадгалах шинэ журмыг хэрэгжүүлж эхэллээ. Урьд нь энэхүү хадгалах шаардлага зөвхөн Fable болон Mythos загваруудад хамаардаг байсан бол одоо Zero Data Retention (ZDR) гэрээтэй байгууллагуудад ч хамаарах болж байна. Энэ журам API, Claude Code, AWS Bedrock, Google Cloud зэрэг платформоор дамжуулан ашиглаж буй бизнесийн хэрэглэгчдэд хүчин төгөлдөр үйлчилнэ.\n\nКомпанийн мэдэгдсэнээр энэхүү өөрчлөлт нь аюулгүй байдалтай холбоотой ажээ. Олон зуун дараалсан өөрчлөлттэй хүсэлтээр халдлага хийх, улс орны дэмжлэгтэй тагнуулын үйл ажиллагааг илрүүлэхийн тулд нэг бүрчилсэн биш, багц хүсэлтүүдийг хамтад нь шинжлэх шаардлага үүсдэг байна. Хэрэв аюулгүй байдлын систем сэжигтэй үйлдэл илрүүлбэл эрх бүхий ажилтнууд лог өгөгдлийг шалгах ба хадгалсан өгөгдлийг загвар сургахад ашиглахгүй гэдгээ илэрхийлэв.\n\nХэрэглэгчидтэй шууд харьцдаггүй дотоод аппликейшн ашиглаж буй компаниуд тусгай зөвшөөрөл авч хуучин журмаар ажиллах боломжтой хэвээр байна. Гэсэн хэдий ч Anthropic-ийн бизнесийн хэрэглэгчид сүүлийн үед загвар ашиглалтын хязгаарлалт болон өгөгдөл цуглуулах бодлогын эсрэг шүүмжлэлтэй хандаж байна.",
+   "published": "2026-12-30T11:21:33Z",
+   "added": "2027-01-02T10:10:13Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "ffd98c4b9480cf0b",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "summary_en": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+   "lines": [],
+   "title_mn": "macOS үйлдлийн системд зориулсан шинэ RPG Stealer хортой код илэрлээ",
+   "summary_mn": "Google Chrome-ын шинэчлэлт нэрээр халдварладаг RPG Stealer нь Mac компьютероос нууц үг, крипто түрийвч болон Claude Code, GitHub Copilot зэрэг AI хэрэгслийн эрхийг хулгайлж байна.",
+   "body_mn": "Jamf Threat Labs-ийн аюулгүй байдлын судлаачид macOS систем рүү чиглэсэн RPG Stealer хэмээх шинэ хорт кодыг илрүүлжээ. Энэхүү хортой програм нь өөрийгөө Google Chrome хөтчийн шинэчлэлт хэмээн нуун далдалж, хохирогчийн системийн нууц үг, криптовалютын түрийвчийн мэдээллийг тонодог байна. Мөн Claude Code, Codex, GitHub Copilot зэрэг хөгжүүлэгчдийн хиймэл оюунт хэрэгслүүдийн нэвтрэх токенуудыг давхар онилж буйгаараа онцлог юм.\n\nХалдлага хоёр үе шаттай хэрэгждэг бөгөөд хэрэглэгчийг Terminal дээр тусгай curl команд ажиллуулах ClickFix аргаар хуурч уншуулдаг байна. Эхний шатны ачаалагч нь Apple Developer ID-гаар баталгаажсан байсан бөгөөд Apple уг эрхийг даруй хүчингүй болгожээ. Үүний дараа системийн Full Disk Access (FDA) эрхийг нийгмийн инженерчлэлийн хуурамч цонхоор хэрэглэгчээс гаргуулан авч, хоёр дахь үндсэн бүрэлдэхүүн болох Objective-C кодыг идэвхжүүлдэг байна.\n\nУг хортой код нь Ledger болон Trezor түрийвчнүүдийн сэргээх түлхүүрийг хуурамч цонхоор хуулж авахаас гадна нууцлагдсан хөтчийн сесс (HVNC) үүсгэж, алсаас команд гүйцэтгэх, 256 МБ хүртэлх хэмжээтэй файл татах, SOCKS5 прокси үүсгэх бүрэн боломжийг халдагчдад олгож байна.",
+   "published": "2026-12-30T11:42:48Z",
+   "added": "2027-01-02T10:10:13Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "3adb4cae8fc3e563",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "BleepingComputer",
+   "source_label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "image": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "summary_en": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "lines": [],
+   "title_mn": "Linux glibc сангаас root эрх авах боломж олгодог 26 жилийн настай алдаа илэрчээ",
+   "summary_mn": "GNU C Library (glibc) сангаас системийн администраторын бүрэн эрхийг авах боломжтой 26 жилийн настай \"glib*hit\" (CVE-2026-136270) цоорхой илэрлээ. Debian, Ubuntu, RHEL зэрэг Linux-ийн олонх тархцууд үүнд өртөж байна.",
+   "body_mn": "GNU C Library (glibc) санд 26 жилийн турш нуугдаж байсан CVE-2026-136270 буюу \"glib*hit\" нэртэй өндөр эрсдэлтэй эмзэг байдал илэрлээ. Уг алдааны улмаас энгийн хэрэглэгч систем дээр ямар нэг нууц үг оруулалгүйгээр root буюу администраторын бүрэн эрхийг хялбархан авах боломжтой болжээ.\n\nWakefield компанийн судлаачид AI агентууд ашиглан тэмдэгтийн кодоллыг шалгах явцдаа үүнийг илрүүлсэн байна. su, sudo, passwd зэрэг өндөр эрхтэй setuid программуудыг ажиллуулах үед OUTPUT_CHARSET орчны хувьсагчаар дамжуулан UTF-7 кодлол руу алдааны мэдэгдлийг хөрвүүлэхэд санах ойн хамгаалалт алдагдаж, халдагчийн байршуулсан кодыг ажиллуулах нөхцөл бүрддэг аж.\n\nТус цоорхой нь Debian (11-13), Ubuntu Desktop (20.04-26.04), RHEL 8, 9, Fedora 45, Arch Linux зэрэг томоохон системүүдэд шууд нөлөөлж байна. Харин glibc-ийн оронд musl ашигладаг Alpine Linux болон олон хэлний сан суугаагүй цомхон серверүүд өртөөгүй юм. glibc-ийн албан ёсны засвар 12-р сарын 8-нд гарсан бөгөөд системийн админуудыг багцуудаа яаралтай шинэчлэхийг анхааруулжээ.",
+   "published": "2026-12-30T12:51:52Z",
+   "added": "2027-01-02T10:10:13Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 5
   }
  }
 ]
