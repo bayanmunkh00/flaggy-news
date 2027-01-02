@@ -1,0 +1,19 @@
+{
+ "id": "08226f8f9e109994",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+ "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+ "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+ "lines": [],
+ "title_mn": "CISA бодит халдлагад өртөж буй дөрвөн шинэ эмзэг байдлыг KEV жагсаалтдаа бүртгэлээ",
+ "summary_mn": "АНУ-ын CISA агентлаг Teclib GLPI, CAREL төхөөрөмж болон W3C байгууллагын системд халдсан Nu.Validator-ийн 4 эмзэг байдлыг идэвхтэй ашиглагдаж буй жагсаалтад орууллаа.",
+ "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн хамгаалалтын агентлаг (CISA) бодит халдлагад идэвхтэй ашиглагдаж байгаа нь батлагдсан дөрвөн эмзэг байдлыг албан ёсны KEV (Known Exploited Vulnerabilities) жагсаалтдаа нэмлээ. Үүнд Teclib GLPI, түүний залгаасууд, CAREL boss хяналтын төхөөрөмж болон Nu.Validator-тай холбоотой алдаанууд багтаж байна.\n\nЭдгээрээс Teclib GLPI-ийн CVE-2026-52728 эмзэг байдал нь genericobject залгаасаар дамжуулан баталгаажуулалтгүйгээр алсын зайнаас код ажиллуулах (RCE) боломж олгодог бөгөөд formcreator залгаасын XSS алдаатай хоршин администраторын түвшинд хүрч ашиглагдах эрсдэлтэйг судлаачид тогтоожээ.\n\nМөн жагсаалтад орсон CVE-2026-161211 алдаа нь саяхан W3C (World Wide Web Consortium) байгууллагын серверүүдэд халдахад ашиглагдсан байна. Халдагчид нээлттэй эхийн Nu HTML Checker-ийн алдаагаар дамжин нэвтэрч, SSH түлхүүрүүдийг хулгайлан байгууллагын дотоод өгөгдлийн сан болон эх кодын сангуудад 32 цагийн турш нэвтэрсэн нь тодорхой болсон юм.",
+ "published": "2026-12-30T05:18:45Z",
+ "added": "2027-01-02T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

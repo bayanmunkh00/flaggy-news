@@ -1,0 +1,19 @@
+{
+ "id": "fe086dd74ddd5a34",
+ "section": "ai",
+ "subtopic": "qwen",
+ "source": "Qwen (Google News)",
+ "source_label": "Tech in Asia",
+ "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+ "image": "",
+ "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
+ "summary_en": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip Tech in Asia",
+ "lines": [],
+ "title_mn": "Alibaba өөрийн чип дээр суурилсан Qwen-Audio-4 ярианы хиймэл оюуны загварыг танилцуулав",
+ "summary_mn": "Alibaba компани дуу хоолой боловсруулах чадвартай Qwen-Audio-4 загвараа танилцуулсан бөгөөд үүнийг өөрийн боловсруулсан хиймэл оюуны чип дээр сургажээ.",
+ "body_mn": "Alibaba групп дуу хоолой, яриа таних болон боловсруулах чиглэлд дараагийн үеийн Qwen-Audio-4 загвараа албан ёсоор танилцууллаа. Энэхүү шинэ загвар нь яриаг ойлгох болон дуу хоолой үүсгэх чадвараараа өмнөх үеэсээ мэдэгдэхүйц сайжирсан байна.\n\nЭнэхүү хувилбарын гол онцлог нь Alibaba уг загварын тодорхой хэсгийг өөрсдийн дотооддоо зохион бүтээсэн хиймэл оюуны чипүүд дээр сургасан явдал юм. Энэ нь тус компанийн хувьд гаднын техник хангамжийн хараат байдлыг бууруулах томоохон алхам болж байна.",
+ "published": "2026-12-30T05:56:00Z",
+ "added": "2027-01-02T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}

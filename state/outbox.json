@@ -2,238 +2,6 @@
  {
   "kind": "article",
   "article": {
-   "id": "8c6f2f9b7024edcc",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-   "image": "",
-   "title": "CVE-2026-52728 added to CISA KEV (exploited in the wild)",
-   "summary_en": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
-   "lines": [
-    "pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-    "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
-    "Patch by: 2027-01-01"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T00:00:00Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "eafa75688b77a651",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-   "image": "",
-   "title": "CVE-2020-15175 added to CISA KEV (exploited in the wild)",
-   "summary_en": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
-   "lines": [
-    "GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-    "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
-    "Patch by: 2027-01-01"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T00:00:00Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4470773c2f18fd5d",
-   "section": "hacker",
-   "subtopic": "cve",
-   "source": "CISA KEV",
-   "source_label": "CISA",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-   "image": "",
-   "title": "CVE-2026-149358 added to CISA KEV (exploited in the wild)",
-   "summary_en": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
-   "lines": [
-    "CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
-    "Patch by: 2027-01-01"
-   ],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T00:00:00Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "cd012c811f7ff589",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
-   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-   "summary_en": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
-   "lines": [],
-   "title_mn": "mailcow систем SOGo-ийн бүх шуудангийн хайрцгийг задлах цоорхойг анхааруулав",
-   "summary_mn": "mailcow имэйл серверийн багц SOGo үйлчилгээний нэвтрэлт шаарддаггүй ноцтой эмзэг байдлын эсрэг яаралтай 2026-12b шинэчлэлтийг гаргалаа.",
-   "body_mn": "Нээлттэй эхийн шуудангийн серверийн багц болох mailcow систем SOGo вэбмэйл үйлчилгээнд илэрсэн аюултай цоорхойг хакерууд бодит халдлагадаа ашиглаж эхэлснийг анхаарууллаа. Уг алдаа нь халдагчдад ямар ч нэвтрэх эрхгүйгээр SOGo контейнер доторх файлуудыг шууд унших боломж олгодог байна.\n\nЭдгээр файлуудаас сервер дээрх шуудан хадгалах Dovecot системийн мастер итгэмжлэлийг гарган авснаар сервер дээрх бүх хэрэглэгчийн шууданд бүрэн нэвтрэх ноцтой эрсдэл үүсдэг аж. Хөгжүүлэгчид уг цоорхойг хаасан 2026-12b хувилбарыг яаралтай гаргасан бөгөөд 12-р сарын 16, 17-нд гарсан хувилбарууд уг хамгаалалтыг агуулаагүй байжээ.\n\nSOGo-ийг хөгжүүлэгч Alinto компани тусдаа албан ёсны шинэчлэлт гаргаагүй байгаа тул mailcow ашигладаггүй системүүд эрсдэлтэй хэвээр байна. Системийн админуудад шинэ хувилбарыг суулгах эсвэл Nginx дээр path traversal урсгалыг хаах тусгай дүрэм нэвтрүүлэхийг зөвлөж байна.",
-   "published": "2026-12-29T03:01:25Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "4421ce592d73d19d",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
-   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "summary_en": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-   "lines": [],
-   "title_mn": "Хакерууд Ansible Galaxy-д халдаж хэрэглэгчдийн GitHub токенийг онилжээ",
-   "summary_mn": "Ansible Galaxy платформ халдлагад өртөж серверийг офлайн болгосон бөгөөд халдагчид GitHub OAuth токен руу халдахыг оролдсон байна.",
-   "body_mn": "Автоматжуулалтын кодын нээлттэй сан болох Ansible Galaxy платформ хакеруудын халдлагад өртөж, системээ бүрэн түр зогсоосон тухай StepSecurity компани мэдээллээ. Халдагчид системийн сервер дээр дуудагдаж мэдээлэл цуглуулах зориулалттай хортой кодуудыг цувралаар байршуулсан байжээ.\n\nШинжилгээгээр 12-р сарын 7-нд байршуулсан хортой кодууд нь орчны хувьсагчид, AWS болон Kubernetes токенуудаас гадна Galaxy-ийн өгөгдлийн сан дахь хэрэглэгчдийн GitHub OAuth нэвтрэх түлхүүрүүд болон админ нууц үгийн хэшийг авахаар оролдсон байна. Тус хортой үйлдлийг импортын алдааны тайланд үр дүнг нь бичиж харуулахаар тохируулсан байжээ.\n\nRed Hat болон Ansible-ийн баг платформыг унтрааж, сэжигтэй тохиргоог цуцлан сүлжээний сессүүдийг хүчингүй болгосон байна. Аюулгүй байдлын шинжээчид Galaxy-д GitHub эрхээрээ нэвтэрч байсан бүх хэрэглэгчдийг GitHub тохиргооноосоо Galaxy-ийн холболтын эрхийг яаралтай цуцлахыг уриалж байна.",
-   "published": "2026-12-29T03:17:05Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "25292a9e203e600b",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "summary_en": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
-   "lines": [],
-   "title_mn": "Citrix клоуд үйлчилгээнд халдлага гарч хэрэглэгчдийн өгөгдөл алдагджээ",
-   "summary_mn": "Citrix Endpoint Management үүлэн үйлчилгээнд Apache Axis-ийн хуучин цоорхойгоор дамжин халдлага гарч, хэрэглэгчдийн нууц үг, түлхүүрүүд алдагдсан тул шинэчлэхийг уриалав.",
-   "body_mn": "Citrix компанийн байгууллагын төхөөрөмжүүдийг удирддаг Citrix Endpoint Management (CEM) үүлэн үйлчилгээ халдлагад өртөж, хэрэглэгчдийн өгөгдөл хулгайлагдсан болохыг тус компани зарлалаа. Үүнтэй холбогдуулан уг үйлчилгээг ашигладаг бүх хэрэглэгчдэдээ тохируулсан бүх төрлийн нууц үг, түлхүүрүүдээ яаралтай солихыг анхааруулав.\n\nТус үйлчилгээ нь байгууллагын Active Directory, Microsoft Entra ID эрхүүд, төхөөрөмжид суулгадаг Wi-Fi болон VPN нууц үгс, түүнчлэн Apple төхөөрөмжийн удирдлагын гэрчилгээ зэрэг маш эмзэг мэдээллүүдийг хадгалдаг. Компанийн үзэж буйгаар хадгалагдаж байсан шифрлэгдсэн өгөгдлүүд ч задарсан байх эрсдэлтэй байна.\n\nХалдлага нь дэмжлэг нь дууссан Apache Axis 1.4 сангийн CVE-2026-90436 дугаартай цоорхойгоор дамжсан байна. Уг алдаа нь хэдийнэ олон нийтэд ил тод болсон, халдлагад идэвхтэй ашиглагдаж байсан бөгөөд CISA-ийн жагсаалтад орсон байжээ. Citrix-ийн зүгээс системээ шинэ серверүүд дээр шинэчлэн бүтээж, өөрсдийн түлхүүрүүдийг сольсон боловч хэрэглэгчдийн зүгээс өөрсдийн итгэмжлэлүүдийг бие даан шинэчлэх шаардлагатай байгаа юм.",
-   "published": "2026-12-29T03:48:40Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "3bc5bd7cdf774012",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "summary_en": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-   "lines": [],
-   "title_mn": "Lantern VPN-ийн Android болон Linux түлхүүрүүд халдлагаар алдагджээ",
-   "summary_mn": "Lantern VPN-ийн халдлагын улмаас программыг баталгаажуулах түлхүүрүүд задарсан ч шууд татах сувгуудаар хуучин түлхүүрийг ашигласан хэвээр байна.",
-   "body_mn": "Цензурыг тойрч гарах зориулалттай Lantern VPN үйлчилгээ 12-р сард халдлагад өртөх үеэр Android болон Linux хувилбарын гарын үсэг зурах түлхүүрүүдээ алдсан болох нь тодорхой боллоо. Гэсэн хэдий ч тус төсөл олон нийтэд шууд татахаар байршуулж буй APK файлууддаа уг алдагдсан түлхүүрийг ашигласан хэвээр байгаа аж.\n\nХөгжүүлэгчид түлхүүрээ шинэчилбэл одоогийн суулгасан хэрэглэгчдийн апп шинэчлэлт авч чадахгүй тасрах эрсдэлтэй тул уг алхмыг түр хойшлуулсан гэж тайлбарлаж байна. Харин Google Play дээр нийлүүлэгддэг хувилбаруудын түлхүүрийг шинэчилсэн бөгөөд Play Store нь тусдаа түлхүүр ашигладаг тул аюулгүй гэж мэдэгджээ.\n\nХамгийн ноцтой нь 12-р сарын 19-нийг хүртэл lantern.io сайтын файл хадгалах сан руу хэн ч дур мэдэн файл хуулах боломжтой байсан нь илэрчээ. Одоогоор өөрчилсөн хуурамч файл түгээсэн баримт илрээгүй байгаа ч албан бус сувгаас уг VPN-ийг татаж авахгүй байхыг шинжээчид анхааруулж байна.",
-   "published": "2026-12-29T04:07:44Z",
-   "added": "2026-12-31T10:36:17Z",
-   "ai": "gemini:gemini-3.8-flash",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "79d042d4de231b31",
-   "section": "ai",
-   "subtopic": "qwen",
-   "source": "Qwen (Google News)",
-   "source_label": "TechNode",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3p6R0dUNUpFazZfVmtfM2dpUktuVlRTN3VUVEpvWFIzMk93Y3FQQlJMbjRSVF9hZkhXODNUUU8xRW1UOVFhZnF3UWJYM2duLWt0ZE91YWpZSUp1NEIweVJmd1ZwT2NuSkFMaVRFd2NXeUUwRzFvVEhXM0FQbWJrXzZVUmtRbFlmWVU5UzZPcm8?oc=5",
-   "image": "",
-   "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
-   "summary_en": "Alibaba’s Qwen to showcase new AI wearables at CES 2027 TechNode",
-   "lines": [],
-   "title_mn": "Alibaba-гийн Qwen баг CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмж танилцуулна",
-   "summary_mn": "Alibaba компани CES 2027 үзэсгэлэнд Qwen загварт суурилсан хиймэл оюун ухаант шинэ зүүдэг төхөөрөмжөө танилцуулахаар бэлтгэж байна.",
-   "body_mn": "Alibaba компанийн хөгжүүлж буй Qwen хиймэл оюун ухааны систем CES 2027 үзэсгэлэнд шинэ AI зүүдэг төхөөрөмжүүдээрээ оролцох ажээ. Энэ нь хэрэглэгчдийн өдөр тутмын амьдралд хиймэл оюун ухааныг илүү ойртуулах зорилготой юм.\n\nТехнологийн салбарын анхаарлыг татаж буй уг төхөөрөмж нь хэрэглэгчийн хүсэлтийг шуурхай боловсруулах чадвартай байх бөгөөд Qwen загварын шинэ боломжуудыг өөртөө шингээсэн байна.",
-   "published": "2026-12-29T06:21:51Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 4
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "342f77946780c1c8",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "summary_en": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-   "lines": [],
-   "title_mn": "ByteDance UI-TARS хэрэгслийн шүүмжлэлтэй эмзэгдлийг хакерууд ашиглаж эхэлжээ",
-   "summary_mn": "ByteDance-ийн UI-TARS хиймэл оюун ухааны агент дахь CVSS 10.0 оноотой шүүмжлэлтэй эмзэгдлийг хакерууд идэвхтэй ашиглаж байна. Энэ нь npm сан дахь зарим багцад засваргүй хэвээр байгаа ажээ.",
-   "body_mn": "ByteDance компанийн боловсруулсан UI-TARS хиймэл оюун ухааны нээлттэй эх сурвалж бүхий агент дахь CVE-2026-81735 (CVSS: 10.0) шүүмжлэлтэй эмзэгдэл идэвхтэй ашиглагдаж эхэлснийг судлаачид тогтоожээ. Уг сул тал нь сервер ажиллуулж буй хэрэглэгчийн эрхээр дур дураараа тушаал гүйцэтгэх боломжийг олгодог байна.\n\nPluto Security компани уг эмзэгдлийг анх зургадугаар сард илрүүлж, GitHub дээр засвар оруулсан хэдий ч npm дээрх холбогдох багцуудад уг засвар нь ороогүй хэвээр байгаа аж. HTTP горимд ажилладаг MCP серверүүд ямар нэгэн баталгаажуулалт шаарддаггүй тул халдагчид алсаас команд өгөх эрсдэлтэй байна.\n\nҮүнээс гадна серверийн дотоод сүлжээнд нэвтрэх DNS rebinding (GHSA-h392-jwjc-v348) зэрэг өөр нэгэн ноцтой сул тал илэрсэн байна. Хэрэглэгчид болон хөгжүүлэгчдийг npm сан дахь холбогдох багцуудаа яаралтай шинэчилж, аюулгүй байдлаа хангахыг мэргэжилтнүүд зөвлөж байна.",
-   "published": "2026-12-29T07:50:25Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "gemini:gemini-3.5-flash-lite",
-   "score": 5
-  }
- },
- {
-  "kind": "article",
-  "article": {
-   "id": "d64f7e627609de26",
-   "section": "hacker",
-   "subtopic": "security-news",
-   "source": "The Hacker News",
-   "source_label": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-   "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-   "lines": [],
-   "title_mn": "",
-   "summary_mn": "",
-   "body_mn": "",
-   "published": "2026-12-29T12:03:05Z",
-   "added": "2026-12-31T16:00:49Z",
-   "ai": "",
-   "score": null
-  }
- },
- {
-  "kind": "article",
-  "article": {
    "id": "d68901bdf4019575",
    "section": "hacker",
    "subtopic": "security-news",
@@ -909,6 +677,94 @@
    "added": "2027-01-01T21:48:02Z",
    "ai": "",
    "score": null
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "eb058f8994d5a042",
+   "section": "ai",
+   "subtopic": "kimi",
+   "source": "Kimi (Google News)",
+   "source_label": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/moonshot-launches-kimi-research-toolkit-with-more-than-10-biomedical-database-connections",
+   "image": "https://superpowerdaily.com/api/story-images/0b43e94f-b336-4b51-8698-ed742801880c",
+   "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
+   "summary_en": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections Superpower Daily",
+   "lines": [],
+   "title_mn": "Moonshot AI биологи, анагаах ухааны судалгаанд зориулсан Kimi Life Sciences хэрэгслийг танилцуулав",
+   "summary_mn": "Moonshot AI компани Kimi туслахдаа PubMed, UniProt зэрэг 10 гаруй био-анагаахын мэдээллийн сантай холбогддог 20 орчим судалгааны чадварыг нэгтгэсэн Kimi Life Sciences багцыг гаргалаа.",
+   "body_mn": "Moonshot AI өөрийн Kimi хиймэл оюуны туслахад зориулсан Kimi Life Sciences нэртэй шинэ багцыг танилцууллаа. Энэхүү багц нь 20 орчим судалгааны тусгай чадварыг агуулсан бөгөөд PubMed, Open Targets, ClinicalTrials.gov, UniProt болон AlphaFold DB зэрэг био-анагаахын 10 гаруй өгөгдлийн сантай шууд холбогддог байна.\n\nСудлаачид уг хэрэгслийн тусламжтайгаар платформуудын хооронд шилжих шаардлагагүйгээр эрдэм шинжилгээний өгүүлэл хайх, уургийн дараалал татах, тооцоолол хийх, эрдэм шинжилгээний график болон нийтлэл бэлтгэх зэрэг үйлдлүүдийг нэг урсгалд гүйцэтгэх боломжтой болжээ. Мөн эмийн байг үнэлэх, бүтцийн шинжилгээ хийх, уураг дизайнчлах үйлдлүүдийг дэмждэг.\n\nОдоогоор уг хэрэгслийг Kimi Work болон Kimi.com сайтын залгаас (plugin) цэсээр дамжуулан ашиглах боломжтой бөгөөд API хандалт авах хүсэлтэй багууд Kimi for Science хөтөлбөрөөр дамжин өргөдөл гаргах шаардлагатай. Түүнчлэн Benchling, Applied Compute болон Nvidia-ийн хийсэн судалгаагаар Kimi K3 загварыг лабораторийн даалгавруудад нэмж сургахад үнэлгээ нь мэдэгдэхүйц өссөнийг мэдээлжээ.",
+   "published": "2026-12-30T04:05:00Z",
+   "added": "2027-01-02T04:00:45Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "08226f8f9e109994",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "summary_en": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+   "lines": [],
+   "title_mn": "CISA бодит халдлагад өртөж буй дөрвөн шинэ эмзэг байдлыг KEV жагсаалтдаа бүртгэлээ",
+   "summary_mn": "АНУ-ын CISA агентлаг Teclib GLPI, CAREL төхөөрөмж болон W3C байгууллагын системд халдсан Nu.Validator-ийн 4 эмзэг байдлыг идэвхтэй ашиглагдаж буй жагсаалтад орууллаа.",
+   "body_mn": "АНУ-ын Кибер аюулгүй байдал, дэд бүтцийн хамгаалалтын агентлаг (CISA) бодит халдлагад идэвхтэй ашиглагдаж байгаа нь батлагдсан дөрвөн эмзэг байдлыг албан ёсны KEV (Known Exploited Vulnerabilities) жагсаалтдаа нэмлээ. Үүнд Teclib GLPI, түүний залгаасууд, CAREL boss хяналтын төхөөрөмж болон Nu.Validator-тай холбоотой алдаанууд багтаж байна.\n\nЭдгээрээс Teclib GLPI-ийн CVE-2026-52728 эмзэг байдал нь genericobject залгаасаар дамжуулан баталгаажуулалтгүйгээр алсын зайнаас код ажиллуулах (RCE) боломж олгодог бөгөөд formcreator залгаасын XSS алдаатай хоршин администраторын түвшинд хүрч ашиглагдах эрсдэлтэйг судлаачид тогтоожээ.\n\nМөн жагсаалтад орсон CVE-2026-161211 алдаа нь саяхан W3C (World Wide Web Consortium) байгууллагын серверүүдэд халдахад ашиглагдсан байна. Халдагчид нээлттэй эхийн Nu HTML Checker-ийн алдаагаар дамжин нэвтэрч, SSH түлхүүрүүдийг хулгайлан байгууллагын дотоод өгөгдлийн сан болон эх кодын сангуудад 32 цагийн турш нэвтэрсэн нь тодорхой болсон юм.",
+   "published": "2026-12-30T05:18:45Z",
+   "added": "2027-01-02T04:00:45Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "fe086dd74ddd5a34",
+   "section": "ai",
+   "subtopic": "qwen",
+   "source": "Qwen (Google News)",
+   "source_label": "Tech in Asia",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+   "image": "",
+   "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
+   "summary_en": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip Tech in Asia",
+   "lines": [],
+   "title_mn": "Alibaba өөрийн чип дээр суурилсан Qwen-Audio-4 ярианы хиймэл оюуны загварыг танилцуулав",
+   "summary_mn": "Alibaba компани дуу хоолой боловсруулах чадвартай Qwen-Audio-4 загвараа танилцуулсан бөгөөд үүнийг өөрийн боловсруулсан хиймэл оюуны чип дээр сургажээ.",
+   "body_mn": "Alibaba групп дуу хоолой, яриа таних болон боловсруулах чиглэлд дараагийн үеийн Qwen-Audio-4 загвараа албан ёсоор танилцууллаа. Энэхүү шинэ загвар нь яриаг ойлгох болон дуу хоолой үүсгэх чадвараараа өмнөх үеэсээ мэдэгдэхүйц сайжирсан байна.\n\nЭнэхүү хувилбарын гол онцлог нь Alibaba уг загварын тодорхой хэсгийг өөрсдийн дотооддоо зохион бүтээсэн хиймэл оюуны чипүүд дээр сургасан явдал юм. Энэ нь тус компанийн хувьд гаднын техник хангамжийн хараат байдлыг бууруулах томоохон алхам болж байна.",
+   "published": "2026-12-30T05:56:00Z",
+   "added": "2027-01-02T04:00:45Z",
+   "ai": "gemini:gemini-3.8-flash",
+   "score": 4
+  }
+ },
+ {
+  "kind": "article",
+  "article": {
+   "id": "66b76588d56088e3",
+   "section": "hacker",
+   "subtopic": "security-news",
+   "source": "The Hacker News",
+   "source_label": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "summary_en": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+   "lines": [],
+   "title_mn": "Брэндийн логонд нуугдсан хаягаар iPhone төхөөрөмжүүдийг халдварлуулж байна",
+   "summary_mn": "Аюулгүй байдлын судлаачид дэлхий даяар олон мянган iPhone төхөөрөмжийг халдварлуулж, нууц үг болон крипто хэтэвчний мэдээллийг хулгайлж буй шинэ хортой программ илрүүлжээ. Хортой програмын удирдлагын серверүүдийн хаяг алдартай брэндийн логоны пиксельд нуугдсан байна.",
+   "body_mn": "Арванхоёрдугаар сарын сүүлчээр 90 гаруй улс орны мянга мянган iPhone төхөөрөмжийг халдварлуулсан P7 нэртэй мэдээлэл хулгайлах хортой програмын кампанит ажил илэржээ. iVerify компанийн мэдээлснээр уг хортой программ нь хэрэглэгчийн нууц үг, крипто хэтэвчний мэдээлэл, WeChat мессежийг хулгайлж, алсын сервер рүү илгээх чадвартай ажээ.\n\nУг програмын онцлог нь удирдлагын серверүүдийн жагсаалтыг Amazon Web Services, Alibaba, Tencent дээр байрлах үүлэн санах ойн Nike, Facebook, Telegram зэрэг алдартай брэндийн логонууд дотор пикселийн түвшинд нуудаг явдал юм. Хортой програмын операторууд зөвхөн тухайн зургийг солих замаар серверээ хялбархан өөрчлөх боломжтой болжээ. Энэхүү арга нь хэвийн үүлэн санах ойн хүсэлт мэт харагддаг тул аюулгүй байдлын хяналтаас төвөгтэй нуугддаг байна.\n\nШинэ хувилбар болох 261112 нь хэтэвчний аппликейшн дэх текстийн талбарыг секундэд таван удаа шалгах түлхүүр бичигч буюу keylogger функцийг агуулжээ. Уг хортой програмын халдварыг хуурамч видео, богино хэмжээний жүжиг болон номын сайтуудаар дамжуулан түгээж байсныг судлаачид тогтоосон байна. Amazon компани өөрийн платформ дээрх санах ойнуудыг хаасан боловч Alibaba болон Tencent дээр байрлах зарим санах ойнууд одоо ч идэвхтэй хэвээр байгаа аж.",
+   "published": "2026-12-30T07:57:59Z",
+   "added": "2027-01-02T04:00:45Z",
+   "ai": "gemini:gemini-3.5-flash-lite",
+   "score": 4
   }
  }
 ]

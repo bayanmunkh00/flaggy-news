@@ -1,0 +1,19 @@
+{
+ "id": "66b76588d56088e3",
+ "section": "hacker",
+ "subtopic": "security-news",
+ "source": "The Hacker News",
+ "source_label": "The Hacker News",
+ "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+ "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png",
+ "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+ "summary_en": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+ "lines": [],
+ "title_mn": "Брэндийн логонд нуугдсан хаягаар iPhone төхөөрөмжүүдийг халдварлуулж байна",
+ "summary_mn": "Аюулгүй байдлын судлаачид дэлхий даяар олон мянган iPhone төхөөрөмжийг халдварлуулж, нууц үг болон крипто хэтэвчний мэдээллийг хулгайлж буй шинэ хортой программ илрүүлжээ. Хортой програмын удирдлагын серверүүдийн хаяг алдартай брэндийн логоны пиксельд нуугдсан байна.",
+ "body_mn": "Арванхоёрдугаар сарын сүүлчээр 90 гаруй улс орны мянга мянган iPhone төхөөрөмжийг халдварлуулсан P7 нэртэй мэдээлэл хулгайлах хортой програмын кампанит ажил илэржээ. iVerify компанийн мэдээлснээр уг хортой программ нь хэрэглэгчийн нууц үг, крипто хэтэвчний мэдээлэл, WeChat мессежийг хулгайлж, алсын сервер рүү илгээх чадвартай ажээ.\n\nУг програмын онцлог нь удирдлагын серверүүдийн жагсаалтыг Amazon Web Services, Alibaba, Tencent дээр байрлах үүлэн санах ойн Nike, Facebook, Telegram зэрэг алдартай брэндийн логонууд дотор пикселийн түвшинд нуудаг явдал юм. Хортой програмын операторууд зөвхөн тухайн зургийг солих замаар серверээ хялбархан өөрчлөх боломжтой болжээ. Энэхүү арга нь хэвийн үүлэн санах ойн хүсэлт мэт харагддаг тул аюулгүй байдлын хяналтаас төвөгтэй нуугддаг байна.\n\nШинэ хувилбар болох 261112 нь хэтэвчний аппликейшн дэх текстийн талбарыг секундэд таван удаа шалгах түлхүүр бичигч буюу keylogger функцийг агуулжээ. Уг хортой програмын халдварыг хуурамч видео, богино хэмжээний жүжиг болон номын сайтуудаар дамжуулан түгээж байсныг судлаачид тогтоосон байна. Amazon компани өөрийн платформ дээрх санах ойнуудыг хаасан боловч Alibaba болон Tencent дээр байрлах зарим санах ойнууд одоо ч идэвхтэй хэвээр байгаа аж.",
+ "published": "2026-12-30T07:57:59Z",
+ "added": "2027-01-02T04:00:45Z",
+ "ai": "gemini:gemini-3.5-flash-lite",
+ "score": 4
+}

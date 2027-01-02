@@ -1,0 +1,19 @@
+{
+ "id": "eb058f8994d5a042",
+ "section": "ai",
+ "subtopic": "kimi",
+ "source": "Kimi (Google News)",
+ "source_label": "Superpower Daily",
+ "url": "https://superpowerdaily.com/posts/moonshot-launches-kimi-research-toolkit-with-more-than-10-biomedical-database-connections",
+ "image": "https://superpowerdaily.com/api/story-images/0b43e94f-b336-4b51-8698-ed742801880c",
+ "title": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections",
+ "summary_en": "Moonshot launches Kimi research toolkit with more than 10 biomedical database connections Superpower Daily",
+ "lines": [],
+ "title_mn": "Moonshot AI биологи, анагаах ухааны судалгаанд зориулсан Kimi Life Sciences хэрэгслийг танилцуулав",
+ "summary_mn": "Moonshot AI компани Kimi туслахдаа PubMed, UniProt зэрэг 10 гаруй био-анагаахын мэдээллийн сантай холбогддог 20 орчим судалгааны чадварыг нэгтгэсэн Kimi Life Sciences багцыг гаргалаа.",
+ "body_mn": "Moonshot AI өөрийн Kimi хиймэл оюуны туслахад зориулсан Kimi Life Sciences нэртэй шинэ багцыг танилцууллаа. Энэхүү багц нь 20 орчим судалгааны тусгай чадварыг агуулсан бөгөөд PubMed, Open Targets, ClinicalTrials.gov, UniProt болон AlphaFold DB зэрэг био-анагаахын 10 гаруй өгөгдлийн сантай шууд холбогддог байна.\n\nСудлаачид уг хэрэгслийн тусламжтайгаар платформуудын хооронд шилжих шаардлагагүйгээр эрдэм шинжилгээний өгүүлэл хайх, уургийн дараалал татах, тооцоолол хийх, эрдэм шинжилгээний график болон нийтлэл бэлтгэх зэрэг үйлдлүүдийг нэг урсгалд гүйцэтгэх боломжтой болжээ. Мөн эмийн байг үнэлэх, бүтцийн шинжилгээ хийх, уураг дизайнчлах үйлдлүүдийг дэмждэг.\n\nОдоогоор уг хэрэгслийг Kimi Work болон Kimi.com сайтын залгаас (plugin) цэсээр дамжуулан ашиглах боломжтой бөгөөд API хандалт авах хүсэлтэй багууд Kimi for Science хөтөлбөрөөр дамжин өргөдөл гаргах шаардлагатай. Түүнчлэн Benchling, Applied Compute болон Nvidia-ийн хийсэн судалгаагаар Kimi K3 загварыг лабораторийн даалгавруудад нэмж сургахад үнэлгээ нь мэдэгдэхүйц өссөнийг мэдээлжээ.",
+ "published": "2026-12-30T04:05:00Z",
+ "added": "2027-01-02T04:00:45Z",
+ "ai": "gemini:gemini-3.8-flash",
+ "score": 4
+}
